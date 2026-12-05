@@ -6,12 +6,20 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Sat, 05 Dec 2026 12:57:11 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 16:06:05 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/</link>
   </image>
+  <item>
+    <title>Карта философских споров</title>
+    <link>https://morgunkonstantin.github.io/ecology-v2/map-philosophy.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-philosophy.html</guid>
+    <description>Интерактивная карта философских споров: 90 мыслителей Европы, Индии, Китая и Японии от Упанишад до экологической этики, их ключевые тезисы и 247 связей согласия и спора между ними.</description>
+    <category>Эссе</category>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Десять астрономических открытий</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-ten-discoveries.html</link>

@@ -81,6 +81,8 @@ def kind_of(fname):
         s = open(fname, encoding="utf-8").read()
         n = re.search(r"Лаборатория\s*№(\d+)", s)
         return "Лаборатория №%s" % n.group(1) if n else "Лаборатория"
+    if fname.startswith("map-"):
+        return "Интерактивная карта"
     if fname.startswith("revision"):
         return "Ревизия"
     if fname.startswith("thing-"):
@@ -94,7 +96,7 @@ def build():
     buckets = {}
     for f in sorted(glob.glob("essay-*.html") + glob.glob("lab-*.html")
                     + glob.glob("thing-*.html") + glob.glob("number-*.html")
-                    + glob.glob("place-*.html")):
+                    + glob.glob("place-*.html") + glob.glob("map-*.html")):
         if META.get(f, {}).get("noindex"):
             continue
         sec = section_of(f)
