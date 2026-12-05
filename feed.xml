@@ -6,12 +6,28 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Wed, 11 Nov 2026 14:49:26 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 12:57:11 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/</link>
   </image>
+  <item>
+    <title>Десять астрономических открытий</title>
+    <link>https://morgunkonstantin.github.io/ecology-v2/essay-ten-discoveries.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-ten-discoveries.html</guid>
+    <description>Десять астрономических открытий, которые меняли картину мира: от спутников Юпитера и параллакса до пульсаров, экзопланет и ускоренного расширения — кто, как и почему, с поправками к популярным пересказам.</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Стандартная космологическая модель</title>
+    <link>https://morgunkonstantin.github.io/ecology-v2/essay-standard-cosmology.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-standard-cosmology.html</guid>
+    <description>Большой обзор современной космологической модели ΛCDM: из чего состоит Вселенная, шесть параметров, история от первой секунды, как модель складывалась — от Эйнштейна, Фридмана и Леметра до Planck, — и где она сегодня не сходится с данными: напряжение Хаббла, DESI, «Уэбб».</description>
+    <category>Эссе</category>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Сеть знаний</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-knowledge-web.html</link>
