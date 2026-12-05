@@ -6,17 +6,33 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Sat, 05 Dec 2026 16:06:05 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 16:31:45 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/</link>
   </image>
   <item>
+    <title>Карта экологической мысли</title>
+    <link>https://morgunkonstantin.github.io/ecology-v2/map-ecology.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-ecology.html</guid>
+    <description>Интерактивная карта экологической мысли: 47 философов, учёных, экономистов и активистов от Гераклита до Раворт, их ключевые тезисы и 116 связей согласия и спора.</description>
+    <category>Эссе</category>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Карта социологии и психологии</title>
+    <link>https://morgunkonstantin.github.io/ecology-v2/map-social.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-social.html</guid>
+    <description>Интерактивная карта социологии и психологии: 47 учёных от Конта и Вундта до Бурдьё и Канемана, их ключевые идеи и 103 связей согласия и спора между школами.</description>
+    <category>Эссе</category>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Карта философских споров</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/map-philosophy.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-philosophy.html</guid>
-    <description>Интерактивная карта философских споров: 90 мыслителей Европы, Индии, Китая и Японии от Упанишад до экологической этики, их ключевые тезисы и 247 связей согласия и спора между ними.</description>
+    <description>Интерактивная карта философских споров: 90 мыслителей Европы, Индии, Китая и Японии от Упанишад до экологической этики, их ключевые тезисы и 250 связей согласия и спора между ними.</description>
     <category>Эссе</category>
     <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
   </item>
