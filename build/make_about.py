@@ -82,6 +82,8 @@ def build_block():
     rubric_n = sum(count(p) for p in ("number-", "place-", "thing-", "term-"))
     revisions = count("revision-")
     overviews = [fn for fn in OVERVIEWS if fn in PAGES and live(fn)]
+    maps = sorted((fn for fn in PAGES if fn.startswith("map-") and live(fn)),
+                  key=lambda fn: fn != "map-philosophy.html")
     terms = count_in("glossary.html", r'class="term-card"')
     names = count_in("thinkers.html", r'class="pl-item"')
     trails = count_in("paths.html", r'<h2>')
@@ -141,6 +143,9 @@ def build_block():
         cell("thinkers.html", "Язык", "Указатель имён <em>(%d)</em>" % names,
              "Мыслители, на которых сайт опирается и с которыми спорит, — "
              "и все тексты, где они появляются."),
+        cell(maps[0] if maps else "contents.html", "Навигация", "Карты споров <em>(%d)</em>" % len(maps),
+             "Интерактивные карты мыслителей: главные тезисы и дуги согласия и спора — "
+             "история философии, экологическая мысль, социология и психология."),
         cell("paths.html", "Навигация", "Тропы чтения <em>(%d)</em>" % trails,
              "Кураторские маршруты через разные разделы: с чего начать, как считать, "
              "где мы ошибались, если вы не согласны."),
