@@ -462,3 +462,11 @@ html body .v-k,html body .v-v{color:#3a6045;}
 html body :is(.experiment-num,.tech-tag,.tm-era,.research-year,article .mc-label){color:var(--clay-text);}
 html body :is(.season-japanese,.day-timeline-label,.subsection-card-tag){color:var(--sage-text);}
 html body .v-v{color:#3a6045;}
+
+/* ─── Источники: строка-ссылка на библиографию под списком (build/make_biblio.py) ─── */
+.src-all{margin:1.4rem 0 0;font-size:.78rem;letter-spacing:.04em;}
+.src-all a{color:var(--moss);text-decoration:none;border-bottom:1px solid rgba(74,124,89,.35);}
+.src-all a:hover{border-bottom-color:var(--moss);}
+.src-all a::after{content:" →";}
+#src{scroll-margin-top:90px;}
+html body .src-all,html body .src-all a{font-family:'Jost',sans-serif;font-size:.8rem;line-height:1.5;}
