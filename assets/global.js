@@ -139,4 +139,70 @@
     }, { passive: true });
     onScroll();
   }
+
+  /* ── Отметка «прочитано» для троп чтения ───────────────────────────
+     Материал считается прочитанным, если страницу пролистали дальше 60 %.
+     Хранится только в браузере читателя (localStorage), никуда не отправляется. */
+  (function () {
+    var page = location.pathname.split('/').pop() || 'index.html';
+    if (!/^(essay|lab|term|thing|place|number|revision|map)-/.test(page) && page !== 'revisions.html' && page !== 'method.html') return;
+    var done = false;
+    function check() {
+      if (done) return;
+      var h = document.documentElement, range = h.scrollHeight - h.clientHeight;
+      if (range <= 0 || h.scrollTop / range < 0.6) return;
+      done = true;
+      try {
+        var r = JSON.parse(localStorage.getItem('eco-read') || '{}');
+        r[page] = Date.now();
+        localStorage.setItem('eco-read', JSON.stringify(r));
+      } catch (e) {}
+      window.removeEventListener('scroll', check);
+    }
+    window.addEventListener('scroll', check, { passive: true });
+  })();
+})();
+
+/* ── Самопроверка «Проверьте себя» (блоки из build/make_quiz.py) ───── */
+(function () {
+  var items = document.querySelectorAll('.qz');
+  if (!items.length) return;
+  var score = document.querySelector('.qz-score'), right = 0, answered = 0;
+  Array.prototype.forEach.call(items, function (li) {
+    var ok = +li.getAttribute('data-ok'), opts = li.querySelectorAll('.qz-o');
+    Array.prototype.forEach.call(opts, function (b, i) {
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () {
+        if (li.classList.contains('done')) return;
+        li.classList.add('done');
+        b.setAttribute('aria-pressed', 'true');
+        opts[ok].classList.add('ok');
+        if (i !== ok) b.classList.add('no'); else right++;
+        answered++;
+        Array.prototype.forEach.call(opts, function (o) { o.setAttribute('aria-disabled', 'true'); });
+        if (score && answered === items.length)
+          score.textContent = 'Верно ' + right + ' из ' + items.length + (right === items.length ? ' — отлично.' : '. Пояснения — под каждым вопросом.');
+      });
+    });
+  });
+})();
+
+/* ── Тёмная тема: кнопка в шапке. Выбор хранится только в браузере (localStorage). ── */
+(function () {
+  var b = document.getElementById('gTheme');
+  if (!b) return;
+  var root = document.documentElement;
+  function sync() {
+    var dark = root.getAttribute('data-theme') === 'dark';
+    b.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    var t = dark ? 'Светлая тема' : 'Тёмная тема';
+    b.setAttribute('aria-label', t); b.setAttribute('title', t);
+  }
+  b.addEventListener('click', function () {
+    var dark = root.getAttribute('data-theme') !== 'dark';
+    if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+    try { localStorage.setItem('eco-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync();
+  });
+  sync();
 })();

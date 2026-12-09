@@ -6,6 +6,8 @@
    people — подпись в счётчике ('философов', 'мыслителей')
    P      — [[id, имя, годы, номер эпохи, [[тема, тезис], ...], метка], ...]
    L      — строки «тезис тезис +|-», где тезис = id + номер (kant3)
+   window.ARGMAP_READ (необязательно) — {id: [[файл, заголовок], ...]}: «Читать на сайте»,
+            пишется build/make_maplinks.py.
    Разметка: #pmap с #stats #eras #topics #trads #kinds #q #map #arcs #list #panel. */
 (function () {
   var C = window.ARGMAP;
@@ -132,7 +134,9 @@
       var a = ls.filter(function (x) { return x[0].k === k; }).sort(function (x, y) { return ORDER.indexOf(other(x[0], x[1])) - ORDER.indexOf(other(y[0], y[1])); });
       return a.length ? '<div class="ph4 ' + k + '"><i></i>' + (k === 'ag' ? 'Согласие и развитие' : 'Спор и критика') + ' · ' + a.length + '</div>' + a.map(function (x) { return item(x[0], x[1], st.mode === 'p'); }).join('') : '';
     };
-    pn.innerHTML = head + (ls.length ? grp('ag') + grp('di') : '<p>Для этого тезиса на карте пока нет связей.</p>');
+    var rd = (window.ARGMAP_READ || {})[st.mode === 'p' ? st.pid : T[ids[0]].pid];
+    var read = rd && rd.length ? '<div class="ph4 rd"><i></i>Читать на сайте</div>' + rd.map(function (r) { return '<a class="li rd" href="' + esc(r[0]) + '">' + esc(r[1]) + '</a>'; }).join('') : '';
+    pn.innerHTML = head + read + (ls.length ? grp('ag') + grp('di') : '<p>Для этого тезиса на карте пока нет связей.</p>');
   }
   var smooth = function () { return matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'; };
   function setHash(h) { try { history.replaceState(null, '', h || location.pathname + location.search); } catch (e) {} }

@@ -226,8 +226,9 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
 <a class="skip-link" href="#content">Перейти к содержанию</a>
 
 <!-- ECO:MANAGED:nav -->
-<div class="g-nav-wrap" id="gNavWrap">
-  <div class="g-nav">
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Основное меню">
     <a href="index.html" class="g-logo">
       <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
       <span class="g-logo-text">Эко<em>Сознание</em></span>
@@ -255,6 +256,10 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
       </li>
       <li><a href="about.html">О проекте</a></li>
     </ul>
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
     <button class="g-burger" id="gBurger" aria-label="Меню">
       <span></span><span></span><span></span>
     </button>
@@ -294,28 +299,6 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
     </div>
   </div>
 </div>
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
 <!-- /ECO:MANAGED:nav -->
 <main id="content" tabindex="-1">
 <!-- ECO:MANAGED:breadcrumb -->
@@ -533,15 +516,18 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
     <p style="margin-top:2rem;">Читайте также: <a href="essay-slow-travel.html">Медленное путешествие</a> · <a href="essay-trees-air.html">Дерево из воздуха</a> · <a href="essay-forest-medicine.html">Лес как лекарство: целительная сила природы</a> · <a href="essay-zapovednik.html">Заповедник: идея охраны природы, которая не про нас</a></p>
     <div class="sources">
       <div class="src-title"><small>Источники</small>На чём основан текст</div>
-      <ol class="src-list">
+      <ol class="src-list" id="src">
         <li>Leave No Trace Center for Outdoor Ethics — The Seven Principles.</li>
-        <li>Marion J. L., Reid S. E. (2007). Minimising visitor impacts to protected areas: the efficacy of low impact education programmes. Journal of Sustainable Tourism 15, 5–27.</li>
+        <li><span class="src-a">Marion J. L., Reid S. E.</span> (2007). Minimising visitor impacts to protected areas: the efficacy of low impact education programmes. Journal of Sustainable Tourism 15, 5–27.</li>
         <li>Федеральное агентство лесного хозяйства (Рослесхоз) — данные о причинах лесных пожаров; Правила противопожарного режима в Российской Федерации.</li>
-        <li>Hammitt W. E., Cole D. N., Monz C. A. Wildland Recreation: Ecology and Management (3rd ed., 2015).</li>
-        <li>Cole D. N. (1995). Experimental trampling of vegetation. I. Relationship between trampling intensity and vegetation response. Journal of Applied Ecology 32, 203–214.</li>
-        <li>Monz C. A., Cole D. N., Leung Y.-F., Marion J. L. (2010). Sustaining visitor use in protected areas: future opportunities in recreation ecology research based on the USA experience. Environmental Management 45, 551–562.</li>
+        <li><span class="src-a">Hammitt W. E., Cole D. N., Monz C. A.</span> Wildland Recreation: Ecology and Management (3rd ed., 2015).</li>
+        <li><span class="src-a">Cole D. N.</span> (1995). Experimental trampling of vegetation. I. Relationship between trampling intensity and vegetation response. Journal of Applied Ecology 32, 203–214.</li>
+        <li><span class="src-a">Monz C. A., Cole D. N., Leung Y.-F., Marion J. L.</span> (2010). Sustaining visitor use in protected areas: future opportunities in recreation ecology research based on the USA experience. Environmental Management 45, 551–562.</li>
         <li>Федеральный закон «Об особо охраняемых природных территориях» № 33-ФЗ — о режимах заповедников и национальных парков.</li>
       </ol>
+<!-- ECO:MANAGED:biblink -->
+<p class="src-all"><a href="bibliography.html">Все источники сайта — в библиографии</a></p>
+<!-- /ECO:MANAGED:biblink -->
     </div>
     <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
       — редакция «ЭкоСознания», раздел «Путешествия»
@@ -618,6 +604,9 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
 </section>
 <!-- /ECO:MANAGED:related -->
 
+<!-- ECO:MANAGED:placelink -->
+<aside class="mapref" aria-label="На карте мест"><span class="mapref-l">На карте мест</span><a href="places.html#pl-altai">Алтай</a><a href="places.html#pl-olkhon">Ольхон</a></aside>
+<!-- /ECO:MANAGED:placelink -->
 </main>
 
 <!-- ECO:MANAGED:footer -->
@@ -654,12 +643,16 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
           <a href="index.html" class="gf-nav-link">Главная</a>
           <a href="map.html" class="gf-nav-link">Карта связей</a>
           <a href="paths.html" class="gf-nav-link">Тропы чтения</a>
+          <a href="calc.html" class="gf-nav-link">Калькуляторы</a>
+          <a href="places.html" class="gf-nav-link">Карта мест</a>
+          <a href="news.html" class="gf-nav-link">Новое на сайте</a>
+          <a href="bibliography.html" class="gf-nav-link">Библиография</a>
           <a href="tree.html" class="gf-nav-link">Дерево материалов</a>
           <a href="revisions.html" class="gf-nav-link">Что не подтвердилось</a>
           <a href="thinkers.html" class="gf-nav-link">Указатель имён</a>
           <a href="search.html" class="gf-nav-link">Поиск</a>
           <a href="method.html" class="gf-nav-link">Как устроены материалы</a>
-            <a href="about.html" class="gf-nav-link">О проекте</a>
+          <a href="about.html" class="gf-nav-link">О проекте</a>
           <a href="glossary.html" class="gf-nav-link">Глоссарий</a>
         </nav>
       </div>
@@ -673,28 +666,6 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
     </div>
   </div>
 </footer>
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
 <!-- /ECO:MANAGED:footer -->
 
 

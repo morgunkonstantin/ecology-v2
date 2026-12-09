@@ -368,3 +368,105 @@ a.secnav-prev:hover,a.secnav-next:hover{background:var(--warm);}
 :where(.interlude,.dark-section,.content-section.dark,.featured-strip,.featured-article,.dark-strip) :where(a:not([class])){color:var(--fern);text-decoration-color:rgba(143,188,143,.5);}
 :where(.interlude,.dark-section,.content-section.dark,.featured-strip,.featured-article,.dark-strip) :where(a.term){border-bottom-color:var(--fern);}
 :where(.interlude,.dark-section,.content-section.dark,.featured-strip,.featured-article,.dark-strip) :where(a.term):hover{color:var(--cream);}
+
+/* «На картах споров» — строка в конце материала, пишется build/make_maplinks.py */
+.mapref{max-width:1000px;margin:0 auto;padding:1.4rem 4rem;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;border-top:1px solid rgba(74,124,89,.18);}
+.mapref-l{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-right:.4rem;}
+.mapref a{font-family:'Cormorant Garamond',serif;font-size:1.08rem;color:var(--moss);text-decoration:none;border-bottom:1px dotted rgba(74,124,89,.5);}
+.mapref a:hover{border-bottom-style:solid;}
+@media(max-width:720px){.mapref{padding:1.2rem 1.5rem;}}
+
+/* ─── Самопроверка «Проверьте себя» (build/make_quiz.py) ─────────── */
+.quiz{max-width:760px;margin:3rem auto 2rem;padding:2.2rem 2.4rem 2rem;background:var(--cream,#f3ede3);border:1px solid rgba(74,124,89,.18);}
+.quiz-l{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-text);margin-bottom:.5rem;}
+.quiz h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.9rem;line-height:1.15;margin:0 0 1.4rem;color:var(--ink);}
+.quiz h2 em{color:var(--moss);}
+.qz-list{list-style:none;margin:0;padding:0;counter-reset:qz;}
+.qz{counter-increment:qz;padding:1.2rem 0;border-top:1px solid rgba(74,124,89,.18);}
+.qz-q{font-size:1rem;line-height:1.55;margin:0 0 .8rem;font-weight:500;}
+.qz-q::before{content:counter(qz) ". ";color:var(--sage-text);}
+.qz-opts{display:flex;flex-direction:column;gap:.45rem;}
+.qz-o{display:flex;gap:.7rem;align-items:baseline;text-align:left;font:inherit;font-size:.95rem;line-height:1.45;color:inherit;background:var(--paper,#faf6ef);border:1px solid rgba(74,124,89,.25);border-radius:4px;padding:.6rem .85rem;cursor:pointer;transition:border-color .15s,background .15s;}
+.qz-o:hover{border-color:var(--moss);}
+.qz-k{flex:none;font-size:.72rem;letter-spacing:.08em;color:var(--sage-text);min-width:1em;}
+.qz.done .qz-o{cursor:default;}
+.qz.done .qz-o:hover{border-color:rgba(74,124,89,.25);}
+.qz .qz-o.ok{background:#e3eedf;border-color:#4a7a57;}
+.qz .qz-o.no{background:#f6e3dc;border-color:#b0583f;}
+.qz-o.ok .qz-k::after{content:" ✓";color:#3c6b48;}
+.qz-o.no .qz-k::after{content:" ✗";color:#9a4630;}
+.qz-ex{display:none;margin:.8rem 0 0;font-size:.92rem;line-height:1.6;color:var(--ink-light);}
+.qz.done .qz-ex,.no-js .qz-ex{display:block;}
+.qz-r{font-weight:500;}
+.qz-score{margin:1rem 0 0;font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--moss);}
+.qz-score:empty{display:none;}
+@media(max-width:720px){.quiz{margin:2rem 1rem 1.5rem;padding:1.6rem 1.2rem 1.4rem;}.quiz h2{font-size:1.6rem;}}
+@media print{.qz-ex{display:block;}}
+.quiz .qz-list{padding:0;margin:0;}
+.quiz .qz{margin:0;padding-left:0;padding-right:0;list-style:none;}
+.quiz .qz::before,.quiz .qz::marker{content:none;}
+.quiz .qz-q,.quiz .qz-ex,.quiz .qz-o{font-family:'Jost',sans-serif;letter-spacing:0;}
+.quiz .qz-q{font-size:1rem;font-weight:500;line-height:1.55;}
+.quiz .qz-ex{font-size:.92rem;font-weight:300;line-height:1.6;}
+
+/* ─── Тёмная тема (переключатель в шапке, выбор хранится в localStorage) ───
+   Страница инвертируется по светлоте с сохранением оттенков: invert(.9) даёт не
+   чёрный, а тёмно-тёплый фон. Иллюстрации и фото возвращаются к исходным цветам
+   (чуть приглушёнными). «Острова» — блоки, которые и так тёмные или где текст
+   лежит поверх картинки, — инвертируются обратно целиком и выглядят как в светлой теме. */
+html[data-theme="dark"]{filter:invert(.9) hue-rotate(180deg);background:#faf6ef;}
+html[data-theme="dark"] :is(img,video,picture,iframe,canvas):not(:is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section) *),
+html[data-theme="dark"] :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section){
+  filter:hue-rotate(180deg) invert(1) contrast(1.25);}
+html[data-theme="dark"] :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section) :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section){filter:none;}
+html[data-theme="dark"] .block-bg img{filter:grayscale(1) brightness(.5) contrast(1.05);}
+/* Герой главной: от 1200px текст лежит на иллюстрации — весь блок остаётся светлым «островом» */
+@media(min-width:1200px){
+  html[data-theme="dark"] .hero.home-hero{filter:hue-rotate(180deg) invert(1) contrast(1.25);}
+  html[data-theme="dark"] .hero.home-hero img.home-hero-img{filter:none;}
+}
+@media print{html[data-theme="dark"],html[data-theme="dark"] *{filter:none!important;}}
+.g-theme{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-left:1.2rem;padding:0;background:none;border:1px solid rgba(74,124,89,.25);border-radius:50%;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s;}
+.g-theme:hover{border-color:var(--moss);background:rgba(74,124,89,.06);}
+.g-theme svg{width:16px;height:16px;}
+.g-theme .i-sun{display:none;}
+html[data-theme="dark"] .g-theme .i-sun{display:block;}
+html[data-theme="dark"] .g-theme .i-moon{display:none;}
+@media(max-width:900px){.g-theme{margin-left:auto;margin-right:.2rem;}}
+
+/* ─── Контраст, аудит axe-core (декабрь 2026): всё ≥ 4.5:1 ─────────── */
+:root{--sage-text:#586a54;--clay-text:#855c36;--moss:#426e4f;}
+.gf-col-title,.gf-copy,.gf-bottom-links a{color:#8f9d8c;}
+.gf-tagline{color:#97a693;}
+.gf-nav-link{color:rgba(211,230,208,.8);}
+.fc-kind,.fc-read,.fc-name em{color:#8ab997;}
+.fc-desc{color:#a9b8a8;}
+.term-source,.mapref-l,.map-note{color:var(--sage-text);}
+.term-section,.map-cell-label,.pl-num,.route-n{color:var(--clay-text);}
+.rel-kind,.related-card-kind,.lab-section-label{color:var(--clay-text);}
+html body :is(.fact-step,.map-note,.section-label-num,.signature-meta,.term-rel b){color:var(--sage-text);}
+html body :is(.route-n,.map-cell-label,.facts-aside-label,.column.dont .column-label,.cl-jump .j-l,.cl-form legend){color:var(--clay-text);}
+html body .principle-no{color:var(--sage-text);}
+html body :is(.dark-section,.content-section.dark,.interlude,.dark-strip) .section-label-num{color:#8a9a86;}
+html body .section p.map-note{color:var(--sage-text);}
+html body .g-next-label{color:#8a9a86;}
+/* Выделения с цветом прямо в разметке (<em style="color:var(--fern)">) — на светлом фоне темнее */
+html body em[style*="--fern"],html body em[style*="--clay"]{color:var(--fern-text)!important;}
+html body em[style*="--clay"]{color:var(--clay-text)!important;}
+html body :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.dark,.toc-bar,.featured-strip,.featured-article,.g-next-section) em[style*="--fern"]{color:var(--fern)!important;}
+html body :is(.mc-meta strong,.principle-num,.concept-origin,.topic-num,.research-author,.essay-mini-tag,.mass-label,.plate-sub,.profile-meta-item,.tool-num){color:var(--sage-text);}
+html body :is(.day-time,.chain-where,.cell-num,.obj-name,.mc-label,.ls-label,.hh-p-n,.climate-type,.profile-location){color:var(--clay-text);}
+html body .v-k,html body .v-v{color:#3a6045;}
+:root{--gold-text:#7a5f2f;}
+:root{--fern-text:#43704f;}
+html body :is(.experiment-num,.tech-tag,.tm-era,.research-year,article .mc-label){color:var(--clay-text);}
+html body :is(.season-japanese,.day-timeline-label,.subsection-card-tag){color:var(--sage-text);}
+html body .v-v{color:#3a6045;}
+
+/* ─── Источники: строка-ссылка на библиографию под списком (build/make_biblio.py) ─── */
+.src-all{margin:1.4rem 0 0;font-size:.78rem;letter-spacing:.04em;}
+.src-all a{color:var(--moss);text-decoration:none;border-bottom:1px solid rgba(74,124,89,.35);}
+.src-all a:hover{border-bottom-color:var(--moss);}
+.src-all a::after{content:" →";}
+#src{scroll-margin-top:90px;}
+html body .src-all,html body .src-all a{font-family:'Jost',sans-serif;font-size:.8rem;line-height:1.5;}

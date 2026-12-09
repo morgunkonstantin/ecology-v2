@@ -226,8 +226,9 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
 <a class="skip-link" href="#content">Перейти к содержанию</a>
 
 <!-- ECO:MANAGED:nav -->
-<div class="g-nav-wrap" id="gNavWrap">
-  <div class="g-nav">
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Основное меню">
     <a href="index.html" class="g-logo">
       <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
       <span class="g-logo-text">Эко<em>Сознание</em></span>
@@ -255,6 +256,10 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
       </li>
       <li><a href="about.html">О проекте</a></li>
     </ul>
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
     <button class="g-burger" id="gBurger" aria-label="Меню">
       <span></span><span></span><span></span>
     </button>
@@ -294,28 +299,6 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
     </div>
   </div>
 </div>
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
-<!-- /ECO:MANAGED:nav -->
 <!-- /ECO:MANAGED:nav -->
 <main id="content" tabindex="-1">
 <!-- ECO:MANAGED:breadcrumb -->
@@ -397,18 +380,18 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
       <div class="ar-sub">Пять признаков великого открытия — у каждого из десяти</div>
       <div class="ar-scroll"><table class="ar-table crit">
         <tr><th>Открытие</th><th>Неожиданное</th><th>Против здравого смысла</th><th>Понятно на словах</th><th>Открывает область</th><th>Меняет картину мира</th></tr>
-        <tr><td>Небо Галилея</td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td></tr>
-        <tr><td>Уран</td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot h" aria-label="отчасти"></i></td></tr>
-        <tr><td>Параллакс звёзд</td><td><i class="dot o" aria-label="нет"></i></td><td><i class="dot o" aria-label="нет"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td></tr>
-        <tr><td>Межзвёздная среда</td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot h" aria-label="отчасти"></i></td></tr>
-        <tr><td>Другие галактики</td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td></tr>
-        <tr><td>Расширение</td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td></tr>
-        <tr><td>Реликтовое излучение</td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td></tr>
-        <tr><td>Пульсары</td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot h" aria-label="отчасти"></i></td></tr>
-        <tr><td>Экзопланеты</td><td><i class="dot o" aria-label="нет"></i></td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td></tr>
-        <tr><td>Ускорение</td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot h" aria-label="отчасти"></i></td><td><i class="dot f" aria-label="да"></i></td><td><i class="dot f" aria-label="да"></i></td></tr>
+        <tr><td>Небо Галилея</td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td></tr>
+        <tr><td>Уран</td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td></tr>
+        <tr><td>Параллакс звёзд</td><td><i class="dot o" role="img" aria-label="нет"></i></td><td><i class="dot o" role="img" aria-label="нет"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td></tr>
+        <tr><td>Межзвёздная среда</td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td></tr>
+        <tr><td>Другие галактики</td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td></tr>
+        <tr><td>Расширение</td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td></tr>
+        <tr><td>Реликтовое излучение</td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td></tr>
+        <tr><td>Пульсары</td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td></tr>
+        <tr><td>Экзопланеты</td><td><i class="dot o" role="img" aria-label="нет"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td></tr>
+        <tr><td>Ускорение</td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot h" role="img" aria-label="отчасти"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td><td><i class="dot f" role="img" aria-label="да"></i></td></tr>
       </table></div>
-      <div class="ar-cap"><i class="dot f" aria-label="да"></i> — да · <i class="dot h" aria-label="отчасти"></i> — отчасти · <i class="dot o" aria-label="нет"></i> — нет · оценки редакции, их можно оспорить · параллакс и экзопланеты давно ждали: великими их делает не внезапность, а то, что они открыли</div>
+      <div class="ar-cap"><i class="dot f" role="img" aria-label="да"></i> — да · <i class="dot h" role="img" aria-label="отчасти"></i> — отчасти · <i class="dot o" role="img" aria-label="нет"></i> — нет · оценки редакции, их можно оспорить · параллакс и экзопланеты давно ждали: великими их делает не внезапность, а то, что они открыли</div>
     </div>
   </div>
 </section>
@@ -810,22 +793,25 @@ a.term:hover{border-bottom-style:solid;color:var(--moss);}
     <p style="margin-top:2rem;">Читайте также: <a href="essay-standard-cosmology.html">Стандартная космологическая модель</a> · <a href="essay-kosmologicheskaya-kartina-mira.html">Как менялась космологическая картина мира</a> · <a href="essay-nauchnaya-kartina-mira.html">Как менялась научная картина мира</a> · <a href="essay-knowledge-web.html">Сеть знаний</a> · <a href="essay-vernadsky.html">Вернадский: мысль как геологическая сила</a> · <a href="term-shifting-baseline.html">Синдром сдвигающейся точки отсчёта</a></p>
     <div class="sources">
       <div class="src-title"><small>Источники</small>На чём основан текст</div>
-      <ol class="src-list">
+      <ol class="src-list" id="src">
         <li>Публичная лекция об истории астрономических открытий (2020) — идея «десятки» и критерии важности открытия; факты сверены с источниками ниже.</li>
-        <li>Galilei G. Sidereus Nuncius (1610); Istoria e dimostrazioni intorno alle macchie solari (1613); Van Helden A. Galileo and the telescope // Galileo's Sidereus Nuncius, transl. (1989); Chapman A. Thomas Harriot: the first telescopic astronomer. Journal of the British Astronomical Association, 118 (2008).</li>
-        <li>Herschel W. (1781). Account of a comet. Philosophical Transactions of the Royal Society, 71, 492; Lexell A. J. (1783). Recherches sur la nouvelle planète. Acta Academiae Scientiarum Imperialis Petropolitanae.</li>
-        <li>Bessel F. W. (1838). Bestimmung der Entfernung des 61sten Sterns des Schwans. Astronomische Nachrichten, 16, 65; Henderson T. (1839). MNRAS, 4, 168; Струве В. Я. Additamentum in Mensuras micrometricas (1840); Hirshfeld A. Parallax: The Race to Measure the Cosmos (2001).</li>
-        <li>Hartmann J. (1904). Investigations on the spectrum and orbit of δ Orionis. Astrophysical Journal, 19, 268; Trumpler R. (1930). Lick Observatory Bulletin, 14, 154.</li>
-        <li>Leavitt H., Pickering E. (1912). Harvard College Observatory Circular, 173; Shapley H., Curtis H. (1921). The scale of the Universe. Bulletin of the National Research Council, 2, 171; Hubble E. (1926). Astrophysical Journal, 64, 321.</li>
-        <li>Lemaître G. (1927). Annales de la Société Scientifique de Bruxelles, A47, 49; Hubble E. (1929). PNAS, 15, 168; IAU Resolution B4 (2018).</li>
-        <li>Alpher R., Herman R. (1948). Nature, 162, 774; Penzias A., Wilson R. (1965). Astrophysical Journal, 142, 419; Dicke R. et al. (1965). Astrophysical Journal, 142, 414.</li>
-        <li>Giacconi R. et al. (1962). Physical Review Letters, 9, 439; Шкловский И. С. (1967). Astrophysical Journal, 148, L1; Hewish A., Bell S. J. et al. (1968). Observation of a rapidly pulsating radio source. Nature, 217, 709; Bell Burnell J. (1977). Little green men, white dwarfs or pulsars? Annals of the New York Academy of Sciences, 302, 685.</li>
-        <li>Campbell B., Walker G., Yang S. (1988). Astrophysical Journal, 331, 902; Latham D. et al. (1989). Nature, 339, 38; Wolszczan A., Frail D. (1992). Nature, 355, 145; Mayor M., Queloz D. (1995). Nature, 378, 355; Marois C. et al. (2008). Science, 322, 1348; (2010). Nature, 468, 1080; NASA Exoplanet Archive (2026).</li>
-        <li>Phillips M. (1993). Astrophysical Journal, 413, L105; Riess A. et al. (1998). Astronomical Journal, 116, 1009; Perlmutter S. et al. (1999). Astrophysical Journal, 517, 565; материалы Нобелевского комитета по физике 1974, 1978, 2011 и 2019 годов.</li>
-        <li>Schmidt M. (1963). 3C 273: a star-like object with large red-shift. Nature, 197, 1040; Le Verrier U. (1846). Comptes rendus, 23, 428; Jewitt D., Luu J. (1993). Nature, 362, 730.</li>
-        <li>Falchi F. et al. (2016). The new world atlas of artificial night sky brightness. Science Advances, 2, e1600377; Kyba C. et al. (2023). Citizen scientists report global rapid reductions in the visibility of stars from 2011 to 2022. Science, 379, 265.</li>
-        <li>Farman J., Gardiner B., Shanklin J. (1985). Large losses of total ozone in Antarctica reveal seasonal ClOx/NOx interaction. Nature, 315, 207.</li>
+        <li><span class="src-a">Galilei G.</span> Sidereus Nuncius (1610); Istoria e dimostrazioni intorno alle macchie solari (1613); Van Helden A. Galileo and the telescope // Galileo's Sidereus Nuncius, transl. (1989); Chapman A. Thomas Harriot: the first telescopic astronomer. Journal of the British Astronomical Association, 118 (2008).</li>
+        <li><span class="src-a">Herschel W.</span> (1781). Account of a comet. Philosophical Transactions of the Royal Society, 71, 492; Lexell A. J. (1783). Recherches sur la nouvelle planète. Acta Academiae Scientiarum Imperialis Petropolitanae.</li>
+        <li><span class="src-a">Bessel F. W.</span> (1838). Bestimmung der Entfernung des 61sten Sterns des Schwans. Astronomische Nachrichten, 16, 65; Henderson T. (1839). MNRAS, 4, 168; Струве В. Я. Additamentum in Mensuras micrometricas (1840); Hirshfeld A. Parallax: The Race to Measure the Cosmos (2001).</li>
+        <li><span class="src-a">Hartmann J.</span> (1904). Investigations on the spectrum and orbit of δ Orionis. Astrophysical Journal, 19, 268; Trumpler R. (1930). Lick Observatory Bulletin, 14, 154.</li>
+        <li><span class="src-a">Leavitt H., Pickering E.</span> (1912). Harvard College Observatory Circular, 173; Shapley H., Curtis H. (1921). The scale of the Universe. Bulletin of the National Research Council, 2, 171; Hubble E. (1926). Astrophysical Journal, 64, 321.</li>
+        <li><span class="src-a">Lemaître G.</span> (1927). Annales de la Société Scientifique de Bruxelles, A47, 49; Hubble E. (1929). PNAS, 15, 168; IAU Resolution B4 (2018).</li>
+        <li><span class="src-a">Alpher R., Herman R.</span> (1948). Nature, 162, 774; Penzias A., Wilson R. (1965). Astrophysical Journal, 142, 419; Dicke R. et al. (1965). Astrophysical Journal, 142, 414.</li>
+        <li><span class="src-a">Giacconi R. et al.</span> (1962). Physical Review Letters, 9, 439; Шкловский И. С. (1967). Astrophysical Journal, 148, L1; Hewish A., Bell S. J. et al. (1968). Observation of a rapidly pulsating radio source. Nature, 217, 709; Bell Burnell J. (1977). Little green men, white dwarfs or pulsars? Annals of the New York Academy of Sciences, 302, 685.</li>
+        <li><span class="src-a">Campbell B., Walker G., Yang S.</span> (1988). Astrophysical Journal, 331, 902; Latham D. et al. (1989). Nature, 339, 38; Wolszczan A., Frail D. (1992). Nature, 355, 145; Mayor M., Queloz D. (1995). Nature, 378, 355; Marois C. et al. (2008). Science, 322, 1348; (2010). Nature, 468, 1080; NASA Exoplanet Archive (2026).</li>
+        <li><span class="src-a">Phillips M.</span> (1993). Astrophysical Journal, 413, L105; Riess A. et al. (1998). Astronomical Journal, 116, 1009; Perlmutter S. et al. (1999). Astrophysical Journal, 517, 565; материалы Нобелевского комитета по физике 1974, 1978, 2011 и 2019 годов.</li>
+        <li><span class="src-a">Schmidt M.</span> (1963). 3C 273: a star-like object with large red-shift. Nature, 197, 1040; Le Verrier U. (1846). Comptes rendus, 23, 428; Jewitt D., Luu J. (1993). Nature, 362, 730.</li>
+        <li><span class="src-a">Falchi F. et al.</span> (2016). The new world atlas of artificial night sky brightness. Science Advances, 2, e1600377; Kyba C. et al. (2023). Citizen scientists report global rapid reductions in the visibility of stars from 2011 to 2022. Science, 379, 265.</li>
+        <li><span class="src-a">Farman J., Gardiner B., Shanklin J.</span> (1985). Large losses of total ozone in Antarctica reveal seasonal ClOx/NOx interaction. Nature, 315, 207.</li>
       </ol>
+<!-- ECO:MANAGED:biblink -->
+<p class="src-all"><a href="bibliography.html">Все источники сайта — в библиографии</a></p>
+<!-- /ECO:MANAGED:biblink -->
     </div>
     <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
       — редакция «ЭкоСознания», раздел «Наука»
@@ -960,12 +946,16 @@ section[id^="d-"],#notincluded,#worldview,#ecology,#honest,#outro,#context{scrol
           <a href="index.html" class="gf-nav-link">Главная</a>
           <a href="map.html" class="gf-nav-link">Карта связей</a>
           <a href="paths.html" class="gf-nav-link">Тропы чтения</a>
+          <a href="calc.html" class="gf-nav-link">Калькуляторы</a>
+          <a href="places.html" class="gf-nav-link">Карта мест</a>
+          <a href="news.html" class="gf-nav-link">Новое на сайте</a>
+          <a href="bibliography.html" class="gf-nav-link">Библиография</a>
           <a href="tree.html" class="gf-nav-link">Дерево материалов</a>
           <a href="revisions.html" class="gf-nav-link">Что не подтвердилось</a>
           <a href="thinkers.html" class="gf-nav-link">Указатель имён</a>
           <a href="search.html" class="gf-nav-link">Поиск</a>
           <a href="method.html" class="gf-nav-link">Как устроены материалы</a>
-            <a href="about.html" class="gf-nav-link">О проекте</a>
+          <a href="about.html" class="gf-nav-link">О проекте</a>
           <a href="glossary.html" class="gf-nav-link">Глоссарий</a>
         </nav>
       </div>
@@ -979,28 +969,6 @@ section[id^="d-"],#notincluded,#worldview,#ecology,#honest,#outro,#context{scrol
     </div>
   </div>
 </footer>
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
-<!-- /ECO:MANAGED:footer -->
 <!-- /ECO:MANAGED:footer -->
 
 

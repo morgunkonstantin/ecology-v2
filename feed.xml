@@ -6,18 +6,34 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Tue, 08 Dec 2026 12:40:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 02:54:54 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/</link>
   </image>
   <item>
+    <title>Спор об энергии</title>
+    <link>https://morgunkonstantin.github.io/ecology-v2/map-energy.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-energy.html</guid>
+    <description>Интерактивная карта спора об энергии: 38 учёных, инженеров и политиков от Джевонса и Эдисона через Вернадского, Курчатова и Ловинса до Хансена, Смила и Джейкобсона — их тезисы об угле, атоме, солнце и ветре и 78 связей согласия и спора.</description>
+    <category>Интерактивная карта</category>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Спор о росте</title>
+    <link>https://morgunkonstantin.github.io/ecology-v2/map-growth.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-growth.html</guid>
+    <description>Интерактивная карта спора о росте: 39 экономистов и мыслителей от Адама Смита и Мальтуса до Раворт, Хикеля и Смила, их ключевые тезисы о росте, пределах и измерении благосостояния и 83 связи согласия и спора.</description>
+    <category>Интерактивная карта</category>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
     <title>Карта экологической мысли</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/map-ecology.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-ecology.html</guid>
     <description>Интерактивная карта экологической мысли: 47 философов, учёных, экономистов и активистов от Гераклита до Раворт, их ключевые тезисы и 116 связей согласия и спора.</description>
-    <category>Эссе</category>
+    <category>Интерактивная карта</category>
     <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
@@ -25,7 +41,7 @@
     <link>https://morgunkonstantin.github.io/ecology-v2/map-social.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-social.html</guid>
     <description>Интерактивная карта социологии и психологии: 47 учёных от Конта и Вундта до Бурдьё и Канемана, их ключевые идеи и 103 связей согласия и спора между школами.</description>
-    <category>Эссе</category>
+    <category>Интерактивная карта</category>
     <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
@@ -33,7 +49,7 @@
     <link>https://morgunkonstantin.github.io/ecology-v2/map-philosophy.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-philosophy.html</guid>
     <description>Интерактивная карта философских споров: 90 мыслителей Европы, Индии, Китая и Японии от Упанишад до экологической этики, их ключевые тезисы и 250 связей согласия и спора между ними.</description>
-    <category>Эссе</category>
+    <category>Интерактивная карта</category>
     <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
@@ -296,7 +312,7 @@
     <title>Тропы чтения</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/paths.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/paths.html</guid>
-    <description>Кураторские маршруты по материалам «ЭкоСознания»: с чего начать, инструменты и зависимость, место как учебник, как считать, где мы ошибались, если вы не согласны, русская линия, углерод — от листа до неба.</description>
+    <description>Кураторские маршруты по материалам «ЭкоСознания»: с чего начать, инструменты и зависимость, место как учебник, как считать, где мы ошибались, если вы не согласны, русская линия, углерод — от листа до неба, дом по климату, когда тревожно, экономика после роста, общее дело.</description>
     <category>Эссе</category>
   </item>
   <item>
