@@ -826,6 +826,199 @@ html body .home-hero .hero-content{max-width:none;padding:2.5rem 4rem 3.5rem;}
   </div>
 </section>
 
+<!-- ECO:MANAGED:season -->
+<style>
+.ss-block{padding:6rem 4rem;background:var(--cream);}
+.ss-head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;margin-bottom:2.6rem;}
+.ss-tag{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-text);margin-bottom:.9rem;}
+.ss-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.1;color:var(--ink);}
+.ss-title em{font-style:italic;color:var(--moss);}
+.ss-lead{max-width:440px;font-size:.88rem;line-height:1.8;color:var(--ink-light);}
+.ss-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.ss-card{background:var(--paper);padding:0 0 1.6rem;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:.7rem;transition:background .25s;}
+.ss-card:hover{background:#fff;}
+.ss-card .card-thumb{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;margin:0 0 .4rem;}
+.ss-kind,.ss-name,.ss-desc{padding:0 1.5rem;}
+.ss-kind{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-text);}
+.ss-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;line-height:1.25;color:var(--ink);}
+.ss-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.ss-season[hidden]{display:none;}
+@media(max-width:960px){.ss-grid{grid-template-columns:repeat(2,1fr);}.ss-head{flex-direction:column;align-items:flex-start;}}
+@media(max-width:640px){.ss-block{padding:4rem 1.5rem;}.ss-grid{grid-template-columns:1fr;}}
+</style>
+<section class="ss-block" id="season" aria-label="Сезонная подборка">
+  <div class="ss-season" data-months="12,1,2">
+    <div class="ss-head">
+      <div>
+        <div class="ss-tag">Читать сейчас, зимой</div>
+        <h2 class="ss-title">Тепло, свет и <em>зимний помидор</em></h2>
+      </div>
+      <p class="ss-lead">Тёмное время года — время считать тепло: откуда оно берётся в доме и куда уходит, чем мы дышим, когда топятся печи, и почему помидор в январе стоит планете дороже, чем кажется.</p>
+    </div>
+    <div class="ss-grid">
+      <a href="essay-passive-heating.html" class="ss-card"><img class="card-thumb" src="assets/img/passive-heating-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Строительство</div>
+        <div class="ss-name">Пассивное отопление</div>
+        <p class="ss-desc">Как дом может греться солнцем: пять задач пассивного отопления, сколько солнца зимой в разных городах России, тепловая масса и…</p>
+      </a>
+      <a href="essay-hot-water.html" class="ss-card"><img class="card-thumb" src="assets/img/hot-water-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Технологии</div>
+        <div class="ss-name">Горячая вода</div>
+        <p class="ss-desc">Как греть воду экономнее и чище: тепловые насосы, солнечные коллекторы, электробойлеры и газ, горячая вода в квартире, монтаж…</p>
+      </a>
+      <a href="thing-tomato.html" class="ss-card"><img class="card-thumb" src="assets/img/tomato-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Биография вещи · Питание</div>
+        <div class="ss-name">Биография зимнего помидора</div>
+        <p class="ss-desc">Пластиковое море Альмерии против голландского стекла, почему счёт по километрам вводит в заблуждение — и один ген, которым…</p>
+      </a>
+      <a href="essay-heritage-buildings.html" class="ss-card"><img class="card-thumb" src="assets/img/heritage-buildings-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Архитектура</div>
+        <div class="ss-name">Самый зелёный дом — тот, что уже стоит</div>
+        <p class="ss-desc">Историческая архитектура — не вопрос ностальгии, а вопрос углеродного бюджета. Воплощённая энергия, Джейн Джейкобс, adaptive…</p>
+      </a>
+      <a href="essay-clean-air.html" class="ss-card"><img class="card-thumb" src="assets/img/clean-air-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Здоровье</div>
+        <div class="ss-name">Воздух, которым мы дышим</div>
+        <p class="ss-desc">Что такое PM2.5 и диоксид азота, почему ВОЗ ужесточила нормы в 2021 году, какие источники загрязнения есть дома и что реально…</p>
+      </a>
+      <a href="essay-morning-light.html" class="ss-card"><img class="card-thumb" src="assets/img/morning-light-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Здоровье</div>
+        <div class="ss-name">Утренний свет: десять минут</div>
+        <p class="ss-desc">Циркадные ритмы и утренний солнечный свет. От нобелевской хронобиологии до конкретного протокола.</p>
+      </a>
+    </div>
+  </div>
+  <div class="ss-season" data-months="3,4,5" hidden>
+    <div class="ss-head">
+      <div>
+        <div class="ss-tag">Читать сейчас, весной</div>
+        <h2 class="ss-title">Почва, сад и <em>талая вода</em></h2>
+      </div>
+      <p class="ss-lead">Сходит снег, просыпается почва — время думать о том, что под ногами: компост, грибница, дождевая вода и сад, которому не нужен шланг.</p>
+    </div>
+    <div class="ss-grid">
+      <a href="essay-living-soil.html" class="ss-card"><img class="card-thumb" src="assets/img/living-soil-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Компост</div>
+        <div class="ss-name">Почва — живая</div>
+        <p class="ss-desc">Почва — одна из самых богатых жизнью сред на Земле: бактерии, грибы, черви и клещи, почвенный профиль, углерод в земле и почему…</p>
+      </a>
+      <a href="essay-dacha-compost.html" class="ss-card"><img class="card-thumb" src="assets/img/dacha-compost-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Компост</div>
+        <div class="ss-name">Компост на даче: от кучи до тёплой грядки</div>
+        <p class="ss-desc">Как устроить компостную кучу на даче: зелёное и коричневое, влага и воздух, горячий и холодный компост, тёплая грядка и частые…</p>
+      </a>
+      <a href="essay-mycorrhiza.html" class="ss-card"><img class="card-thumb" src="assets/img/mycorrhiza-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Наука</div>
+        <div class="ss-name">Как устроен лес: подземная сеть</div>
+        <p class="ss-desc">Микориза — союз деревьев и грибов, которому больше 400 миллионов лет: как дерево меняет сахар на воду, азот и фосфор, два типа…</p>
+      </a>
+      <a href="essay-rainwater.html" class="ss-card"><img class="card-thumb" src="assets/img/rainwater-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Технологии</div>
+        <div class="ss-name">Дождевая вода</div>
+        <p class="ss-desc">Как собирать и использовать дождевую воду: сколько её даёт крыша в разных городах России, устройство системы, баки, сброс первой…</p>
+      </a>
+      <a href="essay-water-wise-garden.html" class="ss-card"><img class="card-thumb" src="assets/img/water-wise-garden-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Технологии</div>
+        <div class="ss-name">Сад без лишней воды</div>
+        <p class="ss-desc">Как устроить сад и огород, которым нужно мало полива: зонирование, растения по климату, меньше газона, мульча, почва, правильный…</p>
+      </a>
+      <a href="essay-forest-activism.html" class="ss-card"><img class="card-thumb" src="assets/img/forest-activism-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Стиль жизни</div>
+        <div class="ss-name">Лесной активизм: вырастить лес своими руками</div>
+        <p class="ss-desc">Как вырастить дерево из жёлудя, семени или черенка: какие виды каким способом размножать, горшки и мини-теплицы из пластиковых…</p>
+      </a>
+    </div>
+  </div>
+  <div class="ss-season" data-months="6,7,8" hidden>
+    <div class="ss-head">
+      <div>
+        <div class="ss-tag">Читать сейчас, летом</div>
+        <h2 class="ss-title">Жара, дорога и <em>лес</em></h2>
+      </div>
+      <p class="ss-lead">Лето — это и отпуск, и жара: как охладить дом без кондиционера, как пережить зной, как ездить, не оставляя следа, и зачем идти в лес не только за грибами.</p>
+    </div>
+    <div class="ss-grid">
+      <a href="essay-passive-cooling.html" class="ss-card"><img class="card-thumb" src="assets/img/passive-cooling-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Строительство</div>
+        <div class="ss-name">Пассивное охлаждение</div>
+        <p class="ss-desc">Как сохранить прохладу в доме в жару почти без электричества: тень на окнах, крыша, ночное проветривание, сквозняк и тяга…</p>
+      </a>
+      <a href="essay-heat-health.html" class="ss-card"><img class="card-thumb" src="assets/img/heat-health-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Здоровье</div>
+        <div class="ss-name">Жара и здоровье</div>
+        <p class="ss-desc">Волны жары — одна из самых смертоносных климатических угроз в городах: что жара делает с телом, кто в группе риска, как отличить…</p>
+      </a>
+      <a href="essay-leave-no-trace.html" class="ss-card"><img class="card-thumb" src="assets/img/leave-no-trace-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Путешествия</div>
+        <div class="ss-name">Отпуск без следа</div>
+        <p class="ss-desc">Как отдыхать в лесу, в горах и у воды так, чтобы после нас природа осталась такой же: семь принципов «не оставляй следов»…</p>
+      </a>
+      <a href="essay-slow-travel.html" class="ss-card"><img class="card-thumb" src="assets/img/slow-travel-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Путешествия</div>
+        <div class="ss-name">Тридцать дней в одном месте. Что видит путешественник, которого нет на фото</div>
+        <p class="ss-desc">Различение перевозки и странствия у Тима Ингольда, арифметика авиационных выбросов, овертуризм и эффект ослабления памяти при…</p>
+      </a>
+      <a href="essay-flight-carbon.html" class="ss-card"><img class="card-thumb" src="assets/img/flight-carbon-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Путешествия</div>
+        <div class="ss-name">Самолёт в комнате: можно ли путешествовать экологично?</div>
+        <p class="ss-desc">Углеродная цена полёта — главное, что обходит стороной разговор об экотуризме. Почему один дальний перелёт равен годовому бюджету…</p>
+      </a>
+      <a href="essay-forest-medicine.html" class="ss-card"><img class="card-thumb" src="assets/img/forest-medicine-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Здоровье</div>
+        <div class="ss-name">Лес как лекарство: целительная сила природы</div>
+        <p class="ss-desc">Контакт с природой лечит измеримо: ниже давление и кортизол, меньше тревоги и депрессии, выше иммунитет, быстрее выздоровление…</p>
+      </a>
+    </div>
+  </div>
+  <div class="ss-season" data-months="9,10,11" hidden>
+    <div class="ss-head">
+      <div>
+        <div class="ss-tag">Читать сейчас, осенью</div>
+        <h2 class="ss-title">Урожай, компост и <em>школа</em></h2>
+      </div>
+      <p class="ss-lead">Осень — сезон урожая и возвращения: куда девать листья и очистки, почему треть еды выбрасывается, что едят по сезону и как учиться под открытым небом.</p>
+    </div>
+    <div class="ss-grid">
+      <a href="essay-seasonal-food.html" class="ss-card"><img class="card-thumb" src="assets/img/seasonal-food-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Питание</div>
+        <div class="ss-name">Еда сезона и места</div>
+        <p class="ss-desc">Что даёт сезонная и местная еда, где её польза преувеличена, календарь продуктов средней полосы, данные об углеродном следе и…</p>
+      </a>
+      <a href="number-third.html" class="ss-card"><img class="card-thumb" src="assets/img/third-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Одно число · Питание</div>
+        <div class="ss-name">Треть еды: как считали и что это значит</div>
+        <p class="ss-desc">Организация, породившая это число, от него отказалась, а оно продолжает жить. Почему выбор знаменателя решает всё и почему…</p>
+      </a>
+      <a href="essay-compost-return.html" class="ss-card"><img class="card-thumb" src="assets/img/compost-return-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Компост</div>
+        <div class="ss-name">Стрелка назад. Почему возврат вещества — самая недостроенная часть любого цикла</div>
+        <p class="ss-desc">Что происходит в компостной куче и почему это едва ли не самая конвивиальная технология из существующих. И неприятная арифметика…</p>
+      </a>
+      <a href="essay-apartment-compost.html" class="ss-card"><img class="card-thumb" src="assets/img/apartment-compost-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Компост</div>
+        <div class="ss-name">Компост в квартире</div>
+        <p class="ss-desc">Как перерабатывать пищевые отходы в городской квартире без запаха и дачи: вермикомпостер с червями, бокаши, морозилка и общий…</p>
+      </a>
+      <a href="essay-outdoor-school.html" class="ss-card"><img class="card-thumb" src="assets/img/outdoor-school-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Образование</div>
+        <div class="ss-name">Школа под открытым небом</div>
+        <p class="ss-desc">Обучение на природе: лесные детские сады Дании и Германии, Forest School и udeskole, российская традиция юннатов и школьных…</p>
+      </a>
+      <a href="essay-eco-trail.html" class="ss-card"><img class="card-thumb" src="assets/img/eco-trail-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+        <div class="ss-kind">Эссе · Образование</div>
+        <div class="ss-name">Экологическая тропа у школы</div>
+        <p class="ss-desc">Пошаговый план, как школе за один сезон сделать экологическую тропу: маршрут, восемь остановок, таблички, наблюдения учеников и…</p>
+      </a>
+    </div>
+  </div>
+</section>
+<script>
+(function(){var m=new Date().getMonth()+1,s=document.querySelectorAll('.ss-season');
+for(var i=0;i<s.length;i++){var on=(','+s[i].getAttribute('data-months')+',').indexOf(','+m+',')>=0;
+if(on)s[i].removeAttribute('hidden');else s[i].setAttribute('hidden','');}})();
+</script>
+<!-- /ECO:MANAGED:season -->
+
 <section class="manifesto">
   <div class="manifesto-inner">
     <div class="manifesto-mark"><svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="40" stroke="#4a7c59" stroke-width="2" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="6" fill="#4a7c59"/></svg></div>

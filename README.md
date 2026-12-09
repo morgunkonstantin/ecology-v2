@@ -72,6 +72,7 @@ build/make_calc.py         страница «Калькуляторы» (calc.h
 build/make_argmap_cover.py обложка карты споров из её данных (дуги над линией времени): python3 build/make_argmap_cover.py map-x.html out.png
 build/make_digest.py       еженедельный дайджест для Telegram из feed.xml и CHANGES.md (.github/workflows/digest.yml)
 build/make_news.py         «Новое на сайте» (news.html) из CHANGES.md, без служебных записей
+build/make_season.py       сезонная подборка «Читать сейчас» на главной (переключается по дате в браузере)
 build/make_quiz.py         «Проверьте себя»: три вопроса с пояснениями в конце больших эссе
 build/make_places.py       «Карта мест» (places.html) и строки «На карте мест»; подложка — build/places-base.json из build/geo/make_places_base.js
 ```
@@ -117,7 +118,7 @@ build/make_places.py       «Карта мест» (places.html) и строки
 4. Прогнать сборку в таком порядке:
    `make_news.py` → `make_about.py` → `make_section_lists.py` → `make_contents.py` → `make_tree.py` → `make_secnav.py`
    → `patch_pages.py`
-   → `make_termlinks.py` → `make_maplinks.py` → `make_glossary_graph.py` → `make_places.py` → `make_calc.py` → `make_quiz.py` → `make_card_thumbs.py` → `make_feeds.py` → `make_search.py`
+   → `make_termlinks.py` → `make_maplinks.py` → `make_glossary_graph.py` → `make_places.py` → `make_calc.py` → `make_quiz.py` → `make_season.py` → `make_card_thumbs.py` → `make_feeds.py` → `make_search.py`
 5. Добавить ссылку в подвал (колонка «Материалы») и на главную,
    если материал должен попасть в блок «свежее».
 
