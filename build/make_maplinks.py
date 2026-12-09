@@ -31,7 +31,8 @@ MIN_MAP, MIN_PAGE, MAX_MAP, MAX_PAGE = 2, 3, 5, 6
 END = r"(?:а|я|у|ю|ом|ем|ём|е|ы|и|ой|ей|ым|им|ов|ев)?"
 MAPS = {"map-philosophy.html": "Карта философских споров",
         "map-ecology.html": "Карта экологической мысли",
-        "map-social.html": "Карта социологии и психологии"}
+        "map-social.html": "Карта социологии и психологии",
+        "map-growth.html": "Карта спора о росте"}
 CONTENT = ("essay-", "lab-", "term-", "thing-", "place-", "number-", "revision-")
 
 # Ручные шаблоны: составные имена и фамилии, которые легко спутать.
