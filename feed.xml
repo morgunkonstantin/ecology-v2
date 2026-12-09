@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Wed, 09 Dec 2026 00:46:27 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 00:53:22 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -1041,6 +1041,14 @@
     <description>Юрта — переносное жилище кочевников Центральной Азии: решётчатые стены, жерди купола, войлок и верёвки, сборка за полдня без фундамента. Почему круглая форма выдерживает ветер и экономит материал, купол работает как естественная вентиляция, откуда родом юрта и её современное возрождение, и честные ограничения — одно помещение, зима, уход, нормы.</description>
     <category>Эссе</category>
     <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>Спор об энергии</title>
+    <link>https://morgunkonstantin.github.io/ecology-v2/map-energy.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/map-energy.html</guid>
+    <description>Интерактивная карта спора об энергии: 38 учёных, инженеров и политиков от Джевонса и Эдисона через Вернадского, Курчатова и Ловинса до Хансена, Смила и Джейкобсона — их тезисы об угле, атоме, солнце и ветре и 78 связей согласия и спора.</description>
+    <category>Эссе</category>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
   </item>
   <item>
     <title>Спор о росте</title>
