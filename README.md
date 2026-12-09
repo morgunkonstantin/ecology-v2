@@ -66,6 +66,7 @@ build/make_section_lists.py блоки «Материалы раздела» н�
 build/make_secnav.py      меню циклов статей: «предыдущая / следующая» и оглавление цикла
 build/sections.json       состав и порядок циклов статей для make_secnav.py
 build/make_termlinks.py   автолинковка понятий глоссария в текстах
+build/make_maplinks.py    связи карт споров с материалами: «Читать на сайте» и «На картах споров»
 ```
 
 ## Как вносить правки
@@ -109,7 +110,7 @@ build/make_termlinks.py   автолинковка понятий глоссар
 4. Прогнать сборку в таком порядке:
    `make_about.py` → `make_section_lists.py` → `make_contents.py` → `make_tree.py` → `make_secnav.py`
    → `patch_pages.py`
-   → `make_termlinks.py` → `make_card_thumbs.py` → `make_feeds.py` → `make_search.py`
+   → `make_termlinks.py` → `make_maplinks.py` → `make_card_thumbs.py` → `make_feeds.py` → `make_search.py`
 5. Добавить ссылку в подвал (колонка «Материалы») и на главную,
    если материал должен попасть в блок «свежее».
 

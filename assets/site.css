@@ -368,3 +368,10 @@ a.secnav-prev:hover,a.secnav-next:hover{background:var(--warm);}
 :where(.interlude,.dark-section,.content-section.dark,.featured-strip,.featured-article,.dark-strip) :where(a:not([class])){color:var(--fern);text-decoration-color:rgba(143,188,143,.5);}
 :where(.interlude,.dark-section,.content-section.dark,.featured-strip,.featured-article,.dark-strip) :where(a.term){border-bottom-color:var(--fern);}
 :where(.interlude,.dark-section,.content-section.dark,.featured-strip,.featured-article,.dark-strip) :where(a.term):hover{color:var(--cream);}
+
+/* «На картах споров» — строка в конце материала, пишется build/make_maplinks.py */
+.mapref{max-width:1000px;margin:0 auto;padding:1.4rem 4rem;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;border-top:1px solid rgba(74,124,89,.18);}
+.mapref-l{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-right:.4rem;}
+.mapref a{font-family:'Cormorant Garamond',serif;font-size:1.08rem;color:var(--moss);text-decoration:none;border-bottom:1px dotted rgba(74,124,89,.5);}
+.mapref a:hover{border-bottom-style:solid;}
+@media(max-width:720px){.mapref{padding:1.2rem 1.5rem;}}
