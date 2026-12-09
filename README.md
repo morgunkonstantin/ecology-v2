@@ -70,6 +70,7 @@ build/make_maplinks.py    связи карт споров с материала
 build/make_glossary_graph.py карта понятий и связи карточек на странице глоссария
 build/make_calc.py         страница «Калькуляторы» (calc.html) и строки «Посчитать» в эссе
 build/make_argmap_cover.py обложка карты споров из её данных (дуги над линией времени): python3 build/make_argmap_cover.py map-x.html out.png
+build/make_digest.py       еженедельный дайджест для Telegram из feed.xml и CHANGES.md (.github/workflows/digest.yml)
 build/make_quiz.py         «Проверьте себя»: три вопроса с пояснениями в конце больших эссе
 build/make_places.py       «Карта мест» (places.html) и строки «На карте мест»; подложка — build/places-base.json из build/geo/make_places_base.js
 ```

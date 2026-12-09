@@ -1,0 +1,39 @@
+# Еженедельный дайджест в Telegram: новые материалы из feed.xml и обновления из CHANGES.md.
+# Чтобы включить: создайте бота у @BotFather, добавьте его администратором канала
+# и задайте в Settings → Secrets and variables → Actions два секрета:
+#   TELEGRAM_BOT_TOKEN — токен бота, TELEGRAM_CHAT_ID — @имя_канала или числовой id.
+# Без секретов workflow только показывает текст дайджеста в журнале запуска.
+name: Еженедельный дайджест
+
+on:
+  schedule:
+    - cron: "47 6 * * 0"   # воскресенье, 09:47 по Москве
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "За сколько дней"
+        default: "7"
+
+permissions:
+  contents: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Собрать дайджест
+        run: python3 build/make_digest.py --days "${{ github.event.inputs.days || 7 }}" > digest.html && cat digest.html
+      - name: Отправить в Telegram
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ ! -s digest.html ]; then echo "За неделю ничего нового — не отправляю."; exit 0; fi
+          if [ -z "$TOKEN" ] || [ -z "$CHAT" ]; then echo "Секреты Telegram не заданы — только показываю текст."; exit 0; fi
+          curl -sS --fail-with-body "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${CHAT}" \
+            --data-urlencode "text@digest.html" \
+            --data-urlencode "parse_mode=HTML" \
+            --data-urlencode "link_preview_options={\"is_disabled\":true}" > /dev/null
+          echo "Отправлено."
