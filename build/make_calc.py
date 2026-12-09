@@ -45,7 +45,7 @@ STYLE = r"""
 .cl-jump{display:flex;flex-wrap:wrap;gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);margin-top:2.2rem;}
 .cl-jump a{flex:1 1 220px;background:var(--paper);padding:1rem 1.2rem;text-decoration:none;color:inherit;}
 .cl-jump a:hover{background:var(--warm);}
-.cl-jump .j-l{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.35rem;}
+.cl-jump .j-l{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay-text);margin-bottom:.35rem;}
 .cl-jump .j-n{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);}
 .cl-sec{max-width:1100px;margin:0 auto;padding:4.5rem 4rem;border-top:1px solid rgba(74,124,89,.2);}
 .cl-sec h2{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:300;line-height:1.1;margin-bottom:.6rem;}
@@ -53,7 +53,7 @@ STYLE = r"""
 .cl-intro{font-size:.9rem;line-height:1.85;color:var(--ink-light);max-width:640px;margin-bottom:2.2rem;}
 .cl-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;align-items:start;}
 .cl-form fieldset{border:none;margin:0 0 1.6rem;padding:0;}
-.cl-form legend{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.7rem;}
+.cl-form legend{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay-text);margin-bottom:.7rem;}
 .cl-row{display:grid;grid-template-columns:1fr 9.5rem;gap:.8rem;align-items:center;margin-bottom:.55rem;}
 .cl-row label{font-size:.86rem;line-height:1.4;color:var(--ink);}
 .cl-row label small{display:block;font-size:.72rem;color:var(--ink-light);}
@@ -77,7 +77,7 @@ STYLE = r"""
 .cl-scale .me{position:absolute;bottom:-6px;width:12px;height:12px;border-radius:50%;background:var(--moss);transform:translateX(-50%);transition:left .25s;}
 .cl-scale .me span{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);font-size:.7rem;white-space:nowrap;color:var(--moss);font-weight:500;}
 .cl-tips{margin-top:2.4rem;font-size:.84rem;line-height:1.7;color:var(--ink-light);}
-.cl-tips b{display:block;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--clay);margin-bottom:.4rem;}
+.cl-tips b{display:block;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--clay-text);margin-bottom:.4rem;}
 .cl-tips li{margin:0 0 .45rem 1rem;}
 .cl-note{font-size:.74rem;line-height:1.7;color:var(--ink-light);margin-top:1.6rem;max-width:760px;}
 .cl-months{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;align-items:end;height:90px;margin:1rem 0 .3rem;}
@@ -265,7 +265,7 @@ function food(){
   $('fWaterLine').innerHTML='и ≈ <strong>'+fmt(wa)+' м³</strong> воды в год на человека — это '+fmt(wa*1000/365)+' литров в день';
   var srt=rows.filter(function(r){return r[1]>0||r[2]>0}).sort(function(a,b){return b[1]-a[1]});
   var mc=Math.max.apply(null,srt.map(function(r){return r[1]}).concat([0.001])),mw=Math.max.apply(null,srt.map(function(r){return r[2]}).concat([0.001]));
-  $('fBars').innerHTML='<div class="cl-bar"><span></span><span style="font-size:.66rem;color:var(--ink-light)">углерод, т · <span style="color:#5b8fa8">вода, м³</span></span><span></span></div>'+srt.map(function(r){return '<div class="cl-bar"><span>'+r[0]+'</span><span><i style="width:'+Math.max(1,100*r[1]/mc)+'%"></i><i class="w" style="width:'+(r[2]?Math.max(1,100*r[2]/mw):0)+'%;margin-top:3px"></i></span><b>'+fmt(r[1],2)+'<br><span style="color:#5b8fa8">'+(r[2]?fmt(r[2]):'—')+'</span></b></div>'}).join('');
+  $('fBars').innerHTML='<div class="cl-bar"><span></span><span style="font-size:.66rem;color:var(--ink-light)">углерод, т · <span style="color:#436a7c">вода, м³</span></span><span></span></div>'+srt.map(function(r){return '<div class="cl-bar"><span>'+r[0]+'</span><span><i style="width:'+Math.max(1,100*r[1]/mc)+'%"></i><i class="w" style="width:'+(r[2]?Math.max(1,100*r[2]/mw):0)+'%;margin-top:3px"></i></span><b>'+fmt(r[1],2)+'<br><span style="color:#436a7c">'+(r[2]?fmt(r[2]):'—')+'</span></b></div>'}).join('');
   var beef=num('fd0')*52/ppl, t=[];
   if(beef>0){var save=beef/2*(60-2)/1000,ws=beef/2*(15400-4000)/1000;t.push('<li>Если половину говядины заменить бобовыми, след станет меньше на <strong>'+fmt(save,2)+' т CO₂</strong> и <strong>'+fmt(ws)+' м³</strong> воды в год на человека.</li>')}
   var cheese=num('fd5')*52/ppl;if(cheese>3)t.push('<li>Сыр — неожиданно тяжёлая строка: 21 кг CO₂ на килограмм, втрое больше курицы.</li>');
@@ -320,6 +320,11 @@ def build():
     open("calc.html", "w", encoding="utf-8").write(pre + BODY + SCRIPT + post)
     META["calc.html"] = {"title": T, "title_full": T + " — ЭкоСознание", "description": D, "kind": "page"}
     json.dump(META, open("build/pages.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # страница пересобрана из оболочки без общего <head>: вернуть его (site.css, canonical, OG)
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "build"))
+    import patch_pages
+    patch_pages.patch("calc.html")
 
     n = 0
     for f, links in LINKS.items():

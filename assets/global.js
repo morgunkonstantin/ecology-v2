@@ -186,3 +186,23 @@
     });
   });
 })();
+
+/* ── Тёмная тема: кнопка в шапке. Выбор хранится только в браузере (localStorage). ── */
+(function () {
+  var b = document.getElementById('gTheme');
+  if (!b) return;
+  var root = document.documentElement;
+  function sync() {
+    var dark = root.getAttribute('data-theme') === 'dark';
+    b.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    var t = dark ? 'Светлая тема' : 'Тёмная тема';
+    b.setAttribute('aria-label', t); b.setAttribute('title', t);
+  }
+  b.addEventListener('click', function () {
+    var dark = root.getAttribute('data-theme') !== 'dark';
+    if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+    try { localStorage.setItem('eco-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync();
+  });
+  sync();
+})();

@@ -178,7 +178,7 @@ def main():
         a = -math.pi / 2 + 2 * math.pi * k / len(order)
         pos[s] = (cx + R * math.cos(a), cy + R * math.sin(a), a)
     maxw = max(edges.values()) if edges else 1
-    svg = ['<svg id="glGraph" viewBox="0 0 %d %d" role="img" aria-label="Карта понятий: '
+    svg = ['<svg id="glGraph" viewBox="0 0 %d %d" role="group" aria-label="Карта понятий: '
            'линии соединяют понятия, которые встречаются в одних и тех же материалах"' % (W, H)]
     for s in ids:
         svg.append(' data-nb-%s="%s"' % (s, " ".join(b for _, b in near[s])))

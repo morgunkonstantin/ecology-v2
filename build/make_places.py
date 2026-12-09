@@ -32,7 +32,7 @@ KINDS = {
     "harm": ("Рана", "#b5543c"),
     "heal": ("Восстановление", "#4a7c59"),
     "keep": ("Охрана", "#2f6b8a"),
-    "live": ("Жизнь с климатом", "#c48a2a"),
+    "live": ("Жизнь с климатом", "#8f6318"),
 }
 
 # id, название, регион, широта, долгота, тип, текст, [файлы]
@@ -228,7 +228,7 @@ def build():
             if not os.path.exists(f):
                 print("  нет файла:", f)
 
-    svg = ('<svg id="plSvg" viewBox="0 0 %d %d" role="img" aria-label="Карта: места России и соседних стран, о которых есть материалы">'
+    svg = ('<svg id="plSvg" viewBox="0 0 %d %d" role="group" aria-label="Карта: места России и соседних стран, о которых есть материалы">'
            '<path class="gr" d="%s"/><path class="oth" d="%s"/><path class="ru" d="%s"/>%s</svg>'
            % (W, H, BASE["graticule"], BASE["others"], BASE["russia"], "".join(pts)))
     legend = '<button type="button" data-k="all" aria-pressed="true">Все места</button>' + "".join(
@@ -264,6 +264,11 @@ def build():
     open("places.html", "w", encoding="utf-8").write(pre + body + SCRIPT + post)
     META["places.html"] = {"title": T, "title_full": T + " — ЭкоСознание", "description": D, "kind": "page"}
     json.dump(META, open("build/pages.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # страница пересобрана из оболочки без общего <head>: вернуть его (site.css, canonical, OG)
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "build"))
+    import patch_pages
+    patch_pages.patch("places.html")
     # строка «На карте мест» в конце материалов
     by_file = {}
     for pid, name, *_rest in PLACES:

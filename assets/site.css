@@ -408,3 +408,57 @@ a.secnav-prev:hover,a.secnav-next:hover{background:var(--warm);}
 .quiz .qz-q,.quiz .qz-ex,.quiz .qz-o{font-family:'Jost',sans-serif;letter-spacing:0;}
 .quiz .qz-q{font-size:1rem;font-weight:500;line-height:1.55;}
 .quiz .qz-ex{font-size:.92rem;font-weight:300;line-height:1.6;}
+
+/* ─── Тёмная тема (переключатель в шапке, выбор хранится в localStorage) ───
+   Страница инвертируется по светлоте с сохранением оттенков: invert(.9) даёт не
+   чёрный, а тёмно-тёплый фон. Иллюстрации и фото возвращаются к исходным цветам
+   (чуть приглушёнными). «Острова» — блоки, которые и так тёмные или где текст
+   лежит поверх картинки, — инвертируются обратно целиком и выглядят как в светлой теме. */
+html[data-theme="dark"]{filter:invert(.9) hue-rotate(180deg);background:#faf6ef;}
+html[data-theme="dark"] :is(img,video,picture,iframe,canvas):not(:is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section) *),
+html[data-theme="dark"] :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section){
+  filter:hue-rotate(180deg) invert(1) contrast(1.25);}
+html[data-theme="dark"] :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section) :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.toc-bar,.featured-strip,.featured-article,.g-next-section){filter:none;}
+html[data-theme="dark"] .block-bg img{filter:grayscale(1) brightness(.5) contrast(1.05);}
+/* Герой главной: от 1200px текст лежит на иллюстрации — весь блок остаётся светлым «островом» */
+@media(min-width:1200px){
+  html[data-theme="dark"] .hero.home-hero{filter:hue-rotate(180deg) invert(1) contrast(1.25);}
+  html[data-theme="dark"] .hero.home-hero img.home-hero-img{filter:none;}
+}
+@media print{html[data-theme="dark"],html[data-theme="dark"] *{filter:none!important;}}
+.g-theme{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-left:1.2rem;padding:0;background:none;border:1px solid rgba(74,124,89,.25);border-radius:50%;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s;}
+.g-theme:hover{border-color:var(--moss);background:rgba(74,124,89,.06);}
+.g-theme svg{width:16px;height:16px;}
+.g-theme .i-sun{display:none;}
+html[data-theme="dark"] .g-theme .i-sun{display:block;}
+html[data-theme="dark"] .g-theme .i-moon{display:none;}
+@media(max-width:900px){.g-theme{margin-left:auto;margin-right:.2rem;}}
+
+/* ─── Контраст, аудит axe-core (декабрь 2026): всё ≥ 4.5:1 ─────────── */
+:root{--sage-text:#586a54;--clay-text:#855c36;--moss:#426e4f;}
+.gf-col-title,.gf-copy,.gf-bottom-links a{color:#8f9d8c;}
+.gf-tagline{color:#97a693;}
+.gf-nav-link{color:rgba(211,230,208,.8);}
+.fc-kind,.fc-read,.fc-name em{color:#8ab997;}
+.fc-desc{color:#a9b8a8;}
+.term-source,.mapref-l,.map-note{color:var(--sage-text);}
+.term-section,.map-cell-label,.pl-num,.route-n{color:var(--clay-text);}
+.rel-kind,.related-card-kind,.lab-section-label{color:var(--clay-text);}
+html body :is(.fact-step,.map-note,.section-label-num,.signature-meta,.term-rel b){color:var(--sage-text);}
+html body :is(.route-n,.map-cell-label,.facts-aside-label,.column.dont .column-label,.cl-jump .j-l,.cl-form legend){color:var(--clay-text);}
+html body .principle-no{color:var(--sage-text);}
+html body :is(.dark-section,.content-section.dark,.interlude,.dark-strip) .section-label-num{color:#8a9a86;}
+html body .section p.map-note{color:var(--sage-text);}
+html body .g-next-label{color:#8a9a86;}
+/* Выделения с цветом прямо в разметке (<em style="color:var(--fern)">) — на светлом фоне темнее */
+html body em[style*="--fern"],html body em[style*="--clay"]{color:var(--fern-text)!important;}
+html body em[style*="--clay"]{color:var(--clay-text)!important;}
+html body :is(.gf,.fresh-block,.interlude,.dark-section,.content-section.dark,.dark-strip,.dark-block,.dark,.toc-bar,.featured-strip,.featured-article,.g-next-section) em[style*="--fern"]{color:var(--fern)!important;}
+html body :is(.mc-meta strong,.principle-num,.concept-origin,.topic-num,.research-author,.essay-mini-tag,.mass-label,.plate-sub,.profile-meta-item,.tool-num){color:var(--sage-text);}
+html body :is(.day-time,.chain-where,.cell-num,.obj-name,.mc-label,.ls-label,.hh-p-n,.climate-type,.profile-location){color:var(--clay-text);}
+html body .v-k,html body .v-v{color:#3a6045;}
+:root{--gold-text:#7a5f2f;}
+:root{--fern-text:#43704f;}
+html body :is(.experiment-num,.tech-tag,.tm-era,.research-year,article .mc-label){color:var(--clay-text);}
+html body :is(.season-japanese,.day-timeline-label,.subsection-card-tag){color:var(--sage-text);}
+html body .v-v{color:#3a6045;}
