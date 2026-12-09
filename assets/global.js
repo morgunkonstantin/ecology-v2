@@ -139,4 +139,26 @@
     }, { passive: true });
     onScroll();
   }
+
+  /* ── Отметка «прочитано» для троп чтения ───────────────────────────
+     Материал считается прочитанным, если страницу пролистали дальше 60 %.
+     Хранится только в браузере читателя (localStorage), никуда не отправляется. */
+  (function () {
+    var page = location.pathname.split('/').pop() || 'index.html';
+    if (!/^(essay|lab|term|thing|place|number|revision|map)-/.test(page) && page !== 'revisions.html' && page !== 'method.html') return;
+    var done = false;
+    function check() {
+      if (done) return;
+      var h = document.documentElement, range = h.scrollHeight - h.clientHeight;
+      if (range <= 0 || h.scrollTop / range < 0.6) return;
+      done = true;
+      try {
+        var r = JSON.parse(localStorage.getItem('eco-read') || '{}');
+        r[page] = Date.now();
+        localStorage.setItem('eco-read', JSON.stringify(r));
+      } catch (e) {}
+      window.removeEventListener('scroll', check);
+    }
+    window.addEventListener('scroll', check, { passive: true });
+  })();
 })();
