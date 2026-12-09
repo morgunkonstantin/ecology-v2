@@ -72,6 +72,8 @@ build/make_calc.py         страница «Калькуляторы» (calc.h
 build/make_argmap_cover.py обложка карты споров из её данных (дуги над линией времени): python3 build/make_argmap_cover.py map-x.html out.png
 build/make_digest.py       еженедельный дайджест для Telegram из feed.xml и CHANGES.md (.github/workflows/digest.yml)
 build/make_news.py         «Новое на сайте» (news.html) из CHANGES.md, без служебных записей
+build/check_site.py        проверка без браузера: ссылки, якоря, id, alt, блоки ECO:MANAGED (в CI на каждый push)
+build/check_layout.js      проверка в Chromium: прокрутка на 390/1440 px, ошибки JS (нужен сервер: python3 -m http.server 8766)
 build/make_season.py       сезонная подборка «Читать сейчас» на главной (переключается по дате в браузере)
 build/make_quiz.py         «Проверьте себя»: три вопроса с пояснениями в конце больших эссе
 build/make_places.py       «Карта мест» (places.html) и строки «На карте мест»; подложка — build/places-base.json из build/geo/make_places_base.js
