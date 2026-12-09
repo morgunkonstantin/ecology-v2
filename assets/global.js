@@ -162,3 +162,27 @@
     window.addEventListener('scroll', check, { passive: true });
   })();
 })();
+
+/* ── Самопроверка «Проверьте себя» (блоки из build/make_quiz.py) ───── */
+(function () {
+  var items = document.querySelectorAll('.qz');
+  if (!items.length) return;
+  var score = document.querySelector('.qz-score'), right = 0, answered = 0;
+  Array.prototype.forEach.call(items, function (li) {
+    var ok = +li.getAttribute('data-ok'), opts = li.querySelectorAll('.qz-o');
+    Array.prototype.forEach.call(opts, function (b, i) {
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () {
+        if (li.classList.contains('done')) return;
+        li.classList.add('done');
+        b.setAttribute('aria-pressed', 'true');
+        opts[ok].classList.add('ok');
+        if (i !== ok) b.classList.add('no'); else right++;
+        answered++;
+        Array.prototype.forEach.call(opts, function (o) { o.setAttribute('aria-disabled', 'true'); });
+        if (score && answered === items.length)
+          score.textContent = 'Верно ' + right + ' из ' + items.length + (right === items.length ? ' — отлично.' : '. Пояснения — под каждым вопросом.');
+      });
+    });
+  });
+})();
