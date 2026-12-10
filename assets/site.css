@@ -761,4 +761,8 @@ article.essay > p[style*="Cormorant"][style*="font-size:1.25rem"]:not(#_):not(#_
 html:has(link[rel="canonical"][href$="/section-psychology.html"]) .practice-card > .practice-num:not(#_):not(#_),
 svg text[font-size="22"]:not(#_):not(#_),
 svg text[font-size="26"]:not(#_):not(#_){font-family:'Cormorant Garamond',serif!important}
+/* подвал — как было, с засечками */
+footer.gf .gf-sec-name:not(#_):not(#_),
+footer.gf .gf-nav-link:not(#_):not(#_),
+footer.gf .gf-tagline:not(#_):not(#_){font-family:'Cormorant Garamond',serif!important}
 /* /ECO:SANS-SMALL */
