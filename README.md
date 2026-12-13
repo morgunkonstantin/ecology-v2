@@ -76,7 +76,6 @@ build/make_news.py         «Новое на сайте» (news.html) из CHANG
 build/check_site.py        проверка без браузера: ссылки, якоря, id, alt, блоки ECO:MANAGED (в CI на каждый push)
 build/check_layout.js      проверка в Chromium: прокрутка на 390/1440 px, ошибки JS (нужен сервер: python3 -m http.server 8766)
 build/make_season.py       сезонная подборка «Читать сейчас» на главной (переключается по дате в браузере)
-build/make_quiz.py         «Проверьте себя»: три вопроса с пояснениями в конце больших эссе
 build/make_places.py       «Карта мест» (places.html) и строки «На карте мест»; подложка — build/places-base.json из build/geo/make_places_base.js
 ```
 
@@ -121,7 +120,7 @@ build/make_places.py       «Карта мест» (places.html) и строки
 4. Прогнать сборку в таком порядке:
    `make_news.py` → `make_biblio.py` → `make_about.py` → `make_section_lists.py` → `make_contents.py` → `make_tree.py` → `make_secnav.py`
    → `patch_pages.py`
-   → `make_termlinks.py` → `make_maplinks.py` → `make_glossary_graph.py` → `make_places.py` → `make_calc.py` → `make_quiz.py` → `make_season.py` → `make_card_thumbs.py` → `make_feeds.py` → `make_search.py`
+   → `make_termlinks.py` → `make_maplinks.py` → `make_glossary_graph.py` → `make_places.py` → `make_calc.py` → `make_season.py` → `make_card_thumbs.py` → `make_feeds.py` → `make_search.py`
 5. Добавить ссылку в подвал (колонка «Материалы») и на главную,
    если материал должен попасть в блок «свежее».
 
