@@ -34,6 +34,9 @@ SECTIONS = {
     "Наука": "section-science.html",
 }
 
+# страницы разделов со своей структурой: общий список «Читать по теме» не нужен
+NO_LIST = {"section-technologies.html"}  # собирается build/make_tech_hub.py
+
 STYLE = """
 <style>
 /* ECO:MANAGED — блок материалов раздела */
@@ -113,8 +116,11 @@ def build():
         s = re.sub(r"\n?<!-- %s:seclist -->.*?<!-- /%s:seclist -->" % (MARK, MARK), "", s, flags=re.S)
         s = re.sub(r"\n?<style>\n/\* %s — блок материалов раздела \*/.*?</style>" % MARK, "", s, flags=re.S)
 
-        if not files:
+        if not files or page in NO_LIST:
             open(page, "w", encoding="utf-8").write(s)
+            if page in NO_LIST:
+                print("  %-32s свой список (make_tech_hub.py)" % page)
+                continue
             print("  %-32s материалов нет" % page)
             continue
 

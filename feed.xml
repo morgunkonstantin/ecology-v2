@@ -6,12 +6,20 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Wed, 09 Dec 2026 02:54:54 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 14:46:07 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/</link>
   </image>
+  <item>
+    <title>Пермакультура: проектировать участок как экосистему</title>
+    <link>https://morgunkonstantin.github.io/ecology-v2/essay-permaculture.html</link>
+    <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-permaculture.html</guid>
+    <description>Что такое пермакультура на самом деле: три этических принципа и двенадцать принципов Холмгрена, зоны и секторы, пищевой лес, примеры Краметерхофа и Бек-Эллуэна, что подтвердили исследования и где метод не работает, и как применять его на даче с коротким летом.</description>
+    <category>Эссе</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+  </item>
   <item>
     <title>Спор об энергии</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/map-energy.html</link>

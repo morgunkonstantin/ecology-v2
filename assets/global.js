@@ -163,6 +163,37 @@
   })();
 })();
 
+/* ── Фильтр по масштабу на странице раздела «Технологии» (build/make_tech_hub.py) ── */
+(function () {
+  var bar = document.querySelector('.th-filter');
+  if (!bar) return;
+  var btns = bar.querySelectorAll('.th-fb');
+  var note = bar.querySelector('.th-filter-note');
+  var NAMES = { home: 'дома', city: 'города', country: 'страны', planet: 'планеты' };
+  function apply(sc) {
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-scale') === sc ? 'true' : 'false'); });
+    var shown = 0;
+    document.querySelectorAll('.th-dir').forEach(function (dir) {
+      var vis = 0;
+      dir.querySelectorAll('.th-card').forEach(function (c) {
+        var ok = sc === 'all' || (' ' + c.getAttribute('data-scale') + ' ').indexOf(' ' + sc + ' ') >= 0;
+        c.classList.toggle('th-off', !ok);
+        if (ok) { vis++; if (!c.classList.contains('th-soon')) shown++; }
+      });
+      var empty = dir.querySelector('.th-empty');
+      if (empty) empty.hidden = vis > 0;
+    });
+    note.textContent = sc === 'all' ? '' : 'Материалов в масштабе ' + NAMES[sc] + ': ' + shown + '. Пунктиром — темы, которые готовятся.';
+    try { sessionStorage.setItem('eco-tech-scale', sc); } catch (e) {}
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-scale')); });
+  });
+  var saved = null;
+  try { saved = sessionStorage.getItem('eco-tech-scale'); } catch (e) {}
+  if (saved && bar.querySelector('.th-fb[data-scale="' + saved + '"]')) apply(saved);
+})();
+
 /* ── Тёмная тема: кнопка в шапке. Выбор хранится только в браузере (localStorage). ── */
 (function () {
   var b = document.getElementById('gTheme');
