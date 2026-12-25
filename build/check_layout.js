@@ -8,7 +8,8 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const PORT = process.argv[2] || '8766';
 const BASE = 'http://localhost:' + PORT + '/';
-const pages = fs.readdirSync('.').filter(f => f.endsWith('.html')).sort();
+const list = d => fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith('.html')).sort() : [];
+const pages = [...list('.'), ...list('en').map(f => 'en/' + f), ...list('sr').map(f => 'sr/' + f)];
 
 (async () => {
   const browser = await chromium.launch();

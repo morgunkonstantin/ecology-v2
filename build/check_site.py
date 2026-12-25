@@ -60,7 +60,8 @@ class Page(HTMLParser):
 
 
 def main():
-    files = sorted(f for f in glob.glob("*.html") if f not in SKIP_FILES)
+    files = sorted(f for f in glob.glob("*.html") + glob.glob("en/*.html") + glob.glob("sr/*.html")
+                   if f not in SKIP_FILES)
     pages, errors, warns = {}, [], []
     for f in files:
         s = open(f, encoding="utf-8").read()
@@ -92,7 +93,7 @@ def main():
             if path.startswith("/"):
                 errors.append("%s: абсолютный путь %s (на GitHub Pages сайт живёт в подпапке)" % (f, ref))
                 continue
-            target = os.path.normpath(path) if path else f
+            target = os.path.normpath(os.path.join(os.path.dirname(f), path)) if path else f
             if path and not os.path.exists(target):
                 errors.append("%s: нет файла %s" % (f, ref))
                 continue
@@ -107,7 +108,7 @@ def main():
         if not os.path.exists(f):
             errors.append("build/pages.json: нет файла %s" % f)
     for f in files:
-        if f not in meta and f != "index.html":
+        if "/" not in f and f not in meta and f != "index.html":
             warns.append("%s: нет записи в build/pages.json" % f)
 
     for w in warns:

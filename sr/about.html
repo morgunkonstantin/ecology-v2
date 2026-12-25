@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../about.html — руками не править -->
+<html lang="sr-Latn" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O projektu — EkoSvest</title>
+  <meta name="description" content="Šta je EkoSvest i kako se ovde razmišlja: glavna teza, načela redakcije i kako proveravamo činjenice.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/sr/about.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/about.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/about.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="O projektu">
+  <meta property="og:description" content="Šta je EkoSvest i kako se ovde razmišlja: glavna teza, načela redakcije i kako proveravamo činjenice.">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/sr/about.html">
+  <meta property="og:site_name" content="EkoSvest">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EkoSvest — ekologija kao način gledanja">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:11rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.hero-mark{display:flex;align-items:center;gap:1.2rem;margin-bottom:3rem;}
+.hero-mark svg{width:56px;height:56px;}
+.hero-mark-text{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--ink);}
+.hero-mark-text span{color:var(--moss);font-style:italic;}
+.hero-tag{display:inline-flex;align-items:center;gap:0.6rem;font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--moss);margin-bottom:2rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,5.5vw,4.6rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:2.5rem;max-width:900px;}
+.hero h1 em{font-style:italic;color:var(--moss);}
+.hero-lead{font-family:'Cormorant Garamond',serif;font-size:1.3rem;line-height:1.7;color:var(--ink-light);max-width:720px;font-style:italic;}
+.section{padding:5rem 4rem;max-width:1100px;margin:0 auto;border-top:1px solid rgba(74,124,89,0.15);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,0.15);max-width:200px;}
+.section-label-tag{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--moss);}
+.section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:2rem;}
+.section h2 em{font-style:italic;color:var(--moss);}
+.section p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.85;color:var(--ink);margin-bottom:1.3rem;}
+.section p:last-child{margin-bottom:0;}
+.two-columns{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(74,124,89,0.18);margin:2.5rem 0;}
+.column{background:var(--paper);padding:2.5rem 2rem;}
+.column-label{font-family:'Cormorant Garamond',serif;font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;margin-bottom:1.5rem;}
+.column.do .column-label{color:var(--moss);}
+.column.dont .column-label{color:var(--clay);}
+.column ul{list-style:none;}
+.column li{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.55;color:var(--ink);padding:0.7rem 0;border-bottom:1px solid rgba(74,124,89,0.1);}
+.column li:last-child{border-bottom:none;}
+.column.do li::before{content:'· ';color:var(--moss);}
+.column.dont li::before{content:'× ';color:var(--clay);}
+.dark-section{background:var(--ink);padding:5rem 4rem;}
+.dark-section-inner{max-width:800px;margin:0 auto;}
+.dark-section h2{color:var(--cream);font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;margin-bottom:2rem;}
+.dark-section h2 em{font-style:italic;color:var(--fern);}
+.dark-section p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.85;color:rgba(211,230,208,0.78);margin-bottom:1.3rem;}
+.dark-section p:last-child{margin-bottom:0;}
+.principles-list{display:flex;flex-direction:column;margin-top:2rem;}
+.principle-row{display:grid;grid-template-columns:100px 1fr;gap:2rem;align-items:baseline;padding:2rem 0;border-bottom:1px solid rgba(74,124,89,0.12);}
+.principle-row:last-child{border-bottom:none;}
+.principle-no{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:rgba(74,124,89,0.3);line-height:1;}
+.principle-content h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:var(--ink);margin-bottom:0.6rem;}
+.principle-content h3 em{font-style:italic;color:var(--moss);}
+.principle-content p{font-family:'Jost',sans-serif;font-size:0.95rem;line-height:1.85;color:var(--ink-light);font-weight:300;margin:0;}
+.map-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,0.12);margin-top:2rem;}
+.map-cell{background:var(--paper);padding:1.6rem 1.4rem;text-decoration:none;transition:background 0.25s;}
+.map-cell:hover{background:var(--warm);}
+.map-cell-label{font-family:'Cormorant Garamond',serif;font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--clay);margin-bottom:0.7rem;}
+.map-cell-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:0.5rem;font-weight:400;}
+.map-cell-name em{font-style:italic;color:var(--moss);}
+.map-cell-desc{font-family:'Jost',sans-serif;font-size:0.82rem;line-height:1.7;color:var(--ink-light);font-weight:300;}
+.audience-list{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(74,124,89,0.12);margin-top:2rem;}
+.audience-card{background:var(--paper);padding:1.8rem 1.6rem;}
+.audience-mark{font-family:'Cormorant Garamond',serif;font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--moss);margin-bottom:0.7rem;}
+.audience-card p{font-family:'Cormorant Garamond',serif;font-size:1rem;line-height:1.6;color:var(--ink);font-style:italic;margin:0;}
+.signature-section{padding:5rem 4rem;max-width:1100px;margin:0 auto;border-top:1px solid rgba(74,124,89,0.15);text-align:center;}
+.signature-mark{display:inline-block;margin-bottom:1.5rem;}
+.signature-mark svg{width:48px;height:48px;}
+.signature-text{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-style:italic;color:var(--moss);line-height:1.5;}
+.signature-meta{font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--sage);margin-top:1.5rem;}
+@media(max-width:800px){
+  .hero,.section,.signature-section{padding-left:1.5rem;padding-right:1.5rem;}
+  .dark-section{margin:0 -1.5rem;padding-left:1.5rem;padding-right:1.5rem;}
+.two-columns,.map-grid,.audience-list{grid-template-columns:1fr;}
+.principle-row{grid-template-columns:1fr;gap:0.5rem;}
+}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=4fadc323">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"O projektu","headline":"O projektu","description":"Šta je EkoSvest i kako se ovde razmišlja: glavna teza, načela redakcije i kako proveravamo činjenice.","inLanguage":"sr-Latn","url":"https://morgunkonstantin.github.io/ecology-v2/sr/about.html","publisher":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png","isPartOf":{"@type":"WebSite","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Početna","item":"https://morgunkonstantin.github.io/ecology-v2/sr/"},{"@type":"ListItem","position":2,"name":"O projektu","item":"https://morgunkonstantin.github.io/ecology-v2/sr/about.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Pređi na sadržaj</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Glavni meni">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eko<em>Svest</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Tekstovi</a></li>
+      <li><a href="about.html">O projektu</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Jezik sajta"><a href="../about.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="../en/about.html" lang="en" hreflang="en" title="English">EN</a><a href="about.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski" aria-current="true">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Tamna tema" title="Tamna tema">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Početna</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Tekstovi</a>
+    <a href="about.html" class="g-ov-simple-link">O projektu</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Putanja"><a href="index.html">Početna</a> <span class="bc-sep">→</span> <span class="bc-current">O projektu</span></nav>
+
+<section class="hero">
+  <div class="hero-mark">
+    <svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="40" stroke="#1c2b1e" stroke-width="2.5" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="6" fill="#4a7c59"/></svg>
+    <div class="hero-mark-text">Eko<span>Svest</span></div>
+  </div>
+  <div class="hero-tag">O projektu</div>
+  <h1>Ne zbirka saveta,<br>nego <em>drugačije sočivo.</em></h1>
+  <p class="hero-lead">Ovo je mesto gde ekološki pogled postaje način da se iznova promisli svaka oblast života, od toga kako mislimo do toga kako su građene naše kuće. Nije aktivizam, nije popularna nauka, nije utopija. Samo drugi ugao, iz kojeg se vide veze tamo gde se obično vide odvojeni predmeti.</p>
+</section>
+
+<section class="section">
+  <div class="section-label"><span class="section-label-num">01</span><span class="section-label-line"></span><span class="section-label-tag">Šta radimo · šta ne radimo</span></div>
+  <h2>Najbolje je odmah <em>postaviti očekivanja</em></h2>
+  <p>Pre nego što nastavite, vredi razumeti šta EkoSvest jeste, a šta nije. To je najčešći izvor nesporazuma sa sajtovima ove vrste.</p>
+  <div class="two-columns">
+    <div class="column do">
+      <div class="column-label">Radimo</div>
+      <ul>
+        <li>Povezujemo ekologiju s filozofijom, psihologijom, ekonomijom i načinom života</li>
+        <li>Složene pojmove razvijamo kroz konkretne slučajeve i brojke</li>
+        <li>Pišemo duge eseje tamo gde kratka objava nije dovoljna</li>
+        <li>U materijale uključujemo pošten pogled: šta u ekološkom diskursu ne funkcioniše</li>
+        <li>Pišemo najpre na ruskom, a prevodimo tekstove koji mogu biti važni i čitaocima drugde</li>
+        <li>Tražimo pojmove koji pomažu da se misli preciznije</li>
+      </ul>
+    </div>
+    <div class="column dont">
+      <div class="column-label">Ne radimo</div>
+      <ul>
+        <li>Ne pozivamo da se „spase planeta“ i ne delimo spiskove „10 eko-navika“</li>
+        <li>Ne prodajemo biorazgradive proizvode i ne reklamiramo „zelene brendove“</li>
+        <li>Ne koristimo jezik krivice i ne plašimo katastrofama</li>
+        <li>Ne idealizujemo starosedelačke narode, eko-sela ni jednostavan život</li>
+        <li>Ne suprotstavljamo „prirodu“ i „tehnologiju“ kao dobro i zlo</li>
+        <li>Ne pretendujemo na politički program: ovo je razgovor o opažanju</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="dark-section">
+  <div class="dark-section-inner">
+    <div class="section-label"><span class="section-label-num">02</span><span class="section-label-line" style="background:rgba(255,255,255,0.12)"></span><span class="section-label-tag" style="color:var(--fern)">Glavna teza</span></div>
+    <h2>Ekološka kriza<br>pre svega je<br><em>kriza opažanja</em></h2>
+    <p>Pre nego što postane kriza klime i biodiverziteta, ona postaje kriza viđenja. Ne vidimo veze između svoje hrane i zemljišta, između svojih kupovina i ljudi u drugoj zemlji, između svojih odluka i budućnosti u kojoj će se one pokazati. Ne iz neznanja, nego zato što savremena kultura te veze sistematski skriva.</p>
+    <p>To znači da glavni posao nije „ubeđivati“ ni „učiti ekološkom ponašanju“. Glavni posao je učiniti vidljivim, vratiti u vidno polje ono što je iz njega uklonjeno. Zato EkoSvest nije časopis u uobičajenom smislu. To je pokušaj da se sklopi sočivo kroz koje se svaka tema može pročitati iznova.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-label"><span class="section-label-num">03</span><span class="section-label-line"></span><span class="section-label-tag">Načela redakcije</span></div>
+  <h2>Šest pravila<br>po kojima se <em>ovde piše</em></h2>
+  <div class="principles-list">
+    <div class="principle-row">
+      <div class="principle-no">01</div>
+      <div class="principle-content"><h3>Ton <em>nije učiteljski</em></h3><p>Mi ne „donosimo znanje onima koji ne znaju“. Složene teme istražujemo zajedno s čitaocem. Ako nemamo odgovor, to i kažemo. Ako postoji sumnja, pokazujemo je.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">02</div>
+      <div class="principle-content"><h3>Tražimo <em>slabe tačke</em></h3><p>Trudimo se da kažemo šta u svakoj temi ne funkcioniše i na koje zamke treba paziti. To nije „protivteža“, nego priznavanje složenosti.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">03</div>
+      <div class="principle-content"><h3>Veza s ekologijom je <em>strukturna, a ne nasilna</em></h3><p>Ne namećemo ekologiju temama u kojima je nema. Pokazujemo kako se ekološki pogled prirodno javlja u različitim oblastima, jer je svet zaista povezan.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">04</div>
+      <div class="principle-content"><h3>Brojke <em>s izvorima</em></h3><p>Ključni podaci imaju izvor: metaanalizu, istraživanje, izveštaj. Ne služimo se izrazom „poznato je da“. Ali i ne pretrpavamo brojkama tamo gde one ne pomažu.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">05</div>
+      <div class="principle-content"><h3>Estetika <em>nije suprotna sadržaju</em></h3><p>Ozbiljan razgovor ne mora biti dosadan. Dobra tipografija i mirna paleta znak su poštovanja prema čitaocu i prema samim temama. Izgled teksta takođe oblikuje njegov smisao.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">06</div>
+      <div class="principle-content"><h3>Sopstveni jezik, <em>sopstvena misao</em></h3><p>Originali su pisani na ruskom, i mi zapadne koncepte ne prepričavamo, nego ih promišljamo s mesta na kojem stojimo. To nije odricanje od spoljnih izvora, nego sopstveni stav u dijalogu s njima.</p></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section" id="facts">
+  <div class="section-label"><span class="section-label-num">04</span><span class="section-label-line"></span><span class="section-label-tag">Kako radimo s činjenicama</span></div>
+  <h2>Odakle dolaze brojke<br>i <em>šta biva s greškama</em></h2>
+  <p>Načelo „brojke s izvorima“ lako je napisati, a teško ga se držati. Zato u nastavku nisu obećanja, nego kako to izgleda u praksi i gde se može proveriti.</p>
+  <div class="facts-list">
+    <div class="fact-row">
+      <div class="fact-step">Korak 1</div>
+      <div class="fact-body"><h3>Izvor <em>za svaku ključnu brojku</em></h3><p>Izvori su navedeni na kraju teksta. Prednost dajemo primarnim podacima: izveštajima IPCC-a, SZO i FAO, nacionalnoj statistici, recenziranim istraživanjima. Prepričavanje prepričanog ne računa se kao izvor.</p></div>
+    </div>
+    <div class="fact-row">
+      <div class="fact-step">Korak 2</div>
+      <div class="fact-body"><h3>I polazni materijal <em>se proverava</em></h3><p>Mnogi tekstovi nastaju iz predavanja, udžbenika i stranih priručnika. Njihove tvrdnje ne prenosimo onakve kakve jesu: poredimo ih s podacima i, ako je nešto zastarelo ili netačno, ispravljamo u samom tekstu i objašnjavamo zašto. Primer je teza da broj samoubistava neizbežno raste s rastom gradova, koju naš pregled sociologije na ruskom razmatra prema podacima SZO.</p></div>
+    </div>
+    <div class="fact-row">
+      <div class="fact-step">Korak 3</div>
+      <div class="fact-body"><h3>Pošten pogled <em>na slaba mesta</em></h3><p>Kažemo gde su podaci sporni, gde autori preteruju i gde dobra ideja u praksi loše funkcioniše.</p></div>
+    </div>
+    <div class="fact-row">
+      <div class="fact-step">Korak 4</div>
+      <div class="fact-body"><h3>Greške idu <em>u otvoreni dnevnik</em></h3><p>Pronađene netačnosti ne nestaju ćutke: ispravljaju se i upisuju u dnevnik <a href="../corrections.html" hreflang="ru">„Ispravke“</a>. Posebna serija <a href="../revisions.html" hreflang="ru">„Šta se nije potvrdilo“</a> razmatra prognoze i uverenja koja nisu izdržala susret s podacima, uključujući i neka popularna u ekološkom pokretu.</p></div>
+    </div>
+  </div>
+  <div class="facts-aside">
+    <div class="facts-aside-col">
+      <div class="facts-aside-label">Kako nastaju tekstovi</div>
+      <p>Teme, polazni materijal i konačna odluka o objavljivanju pripadaju redakciji. Prikupljanje i proveru podataka, nacrte, infografiku i ove prevode pripremamo uz pomoć AI asistenta. To otvoreno kažemo jer i AI greši, pa su izvori, pošten pogled i dnevnik ispravki utoliko važniji. Više o građi materijala na stranici <a href="../method.html" hreflang="ru">„Kako su građeni materijali“</a>.</p>
+    </div>
+    <div class="facts-aside-col">
+      <div class="facts-aside-label">Našli ste grešku?</div>
+      <p>Posebno su dragocene dve vrste primedbi: netačno prenet stav čoveka s kojim sajt polemiše i broj uz koji stoji pogrešan izvor. Svaka potvrđena primedba ulazi u <a href="../corrections.html" hreflang="ru">dnevnik ispravki</a>, s naznakom šta je i kada ispravljeno.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section" id="audience">
+  <div class="section-label"><span class="section-label-num">05</span><span class="section-label-line"></span><span class="section-label-tag">Za koga je ovo</span></div>
+  <h2>Ovo nije <em>„za svakoga“</em></h2>
+  <p>Ovaj sajt ima svog čitaoca. Ne boljeg ni goreg, nego određenog. Ako se prepoznate u nekom od opisa, verovatno će vam ovde biti zanimljivo.</p>
+  <div class="audience-list">
+    <div class="audience-card"><div class="audience-mark">Ako je ovo o vama</div><p>„Nervira me površan eko-diskurs s emodžijima, ali klimu shvatam ozbiljno“</p></div>
+    <div class="audience-card"><div class="audience-mark">Ili ovako</div><p>„Volim duge tekstove u kojima se tema razvija, a ne pojednostavljuje“</p></div>
+    <div class="audience-card"><div class="audience-mark">Ili ovako</div><p>„Zanima me kako se filozofija, psihologija i arhitektura povezuju u jedan sistem“</p></div>
+    <div class="audience-card"><div class="audience-mark">Ili ovako</div><p>„Jezik aktivizma me zamara, ali ne delim ni stav da je sve u redu ovako kako je“</p></div>
+    <div class="audience-card"><div class="audience-mark">Ako predajete</div><p>„Predajem ili vodim sekciju i trebaju mi pregledi s izvorima koje mogu da dam učenicima“</p></div>
+    <div class="audience-card"><div class="audience-mark">Ako nešto pravite</div><p>„Gradim kuću, pravim kompost, sadim baštu i želim da razumem ne samo kako nego i zašto“</p></div>
+  </div>
+</section>
+
+<section class="signature-section">
+  <div class="signature-mark">
+    <svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="40" stroke="#4a7c59" stroke-width="2.5" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="6" fill="#4a7c59"/></svg>
+  </div>
+  <p class="signature-text">„Ekologija nije tema za raspravu.<br>To je način da se gleda na stvarnost,<br>da se vide veze tamo gde drugi vide<br>odvojene predmete“</p>
+  <div class="signature-meta">— Redakcija EkoSvesti · od 2025.</div>
+</section>
+
+<style>
+.route-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,0.12);margin-top:2rem;}
+.route-card{background:var(--paper);padding:1.8rem 1.6rem;display:flex;flex-direction:column;min-width:0;}
+.route-n{font-family:'Cormorant Garamond',serif;font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--clay);margin-bottom:0.7rem;}
+.route-q{font-family:'Cormorant Garamond',serif;font-size:1.35rem;line-height:1.25;color:var(--ink);margin-bottom:0.7rem;}
+.route-q em{font-style:italic;color:var(--moss);}
+.section p.route-d{font-family:'Jost',sans-serif;font-size:0.85rem;line-height:1.7;color:var(--ink-light);font-weight:300;margin-bottom:1.1rem;}
+.route-links{margin-top:auto;display:flex;flex-direction:column;gap:0.45rem;}
+.route-links a{font-family:'Jost',sans-serif;font-size:0.82rem;color:var(--moss);text-decoration:none;border-bottom:1px solid rgba(74,124,89,0.25);padding-bottom:0.15rem;align-self:flex-start;transition:color .2s,border-color .2s;}
+.route-links a::after{content:' →';}
+.route-links a:hover{color:var(--ink);border-color:var(--ink);}
+.facts-list{display:flex;flex-direction:column;margin-top:2rem;}
+.fact-row{display:grid;grid-template-columns:100px 1fr;gap:2rem;align-items:baseline;padding:1.8rem 0;border-bottom:1px solid rgba(74,124,89,0.12);}
+.fact-row:last-child{border-bottom:none;}
+.fact-step{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--sage);}
+.fact-body h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:var(--ink);margin-bottom:0.6rem;}
+.fact-body h3 em{font-style:italic;color:var(--moss);}
+.section .fact-body p{font-family:'Jost',sans-serif;font-size:0.95rem;line-height:1.85;color:var(--ink-light);font-weight:300;margin:0;}
+.fact-body a,.facts-aside a{color:var(--moss);}
+.facts-aside{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(74,124,89,0.18);margin-top:2.5rem;}
+.facts-aside-col{background:var(--warm);padding:2rem 1.8rem;min-width:0;}
+.facts-aside-label{font-family:'Cormorant Garamond',serif;font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--clay);margin-bottom:1rem;}
+.section .facts-aside p{font-family:'Jost',sans-serif;font-size:0.9rem;line-height:1.8;color:var(--ink);font-weight:300;margin:0;}
+.map-cell{min-width:0;}
+.map-cell.map-cell-new{background:var(--warm);}
+.section p.map-note{font-family:'Jost',sans-serif;font-size:0.75rem;letter-spacing:0.04em;color:var(--sage);margin-top:1rem;}
+#start,#facts,#map,#audience{scroll-margin-top:5rem;}
+@media(max-width:860px){
+  .route-grid,.map-grid{grid-template-columns:1fr 1fr;}
+  .facts-aside{grid-template-columns:1fr;}
+}
+@media(max-width:720px){
+  .hero{padding:7rem 1.4rem 3.5rem;}
+  .section,.signature-section{padding:3.5rem 1.4rem;}
+  .dark-section{padding:3.5rem 1.4rem;margin:0;}
+  .route-grid,.map-grid{grid-template-columns:1fr;}
+  .fact-row{grid-template-columns:1fr;gap:0.5rem;padding:1.4rem 0;}
+  .route-card,.facts-aside-col{padding:1.5rem 1.3rem;}
+}
+</style>
+
+
+
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eko<em>Svest</em></span></a>
+      <p class="gf-tagline">Ekološki pogled kao sočivo za svaku oblast života</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Tekstovi</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">Aral i Zona</a><a href="place-curonian.html" class="gf-nav-link">Kuronska prevlaka</a><a href="place-kola.html" class="gf-nav-link">Mončegorsk i Nikelj</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadski</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin u Sibiru</a><a href="term-shifting-baseline.html" class="gf-nav-link">Pomeranje polazne tačke</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgija</a><a href="revision-limits.html" class="gf-nav-link">„Granice rasta“</a><a href="revision-ehrlich.html" class="gf-nav-link">„Populaciona bomba“ Pola Erliha</a><a href="number-15.html" class="gf-nav-link">Stepen i po</a><a href="thing-tomato.html" class="gf-nav-link">Biografija zimskog paradajza</a><a href="essay-yurt.html" class="gf-nav-link">Jurta</a></div></div>
+      <div><div class="gf-col-title">Navigacija</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Početna</a>
+        <a href="about.html" class="gf-nav-link">O projektu</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Ceo sajt na ruskom</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EkoSvest</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

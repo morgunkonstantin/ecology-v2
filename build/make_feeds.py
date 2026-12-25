@@ -18,6 +18,8 @@ import re
 from datetime import datetime, timezone
 from email.utils import format_datetime
 
+import i18n_core
+
 SITE = "https://morgunkonstantin.github.io/ecology-v2"
 TITLE = "ЭкоСознание"
 SUBTITLE = "Экология как способ смотреть на реальность"
@@ -116,17 +118,20 @@ urls = []
 for f in sorted(META):
     if not indexable(f):
         continue
-    loc = "%s/%s" % (SITE, "" if f == "index.html" else f)
-    urls.append(
-        "  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n"
-        "    <changefreq>%s</changefreq>\n    <priority>%s</priority>\n  </url>"
-        % (loc, today,
-           "weekly" if META[f]["kind"] in ("home", "section") else "monthly",
-           PRIORITY.get(META[f]["kind"], "0.5")))
+    links = "".join('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>\n' % a
+                    for a in i18n_core.alternates(f))
+    for lang in ["ru"] + i18n_core.langs_for(f):
+        urls.append(
+            "  <url>\n    <loc>%s</loc>\n%s    <lastmod>%s</lastmod>\n"
+            "    <changefreq>%s</changefreq>\n    <priority>%s</priority>\n  </url>"
+            % (i18n_core.url(lang, f), links, today,
+               "weekly" if META[f]["kind"] in ("home", "section") else "monthly",
+               PRIORITY.get(META[f]["kind"], "0.5")))
 
 open("sitemap.xml", "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
+    '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
     + "\n".join(urls) + "\n</urlset>\n")
 
 

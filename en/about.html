@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../about.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — EcoConsciousness</title>
+  <meta name="description" content="What EcoConsciousness is and how we think here: the main thesis, the editorial principles, and how we check facts.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/about.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/about.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About">
+  <meta property="og:description" content="What EcoConsciousness is and how we think here: the main thesis, the editorial principles, and how we check facts.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/about.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EcoConsciousness — ecology as a way of seeing">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:11rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.hero-mark{display:flex;align-items:center;gap:1.2rem;margin-bottom:3rem;}
+.hero-mark svg{width:56px;height:56px;}
+.hero-mark-text{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--ink);}
+.hero-mark-text span{color:var(--moss);font-style:italic;}
+.hero-tag{display:inline-flex;align-items:center;gap:0.6rem;font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--moss);margin-bottom:2rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,5.5vw,4.6rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:2.5rem;max-width:900px;}
+.hero h1 em{font-style:italic;color:var(--moss);}
+.hero-lead{font-family:'Cormorant Garamond',serif;font-size:1.3rem;line-height:1.7;color:var(--ink-light);max-width:720px;font-style:italic;}
+.section{padding:5rem 4rem;max-width:1100px;margin:0 auto;border-top:1px solid rgba(74,124,89,0.15);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,0.15);max-width:200px;}
+.section-label-tag{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--moss);}
+.section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:2rem;}
+.section h2 em{font-style:italic;color:var(--moss);}
+.section p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.85;color:var(--ink);margin-bottom:1.3rem;}
+.section p:last-child{margin-bottom:0;}
+.two-columns{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(74,124,89,0.18);margin:2.5rem 0;}
+.column{background:var(--paper);padding:2.5rem 2rem;}
+.column-label{font-family:'Cormorant Garamond',serif;font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;margin-bottom:1.5rem;}
+.column.do .column-label{color:var(--moss);}
+.column.dont .column-label{color:var(--clay);}
+.column ul{list-style:none;}
+.column li{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.55;color:var(--ink);padding:0.7rem 0;border-bottom:1px solid rgba(74,124,89,0.1);}
+.column li:last-child{border-bottom:none;}
+.column.do li::before{content:'· ';color:var(--moss);}
+.column.dont li::before{content:'× ';color:var(--clay);}
+.dark-section{background:var(--ink);padding:5rem 4rem;}
+.dark-section-inner{max-width:800px;margin:0 auto;}
+.dark-section h2{color:var(--cream);font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;margin-bottom:2rem;}
+.dark-section h2 em{font-style:italic;color:var(--fern);}
+.dark-section p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.85;color:rgba(211,230,208,0.78);margin-bottom:1.3rem;}
+.dark-section p:last-child{margin-bottom:0;}
+.principles-list{display:flex;flex-direction:column;margin-top:2rem;}
+.principle-row{display:grid;grid-template-columns:100px 1fr;gap:2rem;align-items:baseline;padding:2rem 0;border-bottom:1px solid rgba(74,124,89,0.12);}
+.principle-row:last-child{border-bottom:none;}
+.principle-no{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:rgba(74,124,89,0.3);line-height:1;}
+.principle-content h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:var(--ink);margin-bottom:0.6rem;}
+.principle-content h3 em{font-style:italic;color:var(--moss);}
+.principle-content p{font-family:'Jost',sans-serif;font-size:0.95rem;line-height:1.85;color:var(--ink-light);font-weight:300;margin:0;}
+.map-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,0.12);margin-top:2rem;}
+.map-cell{background:var(--paper);padding:1.6rem 1.4rem;text-decoration:none;transition:background 0.25s;}
+.map-cell:hover{background:var(--warm);}
+.map-cell-label{font-family:'Cormorant Garamond',serif;font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--clay);margin-bottom:0.7rem;}
+.map-cell-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:0.5rem;font-weight:400;}
+.map-cell-name em{font-style:italic;color:var(--moss);}
+.map-cell-desc{font-family:'Jost',sans-serif;font-size:0.82rem;line-height:1.7;color:var(--ink-light);font-weight:300;}
+.audience-list{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(74,124,89,0.12);margin-top:2rem;}
+.audience-card{background:var(--paper);padding:1.8rem 1.6rem;}
+.audience-mark{font-family:'Cormorant Garamond',serif;font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--moss);margin-bottom:0.7rem;}
+.audience-card p{font-family:'Cormorant Garamond',serif;font-size:1rem;line-height:1.6;color:var(--ink);font-style:italic;margin:0;}
+.signature-section{padding:5rem 4rem;max-width:1100px;margin:0 auto;border-top:1px solid rgba(74,124,89,0.15);text-align:center;}
+.signature-mark{display:inline-block;margin-bottom:1.5rem;}
+.signature-mark svg{width:48px;height:48px;}
+.signature-text{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-style:italic;color:var(--moss);line-height:1.5;}
+.signature-meta{font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--sage);margin-top:1.5rem;}
+@media(max-width:800px){
+  .hero,.section,.signature-section{padding-left:1.5rem;padding-right:1.5rem;}
+  .dark-section{margin:0 -1.5rem;padding-left:1.5rem;padding-right:1.5rem;}
+.two-columns,.map-grid,.audience-list{grid-template-columns:1fr;}
+.principle-row{grid-template-columns:1fr;gap:0.5rem;}
+}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=4fadc323">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"About","headline":"About","description":"What EcoConsciousness is and how we think here: the main thesis, the editorial principles, and how we check facts.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/about.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"About","item":"https://morgunkonstantin.github.io/ecology-v2/en/about.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../about.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="about.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/about.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">About</span></nav>
+
+<section class="hero">
+  <div class="hero-mark">
+    <svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="40" stroke="#1c2b1e" stroke-width="2.5" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="6" fill="#4a7c59"/></svg>
+    <div class="hero-mark-text">Eco<span>Consciousness</span></div>
+  </div>
+  <div class="hero-tag">About</div>
+  <h1>Not a collection of tips<br>but <em>a different lens.</em></h1>
+  <p class="hero-lead">This is a place where an ecological view becomes a way to rethink any area of life, from how we think to how our homes are built. Not activism, not popular science, not utopia. Just a different angle, from which connections can be seen where people usually see separate objects.</p>
+</section>
+
+<section class="section">
+  <div class="section-label"><span class="section-label-num">01</span><span class="section-label-line"></span><span class="section-label-tag">What we do · what we don’t</span></div>
+  <h2>Best to <em>set expectations</em> at once</h2>
+  <p>Before reading on, it is worth understanding what EcoConsciousness is and what it is not. This is the most common source of misunderstanding with sites of this kind.</p>
+  <div class="two-columns">
+    <div class="column do">
+      <div class="column-label">We do</div>
+      <ul>
+        <li>Connect ecology with philosophy, psychology, economics and ways of living</li>
+        <li>Unfold complex concepts through specific cases and figures</li>
+        <li>Write long essays where a short post does not work</li>
+        <li>Include an honest look in our materials: what does not work in environmental discourse</li>
+        <li>Write in Russian first, and translate the texts that may matter to readers elsewhere</li>
+        <li>Look for terms that help us think more precisely</li>
+      </ul>
+    </div>
+    <div class="column dont">
+      <div class="column-label">We don’t</div>
+      <ul>
+        <li>Call on you to “save the planet” or hand out checklists of “10 eco-habits”</li>
+        <li>Sell biodegradable products or advertise “green brands”</li>
+        <li>Use the language of guilt or frighten with catastrophes</li>
+        <li>Idealise indigenous peoples, ecovillages or the simple life</li>
+        <li>Set “nature” against “technology” as good against evil</li>
+        <li>Claim to be a political programme: this is a conversation about perception</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="dark-section">
+  <div class="dark-section-inner">
+    <div class="section-label"><span class="section-label-num">02</span><span class="section-label-line" style="background:rgba(255,255,255,0.12)"></span><span class="section-label-tag" style="color:var(--fern)">The main thesis</span></div>
+    <h2>The ecological crisis<br>is first of all<br><em>a crisis of perception</em></h2>
+    <p>Before it becomes a crisis of climate and biodiversity, it becomes a crisis of seeing. We do not see the connections between our food and the soil, between our purchases and people in another country, between our decisions and the future in which they will show. Not out of ignorance, but because modern culture systematically hides these connections.</p>
+    <p>This means that the main work is not to “persuade” or to “teach ecological behaviour”. The main work is to make visible, to bring back into view what has been taken out of it. So EcoConsciousness is not a magazine in the usual sense. It is an attempt to assemble a lens through which any subject can be read anew.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-label"><span class="section-label-num">03</span><span class="section-label-line"></span><span class="section-label-tag">Editorial principles</span></div>
+  <h2>Six rules<br>for <em>writing here</em></h2>
+  <div class="principles-list">
+    <div class="principle-row">
+      <div class="principle-no">01</div>
+      <div class="principle-content"><h3>A tone that is <em>not a teacher’s</em></h3><p>We do not “bring knowledge to those who lack it”. We explore complex subjects together with the reader. If we have no answer, we say so. If there is doubt, we show it.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">02</div>
+      <div class="principle-content"><h3>We look for <em>the weak points</em></h3><p>We try to say what does not work in each subject and which traps to watch for. This is not a “counterweight” but an acknowledgement of complexity.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">03</div>
+      <div class="principle-content"><h3>The link with ecology is <em>structural, not forced</em></h3><p>We do not impose ecology on subjects where it is absent. We show how an ecological view appears naturally in different areas, because the world really is connected.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">04</div>
+      <div class="principle-content"><h3>Figures <em>with sources</em></h3><p>Key data have a source: a meta-analysis, a study, a report. We do not work with “it is well known that”. Nor do we overload the text with figures where they do not help.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">05</div>
+      <div class="principle-content"><h3>Aesthetics are <em>not opposed to content</em></h3><p>A serious conversation does not have to be dull. Good typography and a calm palette are a form of respect for the reader and for the subjects themselves. How a text looks also shapes its meaning.</p></div>
+    </div>
+    <div class="principle-row">
+      <div class="principle-no">06</div>
+      <div class="principle-content"><h3>Our own language, <em>our own thinking</em></h3><p>The originals are written in Russian, and we do not simply retell Western concepts but think them through from where we stand. This is not a rejection of outside sources but a position of our own in dialogue with them.</p></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section" id="facts">
+  <div class="section-label"><span class="section-label-num">04</span><span class="section-label-line"></span><span class="section-label-tag">How we work with facts</span></div>
+  <h2>Where the figures come from,<br>and <em>what happens to mistakes</em></h2>
+  <p>The principle “figures with sources” is easy to write and hard to keep. So what follows is not a set of promises but how it works in practice and where you can check it.</p>
+  <div class="facts-list">
+    <div class="fact-row">
+      <div class="fact-step">Step 1</div>
+      <div class="fact-body"><h3>A source <em>for each key figure</em></h3><p>Sources are listed at the end of the text. We prefer primary data: IPCC, WHO and FAO reports, national statistics, peer-reviewed research. A retelling of a retelling does not count as a source.</p></div>
+    </div>
+    <div class="fact-row">
+      <div class="fact-step">Step 2</div>
+      <div class="fact-body"><h3>The starting material <em>is checked too</em></h3><p>Many texts grow out of lectures, textbooks and foreign guides. We do not carry their claims over as they are: we compare them with the data and, if something is outdated or wrong, correct it in the text and explain why. One example is the claim that suicides inevitably increase as cities grow, which our Russian-language survey of sociology examines using WHO data.</p></div>
+    </div>
+    <div class="fact-row">
+      <div class="fact-step">Step 3</div>
+      <div class="fact-body"><h3>An honest look <em>at the weak spots</em></h3><p>We say where the data are disputed, where authors exaggerate, and where a good idea works badly in practice.</p></div>
+    </div>
+    <div class="fact-row">
+      <div class="fact-step">Step 4</div>
+      <div class="fact-body"><h3>Mistakes go <em>into an open log</em></h3><p>Inaccuracies we find do not vanish quietly: they are corrected and recorded in the <a href="../corrections.html" hreflang="ru">Corrections</a> log. A separate series, <a href="../revisions.html" hreflang="ru">What did not hold up</a>, examines forecasts and beliefs that did not survive contact with the data, including some that are popular in the environmental movement.</p></div>
+    </div>
+  </div>
+  <div class="facts-aside">
+    <div class="facts-aside-col">
+      <div class="facts-aside-label">How the texts are written</div>
+      <p>The subjects, the starting material and the final decision to publish rest with the editors. We prepare data collection and checking, drafts, infographics and these translations with the help of an AI assistant. We say so openly, because AI makes mistakes too, and that makes sources, an honest look and a corrections log all the more important. For details of how the materials are built, see <a href="../method.html" hreflang="ru">How our materials work</a>.</p>
+    </div>
+    <div class="facts-aside-col">
+      <div class="facts-aside-label">Found a mistake?</div>
+      <p>Two kinds of comment are especially valuable: a misrepresented position of someone the site argues with, and a figure with the wrong source. Every confirmed comment goes into the <a href="../corrections.html" hreflang="ru">corrections log</a>, stating what was corrected and when.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section" id="audience">
+  <div class="section-label"><span class="section-label-num">05</span><span class="section-label-line"></span><span class="section-label-tag">Who it is for</span></div>
+  <h2>Not <em>“for everyone”</em></h2>
+  <p>This site has its own reader. Not better or worse, just a particular one. If you recognise yourself in one of these descriptions, you will probably find it interesting here.</p>
+  <div class="audience-list">
+    <div class="audience-card"><div class="audience-mark">If this is you</div><p>“Shallow eco-talk with emojis irritates me, but I take the climate seriously”</p></div>
+    <div class="audience-card"><div class="audience-mark">Or this</div><p>“I like long texts in which a subject is unfolded, not simplified”</p></div>
+    <div class="audience-card"><div class="audience-mark">Or this</div><p>“I am interested in how philosophy, psychology and architecture connect into one system”</p></div>
+    <div class="audience-card"><div class="audience-mark">Or this</div><p>“The language of activism tires me, but I do not share the view that everything is fine as it is”</p></div>
+    <div class="audience-card"><div class="audience-mark">If you teach</div><p>“I teach or run a club, and I need well-sourced surveys I can give to my students”</p></div>
+    <div class="audience-card"><div class="audience-mark">If you make things</div><p>“I am building a house, starting a compost heap, planting a garden, and I want to understand not only how but why”</p></div>
+  </div>
+</section>
+
+<section class="signature-section">
+  <div class="signature-mark">
+    <svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="40" stroke="#4a7c59" stroke-width="2.5" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="6" fill="#4a7c59"/></svg>
+  </div>
+  <p class="signature-text">“Ecology is not a subject for discussion.<br>It is a way of looking at reality,<br>of seeing connections where others see<br>separate objects”</p>
+  <div class="signature-meta">— The EcoConsciousness editors · since 2025</div>
+</section>
+
+<style>
+.route-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,0.12);margin-top:2rem;}
+.route-card{background:var(--paper);padding:1.8rem 1.6rem;display:flex;flex-direction:column;min-width:0;}
+.route-n{font-family:'Cormorant Garamond',serif;font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--clay);margin-bottom:0.7rem;}
+.route-q{font-family:'Cormorant Garamond',serif;font-size:1.35rem;line-height:1.25;color:var(--ink);margin-bottom:0.7rem;}
+.route-q em{font-style:italic;color:var(--moss);}
+.section p.route-d{font-family:'Jost',sans-serif;font-size:0.85rem;line-height:1.7;color:var(--ink-light);font-weight:300;margin-bottom:1.1rem;}
+.route-links{margin-top:auto;display:flex;flex-direction:column;gap:0.45rem;}
+.route-links a{font-family:'Jost',sans-serif;font-size:0.82rem;color:var(--moss);text-decoration:none;border-bottom:1px solid rgba(74,124,89,0.25);padding-bottom:0.15rem;align-self:flex-start;transition:color .2s,border-color .2s;}
+.route-links a::after{content:' →';}
+.route-links a:hover{color:var(--ink);border-color:var(--ink);}
+.facts-list{display:flex;flex-direction:column;margin-top:2rem;}
+.fact-row{display:grid;grid-template-columns:100px 1fr;gap:2rem;align-items:baseline;padding:1.8rem 0;border-bottom:1px solid rgba(74,124,89,0.12);}
+.fact-row:last-child{border-bottom:none;}
+.fact-step{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--sage);}
+.fact-body h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:var(--ink);margin-bottom:0.6rem;}
+.fact-body h3 em{font-style:italic;color:var(--moss);}
+.section .fact-body p{font-family:'Jost',sans-serif;font-size:0.95rem;line-height:1.85;color:var(--ink-light);font-weight:300;margin:0;}
+.fact-body a,.facts-aside a{color:var(--moss);}
+.facts-aside{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(74,124,89,0.18);margin-top:2.5rem;}
+.facts-aside-col{background:var(--warm);padding:2rem 1.8rem;min-width:0;}
+.facts-aside-label{font-family:'Cormorant Garamond',serif;font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--clay);margin-bottom:1rem;}
+.section .facts-aside p{font-family:'Jost',sans-serif;font-size:0.9rem;line-height:1.8;color:var(--ink);font-weight:300;margin:0;}
+.map-cell{min-width:0;}
+.map-cell.map-cell-new{background:var(--warm);}
+.section p.map-note{font-family:'Jost',sans-serif;font-size:0.75rem;letter-spacing:0.04em;color:var(--sage);margin-top:1rem;}
+#start,#facts,#map,#audience{scroll-margin-top:5rem;}
+@media(max-width:860px){
+  .route-grid,.map-grid{grid-template-columns:1fr 1fr;}
+  .facts-aside{grid-template-columns:1fr;}
+}
+@media(max-width:720px){
+  .hero{padding:7rem 1.4rem 3.5rem;}
+  .section,.signature-section{padding:3.5rem 1.4rem;}
+  .dark-section{padding:3.5rem 1.4rem;margin:0;}
+  .route-grid,.map-grid{grid-template-columns:1fr;}
+  .fact-row{grid-template-columns:1fr;gap:0.5rem;padding:1.4rem 0;}
+  .route-card,.facts-aside-col{padding:1.5rem 1.3rem;}
+}
+</style>
+
+
+
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Texts</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">The Aral and the Zone</a><a href="place-curonian.html" class="gf-nav-link">The Curonian Spit</a><a href="place-kola.html" class="gf-nav-link">Monchegorsk and Nikel</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadsky</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin in Siberia</a><a href="term-shifting-baseline.html" class="gf-nav-link">Shifting baseline</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgia</a><a href="revision-limits.html" class="gf-nav-link">The Limits to Growth</a><a href="revision-ehrlich.html" class="gf-nav-link">Paul Ehrlich’s Population Bomb</a><a href="number-15.html" class="gf-nav-link">One and a half degrees</a><a href="thing-tomato.html" class="gf-nav-link">Biography of a winter tomato</a><a href="essay-yurt.html" class="gf-nav-link">The yurt</a></div></div>
+      <div><div class="gf-col-title">Navigation</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Home</a>
+        <a href="about.html" class="gf-nav-link">About</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EcoConsciousness</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>
