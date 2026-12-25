@@ -195,7 +195,9 @@
   function sync() {
     var dark = root.getAttribute('data-theme') === 'dark';
     b.setAttribute('aria-pressed', dark ? 'true' : 'false');
-    var t = dark ? 'Светлая тема' : 'Тёмная тема';
+    var names = { en: ['Light theme', 'Dark theme'], sr: ['Svetla tema', 'Tamna tema'] }[(root.lang || '').slice(0, 2)]
+      || ['Светлая тема', 'Тёмная тема'];
+    var t = names[dark ? 0 : 1];
     b.setAttribute('aria-label', t); b.setAttribute('title', t);
   }
   b.addEventListener('click', function () {

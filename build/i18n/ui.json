@@ -1,0 +1,158 @@
+{
+ "en": {
+  "site": "EcoConsciousness",
+  "site_title": "EcoConsciousness — ecology as a way of seeing",
+  "logo": [
+   "Eco",
+   "Consciousness"
+  ],
+  "locale": "en_GB",
+  "home": "Home",
+  "texts": "Texts",
+  "about": "About",
+  "skip": "Skip to content",
+  "menu": "Main menu",
+  "burger": "Menu",
+  "language": "Site language",
+  "dark": "Dark theme",
+  "crumbs": "Breadcrumbs",
+  "read_on": "Read on",
+  "nav": "Navigation",
+  "full_ru": "Full site in Russian",
+  "tagline": "An ecological view as a lens for any area of life",
+  "note": "This is a selection from a larger Russian-language site. Links marked (RU) lead to pages that exist only in Russian; <a href=\"../index.html\" hreflang=\"ru\">see the full site</a>. The translations were prepared with the help of an AI assistant.",
+  "kinds": {
+   "essay-": "Essay",
+   "place-": "One place over time",
+   "term-": "Concept",
+   "revision-": "What did not hold up",
+   "number-": "One number",
+   "thing-": "Biography of a thing"
+  },
+  "short": {
+   "essay-aral-zone.html": "The Aral and the Zone",
+   "number-15.html": "One and a half degrees",
+   "essay-solastalgia.html": "Solastalgia"
+  },
+  "hero": {
+   "sup": "An ecological view of life",
+   "h1": "Not a collection of tips<br><em>but a different lens</em>",
+   "lead": "Ecology as a way of seeing connections, and of living so that home, food, community and economy serve people and planet not for a year or two but for generations.",
+   "cta": "Browse the texts",
+   "alt": "A woman sits under a tree with books and a pencil; the map open before her comes alive: a mountain, streams, a tree with roots, a river, a vegetable garden and a village.",
+   "desc": "Essays on ecology as a way of seeing: the Aral Sea and Chernobyl, strict nature reserves, Vernadsky, Kropotkin, shifting baselines and failed forecasts."
+  },
+  "groups": [
+   {
+    "title": "Places",
+    "sub": "What happened to particular landscapes, and what they tell us about our own presence.",
+    "pages": [
+     "essay-aral-zone.html",
+     "place-curonian.html",
+     "place-kola.html",
+     "essay-zapovednik.html"
+    ]
+   },
+   {
+    "title": "Ideas and people",
+    "sub": "Concepts that change what we notice, and the people who came up with them.",
+    "pages": [
+     "essay-vernadsky.html",
+     "essay-kropotkin.html",
+     "term-shifting-baseline.html",
+     "essay-solastalgia.html"
+    ]
+   },
+   {
+    "title": "Numbers, forecasts and things",
+    "sub": "Where a famous figure came from, what a famous book really said, and how an everyday object is made.",
+    "pages": [
+     "revision-limits.html",
+     "revision-ehrlich.html",
+     "number-15.html",
+     "thing-tomato.html",
+     "essay-yurt.html"
+    ]
+   }
+  ],
+  "idea": "Idea"
+ },
+ "sr": {
+  "site": "EkoSvest",
+  "site_title": "EkoSvest — ekologija kao način gledanja",
+  "logo": [
+   "Eko",
+   "Svest"
+  ],
+  "locale": "sr_RS",
+  "home": "Početna",
+  "texts": "Tekstovi",
+  "about": "O projektu",
+  "skip": "Pređi na sadržaj",
+  "menu": "Glavni meni",
+  "burger": "Meni",
+  "language": "Jezik sajta",
+  "dark": "Tamna tema",
+  "crumbs": "Putanja",
+  "read_on": "Čitajte dalje",
+  "nav": "Navigacija",
+  "full_ru": "Ceo sajt na ruskom",
+  "tagline": "Ekološki pogled kao sočivo za svaku oblast života",
+  "note": "Ovo je izbor iz većeg sajta na ruskom jeziku. Veze označene sa (RU) vode na stranice koje postoje samo na ruskom; <a href=\"../index.html\" hreflang=\"ru\">pogledajte ceo sajt</a>. Prevodi su pripremljeni uz pomoć AI asistenta.",
+  "kinds": {
+   "essay-": "Esej",
+   "place-": "Jedno mesto kroz vreme",
+   "term-": "Pojam",
+   "revision-": "Šta se nije potvrdilo",
+   "number-": "Jedan broj",
+   "thing-": "Biografija stvari"
+  },
+  "short": {
+   "essay-aral-zone.html": "Aral i Zona",
+   "number-15.html": "Stepen i po",
+   "essay-solastalgia.html": "Solastalgija"
+  },
+  "hero": {
+   "sup": "Ekološki pogled na život",
+   "h1": "Ne zbirka saveta,<br><em>nego drugačije sočivo</em>",
+   "lead": "Ekologija kao način da se vide veze i da se živi tako da dom, hrana, zajednica i ekonomija služe ljudima i planeti ne godinu ili dve, nego pokolenjima.",
+   "cta": "Pogledajte tekstove",
+   "alt": "Žena sedi pod drvetom s knjigama i olovkom; pred njom je otvorena karta koja oživljava: planina, potoci, drvo s korenjem, reka, bašta i selo.",
+   "desc": "Eseji o ekologiji kao načinu gledanja: Aralsko more i Černobilj, strogi rezervati, Vernadski, Kropotkin, pomeranje polazne tačke i neuspele prognoze."
+  },
+  "groups": [
+   {
+    "title": "Mesta",
+    "sub": "Šta se dogodilo određenim predelima i šta nam govore o našem prisustvu.",
+    "pages": [
+     "essay-aral-zone.html",
+     "place-curonian.html",
+     "place-kola.html",
+     "essay-zapovednik.html"
+    ]
+   },
+   {
+    "title": "Ideje i ljudi",
+    "sub": "Pojmovi koji menjaju ono što primećujemo i ljudi koji su do njih došli.",
+    "pages": [
+     "essay-vernadsky.html",
+     "essay-kropotkin.html",
+     "term-shifting-baseline.html",
+     "essay-solastalgia.html"
+    ]
+   },
+   {
+    "title": "Brojevi, prognoze i stvari",
+    "sub": "Odakle je došao čuveni broj, šta je zaista pisalo u čuvenoj knjizi i kako nastaje svakodnevna stvar.",
+    "pages": [
+     "revision-limits.html",
+     "revision-ehrlich.html",
+     "number-15.html",
+     "thing-tomato.html",
+     "essay-yurt.html"
+    ]
+   }
+  ],
+  "idea": "Ideja"
+ }
+}

@@ -15,6 +15,8 @@ import re
 import sys
 import glob
 
+import i18n_core
+
 SITE = "https://morgunkonstantin.github.io/ecology-v2"
 MARK = "ECO:MANAGED"
 
@@ -169,7 +171,7 @@ def build_head(fname, info, has_twitter_card=False):
 
     return """<!-- {mark}:head -->
 {noindex}  <link rel="canonical" href="{url}">
-  <meta property="og:url" content="{url}">
+{alternates}  <meta property="og:url" content="{url}">
   <meta property="og:site_name" content="ЭкоСознание">
   <meta property="og:image" content="{og_image}">
   <meta property="og:image:width" content="1200">
@@ -186,7 +188,7 @@ def build_head(fname, info, has_twitter_card=False):
   <script type="application/ld+json">{ld}</script>
   <script type="application/ld+json">{bc}</script>
 <!-- /{mark}:head -->
-""".format(mark=MARK, url=url, site=SITE, noindex=noindex,
+""".format(mark=MARK, url=url, alternates=i18n_core.alternate_tags(fname), site=SITE, noindex=noindex,
            og_image=og_image, og_alt=esc(og_alt), css_v=CSS_V, twitter_card=twitter_card,
            ld=json.dumps(ld, ensure_ascii=False, separators=(",", ":")),
            bc=json.dumps(breadcrumb, ensure_ascii=False, separators=(",", ":")))
