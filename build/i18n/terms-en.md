@@ -38,5 +38,14 @@ The texts were translated from Russian. Please look at the expressions below: do
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
 | 17 | **moving in where you already live** | заселиться туда, где уже живёшь | Concept Reinhabitation: **moving in where you already live** ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Does the paradox come across? |  |
-| 18 | **Programme essay** | программное эссе | Type **Programme essay** ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Understandable as a label, or better “Position essay”? |  |
+| 18 | **Programme essay** | программное эссе | Type **Programme essay** ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | Understandable as a label, or better “Position essay”? |  |
 | 19 | **a list of errands** | список поручений | The six questions are worth putting to yourself not as a test but as a **list of errands**. ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Right tone? |  |
+
+## Added: commons, carbon markets, tiny house
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 20 | **curator** | куратор (тот, кто берёт на себя организацию) | They need a **responsible curator**, not a“committee” but a particular person who takes on the organising. ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | Does “curator” work for a person who runs a shared composter, or is “coordinator” / “steward” better? |  |
+| 21 | **What does not fit between state and market** | «Что не помещается между государством и рынком» | **What does not fit between state and market** ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | Natural as a title? |  |
+| 22 | **entrance hall, landing, yard** | подъезд, лестничная клетка, двор | A free bookshelf in the **entrance hall**. ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | The setting is a block of flats in Eastern Europe. Is that clear to you? |  |
+| 23 | **at the stack** | на трубе | A tonne of sulphur dioxide emitted is a good: it is **measured at the stack**. ([essay-carbon-markets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html)) | Is “stack” clear, or better “smokestack” / “chimney”? |  |

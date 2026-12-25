@@ -415,6 +415,110 @@
    "ru": "Куршская коса",
    "question": "Kuronska prevlaka, Kurska kosa ili Kuršska kosa?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Ee]ko-sel",
+   "term": "eko-selo",
+   "ru": "экодеревня (ecovillage)",
+   "question": "Eko-selo ili ekoselo? Da li podseća na turizam?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "odgovoran kustos",
+   "term": "kustos zajednice",
+   "ru": "куратор (тот, кто берёт на себя организацию)",
+   "question": "„Kustos“ kod nas asocira na muzej. Bolje „koordinator“, „domaćin“, „nosilac“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "mala zajednička dobra",
+   "term": "malo zajedničko dobro",
+   "ru": "микро-commons",
+   "question": "Zvuči li prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "namerno osnovane zajednice",
+   "term": "namerno osnovana zajednica",
+   "ru": "намеренное сообщество (intentional community)",
+   "question": "Postoji li ustaljen izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Tt]ržišta ugljenika",
+   "term": "tržište ugljenika",
+   "ru": "углеродный рынок (carbon market)",
+   "question": "Tržište ugljenika, ugljenično tržište ili karbonsko tržište?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "kompenzacionim kreditima",
+   "term": "kompenzacioni kredit, kompenzacije",
+   "ru": "углеродный зачёт (carbon offset)",
+   "question": "Da li čitalac „kredit“ shvata kao zajam? Drugi izbor: „ugljenične kompenzacije“, „ofset“.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "dodatnost malo",
+   "term": "dodatnost",
+   "ru": "дополнительность (additionality)",
+   "question": "Koristi li se „dodatnost“ ili „adicionalnost“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "Polazna stanja",
+   "term": "polazno stanje",
+   "ru": "базовая линия (baseline)",
+   "question": "Polazno stanje, referentni scenario ili bazna linija? Uporediti s br. 6.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Gg]ornj\\w+ granic\\w+ emisija",
+   "term": "gornja granica emisija",
+   "ru": "потолок выбросов (cap)",
+   "question": "Prirodno, ili „limit“, „plafon“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Mm]inijaturna kuća na točkovima",
+   "term": "minijaturna kuća na točkovima",
+   "ru": "крошечный дом на колёсах (tiny house)",
+   "question": "„Minijaturna“, „mini-kuća“, „mala kuća“ ili ostaviti „tiny house“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "spavaće galerije",
+   "term": "spavaća galerija",
+   "ru": "спальная антресоль (sleeping loft)",
+   "question": "Galerija, potkrovlje ili „loft“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Nn]ajmanji trag",
+   "term": "najmanji trag",
+   "ru": "минимальный след",
+   "question": "Da li je jasno da je reč o ekološkom otisku? Bolje „najmanji otisak“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "ugrađenoj i pogonskoj energiji",
+   "term": "ugrađena i pogonska energija",
+   "ru": "воплощённая и эксплуатационная энергия (embodied / operational)",
+   "question": "Koji su izrazi uobičajeni u građevinarstvu?",
+   "answer": ""
   }
  ],
  "en": [
@@ -568,6 +672,38 @@
    "term": "a list of errands",
    "ru": "список поручений",
    "question": "Right tone?",
+   "answer": ""
+  },
+  {
+   "group": "Added: commons, carbon markets, tiny house",
+   "find": "responsible curator",
+   "term": "curator",
+   "ru": "куратор (тот, кто берёт на себя организацию)",
+   "question": "Does “curator” work for a person who runs a shared composter, or is “coordinator” / “steward” better?",
+   "answer": ""
+  },
+  {
+   "group": "Added: commons, carbon markets, tiny house",
+   "find": "What does not fit between state and market",
+   "term": "What does not fit between state and market",
+   "ru": "«Что не помещается между государством и рынком»",
+   "question": "Natural as a title?",
+   "answer": ""
+  },
+  {
+   "group": "Added: commons, carbon markets, tiny house",
+   "find": "entrance hall",
+   "term": "entrance hall, landing, yard",
+   "ru": "подъезд, лестничная клетка, двор",
+   "question": "The setting is a block of flats in Eastern Europe. Is that clear to you?",
+   "answer": ""
+  },
+  {
+   "group": "Added: commons, carbon markets, tiny house",
+   "find": "[Mm]easured at the stack",
+   "term": "at the stack",
+   "ru": "на трубе",
+   "question": "Is “stack” clear, or better “smokestack” / “chimney”?",
    "answer": ""
   }
  ]

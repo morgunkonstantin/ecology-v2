@@ -236,6 +236,8 @@ def build_page(lang, page):
               % (lang, page, len(missing), "; ".join(m[:60] for m in missing[:3])))
         return False
     title = tr[info["title"]]
+    # подпись окна галереи задана внутри скрипта страницы
+    src = src.replace('"aria-label","Просмотр фотографии"', '"aria-label","%s"' % ui["photo"])
     body = relink(core.walk(core.main_part(src), lambda x: tr[x]), lang, page)
     top, foot = chrome(lang, page, src)
     crumb = ('<nav class="breadcrumb" aria-label="%s"><a href="index.html">%s</a> <span class="bc-sep">→</span> '

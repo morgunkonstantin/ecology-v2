@@ -36,7 +36,10 @@
    "essay-imperial-ecology.html": "Where the dirt went",
    "essay-place-based.html": "Gary Snyder’s six questions",
    "term-commons.html": "The commons",
-   "essay-critical-minerals.html": "Lithium and cobalt"
+   "essay-critical-minerals.html": "Lithium and cobalt",
+   "essay-commons.html": "Between state and market",
+   "essay-carbon-markets.html": "Carbon markets",
+   "essay-tiny-house-wheels.html": "A tiny house on wheels"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -74,7 +77,9 @@
     "pages": [
      "essay-imperial-ecology.html",
      "essay-critical-minerals.html",
-     "term-commons.html"
+     "essay-carbon-markets.html",
+     "term-commons.html",
+     "essay-commons.html"
     ]
    },
    {
@@ -85,11 +90,13 @@
      "revision-ehrlich.html",
      "number-15.html",
      "thing-tomato.html",
-     "essay-yurt.html"
+     "essay-yurt.html",
+     "essay-tiny-house-wheels.html"
     ]
    }
   ],
-  "idea": "Idea"
+  "idea": "Idea",
+  "photo": "Photo viewer"
  },
  "sr": {
   "site": "EkoSvest",
@@ -128,7 +135,10 @@
    "essay-imperial-ecology.html": "Kuda je otišla prljavština",
    "essay-place-based.html": "Šest pitanja Gerija Snajdera",
    "term-commons.html": "Zajednička dobra",
-   "essay-critical-minerals.html": "Litijum i kobalt"
+   "essay-critical-minerals.html": "Litijum i kobalt",
+   "essay-commons.html": "Između države i tržišta",
+   "essay-carbon-markets.html": "Tržišta ugljenika",
+   "essay-tiny-house-wheels.html": "Minijaturna kuća na točkovima"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -166,7 +176,9 @@
     "pages": [
      "essay-imperial-ecology.html",
      "essay-critical-minerals.html",
-     "term-commons.html"
+     "essay-carbon-markets.html",
+     "term-commons.html",
+     "essay-commons.html"
     ]
    },
    {
@@ -177,10 +189,12 @@
      "revision-ehrlich.html",
      "number-15.html",
      "thing-tomato.html",
-     "essay-yurt.html"
+     "essay-yurt.html",
+     "essay-tiny-house-wheels.html"
     ]
    }
   ],
-  "idea": "Ideja"
+  "idea": "Ideja",
+  "photo": "Pregled fotografije"
  }
 }
