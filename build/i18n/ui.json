@@ -41,7 +41,9 @@
    "essay-carbon-markets.html": "Carbon markets",
    "essay-tiny-house-wheels.html": "A tiny house on wheels",
    "revision-nuclear.html": "The anti-nuclear movement",
-   "number-third.html": "A third of all food"
+   "number-third.html": "A third of all food",
+   "revision-organic.html": "Can organic farming feed the world?",
+   "number-embodied.html": "The embodied energy of a house"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -93,9 +95,13 @@
      "revision-limits.html",
      "revision-ehrlich.html",
      "revision-nuclear.html",
+     "revision-organic.html",
      "number-15.html",
      "number-third.html",
+     "number-embodied.html",
      "thing-tomato.html",
+     "thing-battery.html",
+     "thing-server.html",
      "essay-yurt.html",
      "essay-tiny-house-wheels.html"
     ]
@@ -146,7 +152,9 @@
    "essay-carbon-markets.html": "Tržišta ugljenika",
    "essay-tiny-house-wheels.html": "Minijaturna kuća na točkovima",
    "revision-nuclear.html": "Antinuklearni pokret",
-   "number-third.html": "Trećina hrane"
+   "number-third.html": "Trećina hrane",
+   "revision-organic.html": "Organska poljoprivreda",
+   "number-embodied.html": "Ugrađena energija kuće"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -198,9 +206,13 @@
      "revision-limits.html",
      "revision-ehrlich.html",
      "revision-nuclear.html",
+     "revision-organic.html",
      "number-15.html",
      "number-third.html",
+     "number-embodied.html",
      "thing-tomato.html",
+     "thing-battery.html",
+     "thing-server.html",
      "essay-yurt.html",
      "essay-tiny-house-wheels.html"
     ]

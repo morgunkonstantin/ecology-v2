@@ -623,6 +623,102 @@
    "ru": "верная цель, вредное средство",
    "question": "Zvuči li prirodno kao oznaka vrste greške?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "serverskog ormana",
+   "term": "serverski orman",
+   "ru": "серверная стойка (server rack)",
+   "question": "„Orman“, „rek“ ili „stalak“? Reč je u naslovu strane.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Dd]ata-centar",
+   "term": "data-centar",
+   "ru": "центр обработки данных (data centre)",
+   "question": "Data-centar, data centar ili „centar za obradu podataka“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Uu]građena energija",
+   "term": "ugrađena energija",
+   "ru": "воплощённая энергия (embodied energy)",
+   "question": "Tako kažu arhitekte i inženjeri u Srbiji? „Utelovljena energija“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Oo]perativne su",
+   "term": "operativne emisije",
+   "ru": "эксплуатационные выбросы",
+   "question": "Operativne ili eksploatacione?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Uu]gljenični.{0,5}skok",
+   "term": "ugljenični skok",
+   "ru": "углеродный всплеск (carbon spike)",
+   "question": "Jasno, ili bolje „nagli porast emisija“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "obnova",
+   "term": "obnova (zgrade)",
+   "ru": "реконструкция здания",
+   "question": "Obnova, rekonstrukcija ili sanacija? Misli se na suprotnost rušenju.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Rr]azlika.{0,8}u prinosima",
+   "term": "razlika u prinosima",
+   "ru": "разрыв урожайности (yield gap)",
+   "question": "Ustaljen termin? „Jaz u prinosima“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "razdvajanja i spajanja",
+   "term": "razdvajanje i spajanje",
+   "ru": "разделение и совмещение (land sparing / sharing)",
+   "question": "Postoji li ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "zelenišnim đubrivom",
+   "term": "zelenišno đubrivo",
+   "ru": "сидераты (green manure)",
+   "question": "Razumljivo čitaocu koji nije agronom?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "združene useve",
+   "term": "združeni usevi",
+   "ru": "совмещённые посевы",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "dugmaste baterije",
+   "term": "dugmaste baterije",
+   "ru": "батарейки-«таблетки»",
+   "question": "Tako se kaže, ili „baterije pločice“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "vejpove",
+   "term": "vejpovi",
+   "ru": "вейпы",
+   "question": "Prihvatljivo u eseju, ili „elektronske cigarete“?",
+   "answer": ""
   }
  ],
  "en": [
@@ -832,6 +928,30 @@
    "term": "closing nuclear first",
    "ru": "закрывать сначала атом",
    "question": "Is “nuclear” as a noun acceptable in an essay?",
+   "answer": ""
+  },
+  {
+   "group": "Added: battery, server rack, embodied energy, organic farming",
+   "find": "changes the order of things",
+   "term": "changes the order of things",
+   "ru": "число, которое всё меняет местами",
+   "question": "Natural in a title?",
+   "answer": ""
+  },
+  {
+   "group": "Added: battery, server rack, embodied energy, organic farming",
+   "find": "[Cc]arbon spike",
+   "term": "carbon spike",
+   "ru": "углеродный всплеск",
+   "question": "Clear for a large one-off release from demolition?",
+   "answer": ""
+  },
+  {
+   "group": "Added: battery, server rack, embodied energy, organic farming",
+   "find": "transition without a transition",
+   "term": "a transition without a transition",
+   "ru": "переход без перехода",
+   "question": "Does the wordplay work?",
    "answer": ""
   }
  ]

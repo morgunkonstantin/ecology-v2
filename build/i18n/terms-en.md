@@ -57,3 +57,11 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 24 | **right goal, harmful means** | верная цель, вредное средство | Type 03 · **Right goal, harmful means** ([revision-nuclear](https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html)) | Natural as a label for a type of mistake? |  |
 | 25 | **has moved on from it** | от него отказалась | The organisation that produced this number has **moved on from it**, and the number lives on. ([number-third](https://morgunkonstantin.github.io/ecology-v2/en/number-third.html)) | Is it clear that the organisation replaced the number with better ones? |  |
 | 26 | **closing nuclear first** | закрывать сначала атом | **Closing nuclear first**, and not coal, meant that new carbon-free generation was replacing generation that was … ([revision-nuclear](https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html)) | Is “nuclear” as a noun acceptable in an essay? |  |
+
+## Added: battery, server rack, embodied energy, organic farming
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 27 | **changes the order of things** | число, которое всё меняет местами | The embodied energy of a house: a number that **changes the order of things** ([number-embodied](https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html)) | Natural in a title? |  |
+| 28 | **carbon spike** | углеродный всплеск | The **carbon spike** of demolition, the process emissions of cement, and the order of questions that is worth … ([number-embodied](https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html)) | Clear for a large one-off release from demolition? |  |
+| 29 | **a transition without a transition** | переход без перехода | What happens in a **transition without a transition** ([revision-organic](https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html)) | Does the wordplay work? |  |
