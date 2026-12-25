@@ -1,0 +1,42 @@
+# Words and terms to check: English
+
+The texts were translated from Russian. Please look at the expressions below: do they sound natural, and is there an established English term? A number and a better version is enough, for example “6: strict nature reserve”. If it is fine, write “6: yes”.
+
+## Name and labels
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 1 | **EcoConsciousness** | ЭкоСознание | What **EcoConsciousness** is and how we think here: the main thesis, the editorial principles, and how we check … ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Does the name read well, or does it sound like a wellness brand? |  |
+| 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
+| 3 | **What did not hold up** | рубрика «Что не подтвердилось» | A separate series, **What did not hold up**, examines forecasts and beliefs that did not survive contact with the data, including … ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Good name for a series on failed forecasts? |  |
+| 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
+| 5 | **an honest look** | честный взгляд | Include **an honest look** in our materials: what does not work in environmental discourse ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural, or better “the weak points”, “caveats”? |  |
+
+## Ecology
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 6 | **zapovednik** | заповедник | A **zapovednik**, as first conceived, is protected because it does not need us. ([essay-zapovednik](https://morgunkonstantin.github.io/ecology-v2/en/essay-zapovednik.html)) | Kept as a Russian word with an explanation. Is that comfortable to read? |  |
+| 7 | **industrial barren** | индустриальная пустошь | An **industrial barren** as the most studied site of its kind in the world. ([place-kola](https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html)) | Used in the scientific literature; is it clear to a general reader? |  |
+| 8 | **living matter** | живое вещество (Вернадский) | The biosphere as a product of life, **living matter** as a measurable quantity, Gaia compared with Vernadsky, and why the noosphere remains … ([essay-vernadsky](https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html)) | Standard in English translations of Vernadsky? |  |
+| 9 | **answer for the biosphere** | отвечать за биосферу | Gary Snyder, bioregionalism and place-based education: why you cannot **answer for the biosphere** without knowing where your tap water comes from. ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | “Answer for” or “take responsibility for”? |  |
+
+## Community and economy
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 10 | **not a commons but something ownerless** | не общее, а бесхозное | What Hardin described was **not a commons but something ownerless**. ([term-commons](https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html)) | Does “ownerless” work here, or is “an open-access free-for-all” clearer? |  |
+| 11 | **a third option beside market and state** | третья инстанция помимо рынка и государства | Elinor Ostrom’s eight conditions of durability, a **third option beside market and state**, and four objections, survivorship bias among them. ([term-commons](https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html)) | Natural wording? |  |
+| 12 | **replacing a flow with a stock** | замена потока запасом | It would be more accurate to describe it as **replacing a flow with a stock**: instead of fuel that has to be burned continuously, metal that has to be mined once and … ([essay-critical-minerals](https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html)) | Clear without a background in economics? |  |
+| 13 | **the accounting boundary** | граница учёта | … at closely, almost every ecological problem turns out to be a question of where the **accounting boundary** runs. ([essay-imperial-ecology](https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html)) | Clear that this is about what gets counted? |  |
+| 14 | **artisanal mining** | кустарная добыча | **Artisanal mining** in Congo, water in the Atacama, nickel smelted with coal, and the comparison of scale … ([essay-critical-minerals](https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html)) | Standard term, but does it sound too pleasant for the conditions described? |  |
+| 15 | **Where the dirt went** | «Куда уехала грязь» | **Where the dirt went**. ([essay-imperial-ecology](https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html)) | Does “dirt” work for pollution in a title, or is “Where the pollution went” better? |  |
+| 16 | **“You were allowed to, and we are not”** | «Вам было можно, а нам нельзя» | Objection“**You were allowed to, and we are not**” ([essay-imperial-ecology](https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html)) | Idiomatic? Alternative: “You got to do it, so why can’t we?” |  |
+
+## Education
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 17 | **moving in where you already live** | заселиться туда, где уже живёшь | Concept Reinhabitation: **moving in where you already live** ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Does the paradox come across? |  |
+| 18 | **Programme essay** | программное эссе | Type **Programme essay** ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Understandable as a label, or better “Position essay”? |  |
+| 19 | **a list of errands** | список поручений | The six questions are worth putting to yourself not as a test but as a **list of errands**. ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Right tone? |  |

@@ -32,7 +32,11 @@
   "short": {
    "essay-aral-zone.html": "The Aral and the Zone",
    "number-15.html": "One and a half degrees",
-   "essay-solastalgia.html": "Solastalgia"
+   "essay-solastalgia.html": "Solastalgia",
+   "essay-imperial-ecology.html": "Where the dirt went",
+   "essay-place-based.html": "Gary Snyder’s six questions",
+   "term-commons.html": "The commons",
+   "essay-critical-minerals.html": "Lithium and cobalt"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -60,7 +64,17 @@
      "essay-vernadsky.html",
      "essay-kropotkin.html",
      "term-shifting-baseline.html",
+     "essay-place-based.html",
      "essay-solastalgia.html"
+    ]
+   },
+   {
+    "title": "Economy: who pays",
+    "sub": "Where the costs go when the figures look good, and what exists between market and state.",
+    "pages": [
+     "essay-imperial-ecology.html",
+     "essay-critical-minerals.html",
+     "term-commons.html"
     ]
    },
    {
@@ -110,7 +124,11 @@
   "short": {
    "essay-aral-zone.html": "Aral i Zona",
    "number-15.html": "Stepen i po",
-   "essay-solastalgia.html": "Solastalgija"
+   "essay-solastalgia.html": "Solastalgija",
+   "essay-imperial-ecology.html": "Kuda je otišla prljavština",
+   "essay-place-based.html": "Šest pitanja Gerija Snajdera",
+   "term-commons.html": "Zajednička dobra",
+   "essay-critical-minerals.html": "Litijum i kobalt"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -138,7 +156,17 @@
      "essay-vernadsky.html",
      "essay-kropotkin.html",
      "term-shifting-baseline.html",
+     "essay-place-based.html",
      "essay-solastalgia.html"
+    ]
+   },
+   {
+    "title": "Ekonomija: ko plaća",
+    "sub": "Kuda odlaze troškovi kada brojke izgledaju dobro i šta postoji između tržišta i države.",
+    "pages": [
+     "essay-imperial-ecology.html",
+     "essay-critical-minerals.html",
+     "term-commons.html"
     ]
    },
    {

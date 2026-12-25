@@ -1,0 +1,574 @@
+{
+ "sr": [
+  {
+   "group": "Ime i natpisi",
+   "find": "EkoSvest",
+   "term": "EkoSvest",
+   "ru": "ЭкоСознание",
+   "question": "Da li ime zvuči prirodno i ozbiljno, ili kao naziv kampanje? Bolje: EkoSvest, Eko svest, Ekosvest?",
+   "answer": ""
+  },
+  {
+   "group": "Ime i natpisi",
+   "find": "drugačije sočivo",
+   "term": "drugačije sočivo",
+   "ru": "другая линза",
+   "question": "Da li je „sočivo“ kao slika za način gledanja jasno, ili bi „drugi pogled“ / „druga optika“ bilo prirodnije?",
+   "answer": ""
+  },
+  {
+   "group": "Ime i natpisi",
+   "find": "Šta se nije potvrdilo",
+   "term": "Šta se nije potvrdilo",
+   "ru": "рубрика «Что не подтвердилось»",
+   "question": "Dobar naziv serije o pogrešnim prognozama?",
+   "answer": ""
+  },
+  {
+   "group": "Ime i natpisi",
+   "find": "Jedno mesto kroz vreme",
+   "term": "Jedno mesto kroz vreme",
+   "ru": "формат «Одно место во времени»",
+   "question": "Dobar naziv rubrike?",
+   "answer": ""
+  },
+  {
+   "group": "Ime i natpisi",
+   "find": "pošten pogled",
+   "term": "pošten pogled",
+   "ru": "честный взгляд",
+   "question": "Da li se kaže tako, ili bolje „iskren osvrt“, „bez ulepšavanja“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "pomeranj\\w+ polazne tačke",
+   "term": "pomeranje polazne tačke",
+   "ru": "сдвиг базовой линии (shifting baseline)",
+   "question": "Postoji li ustaljen srpski termin? Mogućnosti: „pomeranje referentne tačke“, „sindrom pomerajuće osnovne linije“.",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "zapovednik",
+   "term": "zapovednik",
+   "ru": "заповедник",
+   "question": "Ostavljeno kao ruska reč, uz objašnjenje „strogi rezervat prirode“. Da li čitaocu smeta?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "etalon",
+   "term": "etalon",
+   "ru": "эталон",
+   "question": "Da li je „etalon“ razumljiv, ili bolje „referentno područje“, „uzor za poređenje“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "izumiranj\\w+ iskustva",
+   "term": "izumiranje iskustva",
+   "ru": "вымирание опыта (extinction of experience)",
+   "question": "Da li je razumljivo ili zvuči kao greška? Alternativa: „nestajanje iskustva“.",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "[Ss]olastalgij",
+   "term": "solastalgija",
+   "ru": "соластальгия",
+   "question": "Da li se u srpskom već koristi ovaj oblik?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "prekoračenj",
+   "term": "prekoračenje",
+   "ru": "перелёт, выход за предел (overshoot)",
+   "question": "Za „Granice rasta“: „prekoračenje“ ili „prebačaj“ / „premašaj“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "preostali ugljenični budžet",
+   "term": "preostali ugljenični budžet",
+   "ru": "остаточный углеродный бюджет",
+   "question": "Ugljenični ili karbonski budžet? Šta se češće koristi u medijima?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "industrijsk\\w+ pusto",
+   "term": "industrijska pustoš",
+   "ru": "индустриальная пустошь (industrial barren)",
+   "question": "Postoji li stručni izraz za zemljište bez vegetacije oko topionice?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "[Žž]iv\\w+ materij",
+   "term": "živa materija",
+   "ru": "живое вещество (Вернадский)",
+   "question": "Da li se kod nas Vernadski prevodi kao „živa materija“ ili „živa tvar“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "[Zz]emljišt\\w+",
+   "term": "zemljište",
+   "ru": "почва",
+   "question": "Svuda pišemo „zemljište“ (nauka o tlu). Da li je negde prirodnije „tlo“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "povratnim spregama",
+   "term": "povratna sprega",
+   "ru": "обратная связь",
+   "question": "Povratna sprega ili povratna veza?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "prednj\\w+ din",
+   "term": "prednja dina",
+   "ru": "авандюна (foredune)",
+   "question": "Koristi li se „prednja dina“ ili „avandina“ / „predina“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "proređena šuma",
+   "term": "proređena šuma",
+   "ru": "редколесье",
+   "question": "Za retku, zakržljalu šumu: „proređena šuma“ ili „retka šuma“ / „šikara“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "[Ss]liv(?!e)\\w{0,2}\\b",
+   "term": "sliv",
+   "ru": "водосбор (watershed)",
+   "question": "Sliv, slivno područje ili slivna površina, kada se govori o mestu gde čovek živi?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "plavnoj šumi",
+   "term": "plavna šuma",
+   "ru": "пойменный лес",
+   "question": "„Plavna šuma“ ili „poplavna šuma“ / „ritska šuma“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Zz]ajedničk\\w+ dobr?\\w+",
+   "term": "zajednička dobra",
+   "ru": "общее, общины (the commons)",
+   "question": "Ustaljeno? U tekstu se smenjuje sa „zajedničko“ kao imenicom: da li to zvuči dobro?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "nije opisao zajedničko, nego ničije",
+   "term": "ne zajedničko, nego ničije",
+   "ru": "не общее, а бесхозное",
+   "question": "Da li je igra rečima jasna?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Pp]ristrasnost preživelih",
+   "term": "pristrasnost preživelih",
+   "ru": "отбор выживших (survivorship bias)",
+   "question": "Ili „greška preživelih“, „pristrasnost usled preživljavanja“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "Ugnežđenost",
+   "term": "ugnežđenost",
+   "ru": "вложенность (nested enterprises)",
+   "question": "Zvuči li prirodno, ili bolje „više nivoa upravljanja“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "Stepenovane sankcije",
+   "term": "stepenovane sankcije",
+   "ru": "ступенчатые санкции",
+   "question": "Stepenovane ili postupne / stupnjevite sankcije?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "etika čamca za spasavanje",
+   "term": "etika čamca za spasavanje",
+   "ru": "этика спасательной шлюпки (lifeboat ethics)",
+   "question": "Postoji li ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "obračun\\w* prema potrošnji",
+   "term": "obračun prema potrošnji",
+   "ru": "учёт по потреблению (consumption-based accounting)",
+   "question": "Obračun ili računovodstvo emisija?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "granic\\w+ obračuna",
+   "term": "granica obračuna",
+   "ru": "граница учёта",
+   "question": "Da li je jasno da je reč o tome šta ulazi u račun, a šta ne?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "utočišta za zagađivače",
+   "term": "utočište za zagađivače",
+   "ru": "гавань загрязнения (pollution haven)",
+   "question": "Postoji li ustaljen prevod hipoteze?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "ekologizmom bogatih",
+   "term": "ekologizam bogatih",
+   "ru": "экологизм богатых (environmentalism of the rich)",
+   "question": "„Ekologizam“ ili „environmentalizam“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "zastavom pogodnosti",
+   "term": "zastava pogodnosti",
+   "ru": "удобный флаг (flag of convenience)",
+   "question": "Uobičajeno, ili se češće kaže „jeftina zastava“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Rr]učn\\w+ eksploatacij",
+   "term": "ručna eksploatacija",
+   "ru": "кустарная добыча (artisanal mining)",
+   "question": "Ili „zanatsko rudarstvo“, „neformalno rudarstvo“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "zamenu toka zalihom",
+   "term": "zamena toka zalihom",
+   "ru": "замена потока запасом (flow / stock)",
+   "question": "Da li je razumljivo bez ekonomskog predznanja?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Ss]lan\\w+ ravnic",
+   "term": "slana ravnica",
+   "ru": "солончак (salt flat, salar)",
+   "question": "Slana ravnica, slano polje, slatina ili „salar“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Ss]lani rastvor",
+   "term": "slani rastvor",
+   "ru": "рассол (brine)",
+   "question": "Slani rastvor, slana voda ili salamura?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "čist\\w+ tranzicij",
+   "term": "čista tranzicija",
+   "ru": "чистый переход",
+   "question": "„Tranzicija“ kod nas podseća na ekonomiju devedesetih. Da li naslov navodi na pogrešan trag bez reči „energetska“?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "[Rr]einhabitacija",
+   "term": "reinhabitacija",
+   "ru": "реинхабитация (reinhabitation)",
+   "question": "Ostaviti stranu reč ili prevesti: „ponovno nastanjivanje“?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "obrazovanje zasnovano na mestu",
+   "term": "obrazovanje zasnovano na mestu",
+   "ru": "place-based education",
+   "question": "Ustaljeno? Drugi izbor: „učenje u lokalnoj sredini“.",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "skriveni kurikulum",
+   "term": "skriveni kurikulum",
+   "ru": "скрытый учебный план",
+   "question": "Skriveni kurikulum ili skriveni program?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "poremećaj nedostatka prirode",
+   "term": "poremećaj nedostatka prirode",
+   "ru": "расстройство от дефицита природы (nature-deficit disorder)",
+   "question": "Postoji li prevod u srpskom izdanju Luvove knjige?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "etik\\w+ zemlje",
+   "term": "etika zemlje",
+   "ru": "земельная этика (land ethic)",
+   "question": "Etika zemlje, etika tla ili zemljišna etika?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "„Krv i tlo“",
+   "term": "„Krv i tlo“",
+   "ru": "«Кровь и почва» (Blut und Boden)",
+   "question": "Da li je to uobičajen prevod nacističke parole?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "hiperobjekat",
+   "term": "hiperobjekat",
+   "ru": "гиперобъект (Мортон)",
+   "question": "Hiperobjekat ili hiperobjekt?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "„Uzajamna pomoć",
+   "term": "„Uzajamna pomoć kao činilac evolucije“",
+   "ru": "«Взаимопомощь как фактор эволюции» (Кропоткин)",
+   "question": "Kako glasi naslov srpskog izdanja?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "„Populaciona bomba“",
+   "term": "„Populaciona bomba“",
+   "ru": "«Демографическая бомба» (Эрлих)",
+   "question": "Populaciona ili demografska bomba?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Tragedije zajedničkih dobara",
+   "term": "„Tragedija zajedničkih dobara“",
+   "ru": "«Трагедия общин» (Хардин)",
+   "question": "Ili „Tragedija zajedničkog dobra“, „Tragedija zajedničke ispaše“?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "„Kornjačino ostrvo“",
+   "term": "„Kornjačino ostrvo“",
+   "ru": "«Черепаший остров» (Снайдер)",
+   "question": "Postoji li objavljen prevod zbirke?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Geri Snajder",
+   "term": "Geri Snajder, Ursula Hajze, Ričard Luv",
+   "ru": "Снайдер, Хайзе, Лоув",
+   "question": "Da li su imena pravilno transkribovana?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Piter Dovernj",
+   "term": "Piter Dovernj",
+   "ru": "Питер Довернь (Peter Dauvergne)",
+   "question": "Kako se prezime transkribuje? Prezime je francusko, autor je Kanađanin.",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Gaja Herington",
+   "term": "Gaja Herington, Grejem Tarner",
+   "ru": "Гайя Херрингтон, Грэм Тёрнер",
+   "question": "Da li su imena pravilno transkribovana?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Mončegorsk i Nikelj",
+   "term": "Mončegorsk, Nikelj, Zapoljarni",
+   "ru": "Мончегорск, Никель, Заполярный",
+   "question": "Nikelj ili Nikel? Naziv grada ne sme da se pomeša s metalom.",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Kuronska prevlaka",
+   "term": "Kuronska prevlaka",
+   "ru": "Куршская коса",
+   "question": "Kuronska prevlaka, Kurska kosa ili Kuršska kosa?",
+   "answer": ""
+  }
+ ],
+ "en": [
+  {
+   "group": "Name and labels",
+   "find": "EcoConsciousness",
+   "term": "EcoConsciousness",
+   "ru": "ЭкоСознание",
+   "question": "Does the name read well, or does it sound like a wellness brand?",
+   "answer": ""
+  },
+  {
+   "group": "Name and labels",
+   "find": "a different lens",
+   "term": "a different lens",
+   "ru": "другая линза",
+   "question": "Natural as the site’s central image?",
+   "answer": ""
+  },
+  {
+   "group": "Name and labels",
+   "find": "What did not hold up",
+   "term": "What did not hold up",
+   "ru": "рубрика «Что не подтвердилось»",
+   "question": "Good name for a series on failed forecasts?",
+   "answer": ""
+  },
+  {
+   "group": "Name and labels",
+   "find": "One place over time",
+   "term": "One place over time",
+   "ru": "формат «Одно место во времени»",
+   "question": "Good label for a series?",
+   "answer": ""
+  },
+  {
+   "group": "Name and labels",
+   "find": "[Aa]n honest look",
+   "term": "an honest look",
+   "ru": "честный взгляд",
+   "question": "Natural, or better “the weak points”, “caveats”?",
+   "answer": ""
+  },
+  {
+   "group": "Ecology",
+   "find": "zapovednik",
+   "term": "zapovednik",
+   "ru": "заповедник",
+   "question": "Kept as a Russian word with an explanation. Is that comfortable to read?",
+   "answer": ""
+  },
+  {
+   "group": "Ecology",
+   "find": "industrial barren",
+   "term": "industrial barren",
+   "ru": "индустриальная пустошь",
+   "question": "Used in the scientific literature; is it clear to a general reader?",
+   "answer": ""
+  },
+  {
+   "group": "Ecology",
+   "find": "living matter",
+   "term": "living matter",
+   "ru": "живое вещество (Вернадский)",
+   "question": "Standard in English translations of Vernadsky?",
+   "answer": ""
+  },
+  {
+   "group": "Ecology",
+   "find": "answer for the biosphere",
+   "term": "answer for the biosphere",
+   "ru": "отвечать за биосферу",
+   "question": "“Answer for” or “take responsibility for”?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "not a commons but something ownerless",
+   "term": "not a commons but something ownerless",
+   "ru": "не общее, а бесхозное",
+   "question": "Does “ownerless” work here, or is “an open-access free-for-all” clearer?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "third option beside market and state",
+   "term": "a third option beside market and state",
+   "ru": "третья инстанция помимо рынка и государства",
+   "question": "Natural wording?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "replacing a flow with a stock",
+   "term": "replacing a flow with a stock",
+   "ru": "замена потока запасом",
+   "question": "Clear without a background in economics?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "accounting boundary",
+   "term": "the accounting boundary",
+   "ru": "граница учёта",
+   "question": "Clear that this is about what gets counted?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "[Aa]rtisanal min",
+   "term": "artisanal mining",
+   "ru": "кустарная добыча",
+   "question": "Standard term, but does it sound too pleasant for the conditions described?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "Where the dirt went",
+   "term": "Where the dirt went",
+   "ru": "«Куда уехала грязь»",
+   "question": "Does “dirt” work for pollution in a title, or is “Where the pollution went” better?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "You were allowed to, and we are not",
+   "term": "“You were allowed to, and we are not”",
+   "ru": "«Вам было можно, а нам нельзя»",
+   "question": "Idiomatic? Alternative: “You got to do it, so why can’t we?”",
+   "answer": ""
+  },
+  {
+   "group": "Education",
+   "find": "moving in where you already live",
+   "term": "moving in where you already live",
+   "ru": "заселиться туда, где уже живёшь",
+   "question": "Does the paradox come across?",
+   "answer": ""
+  },
+  {
+   "group": "Education",
+   "find": "Programme essay",
+   "term": "Programme essay",
+   "ru": "программное эссе",
+   "question": "Understandable as a label, or better “Position essay”?",
+   "answer": ""
+  },
+  {
+   "group": "Education",
+   "find": "list of errands",
+   "term": "a list of errands",
+   "ru": "список поручений",
+   "question": "Right tone?",
+   "answer": ""
+  }
+ ]
+}

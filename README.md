@@ -99,6 +99,11 @@ build/make_places.py       «Карта мест» (places.html) и строки
 3. Добавить страницу в группу в `build/i18n/ui.json`.
 4. `python3 build/patch_pages.py` → `python3 build/make_i18n.py` → `python3 build/make_feeds.py`.
 
+Список слов и терминов для носителя языка — `build/i18n/terms-sr.md` и `terms-en.md`
+(их собирает `python3 build/i18n_terms.py` из `build/i18n/terms.json`). С каждой новой
+порцией переводов спорные слова добавляются в `terms.json`; ответ носителя записывается
+там же в поле `answer`, а правка вносится во все переводы, где слово встречается.
+
 `hreflang` на русских страницах ставит `patch_pages.py`, в `sitemap.xml` — `make_feeds.py`,
 переключатель RU · EN · SR — `make_i18n.py` (его нужно запускать последним из тех, что
 меняют шапку или страницы, в том числе после `make_nav.py`).
