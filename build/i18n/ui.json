@@ -39,7 +39,9 @@
    "essay-critical-minerals.html": "Lithium and cobalt",
    "essay-commons.html": "Between state and market",
    "essay-carbon-markets.html": "Carbon markets",
-   "essay-tiny-house-wheels.html": "A tiny house on wheels"
+   "essay-tiny-house-wheels.html": "A tiny house on wheels",
+   "revision-nuclear.html": "The anti-nuclear movement",
+   "number-third.html": "A third of all food"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -68,6 +70,8 @@
      "essay-kropotkin.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
+     "term-hyperobject.html",
+     "term-conviviality.html",
      "essay-solastalgia.html"
     ]
    },
@@ -88,7 +92,9 @@
     "pages": [
      "revision-limits.html",
      "revision-ehrlich.html",
+     "revision-nuclear.html",
      "number-15.html",
+     "number-third.html",
      "thing-tomato.html",
      "essay-yurt.html",
      "essay-tiny-house-wheels.html"
@@ -138,7 +144,9 @@
    "essay-critical-minerals.html": "Litijum i kobalt",
    "essay-commons.html": "Između države i tržišta",
    "essay-carbon-markets.html": "Tržišta ugljenika",
-   "essay-tiny-house-wheels.html": "Minijaturna kuća na točkovima"
+   "essay-tiny-house-wheels.html": "Minijaturna kuća na točkovima",
+   "revision-nuclear.html": "Antinuklearni pokret",
+   "number-third.html": "Trećina hrane"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -167,6 +175,8 @@
      "essay-kropotkin.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
+     "term-hyperobject.html",
+     "term-conviviality.html",
      "essay-solastalgia.html"
     ]
    },
@@ -187,7 +197,9 @@
     "pages": [
      "revision-limits.html",
      "revision-ehrlich.html",
+     "revision-nuclear.html",
      "number-15.html",
+     "number-third.html",
      "thing-tomato.html",
      "essay-yurt.html",
      "essay-tiny-house-wheels.html"

@@ -519,6 +519,110 @@
    "ru": "воплощённая и эксплуатационная энергия (embodied / operational)",
    "question": "Koji su izrazi uobičajeni u građevinarstvu?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Kk]onvivijalnost",
+   "term": "konvivijalnost",
+   "ru": "конвивиальность (conviviality)",
+   "question": "Postoji li ustaljen srpski oblik kod Iliča? Drugi izbor: „druževnost“.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Rr]adikalni monopol",
+   "term": "radikalni monopol",
+   "ru": "радикальная монополия",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "vernakularnu sferu",
+   "term": "vernakularna sfera",
+   "ru": "вернакулярная сфера (vernacular)",
+   "question": "Razumljivo, ili treba objašnjenje u zagradi?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "Lepljivost",
+   "term": "lepljivost",
+   "ru": "вязкость (viscosity, Мортон)",
+   "question": "Lepljivost ili viskoznost? Misli se na to da se predmet „lepi“ za nas.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Rr]avna ontologija",
+   "term": "ravna ontologija",
+   "ru": "плоская онтология (flat ontology)",
+   "question": "Ustaljeno u srpskoj filozofskoj literaturi?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Rr]azvodnjava odgovornost",
+   "term": "razvodnjava odgovornost",
+   "ru": "размывает ответственность",
+   "question": "Prirodno, ili bolje „zamagljuje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "gubitaka i bacanja hrane",
+   "term": "gubici i bacanje hrane",
+   "ru": "потери и выбрасывание еды (food loss and waste)",
+   "question": "Koji se izrazi koriste zvanično? „Otpad od hrane“, „bačena hrana“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "imenioc",
+   "term": "imenilac",
+   "ru": "знаменатель (от чего считается процент)",
+   "question": "Da li je u razgovoru o procentima jasno, ili bolje „osnovica“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "povratnim efektom",
+   "term": "povratni efekat",
+   "ru": "эффект отскока (rebound effect)",
+   "question": "Ustaljen termin? „Efekat odskoka“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "najbolje upotrebiti do",
+   "term": "„najbolje upotrebiti do“",
+   "ru": "«годен до» (best before)",
+   "question": "Da li tako tačno piše na ambalaži u Srbiji?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "energetski zaokret",
+   "term": "energetski zaokret",
+   "ru": "«энергетический поворот» (Energiewende)",
+   "question": "Zaokret, preokret ili energetska tranzicija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Pp]rotivčinjeničn",
+   "term": "protivčinjenično",
+   "ru": "контрфактическое (counterfactual)",
+   "question": "Protivčinjenično ili kontrafaktičko?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "Dobar cilj, štetno sredstvo",
+   "term": "dobar cilj, štetno sredstvo",
+   "ru": "верная цель, вредное средство",
+   "question": "Zvuči li prirodno kao oznaka vrste greške?",
+   "answer": ""
   }
  ],
  "en": [
@@ -704,6 +808,30 @@
    "term": "at the stack",
    "ru": "на трубе",
    "question": "Is “stack” clear, or better “smokestack” / “chimney”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: hyperobject, conviviality, a third of all food, nuclear power",
+   "find": "Right goal, harmful means",
+   "term": "right goal, harmful means",
+   "ru": "верная цель, вредное средство",
+   "question": "Natural as a label for a type of mistake?",
+   "answer": ""
+  },
+  {
+   "group": "Added: hyperobject, conviviality, a third of all food, nuclear power",
+   "find": "moved on from it",
+   "term": "has moved on from it",
+   "ru": "от него отказалась",
+   "question": "Is it clear that the organisation replaced the number with better ones?",
+   "answer": ""
+  },
+  {
+   "group": "Added: hyperobject, conviviality, a third of all food, nuclear power",
+   "find": "Closing nuclear first",
+   "term": "closing nuclear first",
+   "ru": "закрывать сначала атом",
+   "question": "Is “nuclear” as a noun acceptable in an essay?",
    "answer": ""
   }
  ]
