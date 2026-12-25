@@ -719,6 +719,94 @@
    "ru": "вейпы",
    "question": "Prihvatljivo u eseju, ili „elektronske cigarete“?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Gg]rinvošing",
+   "term": "grinvošing",
+   "ru": "гринвошинг",
+   "question": "Reč je u naslovu. Pisati ovako ili „greenwashing“ / „zeleno pranje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "nego delatnost",
+   "term": "nije obmana, nego delatnost",
+   "ru": "не обман, а отрасль (industry)",
+   "question": "Delatnost, industrija ili grana?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Oo]pseg.{0,3} 3",
+   "term": "opseg 3",
+   "ru": "область охвата 3 (Scope 3)",
+   "question": "Tako se kaže u izveštajima firmi u Srbiji?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "negativne selekcije",
+   "term": "negativna selekcija",
+   "ru": "неблагоприятный отбор (adverse selection)",
+   "question": "Ustaljeno u ekonomskoj literaturi?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Pp]ravo.{0,3} na popravku",
+   "term": "pravo na popravku",
+   "ru": "право на ремонт (right to repair)",
+   "question": "Popravka ili popravak?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Uu]parivanje delova",
+   "term": "uparivanje delova",
+   "ru": "спаривание деталей (parts pairing)",
+   "question": "Razumljivo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Ii]ndeks popravljivosti",
+   "term": "indeks popravljivosti",
+   "ru": "индекс ремонтопригодности",
+   "question": "Popravljivost ili „mogućnost popravke“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "planiranog zastarevanja",
+   "term": "planirano zastarevanje",
+   "ru": "плановое устаревание",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "četrdeset kvadrata",
+   "term": "kvadrat (= m²)",
+   "ru": "квадратный метр",
+   "question": "Da li je „kvadrat“ dovoljno neutralno za naslov?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Dd]ovoljnost",
+   "term": "dovoljnost",
+   "ru": "достаточность (sufficiency)",
+   "question": "Postoji li bolja reč?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "najekološkij",
+   "term": "najekološkiji",
+   "ru": "самый экологичный",
+   "question": "Prihvatljiv superlativ, ili „ekološki najpovoljniji“?",
+   "answer": ""
   }
  ],
  "en": [
@@ -952,6 +1040,30 @@
    "term": "a transition without a transition",
    "ru": "переход без перехода",
    "question": "Does the wordplay work?",
+   "answer": ""
+  },
+  {
+   "group": "Added: greenwashing, right to repair, small house, revisions",
+   "find": "unbuilt metre",
+   "term": "the unbuilt metre",
+   "ru": "непостроенный метр",
+   "question": "Clear that a square metre of floor is meant?",
+   "answer": ""
+  },
+  {
+   "group": "Added: greenwashing, right to repair, small house, revisions",
+   "find": "Undefinable words",
+   "term": "undefinable words",
+   "ru": "неопределяемые слова",
+   "question": "Or “words without a definition”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: greenwashing, right to repair, small house, revisions",
+   "find": "What did not hold up",
+   "term": "what did not hold up",
+   "ru": "что не подтвердилось",
+   "question": "Natural as the name of a series?",
    "answer": ""
   }
  ]

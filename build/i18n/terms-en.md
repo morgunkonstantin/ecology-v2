@@ -6,7 +6,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 1 | **EcoConsciousness** | ЭкоСознание | What **EcoConsciousness** is and how we think here: the main thesis, the editorial principles, and how we check … ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Does the name read well, or does it sound like a wellness brand? |  |
+| 1 | **EcoConsciousness** | ЭкоСознание | A regular series of **EcoConsciousness**: forecasts and claims of the ecological movement that did not survive checking. ([revisions](https://morgunkonstantin.github.io/ecology-v2/en/revisions.html)) | Does the name read well, or does it sound like a wellness brand? |  |
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
 | 3 | **What did not hold up** | рубрика «Что не подтвердилось» | A separate series, **What did not hold up**, examines forecasts and beliefs that did not survive contact with the data, including … ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
@@ -65,3 +65,11 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 27 | **changes the order of things** | число, которое всё меняет местами | The embodied energy of a house: a number that **changes the order of things** ([number-embodied](https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html)) | Natural in a title? |  |
 | 28 | **carbon spike** | углеродный всплеск | The **carbon spike** of demolition, the process emissions of cement, and the order of questions that is worth … ([number-embodied](https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html)) | Clear for a large one-off release from demolition? |  |
 | 29 | **a transition without a transition** | переход без перехода | What happens in a **transition without a transition** ([revision-organic](https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html)) | Does the wordplay work? |  |
+
+## Added: greenwashing, right to repair, small house, revisions
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 30 | **the unbuilt metre** | непостроенный метр | Why the **unbuilt metre** is greener than any material, how design makes a small space roomy (Sarah Susanka’s … ([essay-small-house](https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html)) | Clear that a square metre of floor is meant? |  |
+| 31 | **undefinable words** | неопределяемые слова | **Undefinable words** ([essay-greenwashing](https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html)) | Or “words without a definition”? |  |
+| 32 | **what did not hold up** | что не подтвердилось | A separate series, **What did not hold up**, examines forecasts and beliefs that did not survive contact with the data, including … ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the name of a series? |  |

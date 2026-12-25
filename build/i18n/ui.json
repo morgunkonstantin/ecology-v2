@@ -27,7 +27,8 @@
    "term-": "Concept",
    "revision-": "What did not hold up",
    "number-": "One number",
-   "thing-": "Biography of a thing"
+   "thing-": "Biography of a thing",
+   "revisions": "Series"
   },
   "short": {
    "essay-aral-zone.html": "The Aral and the Zone",
@@ -43,7 +44,10 @@
    "revision-nuclear.html": "The anti-nuclear movement",
    "number-third.html": "A third of all food",
    "revision-organic.html": "Can organic farming feed the world?",
-   "number-embodied.html": "The embodied energy of a house"
+   "number-embodied.html": "The embodied energy of a house",
+   "essay-small-house.html": "The small house",
+   "essay-right-to-repair.html": "The right to repair",
+   "essay-greenwashing.html": "Greenwashing"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -85,30 +89,41 @@
      "essay-critical-minerals.html",
      "essay-carbon-markets.html",
      "term-commons.html",
-     "essay-commons.html"
+     "essay-commons.html",
+     "essay-greenwashing.html",
+     "essay-right-to-repair.html"
     ]
    },
    {
     "title": "Numbers, forecasts and things",
     "sub": "Where a famous figure came from, what a famous book really said, and how an everyday object is made.",
     "pages": [
+     "revisions.html",
      "revision-limits.html",
      "revision-ehrlich.html",
      "revision-nuclear.html",
      "revision-organic.html",
      "number-15.html",
      "number-third.html",
-     "number-embodied.html",
      "thing-tomato.html",
      "thing-battery.html",
-     "thing-server.html",
-     "essay-yurt.html",
-     "essay-tiny-house-wheels.html"
+     "thing-server.html"
+    ]
+   },
+   {
+    "title": "House and home",
+    "sub": "What a building costs the planet, and how much house a person needs.",
+    "pages": [
+     "number-embodied.html",
+     "essay-small-house.html",
+     "essay-tiny-house-wheels.html",
+     "essay-yurt.html"
     ]
    }
   ],
   "idea": "Idea",
-  "photo": "Photo viewer"
+  "photo": "Photo viewer",
+  "cases": "Cases"
  },
  "sr": {
   "site": "EkoSvest",
@@ -138,7 +153,8 @@
    "term-": "Pojam",
    "revision-": "Šta se nije potvrdilo",
    "number-": "Jedan broj",
-   "thing-": "Biografija stvari"
+   "thing-": "Biografija stvari",
+   "revisions": "Serija"
   },
   "short": {
    "essay-aral-zone.html": "Aral i Zona",
@@ -154,7 +170,10 @@
    "revision-nuclear.html": "Antinuklearni pokret",
    "number-third.html": "Trećina hrane",
    "revision-organic.html": "Organska poljoprivreda",
-   "number-embodied.html": "Ugrađena energija kuće"
+   "number-embodied.html": "Ugrađena energija kuće",
+   "essay-small-house.html": "Mala kuća",
+   "essay-right-to-repair.html": "Pravo na popravku",
+   "essay-greenwashing.html": "Grinvošing"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -196,29 +215,40 @@
      "essay-critical-minerals.html",
      "essay-carbon-markets.html",
      "term-commons.html",
-     "essay-commons.html"
+     "essay-commons.html",
+     "essay-greenwashing.html",
+     "essay-right-to-repair.html"
     ]
    },
    {
     "title": "Brojevi, prognoze i stvari",
     "sub": "Odakle je došao čuveni broj, šta je zaista pisalo u čuvenoj knjizi i kako nastaje svakodnevna stvar.",
     "pages": [
+     "revisions.html",
      "revision-limits.html",
      "revision-ehrlich.html",
      "revision-nuclear.html",
      "revision-organic.html",
      "number-15.html",
      "number-third.html",
-     "number-embodied.html",
      "thing-tomato.html",
      "thing-battery.html",
-     "thing-server.html",
-     "essay-yurt.html",
-     "essay-tiny-house-wheels.html"
+     "thing-server.html"
+    ]
+   },
+   {
+    "title": "Kuća i dom",
+    "sub": "Koliko zgrada košta planetu i koliko je kuće čoveku potrebno.",
+    "pages": [
+     "number-embodied.html",
+     "essay-small-house.html",
+     "essay-tiny-house-wheels.html",
+     "essay-yurt.html"
     ]
    }
   ],
   "idea": "Ideja",
-  "photo": "Pregled fotografije"
+  "photo": "Pregled fotografije",
+  "cases": "Slučajevi"
  }
 }

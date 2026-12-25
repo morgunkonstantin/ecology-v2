@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-right-to-repair.html — руками не править -->
+<html lang="sr-Latn" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pravo na popravku: spor o tome čija je stvar pošto se kupi — EkoSvest</title>
+  <meta name="description" content="Kartel Febus, uparivanje delova, francuski indeks popravljivosti i zašto je „popravljaj, ne bacaj“ dobar slogan, a loše pravilo.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-right-to-repair.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-right-to-repair.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-right-to-repair.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-right-to-repair.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-right-to-repair.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Pravo na popravku: spor o tome čija je stvar pošto se kupi">
+  <meta property="og:description" content="Kartel Febus, uparivanje delova, francuski indeks popravljivosti i zašto je „popravljaj, ne bacaj“ dobar slogan, a loše pravilo.">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/sr/essay-right-to-repair.html">
+  <meta property="og:site_name" content="EkoSvest">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/right-to-repair-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Komšije pod drvetom popravljaju toster i bicikl na stalku; na stolu su alat i kutija s delovima.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.essay-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:2rem;}
+.essay-meta{display:flex;gap:3rem;padding:1.4rem 0;border-top:1px solid rgba(74,124,89,.18);border-bottom:1px solid rgba(74,124,89,.18);flex-wrap:wrap;}
+.essay-meta-item{font-size:.78rem;color:var(--ink-light);}
+.essay-meta-item strong{display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.3rem;}
+.essay>p{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.75;color:var(--ink);margin-bottom:1.8rem;}
+.essay>p:first-of-type::first-letter{font-size:4.6rem;font-weight:400;line-height:.85;float:left;margin:.25rem .6rem 0 0;color:var(--moss);font-family:'Cormorant Garamond',serif;}
+.essay h2 small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--clay);font-weight:400;margin-bottom:.7rem;}
+.essay blockquote p{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;color:var(--ink-light);line-height:1.5;margin-bottom:.6rem!important;}
+.essay blockquote cite{font-family:'Jost',sans-serif;font-style:normal;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);}
+.sb::before,.sb::after{content:'';flex:1;max-width:100px;height:1px;background:rgba(74,124,89,.25);}
+.idea{margin:3rem 0;padding:2.2rem 2.5rem 2.2rem 3rem;background:var(--cream);border-left:3px solid var(--moss);position:relative;}
+.idea::before{content:'Ideja';position:absolute;top:-.7rem;left:2.2rem;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);background:var(--paper);padding:0 .6rem;}
+.idea p{font-family:'Cormorant Garamond',serif!important;font-size:1.15rem!important;font-style:italic;color:var(--ink)!important;line-height:1.55!important;margin:0!important;}
+.interlude small{font-family:'Jost',sans-serif;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);display:block;margin-bottom:1rem;}
+.interlude p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.7;color:rgba(211,230,208,.78);margin-bottom:1.3rem;}
+.numbers-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.num-card{background:var(--cream);padding:1.4rem 1.1rem;text-align:center;}
+.num-card .n-big{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.num-card .n-lbl{font-size:.74rem;line-height:1.5;color:var(--ink-light);}
+.principles-list{margin:2.5rem 0;border-left:2px solid var(--fern);padding-left:2rem;}
+.pl-item{margin-bottom:1.6rem;position:relative;}
+.pl-item:last-child{margin-bottom:0;}
+.pl-item::before{content:'';position:absolute;left:-2.15rem;top:.5rem;width:9px;height:9px;border-radius:50%;background:var(--moss);}
+.pl-num{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.3rem;}
+.pl-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.4rem;}
+.pl-name em{font-style:italic;color:var(--moss);}
+.pl-desc{font-size:.92rem;line-height:1.75;color:var(--ink-light);}
+.sig{margin-top:5rem;padding-top:3rem;border-top:1px solid rgba(74,124,89,.18);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;}
+.sig-a{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink-light);font-style:italic;}
+.sig-m{font-size:.74rem;letter-spacing:.1em;color:var(--sage);text-transform:uppercase;}
+.rel{background:var(--cream);padding:4rem;border-top:1px solid rgba(74,124,89,.15);}
+.rel-in{max-width:1100px;margin:0 auto;}
+.rel-label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.15);}
+.rel-card{background:var(--cream);padding:1.6rem;text-decoration:none;transition:background .25s;}
+.rel-kind{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.5rem;}
+.reading-bar{position:fixed;top:0;left:0;height:2px;background:var(--moss);z-index:400;width:0%;transition:width .1s linear;}
+@media(max-width:720px){ .essay-hero,.essay,.rel{padding-left:1.5rem;padding-right:1.5rem;} .interlude{margin-left:-1.5rem;margin-right:-1.5rem;padding-left:1.5rem;padding-right:1.5rem;} .rel-grid{grid-template-columns:1fr;} .essay-meta{flex-direction:column;gap:1rem;} .numbers-row{grid-template-columns:1fr 1fr;} }
+</style>
+<style>
+.sources{margin:5rem 0 0;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.2);}
+.src-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;margin-bottom:1.6rem;}
+.src-title small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em; text-transform:uppercase;color:var(--clay-text);font-weight:400;margin-bottom:.6rem;}
+.src-list{list-style:none;counter-reset:src;padding:0;margin:0;}
+.src-list li{position:relative;padding-left:2.4rem;margin-bottom:1.1rem;font-size:.86rem; line-height:1.7;color:var(--ink-light);}
+.src-list li::before{counter-increment:src;content:counter(src,decimal-leading-zero); position:absolute;left:0;top:.15rem;font-family:'Jost',sans-serif;font-size:.66rem; letter-spacing:.1em;color:var(--sage-text);}
+.src-a{color:var(--ink);}
+a.term{color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text);}
+a.term:hover{border-bottom-style:solid;color:var(--moss);}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=537f7a28">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Pravo na popravku: spor o tome čija je stvar pošto se kupi","headline":"Pravo na popravku: spor o tome čija je stvar pošto se kupi","description":"Kartel Febus, uparivanje delova, francuski indeks popravljivosti i zašto je „popravljaj, ne bacaj“ dobar slogan, a loše pravilo.","inLanguage":"sr-Latn","url":"https://morgunkonstantin.github.io/ecology-v2/sr/essay-right-to-repair.html","publisher":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/right-to-repair-og.jpg","author":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-right-to-repair.html","inLanguage":"ru"},"datePublished":"2026-07-28","isPartOf":{"@type":"WebSite","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Početna","item":"https://morgunkonstantin.github.io/ecology-v2/sr/"},{"@type":"ListItem","position":2,"name":"Pravo na popravku: spor o tome čija je stvar pošto se kupi","item":"https://morgunkonstantin.github.io/ecology-v2/sr/essay-right-to-repair.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Pređi na sadržaj</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Glavni meni">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eko<em>Svest</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Tekstovi</a></li>
+      <li><a href="about.html">O projektu</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Jezik sajta"><a href="../essay-right-to-repair.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="../en/essay-right-to-repair.html" lang="en" hreflang="en" title="English">EN</a><a href="essay-right-to-repair.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski" aria-current="true">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Tamna tema" title="Tamna tema">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Početna</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Tekstovi</a>
+    <a href="about.html" class="g-ov-simple-link">O projektu</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Putanja"><a href="index.html">Početna</a> <span class="bc-sep">→</span> <span class="bc-current">Pravo na popravku: spor o tome čija je stvar pošto se kupi</span></nav>
+
+<div class="reading-bar" id="rb"></div>
+
+<figure class="hero-cover hero-cover--essay" style="--cover-x-mobile:10%;">
+  <img src="../assets/img/right-to-repair-hero-2000.webp"
+       srcset="../assets/img/right-to-repair-hero-1200.webp 1200w, ../assets/img/right-to-repair-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="Komšije pod drvetom popravljaju toster i bicikl na stalku; na stolu su alat i kutija s delovima.">
+</figure>
+
+<section class="essay-hero">
+  <div class="essay-tag">Esej · Ekonomija</div>
+  <h1>Pravo na popravku:<br>spor o tome čija je stvar<br><em>pošto se kupi</em></h1>
+  <div class="essay-meta">
+    <div class="essay-meta-item"><strong>Rubrika</strong>Ekonomija</div>
+    <div class="essay-meta-item"><strong>Tip</strong>Politička ekonomija</div>
+    <div class="essay-meta-item"><strong>Teme</strong>Kartel Febus · Uparivanje delova · Ilič</div>
+    <div class="essay-meta-item"><strong>Vreme</strong>≈ 8 min</div>
+  </div>
+</section>
+
+<article class="essay">
+
+  <p>Pravo na popravku obično se svrstava u temu otpada. To je tačno, ali plitko. U suštini je spor o svojini: da li vam pripada stvar koju ste kupili ili ste stekli dozvolu da je koristite pod uslovima koje prodavac može da menja?</p>
+
+  <p>Razlika nije retorička. Vlasnik ima pravo da stvar otvori, rastavi, popravi, zamoli koga hoće da je popravi i da je proda. Nosilac licence nema. Znatan deo savremenih proizvoda prodaje se po ceni svojine i po pravilima licence.</p>
+
+  <div class="sb">
+    <h2><small>Predistorija</small>Kartel <em>koji se dogovorio o veku trajanja</em></h2>
+  </div>
+
+  <p>Kanonski slučaj planiranog zastarevanja i dalje je kartel Febus, koji je delovao od 1924. do 1939. Najveći proizvođači sijalica sa žarnom niti dogovorili su se da im vek ograniče na hiljadu sati; granica je utvrđena do 1925, kada su uobičajene bile sijalice od hiljadu i po do dve i po hiljade sati. Sporazum je predviđao proveru uzoraka i kazne u švajcarskim francima za prekoračenje veka, po utvrđenoj tabeli. Delovalo je merljivo: prosečan vek standardne sijalice u fabrikama članica pao je sa 1800 sati u 1926. na 1205 do 1933–34.</p>
+
+  <p>Važno je da ovo nije legenda: sačuvani su dokumenti, prepiska i tabele kazni. Iz te priče obično se izvodi zaključak o pohlepi, ali je zanimljiviji drugi: pokazalo se da je vek proizvoda promenljiva kojom se može upravljati, i od tog trenutka on prestaje da bude tehničko svojstvo i postaje predmet odluke.</p>
+
+  <p>Vens Pakard je 1960. opisao ceo sistem kakav se do tada uobličio: zastarevanje po funkciji, po kvalitetu i po poželjnosti. Treće je najdelotvornije i najjeftinije.</p>
+
+  <div class="sb">
+    <h2><small>Mehanika</small>Kako se <em>stvar danas zatvara</em></h2>
+  </div>
+
+  <p>Savremeni načini suptilniji su od kartelskog dogovora i uglavnom su zakoniti.</p>
+
+  <p>Lepak umesto zavrtanja. Nestandardni spojevi. Odbijanje da se rezervni delovi i sheme prodaju nezavisnim servisima. Ali glavno je ono što proizvođači sijalica nisu imali: softver.</p>
+
+  <p>Uparivanje delova: sklop ugrađen umesto pokvarenog ne radi dok ga sistem proizvođača ne odobri, čak i ako je originalan i ispravan. Formalno ništa nije zabranjeno; samo ekran, kamera ili baterija posle zamene prijavljuju grešku ili gube deo funkcija.</p>
+
+  <p>Upravljanje vekom trajanja putem ažuriranja. Najpoznatiji slučaj je usporavanje starijih telefona da bi se sprečilo naglo gašenje kada baterija oslabi. Mera je tehnički imala smisla, ali je uvedena bez obaveštenja, zbog čega je u Francuskoj usledila kazna nadzornog organa, a u SAD kolektivna tužba.</p>
+
+  <p>A najrečitiji primer je poljoprivredna mehanizacija. Savremeni traktor traži odobrenje zastupnika za radnje koje je poljoprivrednik ranije obavljao sam, a nezavisni servisi nisu dobijali pun dijagnostički softver. Spor je trajao godinama. Doveo je 2023. do memoranduma između proizvođača i saveza poljoprivrednika, za koji poljoprivredne organizacije smatraju da nije u potpunosti ispunjen, a u julu 2026. do nagodbe s američkom Saveznom trgovinskom komisijom i pet saveznih država, kojom se proizvođač obavezuje da poljoprivrednicima i nezavisnim servisima da ista sredstva za popravku kao svojim zastupnicima. Kada je objavljena, nagodbu je tek trebalo da odobri sud.</p>
+
+  <p>Ista arhitektura jednom se pokazala s neočekivane strane: 2022. mehanizacija ukradena u Ukrajini, prema izveštajima, blokirana je na daljinu. Priča se proširila kao kuriozitet sa srećnim krajem, ali krajnje jasno pokazuje ko zaista upravlja mašinom koja stoji na tuđoj njivi.</p>
+
+  <blockquote>
+    <p>Pitanje nije da li je dobro što proizvođač može da isključi traktor. Pitanje je u tome što može. Mogućnost postoji bez obzira na to kako će biti iskorišćena u određenom slučaju.</p>
+  </blockquote>
+
+  <div class="sb">
+    <h2><small>Aritmetika</small>Gde popravka pobeđuje, <em>a gde ne</em></h2>
+  </div>
+
+  <p>Ekološki argument ovde se obično iznosi uopšteno, i to je greška: odgovor se razlikuje prema vrsti proizvoda, i to suštinski.</p>
+
+  <p>Kod pametnog telefona, laptopa i tableta glavni deo ugljeničnog traga otpada na proizvodnju: rudarenje, prečišćavanje silicijuma, litografiju, sklapanje, logistiku. Potrošnja energije pri upotrebi je mala. Kod takvih stvari duži vek gotovo srazmerno smanjuje godišnji trag i popravka je skoro uvek bolja od zamene. Evropske procene pokazuju da bi se produženjem veka svih pametnih telefona u EU za jednu godinu uštedelo oko dva miliona tona CO₂ godišnje.</p>
+
+  <p>Kod frižidera, mašine za veš i naročito automobila sve je drugačije: tu faza upotrebe mnogo više teži, i veća efikasnost novog modela može da nadoknadi njegovu proizvodnju. Ovde beskrajno popravljanje nije uvek pravi odgovor i pošten račun može da preporuči zamenu.</p>
+
+  <p>Odatle sledi da je „popravljaj, ne bacaj“ dobar slogan, a loše pravilo. Pravilo treba da glasi: popravljati sve čiji je trag usredsređen u proizvodnji, a za ostalo računati.</p>
+
+  <div class="interlude">
+    <div class="interlude-in">
+      <small>Šta je već učinjeno</small>
+      <h3>Indeks popravljivosti i druge mere koje su se pokazale delotvornijim od ubeđivanja</h3>
+      <p>Francuska je od januara 2021. propisala da se na uređajima navodi indeks popravljivosti: ocena na skali do deset koja uzima u obzir dostupnost dokumentacije, lakoću rastavljanja, dostupnost i cenu rezervnih delova. Ocena stoji pored cene. Za televizore i mašine za veš 2025. ju je zamenio širi indeks trajnosti, koji računa i pouzdanost. Primećuje se pomak u izboru kupaca i, što je važnije, reakcija proizvođača: počeli su da menjaju konstrukciju da bi podigli ocenu.</p>
+      <p>Mehanizam je onaj o kojem se govorilo u tekstu o grinvošingu, samo okrenut na pravu stranu. Potrošač ne može sam da proveri popravljivost, ali može da pročita broj izračunat po obaveznoj metodi, za čiju tačnost neko odgovara. Problem asimetrije informacija ne rešava se pozivom na veću pažnju, nego obaveznim objavljivanjem.</p>
+      <p>Evropska unija je 2024. usvojila direktivu o pravu na popravku i uredbu o ekodizajnu, koja između ostalog uvodi digitalni pasoš proizvoda. U SAD su zakoni usvojeni u nekoliko saveznih država, za elektroniku, poljoprivrednu mehanizaciju i invalidska kolica, pri čemu su prvobitne verzije na putu kroz zakonodavna tela primetno ublažavane, što je samo po sebi poučno.</p>
+      <p>Posebno treba pomenuti programe samostalne popravke koje su pokrenuli proizvođači. To je slučaj kada je zahtev formalno ispunjen, jer se komplet alata daje, a u praksi težina opreme i konačna cena čine tu mogućnost besmislenom za običnog čoveka. Poštovanje slova uz zaobilaženje smisla zaslužuje posebno ime.</p>
+    </div>
+  </div>
+
+  <div class="sb">
+    <h2><small>Prigovori</small>Argumenti <em>druge strane</em></h2>
+  </div>
+
+  <p>Postoje i nisu svi neozbiljni.</p>
+
+  <p>Bezbednost: pogrešno ugrađena litijumska baterija može da izazove požar, a odgovornost može pasti na proizvođača bez obzira na to ko je popravljao. Medicinska oprema ovde je još osetljivija.</p>
+
+  <p>Celovitost uređaja: pristup unutrašnjosti znači i mogućnost da se dira u zaštićene elemente zadužene za plaćanja i podatke.</p>
+
+  <p>Inženjerski kompromisi: vodootpornost traži lepak, minijaturizacija traži lemljenje, i zahtev da se uređaj lako rastavi ponekad je u sukobu sa svojstvima koja želi isti taj kupac.</p>
+
+  <p>Prva dva argumenta rešavaju se razgraničenjem: otvoriti kućište i zameniti bateriju nije isto što i zadirati u zaštićeni modul. Treći je stvaran, ali se redovno iznosi i tamo gde ne važi: zalepljena baterija u zvučniku koji nikad ne silazi s police ne objašnjava se vodootpornošću.</p>
+
+  <div class="sb">
+    <h2><small>Zaključak</small>Alat <em>koji se ne može otvoriti</em></h2>
+  </div>
+
+  <p>Iza ovog spora stoji misao koja se na sajtu već javila u drugom kontekstu.</p>
+
+  <p>Ivan Ilič razlikovao je alate koji proširuju čovekovu sposobnost da deluje od alata koji traže da ih čovek opslužuje. Drugu vrstu povezivao je s <a class="term" href="../glossary.html#radikalnaya-monopoliya" hreflang="ru">radikalnim monopolom</a>: stvar postaje jedini način da se nešto uradi i istovremeno iz svog servisiranja isključuje sve osim proizvođača.</p>
+
+  <p>Zatvoren proizvod tačno je ostvarenje te sheme. Neophodan je, nezamenljiv i napravljen tako da ga u ispravnom stanju može održavati samo onaj ko ga je napravio. Ne gubi se samo mogućnost uštede, nego i ceo sloj umeća: komšijske radionice, znanje o tome kako je stvar iznutra građena, sama predstava da se ona sastoji od delova.</p>
+
+  <p>Zato mi se pravo na popravku ne čini sporednom tačkom među ekološkim temama, nego jednim od retkih mesta na kojima se ekološki zahtev i zahtev za samostalnošću potpuno poklapaju. Duži vek stvari smanjuje rudarenje, i to je već dovoljan razlog. Ali povratiti mogućnost da se stvar otvori i vidi kako radi važno je i samo po sebi, bez obzira na tone ušteđenih sirovina.</p>
+
+  <section class="sources">
+    <h2 class="src-title"><small>Proverite</small>Izvori</h2>
+    <ol class="src-list" id="src">
+      <li><span class="src-a">Krajewski M.</span> The Great Lightbulb Conspiracy. IEEE Spectrum, 2014. Provereno: sporazum je potpisan u Ženevi 1924, granica od 1000 sati utvrđena je do 1925, a kazne za prekoračenje određivane su po tabeli u švajcarskim francima; prosečan vek pao je sa 1800 na 1205 sati između 1926. i 1933–34. Kartel je prestao da radi 1939, s početkom rata, iako je sporazum trebalo da važi do 1955.</li>
+      <li><span class="src-a">Packard V.</span> The Waste Makers. David McKay, 1960.</li>
+      <li><span class="src-a">Illich I.</span> Tools for Conviviality. Harper &amp; Row, 1973.</li>
+      <li><span class="src-a">European Environmental Bureau</span>. Coolproducts don’t cost the Earth, 2019. Procene učinka dužeg veka elektronike.</li>
+      <li><span class="src-a">Indice de réparabilité</span>, Francuska, obavezan od 1. januara 2021; metoda Ministarstva ekološke tranzicije.</li>
+      <li><span class="src-a">Direktiva EU</span> o pravu na popravku, 2024; Uredba o ekodizajnu održivih proizvoda, 2024.</li>
+      <li><span class="src-a">DGCCRF</span>, odluka o usporavanju pametnih telefona ažuriranjem, 2020.</li>
+      <li><span class="src-a">American Farm Bureau Federation</span>, memorandum o razumevanju s proizvođačem poljoprivredne mehanizacije, januar 2023.</li>
+    </ol>
+  </section>
+
+</article>
+
+
+
+<section class="related"><div class="related-inner"><div class="related-label">Čitajte dalje</div><div class="related-grid"><a href="essay-imperial-ecology.html" class="related-card"><img class="card-thumb" src="../assets/img/imperial-ecology-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Esej</div><div class="related-card-title">Kuda je otišla prljavština. Ekološki imperijalizam i aritmetika čistog vazduha</div></a><a href="essay-critical-minerals.html" class="related-card"><img class="card-thumb" src="../assets/img/critical-minerals-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Esej</div><div class="related-card-title">Litijum, kobalt i cena čiste tranzicije</div></a><a href="essay-carbon-markets.html" class="related-card"><img class="card-thumb" src="../assets/img/carbon-markets-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Esej</div><div class="related-card-title">Tržišta ugljenika: zašto mehanizam koji je trebalo da radi uglavnom nije radio</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eko<em>Svest</em></span></a>
+      <p class="gf-tagline">Ekološki pogled kao sočivo za svaku oblast života</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Tekstovi</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">Aral i Zona</a><a href="place-curonian.html" class="gf-nav-link">Kuronska prevlaka</a><a href="place-kola.html" class="gf-nav-link">Mončegorsk i Nikelj</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadski</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin u Sibiru</a><a href="term-shifting-baseline.html" class="gf-nav-link">Pomeranje polazne tačke</a><a href="essay-place-based.html" class="gf-nav-link">Šest pitanja Gerija Snajdera</a><a href="term-hyperobject.html" class="gf-nav-link">Hiperobjekat</a><a href="term-conviviality.html" class="gf-nav-link">Konvivijalnost</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgija</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Kuda je otišla prljavština</a><a href="essay-critical-minerals.html" class="gf-nav-link">Litijum i kobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Tržišta ugljenika</a><a href="term-commons.html" class="gf-nav-link">Zajednička dobra</a><a href="essay-commons.html" class="gf-nav-link">Između države i tržišta</a><a href="essay-greenwashing.html" class="gf-nav-link">Grinvošing</a><a href="essay-right-to-repair.html" class="gf-nav-link">Pravo na popravku</a><a href="revisions.html" class="gf-nav-link">Šta se nije potvrdilo</a><a href="revision-limits.html" class="gf-nav-link">„Granice rasta“</a><a href="revision-ehrlich.html" class="gf-nav-link">„Populaciona bomba“ Pola Erliha</a><a href="revision-nuclear.html" class="gf-nav-link">Antinuklearni pokret</a><a href="revision-organic.html" class="gf-nav-link">Organska poljoprivreda</a><a href="number-15.html" class="gf-nav-link">Stepen i po</a><a href="number-third.html" class="gf-nav-link">Trećina hrane</a><a href="thing-tomato.html" class="gf-nav-link">Biografija zimskog paradajza</a><a href="thing-battery.html" class="gf-nav-link">Biografija jedne baterije AA</a><a href="thing-server.html" class="gf-nav-link">Biografija jednog serverskog ormana</a><a href="number-embodied.html" class="gf-nav-link">Ugrađena energija kuće</a><a href="essay-small-house.html" class="gf-nav-link">Mala kuća</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">Minijaturna kuća na točkovima</a><a href="essay-yurt.html" class="gf-nav-link">Jurta</a></div></div>
+      <div><div class="gf-col-title">Navigacija</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Početna</a>
+        <a href="about.html" class="gf-nav-link">O projektu</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Ceo sajt na ruskom</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EkoSvest</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

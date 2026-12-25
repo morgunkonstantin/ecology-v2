@@ -209,7 +209,12 @@ def card(lang, page, with_desc=False):
 
 
 def related(lang, page):
-    """Три соседа: сначала из той же группы, затем из остальных."""
+    """Три соседа: сначала из той же группы, затем из остальных. У рубрики — её разборы."""
+    if page == "revisions.html":
+        cases = [p for p in pages_of(lang) if p.startswith("revision-")]
+        return ('<section class="related"><div class="related-inner"><div class="related-label">%s</div>'
+                '<div class="related-grid">%s</div></div></section>'
+                % (UI[lang]["cases"], "".join(card(lang, p) for p in cases)))
     groups = [[p for p in g["pages"]] for g in UI[lang]["groups"]]
     own = next((g for g in groups if page in g), [])
     i = own.index(page) if page in own else 0
@@ -242,7 +247,7 @@ def build_page(lang, page):
     top, foot = chrome(lang, page, src)
     crumb = ('<nav class="breadcrumb" aria-label="%s"><a href="index.html">%s</a> <span class="bc-sep">→</span> '
              '<span class="bc-current">%s</span></nav>' % (ui["crumbs"], ui["home"], e(title)))
-    tail = related(lang, page) if info["kind"] == "article" else ""
+    tail = related(lang, page) if info["kind"] == "article" or page == "revisions.html" else ""
     out = (head(lang, page, title, tr[info["description"]],
                 tr.get(info.get("og_image_alt"), ui["site_title"]), styles_of(lang, src))
            + top + '<main id="content" tabindex="-1">\n' + crumb + body + tail + "\n</main>" + foot)
