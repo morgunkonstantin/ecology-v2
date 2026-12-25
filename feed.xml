@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Fri, 25 Dec 2026 21:11:04 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 21:15:23 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -374,7 +374,7 @@
     <title>Общее как институт</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/term-commons.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/term-commons.html</guid>
-    <description>Хардин описал не общее, а бесхозное. Восемь условий устойчивости по Элинор Остром, третья инстанция помимо рынка и государства — и три возражения, включая отбор выживших.</description>
+    <description>Хардин описал не общее, а бесхозное. Восемь условий устойчивости по Элинор Остром, третья инстанция помимо рынка и государства — и четыре возражения, включая отбор выживших.</description>
     <category>Эссе</category>
     <pubDate>Thu, 30 Jul 2026 09:00:00 +0000</pubDate>
   </item>
