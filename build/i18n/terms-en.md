@@ -6,7 +6,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 1 | **EcoConsciousness** | ЭкоСознание | — the **EcoConsciousness** editors, a column of the Community section ([essay-community-survives](https://morgunkonstantin.github.io/ecology-v2/en/essay-community-survives.html)) | Does the name read well, or does it sound like a wellness brand? |  |
+| 1 | **EcoConsciousness** | ЭкоСознание | — the **EcoConsciousness** editors, the Symptom series · Psychology section ([essay-climate-anxiety-symptom](https://morgunkonstantin.github.io/ecology-v2/en/essay-climate-anxiety-symptom.html)) | Does the name read well, or does it sound like a wellness brand? |  |
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
 | 3 | **What did not hold up** | рубрика «Что не подтвердилось» | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
@@ -277,3 +277,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 129 | **mortared masonry** | кладка на растворе | Dry masonry versus **mortared masonry**, stone as a heat store, why its whole footprint lies in transport, endless reuse, and … ([essay-stone](https://morgunkonstantin.github.io/ecology-v2/en/essay-stone.html)) | Confirm. |  |
 | 130 | **heat store** | тепловой аккумулятор | Where it fits Where stone is local; plinths, walls, **heat stores** inside passive houses. ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Natural? |  |
 | 131 | **Oxheart tomato** | сорт «Бычье сердце» | Eat food that has a name.“A supermarket tomato” is a faceless object.“An **Oxheart** tomato from Mikhail next door, who has been growing tomatoes for fifteen years” is a … ([essay-slow-life](https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-life.html)) | Confirm. |  |
+
+## Added: climate anxiety, van and boat, crisis of education, community
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 132 | **worry that switches us on** | беспокойство, которое включает | … medicalise, Albrecht’s solastalgia and Macy’s active hope: where the line runs between **worry that switches us on** and fear that paralyses. ([essay-climate-anxiety-symptom](https://morgunkonstantin.github.io/ecology-v2/en/essay-climate-anxiety-symptom.html)) | Natural? Or “worry that activates us”? |  |
+| 133 | **van home** | фургон-дом | A **van home** and life on a boat are housing taken to the limit: water in litres, energy in … ([essay-van-boat](https://morgunkonstantin.github.io/ecology-v2/en/essay-van-boat.html)) | Natural? Or “camper van”? |  |
+| 134 | **Roma wagons** | цыганские кибитки | Life in a van is not new either, from **Roma wagons** to post-war camper vans, but it became a conscious mass movement (van life) in the 2010s. ([essay-van-boat](https://morgunkonstantin.github.io/ecology-v2/en/essay-van-boat.html)) | Confirm. |  |
+| 135 | **shared workday** | толока | A yearly **shared workday** in the park. ([essay-community-power](https://morgunkonstantin.github.io/ecology-v2/en/essay-community-power.html)) | Or “work bee”? |  |
+| 136 | **Ringing Cedars movement** | движение «Звенящие кедры» | The settlements of the **Ringing Cedars** movement. ([essay-community-power](https://morgunkonstantin.github.io/ecology-v2/en/essay-community-power.html)) | Confirm. |  |

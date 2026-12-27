@@ -134,7 +134,11 @@
    "essay-slow-life.html": "Slower does not mean lazier",
    "essay-stone.html": "Natural stone",
    "essay-alternative-building.html": "Six ways to build a house differently",
-   "essay-community-survives.html": "What a community needs"
+   "essay-community-survives.html": "What a community needs",
+   "essay-climate-anxiety-symptom.html": "Climate anxiety: illness or good sense?",
+   "essay-van-boat.html": "Van and boat",
+   "essay-crisis-of-education.html": "A crisis of education",
+   "essay-community-power.html": "Nobody saves the planet alone"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -164,10 +168,12 @@
      "essay-biomimicry.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
+     "essay-crisis-of-education.html",
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
      "essay-eco-anxiety.html",
+     "essay-climate-anxiety-symptom.html",
      "essay-kids-eco-anxiety.html",
      "essay-truth-and-climate.html",
      "essay-consciousness-evolution.html",
@@ -183,6 +189,7 @@
      "essay-critical-minerals.html",
      "essay-carbon-markets.html",
      "term-commons.html",
+     "essay-community-power.html",
      "essay-commons.html",
      "essay-community-survives.html",
      "essay-moneyless-year.html",
@@ -216,6 +223,7 @@
     "sub": "What a building costs the planet, how much house a person needs, and how to let the morning in.",
     "pages": [
      "essay-building-technologies.html",
+     "essay-van-boat.html",
      "essay-alternative-building.html",
      "essay-stone.html",
      "number-embodied.html",
@@ -459,7 +467,11 @@
    "essay-slow-life.html": "Sporije ne znači lenje",
    "essay-stone.html": "Prirodni kamen",
    "essay-alternative-building.html": "Šest načina da se kuća izgradi drugačije",
-   "essay-community-survives.html": "Šta je zajednici potrebno"
+   "essay-community-survives.html": "Šta je zajednici potrebno",
+   "essay-climate-anxiety-symptom.html": "Klimatska anksioznost: bolest ili zdrav razum?",
+   "essay-van-boat.html": "Kombi i brod",
+   "essay-crisis-of-education.html": "Kriza obrazovanja",
+   "essay-community-power.html": "Niko ne spasava planetu sam"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -489,10 +501,12 @@
      "essay-biomimicry.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
+     "essay-crisis-of-education.html",
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
      "essay-eco-anxiety.html",
+     "essay-climate-anxiety-symptom.html",
      "essay-kids-eco-anxiety.html",
      "essay-truth-and-climate.html",
      "essay-consciousness-evolution.html",
@@ -508,6 +522,7 @@
      "essay-critical-minerals.html",
      "essay-carbon-markets.html",
      "term-commons.html",
+     "essay-community-power.html",
      "essay-commons.html",
      "essay-community-survives.html",
      "essay-moneyless-year.html",
@@ -541,6 +556,7 @@
     "sub": "Koliko zgrada košta planetu, koliko je kuće čoveku potrebno i kako pustiti jutro unutra.",
     "pages": [
      "essay-building-technologies.html",
+     "essay-van-boat.html",
      "essay-alternative-building.html",
      "essay-stone.html",
      "number-embodied.html",

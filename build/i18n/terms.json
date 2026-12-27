@@ -3495,6 +3495,134 @@
    "ru": "структурный конфликт",
    "question": "Ili „strukturni konflikt“?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "medikalizacij",
+   "term": "medikalizacija",
+   "ru": "медикализация",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "brige koja pokreće",
+   "term": "briga koja pokreće",
+   "ru": "беспокойство, которое включает",
+   "question": "Prirodno? Ruska igra reči „включает“.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "obamrlost",
+   "term": "obamrlost",
+   "ru": "онемение (numbness)",
+   "question": "Ili „otupelost“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "Karolin Hikman",
+   "term": "Karolin Hikman",
+   "ru": "Кэролайн Хикман (Hickman)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "kombi kao kuća",
+   "term": "kombi kao kuća",
+   "ru": "фургон-дом (van)",
+   "question": "Postoji li bolji izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "uskih kanalskih brodova",
+   "term": "uski kanalski brod",
+   "ru": "узкое канальное судно (narrowboat)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "romskih čergi",
+   "term": "romske čerge",
+   "ru": "цыганские кибитки",
+   "question": "Da li je izraz primeren?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "usitnjavanje",
+   "term": "usitnjavanje (znanja)",
+   "ru": "дробление знания",
+   "question": "Ili „fragmentacija“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "iscelitelji, obnovitelji",
+   "term": "iscelitelji, obnovitelji",
+   "ru": "целители, восстановители (Orr)",
+   "question": "Postoji li objavljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "koledžu Oberlin",
+   "term": "koledž Oberlin",
+   "ru": "колледж Оберлин",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "Terbel",
+   "term": "Terbel (Törbel)",
+   "ru": "Тёрбель",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "Ugnežđenost",
+   "term": "ugnežđenost nivoa",
+   "ru": "вложенность уровней",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "Zvonki kedrovi",
+   "term": "„Zvonki kedrovi“",
+   "ru": "движение «Звенящие кедры»",
+   "question": "Kako glasi naslov srpskog izdanja?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "Dejvida Bolijera",
+   "term": "Dejvid Bolijer",
+   "ru": "Дэвид Боллиер (Bollier)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "moba",
+   "term": "moba",
+   "ru": "толока",
+   "question": "Dobar izbor?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klimatska anksioznost, kombi i brod, kriza obrazovanja, zajednica",
+   "find": "Ros Džekson",
+   "term": "Ros Džekson",
+   "ru": "Росс Джексон",
+   "question": "Potvrditi.",
+   "answer": ""
   }
  ],
  "en": [
@@ -4543,6 +4671,46 @@
    "find": "Oxheart",
    "term": "Oxheart tomato",
    "ru": "сорт «Бычье сердце»",
+   "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: climate anxiety, van and boat, crisis of education, community",
+   "find": "worry that switches us on",
+   "term": "worry that switches us on",
+   "ru": "беспокойство, которое включает",
+   "question": "Natural? Or “worry that activates us”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: climate anxiety, van and boat, crisis of education, community",
+   "find": "van home",
+   "term": "van home",
+   "ru": "фургон-дом",
+   "question": "Natural? Or “camper van”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: climate anxiety, van and boat, crisis of education, community",
+   "find": "Roma wagons",
+   "term": "Roma wagons",
+   "ru": "цыганские кибитки",
+   "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: climate anxiety, van and boat, crisis of education, community",
+   "find": "shared workday",
+   "term": "shared workday",
+   "ru": "толока",
+   "question": "Or “work bee”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: climate anxiety, van and boat, crisis of education, community",
+   "find": "Ringing Cedars",
+   "term": "Ringing Cedars movement",
+   "ru": "движение «Звенящие кедры»",
    "question": "Confirm.",
    "answer": ""
   }
