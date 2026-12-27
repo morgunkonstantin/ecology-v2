@@ -2759,6 +2759,142 @@
    "ru": "термосмеситель",
    "question": "Potvrditi.",
    "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "odbacivanje prve vode",
+   "term": "odbacivanje prve vode",
+   "ru": "сброс первой воды (first flush)",
+   "question": "Stručni izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "[Ss]mireni ulaz",
+   "term": "smireni ulaz",
+   "ru": "успокоитель на входе",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "napunjenog voda",
+   "term": "napunjeni vod",
+   "ru": "заряженная линия (charged line)",
+   "question": "Stručni izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "hidrofor",
+   "term": "hidrofor",
+   "ru": "гидроаккумулятор",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "siva voda",
+   "term": "siva voda",
+   "ru": "серые воды",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "[Pp]okrivači tla",
+   "term": "pokrivači tla",
+   "ru": "почвопокровники",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "mečja šapa",
+   "term": "Sosnovskijeva mečja šapa",
+   "ru": "борщевик Сосновского",
+   "question": "Tačan naziv za Heracleum sosnowskyi?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "negundovcem",
+   "term": "negundovac",
+   "ru": "клён ясенелистный (Acer negundo)",
+   "question": "Ustaljen naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "žlezdastim balzaminom",
+   "term": "žlezdasti balzamin",
+   "ru": "недотрога железистая",
+   "question": "Tačan naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "žbunasta petoprsnica",
+   "term": "žbunasta petoprsnica",
+   "ru": "лапчатка кустарниковая",
+   "question": "Tačan naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "lisnjača",
+   "term": "lisnjača",
+   "ru": "листовой перегной",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "trulež korenovog vrata",
+   "term": "trulež korenovog vrata",
+   "ru": "гниль корневой шейки",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "vodokotlić",
+   "term": "vodokotlić",
+   "ru": "бачок унитаза",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "dvostrukim ispiranjem",
+   "term": "dvostruko ispiranje",
+   "ru": "двойной смыв",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "[Gg]eotermaln[ae] toplotn[ae] pump[ae]",
+   "term": "geotermalna toplotna pumpa",
+   "ru": "грунтовый тепловой насос",
+   "question": "Ili „toplotna pumpa zemlja–voda“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "večitom ledu",
+   "term": "večiti led",
+   "ru": "вечная мерзлота",
+   "question": "Ili „permafrost“, „večita zamrzlost“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kišnica, vrt, ušteda vode, obnovljiva energija",
+   "find": "tehničko drvo",
+   "term": "tehničko drvo",
+   "ru": "деловая древесина",
+   "question": "Potvrditi.",
+   "answer": ""
   }
  ],
  "en": [
@@ -3615,6 +3751,46 @@
    "find": "low-flow shower head",
    "term": "low-flow shower head",
    "ru": "экономичная лейка",
+   "question": "Usual term?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rainwater, garden, saving water, renewable energy",
+   "find": "calmed inlet",
+   "term": "calmed inlet",
+   "ru": "успокоитель на входе",
+   "question": "Usual term?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rainwater, garden, saving water, renewable energy",
+   "find": "first flush divert",
+   "term": "first flush diverter",
+   "ru": "сброс первой воды",
+   "question": "Usual in Britain?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rainwater, garden, saving water, renewable energy",
+   "find": "Sosnowsky.s hogweed",
+   "term": "Sosnowsky’s hogweed",
+   "ru": "борщевик Сосновского",
+   "question": "Usual spelling?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rainwater, garden, saving water, renewable energy",
+   "find": "header tank",
+   "term": "header tank",
+   "ru": "верхний бак",
+   "question": "Clear?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rainwater, garden, saving water, renewable energy",
+   "find": "ornamental grasses",
+   "term": "ornamental grasses",
+   "ru": "декоративные злаки",
    "question": "Usual term?",
    "answer": ""
   }

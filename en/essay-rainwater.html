@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-rainwater.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rainwater — EcoConsciousness</title>
+  <meta name="description" content="How to collect and use rainwater: how much a roof gives in different cities of Russia, how the system is built, tanks, first flush diversion, winter and frost, pumps and filters, quality and care.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-rainwater.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-rainwater.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Rainwater">
+  <meta property="og:description" content="How to collect and use rainwater: how much a roof gives in different cities of Russia, how the system is built, tanks, first flush diversion, winter and frost, pumps and filters, quality and care.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/rainwater-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A woman draws water from a barrel under a downpipe; beside it is a vegetable garden with drip irrigation.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+.methods-table{margin:2rem 0;border:1px solid rgba(74,124,89,.15);overflow-x:auto;}
+.methods-row{display:grid;grid-template-columns:180px repeat(4,1fr);gap:0;border-bottom:1px solid rgba(74,124,89,.1);min-width:760px;}
+.methods-row:last-child{border-bottom:none;}
+.methods-row.header{background:var(--ink);}
+.methods-row.header > div{color:var(--sage);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:.9rem 1rem;}
+.methods-row > div{background:var(--paper);padding:.95rem 1rem;font-size:.85rem;color:var(--ink-light);line-height:1.5;border-right:1px solid rgba(74,124,89,.08);}
+.content-section.alt .methods-row > div{background:var(--cream);}
+.methods-row > div:last-child{border-right:none;}
+.methods-row > .method-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.methods-row.header > .method-name{color:var(--sage);font-style:normal;}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.season-card{background:var(--paper);padding:1.8rem 1.5rem;transition:background .25s;display:flex;flex-direction:column;}
+.content-section.alt .season-card{background:var(--cream);}
+.season-card:hover{background:var(--warm);}
+.season-icon{font-size:1.9rem;margin-bottom:.7rem;line-height:1;}
+.season-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink);margin-bottom:.2rem;}
+.season-name em{font-style:italic;color:var(--moss);}
+.season-months{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem;}
+.season-actions{font-size:.83rem;line-height:1.7;color:var(--ink-light);margin-bottom:.8rem;}
+.season-watch{font-size:.78rem;line-height:1.6;color:var(--ink-light);padding-top:.7rem;border-top:1px dashed rgba(74,124,89,.18);margin-top:auto;}
+.season-watch strong{color:var(--rust);font-weight:400;}
+.timeline{margin:2rem 0;position:relative;border-left:1px solid rgba(74,124,89,.2);padding-left:2rem;}
+.timeline-item{margin-bottom:2rem;position:relative;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:.3rem;width:9px;height:9px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 3px var(--paper);}
+.content-section.alt .timeline-item::before{box-shadow:0 0 0 3px var(--cream);}
+.timeline-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.4rem;}
+.timeline-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);margin-bottom:.5rem;line-height:1.3;}
+.timeline-name em{font-style:italic;color:var(--moss);}
+.timeline-desc{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+.timeline-desc em{font-style:italic;color:var(--moss);}
+.case-block{background:var(--ink);padding:4rem 3.5rem;margin:2rem 0;}
+.case-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;}
+.case-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--cream);line-height:1.25;margin-bottom:1.3rem;}
+.case-block h3 em{font-style:italic;color:var(--fern);}
+.case-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;color:rgba(211,230,208,.75);margin-bottom:1rem;}
+.case-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);}
+.case-stat{background:rgba(255,255,255,.04);padding:1.4rem 1.2rem;text-align:center;}
+.case-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--fern);font-weight:300;line-height:1;margin-bottom:.4rem;}
+.case-stat-lbl{font-size:.72rem;color:rgba(211,230,208,.65);line-height:1.5;}
+.case-link{display:inline-flex;align-items:center;gap:.6rem;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fern);text-decoration:none;border-bottom:1px solid rgba(110,168,126,.4);padding-bottom:.3rem;margin-top:1rem;}
+.case-link:hover{border-color:var(--fern);}
+@media(max-width:800px){ .case-inner{grid-template-columns:1fr;gap:2rem;} .case-block{padding:2.5rem 1.5rem;} .seasons-grid{grid-template-columns:1fr 1fr;} .methods-row{grid-template-columns:140px repeat(4,1fr);min-width:660px;} }
+@media(max-width:540px){ .seasons-grid{grid-template-columns:1fr;} .case-stats{grid-template-columns:1fr 1fr;} }
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.cycle-card{background:var(--paper);padding:1.8rem 1.6rem;text-align:center;transition:background .25s;}
+.content-section.alt .cycle-card{background:var(--cream);}
+.cycle-card:hover{background:var(--warm);}
+.cycle-step{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.cycle-icon{font-size:2rem;margin-bottom:.8rem;line-height:1;}
+.cycle-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.5rem;}
+.cycle-name em{font-style:italic;color:var(--moss);}
+.cycle-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.can-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0;}
+.can-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:400;margin-bottom:1rem;}
+.can-col.yes h4{color:var(--moss);}
+.can-col.no h4{color:var(--rust);}
+.can-list{list-style:none;display:flex;flex-direction:column;gap:0;}
+.can-item{font-size:.85rem;line-height:1.6;color:var(--ink-light);padding:.45rem 0;border-bottom:1px dashed rgba(74,124,89,.12);}
+.can-item:last-child{border-bottom:none;}
+.can-item::before{margin-right:.5rem;}
+.can-col.yes .can-item::before{content:'✓';color:var(--fern);}
+.can-col.no .can-item::before{content:'✗';color:var(--rust);}
+.soil-block{background:var(--ink);padding:4rem 3.5rem;margin:3rem 0;}
+.soil-inner{max-width:720px;margin:0 auto;}
+.soil-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;font-style:italic;color:var(--cream);line-height:1.3;margin-bottom:1.5rem;}
+.soil-block h3 em{color:var(--fern);}
+.soil-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(211,230,208,.75);margin-bottom:1.2rem;}
+.soil-block p:last-child{margin-bottom:0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.stat-card{background:var(--paper);padding:1.6rem 1.2rem;text-align:center;}
+.content-section.alt .stat-card{background:var(--cream);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.q-list{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;}
+.q-item{padding:1.2rem 0;border-bottom:1px solid rgba(74,124,89,.1);}
+.q-item:last-child{border-bottom:none;}
+.q-question{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem;font-weight:400;}
+.q-question em{font-style:italic;color:var(--moss);}
+.q-answer{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:800px){ .cycle-grid{grid-template-columns:1fr 1fr;} .can-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .soil-block{padding:2.5rem 1.5rem;} }
+@media(max-width:540px){ .cycle-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+.section-num{font-family:'Cormorant Garamond',serif;font-size:0.85rem;letter-spacing:0.3em;color:var(--moss);margin-bottom:1rem;font-style:italic;}
+.disc-meta{font-family:'Jost',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:var(--ink-light);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(74,124,89,0.15);font-weight:300;line-height:1.7;}
+.content-section p{font-size:1rem;line-height:1.85;color:var(--ink);margin-top:1.2rem;}
+.content-section p strong{color:var(--moss);font-weight:500;}
+.content-section p em{font-style:italic;color:var(--ink-light);}
+.content-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:0.5rem;}
+.content-section h2 em{color:var(--moss);font-style:italic;display:block;}
+</style>
+<style>
+/* ── Источники: единый блок для всех эссе и лабораторий ── */
+.sources{margin:5rem 0 0;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.2);}
+.src-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;margin-bottom:1.6rem;}
+.src-title small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--clay-text);font-weight:400;margin-bottom:.6rem;}
+.src-list{list-style:none;counter-reset:src;padding:0;margin:0;}
+.src-list li{position:relative;padding-left:2.4rem;margin-bottom:1.1rem;font-size:.86rem;
+  line-height:1.7;color:var(--ink-light);}
+.src-list li::before{counter-increment:src;content:counter(src,decimal-leading-zero);
+  position:absolute;left:0;top:.15rem;font-family:'Jost',sans-serif;font-size:.66rem;
+  letter-spacing:.1em;color:var(--sage-text);}
+.src-a{color:var(--ink);}
+/* ── Ссылка на термин глоссария ── */
+a.term{color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text);}
+a.term:hover{border-bottom-style:solid;color:var(--moss);}
+/* ── Вопросы-врезка ── */
+.quiz{background:var(--warm);padding:2.2rem 2.4rem;margin:2.5rem 0;border-left:3px solid var(--moss);}
+.quiz ol{margin:0;padding-left:1.4rem;}
+.quiz li{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.6;
+  color:var(--ink);margin-bottom:.9rem;}
+.quiz li:last-child{margin-bottom:0;}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Rainwater","headline":"Rainwater","description":"How to collect and use rainwater: how much a roof gives in different cities of Russia, how the system is built, tanks, first flush diversion, winter and frost, pumps and filters, quality and care.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/rainwater-og.jpg","author":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-rainwater.html","inLanguage":"ru"},"datePublished":"2026-11-02","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Rainwater","item":"https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../essay-rainwater.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="essay-rainwater.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/essay-rainwater.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">Rainwater</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:50%;">
+  <img src="../assets/img/rainwater-hero-2000.webp"
+       srcset="../assets/img/rainwater-hero-1200.webp 1200w, ../assets/img/rainwater-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="714" fetchpriority="high" decoding="async"
+       alt="A woman draws water from a barrel under a downpipe; beside it is a vegetable garden with drip irrigation.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Practical essay with infographics · Technologies · “A house for its climate” series, part 7</div>
+    <h1>Rainwater:<br><em>from a barrel</em><br>to a system for the whole house</h1>
+    <p class="hero-lead">A barrel under a downpipe is a familiar sight at any Russian country house. But rainwater can do much more than water cucumbers: flush the toilet, wash clothes and, in a rural house without mains water, cover almost all needs. Several tens of tonnes of clean water run off every roof in a year, and usually go into the storm drain or wash away the plot. Let us look at how a rainwater system works, how much can be collected in different cities of Russia, which tank to choose, what to do in winter and when this water can be drunk.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">The main rule</div><div class="meta-value">1 mm of rain on 1 m² of roof = 1 litre of water</div></div>
+    <div><div class="meta-label">How much</div><div class="meta-value">From a 100 m² roof near Moscow, about 50 thousand litres a year</div></div>
+    <div><div class="meta-label">The best use</div><div class="meta-value">Watering, toilet and laundry: wherever drinking water is not needed</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#why" class="active">Why</a> <a href="#how-much">How much to collect</a> <a href="#system">How it works</a> <a href="#roof">Roof and gutters</a> <a href="#tank">Tank</a> <a href="#winter">Winter</a> <a href="#supply">Supplying water</a> <a href="#quality">Quality</a> <a href="#care">Care</a> <a href="#honest">An honest look</a> <a href="#outro">Summary</a>
+</div>
+
+<section class="content-section" id="why">
+  <div style="max-width:820px;">
+    <div class="section-num">00</div>
+    <div class="disc-meta">why collect what falls from the sky for free</div>
+    <h2>Why <em>collect rain</em></h2>
+    <p>Russia is one of the richest countries in the world in fresh water, and it may seem there is no point in collecting rain here. But tap water is not free: it has to be taken from a river or a borehole, purified, pumped to every house and then collected, purified again and discharged. All this takes energy and money. And in the countryside, at country houses and in dry regions, the Volga region, Kalmykia, the steppe north of the Caucasus, there is often simply little water in summer: wells run low, boreholes are expensive, and watering is needed precisely in the driest weeks.</p>
+    <p>The Australian guide Your Home, on which we draw in the “A house for its climate” series, lists the benefits of collecting rainwater:</p>
+    <ul class="ar-list">
+      <li><b>Smaller water bills.</b> Depending on tank size and climate, the use of mains water can be cut right down to zero.</li>
+      <li><b>A reserve for times of restrictions and cut-offs.</b> This matters for country house settlements too, where pressure in the shared water main falls in summer.</li>
+      <li><b>Less load on the water supply and rivers.</b> Less has to be taken, purified and pumped.</li>
+      <li><b>Less storm runoff.</b> Water from the roof does not rush into the drains and ravines, so there is less flooding and erosion. We wrote about this role of rainwater in the city in the essay <a href="essay-sponge-city.html">“The city that drinks the rain”</a>.</li>
+      <li><b>A healthy garden.</b> Soft rainwater without chlorine is better for watering than hard well or mains water.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="content-section alt" id="how-much">
+  <div style="max-width:880px;">
+    <div class="section-num">01</div>
+    <div class="disc-meta">simple arithmetic</div>
+    <h2>How much water <em>can be collected</em></h2>
+    <p>The calculation is very simple: 1 mm of precipitation falling on 1 m² of roof gives 1 litre of water. So the yearly volume is the plan area of the roof (not the area of the slopes but the area the house covers on the ground) multiplied by the yearly precipitation. Some water is lost to evaporation, splashing and the first flush, so the result is also multiplied by about 0.8.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">How much water a 100 m² roof gives in a year, thousand litres</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Sochi<small>≈ 1,700 mm a year</small></div><div class="ar-row-b"><div class="ar-fill" style="width:100%;background:#4a7c59"></div></div><div class="ar-row-v">≈ 135</div></div>
+        <div class="ar-row"><div class="ar-row-l">Vladivostok<small>≈ 850 mm</small></div><div class="ar-row-b"><div class="ar-fill" style="width:50%;background:#6ea87e"></div></div><div class="ar-row-v">≈ 68</div></div>
+        <div class="ar-row"><div class="ar-row-l">Moscow<small>≈ 700 mm</small></div><div class="ar-row-b"><div class="ar-fill" style="width:41%;background:#6e8fa8"></div></div><div class="ar-row-v">≈ 56</div></div>
+        <div class="ar-row"><div class="ar-row-l">Saint Petersburg<small>≈ 650 mm</small></div><div class="ar-row-b"><div class="ar-fill" style="width:38%;background:#6e8fa8"></div></div><div class="ar-row-v">≈ 52</div></div>
+        <div class="ar-row"><div class="ar-row-l">Novosibirsk<small>≈ 450 mm</small></div><div class="ar-row-b"><div class="ar-fill" style="width:27%;background:#b8924a"></div></div><div class="ar-row-v">≈ 36</div></div>
+        <div class="ar-row"><div class="ar-row-l">Volgograd<small>≈ 380 mm</small></div><div class="ar-row-b"><div class="ar-fill" style="width:22%;background:#c4956a"></div></div><div class="ar-row-v">≈ 30</div></div>
+        <div class="ar-row"><div class="ar-row-l">Astrakhan<small>≈ 230 mm</small></div><div class="ar-row-b"><div class="ar-fill" style="width:14%;background:#c5364a"></div></div><div class="ar-row-v">≈ 18</div></div>
+      </div>
+      <div class="ar-cap">The editors’ calculation: plan area of the roof × yearly precipitation × 0.8 · precipitation is the long-term average, rounded · part of the yearly precipitation falls as snow and does not reach the tank</div>
+    </div>
+    <p>For comparison: a family of four in a city flat uses about 180–200 thousand litres of water a year. So the rainwater from the roof of a private house near Moscow is enough to cover a little over a quarter of all consumption, roughly as much as goes on flushing the toilet. On the Black Sea coast the rain is enough for much more.</p>
+    <p>For Russia one more circumstance matters: a considerable part of precipitation falls in winter as snow, and snow does not run into the tank. On the other hand, the summer peak of precipitation in most of the country coincides happily with the watering season. So in practice rainwater is most often used here from April to October.</p>
+  </div>
+</section>
+
+<section class="content-section" id="system">
+  <div style="max-width:880px;">
+    <div class="section-num">02</div>
+    <div class="disc-meta">the path of a drop from roof to tap</div>
+    <h2>How <em>the system works</em></h2>
+    <p>Any rainwater system, from a barrel at a country house to a system for the whole home, consists of four parts: a roof with gutters, devices that clean the water at the inlet, a tank, and a system for supplying water to where it is used.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">What a rainwater system consists of</div>
+      <div class="ar-scroll">
+      <svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a roof with a gutter and leaf mesh, a downpipe, a leaf catcher, a first flush diverter, a tank with a calmed inlet, an overflow with a mosquito-proof flap and a sediment drain tap, a pump, a filter, and supply to the toilet, washing machine and garden" style="width:100%;height:auto;display:block;">
+        <g font-family="Jost,sans-serif" font-size="12" fill="#1c2b1e">
+          <path d="M40 120 L170 50 L300 120" fill="none" stroke="#8a6a3e" stroke-width="5" stroke-linejoin="round"/>
+          <rect x="60" y="120" width="220" height="160" fill="#faf6ef" stroke="#3d5240" stroke-width="2"/>
+          <path d="M296 118 H330 V128 H296" fill="#6e8fa8"/>
+          <path d="M318 128 V170" stroke="#6e8fa8" stroke-width="7"/>
+          <rect x="308" y="170" width="22" height="18" fill="#b8924a"/>
+          <path d="M318 188 V200 H360" stroke="#6e8fa8" stroke-width="7" fill="none"/>
+          <rect x="350" y="200" width="16" height="70" fill="#c4956a"/>
+          <path d="M358 200 V190 H420 V210" stroke="#6e8fa8" stroke-width="7" fill="none"/>
+          <rect x="400" y="210" width="140" height="80" rx="8" fill="#a8b8c8" stroke="#3d5240" stroke-width="2"/>
+          <path d="M540 225 H570" stroke="#6e8fa8" stroke-width="5"/>
+          <rect x="420" y="282" width="10" height="16" fill="#8a6a3e"/>
+          <path d="M520 270 H600 V250" stroke="#4a7c59" stroke-width="5" fill="none"/>
+          <rect x="590" y="232" width="24" height="18" fill="#4a7c59"/>
+          <path d="M614 241 H660 V150 H700" stroke="#4a7c59" stroke-width="5" fill="none"/>
+          <rect x="640" y="180" width="16" height="22" fill="#b8924a"/>
+          <text x="80" y="40">leaf mesh on the gutter</text>
+          <path d="M150 44 L300 112" stroke="#5b4636" stroke-dasharray="3 3"/>
+          <text x="336" y="160">leaf catcher</text>
+          <text x="344" y="226" font-size="11" text-anchor="end">first</text><text x="344" y="240" font-size="11" text-anchor="end">flush</text><text x="344" y="254" font-size="11" text-anchor="end">diverter</text>
+          <text x="470" y="256">tank</text>
+          <text x="556" y="192" font-size="11">overflow</text><text x="556" y="206" font-size="11">with flap</text>
+          <text x="360" y="316" font-size="11">sediment drain tap</text>
+          <text x="546" y="262" font-size="11">pump</text>
+          <text x="672" y="196" font-size="11">filter</text>
+          <text x="666" y="120">toilet,</text><text x="666" y="134">laundry, watering</text>
+        </g>
+      </svg>
+      </div>
+      <div class="ar-cap">The editors’ diagram from the description in Your Home · for watering at a country house a tank with a mesh and a tap is enough; a pump, a filter and first flush diversion are needed for using the water indoors</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="roof">
+  <div style="max-width:820px;">
+    <div class="section-num">03</div>
+    <div class="disc-meta">the cleaner the roof, the cleaner the water</div>
+    <h2>Roof, gutters <em>and the first water</em></h2>
+    <p>Rainwater can be collected from almost any roof; the question is what it is needed for.</p>
+    <ul class="ar-list">
+      <li><b>For watering</b> almost any roofing will do. The exception is old uncoated asbestos cement sheets: their dust is dangerous, and water from them is not fit even for a vegetable garden. Gutters should slope towards the outlets and preferably have a leaf mesh.</li>
+      <li><b>For the toilet and laundry</b> it is also necessary that no branches overhang the roof, that the roof and gutters are cleaned before the system is connected, and that the gutters have a good mesh or the downpipe a leaf catcher.</li>
+      <li><b>For drinking</b> the rules are stricter still: do not collect from sections with lead fittings, asbestos or old paint with harmful pigments, nor where fields are sprayed nearby or chemical plants are at work. The best roofing for drinking water is metal with a safe coating, clay tiles and glass.</li>
+    </ul>
+    <p><strong>Leaf catcher.</strong> If the gutters have no mesh, a sloping screen is fitted on the downpipe; it throws the leaves aside and does not let them clog the tank. It is placed above the tank inlet but where it is easy to reach for cleaning.</p>
+    <p><strong>First flush diversion.</strong> The first rain after a dry spell washes dust, pollen, bird droppings and soot off the roof. A first flush diverter intercepts this first portion and keeps it out of the tank: it either collects it in a separate pipe and then slowly lets it out onto the lawn, or leads it aside and closes. The Your Home guide advises allowing about 10 litres for every 50 m² of roof. For drinking water it is a must, for water used indoors very desirable, and for watering it mainly saves you from cleaning sediment out of the tank often. In Russian cities, where there is a lot of soot and road dust on roofs, this simple device is especially useful.</p>
+  </div>
+</section>
+
+<section class="content-section" id="tank">
+  <div style="max-width:880px;">
+    <div class="section-num">04</div>
+    <div class="disc-meta">size, material and shape</div>
+    <h2>Which <em>tank</em> to choose</h2>
+    <p>The size of the tank depends on what the water will be used for, how much of it is consumed, what area of roof drains into it, how the rain is spread over the year and how reliable you want the reserve to be. The more uneven the rainfall, the larger the tank needed to get through dry weeks.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Approximate tank volume</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th>Purpose</th><th>Volume</th><th>Comment</th></tr></thead>
+        <tbody>
+          <tr><td>Watering a small vegetable garden at a country house</td><td>200–1,000 l</td><td>one or several barrels under each downpipe</td></tr>
+          <tr><td>Watering an orchard and vegetable garden of 600–1,000 m²</td><td>2,000–5,000 l</td><td>a tank with a tap and a pump for the hose</td></tr>
+          <tr><td>Toilet and a small garden, a family of 4</td><td>2,000–3,000 l</td><td>from Your Home, where there is mains water</td></tr>
+          <tr><td>Toilet, laundry and garden</td><td>3,000–5,000 l</td><td>from Your Home</td></tr>
+          <tr><td>All the needs of the house</td><td>5,000–20,000 l and more</td><td>from Your Home; in Russia, allow for the tank hardly filling in winter</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">For four people with evenly spread rain · with seasonal rainfall and no mains water a considerably larger tank is needed</div>
+    </div>
+    <p><strong>Materials.</strong> Plastic (polyethylene) tanks are strong, light and inexpensive, and some are designed to be buried. Concrete ones are the strongest and most fire-resistant and can be cast on the spot in any shape. Steel ones are made of stainless steel or galvanised steel with a polymer lining; they are set on a concrete slab or base. For drinking water all materials must be food-grade. And any above-ground tank is worth shading: in the sun algae grow in it faster.</p>
+    <p><strong>Shapes.</strong> Round above-ground tanks are the cheapest per litre. For cramped plots there are slim tanks that stand along a wall or fence, modular wall tanks (the most expensive), underground tanks, which save space and collect water from the whole roof, and flexible bladder tanks, which fit even into a crawl space 60 cm high. For a Russian country house a good solution is often an underground tank below the frost line or an above-ground tank that is drained for the winter.</p>
+    <p><strong>Details of the tank.</strong> The inlet has a mosquito mesh that is easy to take off and clean. The overflow, if it opens to the outside, has a flap that keeps out insects and small animals. At the bottom there is a separate tap for draining sediment. For drinking water the outlet is set 10 cm above the bottom, or a floating intake is used that takes water from just below the surface, where it is cleanest. It is better for water to enter the tank through a “calmed inlet”, a bent pipe that delivers it to the bottom without stirring up the sediment.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="winter">
+  <div style="max-width:820px;">
+    <div class="section-num">05</div>
+    <div class="disc-meta">what the Australian guide does not cover</div>
+    <h2>Winter <em>and frost</em></h2>
+    <p>In Australia tanks stand outdoors all year round. In Russia the main enemy of a rainwater system is frost: freezing water bursts barrels, pipes, pumps and diverters.</p>
+    <ul class="ar-list">
+      <li><b>A seasonal system.</b> The simplest option for a country house: the tank works from April to October, and in autumn it is completely drained, disconnected from the downpipe, rinsed and left open or turned upside down. The pump and hoses are put away in the warm. For the winter the downpipe is directed past the tank, onto the paving around the house or into a drain.</li>
+      <li><b>An underground tank.</b> If the tank is buried below the frost line (1.2–1.5 m in central Russia, deeper in Siberia) and the pipes leading to it are laid with a slope towards the tank or insulated, the system can work all year round. This is a good option for a house where water is needed for the toilet and laundry.</li>
+      <li><b>A tank in the house.</b> A tank in a heated basement, semi-basement or utility room is safe from frost. It needs only a tray and a drain in case of overflow.</li>
+      <li><b>Meltwater.</b> When snow melts off the roof in spring it gives a lot of water in a short time. If the tank is designed for it, you can start the season with a full one. But the first meltwater, in which all the winter’s soot from the roof has gathered, is best sent past the tank.</li>
+    </ul>
+    <p>For underground systems in which the pipe from the downpipe goes down below ground and then rises to the tank inlet, the guide describes the “charged line” arrangement: the water rises to the tank through the pressure of the column of water in the pipe. In a cold climate it must be possible to empty such a line for the winter, or the water standing in it will freeze.</p>
+  </div>
+</section>
+
+<section class="content-section" id="supply">
+  <div style="max-width:820px;">
+    <div class="section-num">06</div>
+    <div class="disc-meta">by gravity or by pump</div>
+    <h2>How to bring water <em>to the tap</em></h2>
+    <p><strong>Gravity.</strong> The most reliable and quietest way, with no electricity. A tank on a stand or a tap near its bottom gives enough pressure to fill a watering can or slowly water beds further down the slope. If the tank stands 15 metres above the house the pressure is enough for all needs, but such differences in height are rare. At a lesser height there is not enough pressure for modern mixer taps, a washing machine or a gas water heater.</p>
+    <p><strong>A header tank.</strong> A small tank is placed in the attic, and a low-power pump transfers water to it from the main tank. From there the water flows by gravity. Such systems use less energy than a pump that maintains pressure constantly, but the pressure in them is low, and the pipes in the house have to be sized for it.</p>
+    <p><strong>A pump.</strong> To use rainwater like ordinary mains water you need a pump that creates almost the same pressure as the mains. A submersible pump in the tank saves space and is almost silent; an external one is usually cheaper but needs shelter from the weather and sound insulation. The most energy-saving control arrangement is a pressure tank with a mechanical pressure switch: the pump starts less often and runs at its optimal mode.</p>
+    <p><strong>Switching to the mains.</strong> If the house has mains water as well, a special control unit switches the supply to it by itself when the tank empties: a float in the tank gives the signal. So the toilet and washing machine are never left without water.</p>
+    <p><strong>Filters.</strong> For watering no filters are needed. For a water heater and washing machine a mechanical filter (about 20 microns) is useful and, if the water is dark from leaves, a filter for tannins. For drinking taps a fine filter of less than 1 micron and disinfection are needed as well. Filters reduce the pressure, so they are taken into account when choosing the pump, and the cartridges are changed on schedule.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="quality">
+  <div style="max-width:880px;">
+    <div class="section-num">07</div>
+    <div class="disc-meta">what kind of water is needed for what</div>
+    <h2>Water quality <em>and safety</em></h2>
+    <p>The requirements for water depend on what it is used for. The Your Home guide gives a convenient table.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">What kind of water is needed for different purposes</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th>Use</th><th>Clear</th><th>No smell</th><th>Low in dissolved salts</th><th>Free of microbes, toxins and heavy metals</th></tr></thead>
+        <tbody>
+          <tr><td>Watering the garden and lawn</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><td>Flushing the toilet</td><td>yes</td><td>yes</td><td>—</td><td>—</td></tr>
+          <tr><td>Laundry</td><td>yes</td><td>yes</td><td>—</td><td>—</td></tr>
+          <tr><td>Shower and bath</td><td>yes</td><td>yes</td><td>yes</td><td>—</td></tr>
+          <tr><td>Drinking and cooking</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">After the Your Home guide (Australian Government), Rainwater section</div>
+    </div>
+    <ul class="ar-list">
+      <li><b>Drink with caution.</b> If there is mains water it is better to drink and cook with that: it has been purified and disinfected. Drinking and food are only a small part of consumption, so the saving here is small while the risks are real. Rainwater may contain intestinal parasites from bird droppings, and in cities lead, soot and other air pollutants. If rainwater is the only source, the system must be designed for drinking, and the water should be filtered and disinfected, especially for children, older people and people with weakened immunity.</li>
+      <li><b>Mosquitoes.</b> An open barrel is an ideal incubator for mosquitoes. The inlet and overflow of the tank must be closed with a fine mesh, and barrels at a country house with lids.</li>
+      <li><b>Protecting the mains.</b> If the rainwater system is connected to the mains (for example, for a backup supply), rainwater must not be allowed to get into the public network. For this a check valve is installed or a visible air gap is made: mains water is fed into the tank from above, across an open space.</li>
+      <li><b>Children and tanks.</b> Open containers of water are dangerous for small children. The hatches of underground tanks and the lids of barrels must close securely.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="content-section" id="care">
+  <div style="max-width:880px;">
+    <div class="section-num">08</div>
+    <div class="disc-meta">a little attention once a month</div>
+    <h2>Caring <em>for the system</em></h2>
+    <div class="ar-panel">
+      <div class="ar-sub">Maintenance calendar</div>
+      <div class="ar-grid ar-g4">
+        <div class="ar-card" style="--c:#6ea87e"><div class="ar-card-h">Every month</div><ul><li>clean the meshes at the tank inlet and outlet</li><li>clean the leaf catchers</li><li>empty and rinse the first flush diverter</li></ul></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-h">Once a year</div><ul><li>inspect and clean the roof and gutters</li><li>check and replace the filters</li><li>prune branches above the roof</li></ul></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-h">In autumn and spring</div><ul><li>in autumn, drain above-ground tanks and pumps and disconnect them from the downpipe</li><li>in spring, rinse, reconnect and send the first meltwater past the tank</li></ul></div>
+        <div class="ar-card" style="--c:#8a6a3e"><div class="ar-card-h">Every 3–5 years</div><ul><li>drain the sediment from the bottom of the tank</li><li>the pump: servicing or replacement after about 10 years</li></ul></div>
+      </div>
+      <div class="ar-cap">From Your Home recommendations, supplemented by the editors for the Russian climate</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="honest">
+  <div style="max-width:820px;">
+    <div class="section-num">09</div>
+    <div class="disc-meta">criticism of the topic</div>
+    <h2>An honest <em>look</em></h2>
+    <p><strong>In a city with cheap water it takes long to pay off.</strong> Water tariffs in most Russian cities are low, and a full system for the toilet and laundry, with a pump, filters and an underground tank, takes years to pay for itself. Its point is rather reliability, less storm runoff and a careful attitude to the resource. Barrels for watering at a country house, on the other hand, pay off in one season.</p>
+    <p><strong>Winter halves the benefit.</strong> Because of snow and frost, in most of Russia the system works for half the year. This should be borne in mind when comparing with Australian figures for savings.</p>
+    <p><strong>For drinking, the mains is more reliable.</strong> Enthusiasm for “drinking only water from the sky” is not worth the risks: in cities rainwater gathers pollution from the air and roofs. To be drunk it has to be purified seriously.</p>
+    <p><strong>Not only a tank.</strong> Sometimes the best thing to do with rainwater is to let it soak into the plot: a rain garden, a gravel trench, permeable paths in place of asphalt. This replenishes groundwater and needs neither tanks nor pumps.</p>
+  </div>
+</section>
+
+<section class="content-section" id="outro">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <h2>Summary: <em>every roof is a small catchment</em></h2>
+    <p>Tens of thousands of litres of clean water run off every roof in a year. Collected in a tank, it can water the garden, flush the toilet, wash clothes and, in a rural house without mains water, cover almost all needs. The system is simple: a roof with mesh on the gutters, diversion of the first dirty water, a tank protected from mosquitoes and, if necessary, a pump and filters. In the Russian climate you only need to remember about winter: drain above-ground tanks or bury them below the frost line. There is no need to drink rainwater if you have mains water, but everything else it does splendidly.</p>
+    <p>The next article of the series is about saving water in the home: taps, showers, toilets, washing machines and leaks.</p>
+    <p style="margin-top:2rem;">Read also: <a href="essay-water-wise-garden.html">A garden without extra water: lawn, mulch and drip irrigation</a> · <a href="essay-sponge-city.html">The city that drinks the rain</a> · <a href="essay-virtual-water.html">Virtual water: how much of it is hidden in a plate</a> · <a href="../essay-dacha-compost.html" hreflang="ru">Compost at the country house: from a heap to a warm bed</a> · <a href="essay-design-climate.html">Designing for the climate: from Sochi to Yakutsk</a> · <a href="../essay-earthship.html" hreflang="ru">Earthship: a house that needs no networks</a></p>
+    <div class="sources">
+      <div class="src-title"><small>Sources</small>What the text is based on</div>
+      <ol class="src-list" id="src">
+        <li>Your Home: Australia's guide to environmentally sustainable homes (Australian Government): Rainwater (P. Dupont, S. Shackel; updated by J. Caley, 2013).</li>
+        <li>Australian Government Department of Health. Guidance on use of rainwater tanks.</li>
+        <li><span class="src-a">Coombes P., Kuczera G.</span> (2001). Rainwater tank design for water supply and stormwater management.</li>
+        <li>McQuire S. (2007). Water Not Down the Drain: A Guide to Using Rainwater and Greywater at Home. Alternative Technology Association.</li>
+        <li>SP 131.13330.2020 “Building Climatology” (Russian building code): data on precipitation and frost depth.</li>
+        <li>WHO (2011). Guidelines for Drinking-water Quality, 4th ed.: section on rainwater.</li>
+      </ol>
+    </div>
+    <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
+      — the EcoConsciousness editors, Technologies section
+    </div>
+  </div>
+</section>
+
+<style>
+.ar-panel{background:var(--warm);border:1px solid rgba(74,124,89,.18);padding:1.6rem 1.4rem 1.1rem;margin:1.8rem 0;}
+.ar-sub{font-family:'Jost',sans-serif;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1rem;text-align:center;}
+.ar-cap{font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.08em;color:var(--sage-text,#6b8a70);text-align:center;margin-top:.9rem;line-height:1.6;}
+.ar-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.ar-list{list-style:none;padding:0;margin:1.2rem 0;}
+.ar-list li{padding:.7rem 0 .7rem 1.1rem;border-left:2px solid var(--fern);margin-bottom:.6rem;line-height:1.75;}
+.ar-rows{display:flex;flex-direction:column;gap:.65rem;}
+.ar-row{display:grid;grid-template-columns:200px 1fr 84px;align-items:center;gap:.9rem;}
+.ar-row-l{font-size:.85rem;color:var(--ink);line-height:1.35;}
+.ar-row-l small{display:block;color:var(--ink-light);font-size:.72rem;}
+.ar-row-b{background:rgba(74,124,89,.08);height:24px;border-radius:2px;overflow:hidden;}
+.ar-fill{height:100%;}
+.ar-row-v{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);text-align:right;}
+.ar-grid{display:grid;gap:.6rem;}
+.ar-g2{grid-template-columns:repeat(2,1fr);}.ar-g3{grid-template-columns:repeat(3,1fr);}.ar-g4{grid-template-columns:repeat(4,1fr);}
+.ar-card{background:var(--paper);border:1px solid rgba(74,124,89,.22);border-top:4px solid var(--c,#6ea87e);padding:.85rem .95rem;}
+.ar-card-n{font-family:'Cormorant Garamond',serif;font-size:1.7rem;line-height:1;color:var(--c,#4a7c59);}
+.ar-card-h{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin:.25rem 0 .3rem;line-height:1.25;}
+.ar-card-d{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card ul{margin:.2rem 0 0;padding-left:1.05rem;font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card li{margin-bottom:.25rem;}
+.ar-dark{background:#4a7c59;border-color:#4a7c59;}
+.ar-dark .ar-card-n{color:#d3e6d0;}.ar-dark .ar-card-h{color:#faf6ef;}.ar-dark .ar-card-d,.ar-dark ul{color:rgba(250,246,239,.85);}
+.ar-warn{background:#f3e5dc;border-color:rgba(122,79,46,.3);--c:#7a4f2e;}
+.ar-table{width:100%;border-collapse:collapse;font-size:.8rem;line-height:1.45;min-width:620px;}
+.ar-table th{font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);text-align:left;padding:.5rem .6rem;border-bottom:1px solid rgba(74,124,89,.3);font-weight:500;}
+.ar-table td{padding:.55rem .6rem;border-bottom:1px solid rgba(74,124,89,.12);color:var(--ink-light);vertical-align:top;}
+.ar-table th,.ar-table td{overflow-wrap:normal;word-break:normal;}
+.ar-table td:first-child{color:var(--ink);font-weight:500;}
+.ar-stack{display:flex;height:46px;border-radius:3px;overflow:hidden;font-family:'Jost',sans-serif;font-size:.74rem;color:#faf6ef;}
+.ar-stack>div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 .25rem;}
+.ar-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin-top:.7rem;font-size:.74rem;color:var(--ink-light);}
+.ar-legend span{display:inline-flex;align-items:center;gap:.4rem;}
+.ar-legend i{display:inline-block;width:12px;height:12px;}
+.ar-check{margin:0;padding-left:1.4rem;}
+.ar-check li{margin-bottom:.6rem;line-height:1.6;font-size:.9rem;color:var(--ink-light);}
+.ar-check b{color:var(--ink);font-weight:500;}
+.ar-months{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;}
+.ar-m{background:var(--paper);border:1px solid rgba(74,124,89,.2);border-top:4px solid var(--c,#6ea87e);padding:.6rem .65rem;font-size:.72rem;line-height:1.45;color:var(--ink-light);}
+.ar-m b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:500;color:var(--ink);margin-bottom:.15rem;}
+.ar-h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem;color:var(--ink);}
+@media(max-width:860px){ .ar-g4{grid-template-columns:repeat(2,1fr);} .ar-g3{grid-template-columns:repeat(2,1fr);} .ar-months{grid-template-columns:repeat(3,1fr);} }
+@media(max-width:700px){
+  .ar-scroll svg{min-width:620px;}
+  .ar-row{grid-template-columns:1fr 76px;}
+  .ar-row-l{grid-column:1 / -1;}
+  .ar-g2,.ar-g3,.ar-g4{grid-template-columns:1fr;}
+  .ar-months{grid-template-columns:repeat(2,1fr);}
+  .ar-stack{font-size:.62rem;}
+}
+</style>
+
+<section class="related"><div class="related-inner"><div class="related-label">Read on</div><div class="related-grid"><a href="essay-water-saving.html" class="related-card"><img class="card-thumb" src="../assets/img/water-saving-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">Saving water</div></a><a href="essay-water-wise-garden.html" class="related-card"><img class="card-thumb" src="../assets/img/water-wise-garden-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">A garden without extra water</div></a><a href="essay-construction-waste.html" class="related-card"><img class="card-thumb" src="../assets/img/construction-waste-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">Building without a mountain of rubbish</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Texts</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">The Aral and the Zone</a><a href="place-curonian.html" class="gf-nav-link">The Curonian Spit</a><a href="place-kola.html" class="gf-nav-link">Monchegorsk and Nikel</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadsky</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin in Siberia</a><a href="term-shifting-baseline.html" class="gf-nav-link">Shifting baseline</a><a href="essay-place-based.html" class="gf-nav-link">Gary Snyder’s six questions</a><a href="term-hyperobject.html" class="gf-nav-link">Hyperobject</a><a href="term-conviviality.html" class="gf-nav-link">Conviviality</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgia</a><a href="essay-eco-anxiety.html" class="gf-nav-link">What happens to us</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Eco-anxiety in children</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Truth and ecology</a><a href="essay-consciousness-evolution.html" class="gf-nav-link">The evolution of consciousness</a><a href="essay-network-states.html" class="gf-nav-link">Network states</a><a href="essay-doughnut.html" class="gf-nav-link">Doughnut economics</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Where the dirt went</a><a href="essay-critical-minerals.html" class="gf-nav-link">Lithium and cobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Carbon markets</a><a href="term-commons.html" class="gf-nav-link">The commons</a><a href="essay-commons.html" class="gf-nav-link">Between state and market</a><a href="essay-greenwashing.html" class="gf-nav-link">Greenwashing</a><a href="essay-right-to-repair.html" class="gf-nav-link">The right to repair</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">A dispute about decoupling</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Raworth and the official</a><a href="essay-carbon-offsets.html" class="gf-nav-link">An honest offset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument or signboard</a><a href="revisions.html" class="gf-nav-link">What did not hold up</a><a href="revision-limits.html" class="gf-nav-link">The Limits to Growth</a><a href="revision-ehrlich.html" class="gf-nav-link">Paul Ehrlich’s Population Bomb</a><a href="revision-nuclear.html" class="gf-nav-link">The anti-nuclear movement</a><a href="revision-organic.html" class="gf-nav-link">Can organic farming feed the world?</a><a href="number-15.html" class="gf-nav-link">One and a half degrees</a><a href="number-third.html" class="gf-nav-link">A third of all food</a><a href="thing-tomato.html" class="gf-nav-link">Biography of a winter tomato</a><a href="thing-battery.html" class="gf-nav-link">Biography of an AA battery</a><a href="thing-server.html" class="gf-nav-link">Biography of a server rack</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biography of a jacket</a><a href="essay-building-technologies.html" class="gf-nav-link">What to build from and how</a><a href="number-embodied.html" class="gf-nav-link">The embodied energy of a house</a><a href="essay-small-house.html" class="gf-nav-link">The small house</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">A tiny house on wheels</a><a href="essay-yurt.html" class="gf-nav-link">The yurt</a><a href="essay-clay-earth.html" class="gf-nav-link">Clay and earth</a><a href="essay-wood-clt.html" class="gf-nav-link">Wood and CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Morning light</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modular house</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame house</a><a href="essay-passive-design.html" class="gf-nav-link">Passive design</a><a href="essay-cob.html" class="gf-nav-link">Cob</a><a href="essay-straw-bale.html" class="gf-nav-link">Straw bales</a><a href="essay-design-climate.html" class="gf-nav-link">Designing for the climate</a><a href="essay-passive-heating.html" class="gf-nav-link">Passive heating</a><a href="essay-passive-cooling.html" class="gf-nav-link">Passive cooling</a><a href="essay-hempcrete.html" class="gf-nav-link">Hempcrete</a><a href="essay-earth-shelter.html" class="gf-nav-link">Earth-sheltered house</a><a href="essay-vernacular.html" class="gf-nav-link">Vernacular architecture</a><a href="essay-renewable-energy.html" class="gf-nav-link">Home renewable energy</a><a href="essay-rooftop-solar.html" class="gf-nav-link">Solar panels on the roof</a><a href="essay-hot-water.html" class="gf-nav-link">Hot water</a><a href="essay-rainwater.html" class="gf-nav-link">Rainwater</a><a href="essay-water-saving.html" class="gf-nav-link">Saving water</a><a href="essay-water-wise-garden.html" class="gf-nav-link">A garden without extra water</a><a href="essay-construction-waste.html" class="gf-nav-link">Building without rubbish</a><a href="essay-heritage-buildings.html" class="gf-nav-link">The greenest building</a><a href="essay-keeling-curve.html" class="gf-nav-link">The Keeling Curve</a><a href="essay-carbon-cycle.html" class="gf-nav-link">The carbon cycle</a><a href="essay-emissions-map.html" class="gf-nav-link">The map of emissions</a><a href="essay-clean-electricity.html" class="gf-nav-link">Clean electricity</a><a href="essay-diet-carbon.html" class="gf-nav-link">The footprint of a plate</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtual water</a><a href="essay-bread.html" class="gf-nav-link">Bread</a><a href="essay-flight-carbon.html" class="gf-nav-link">The plane in the room</a><a href="essay-slow-travel.html" class="gf-nav-link">Thirty days in one place</a><a href="essay-carbon-budget.html" class="gf-nav-link">A personal carbon budget</a><a href="essay-seasonal-food.html" class="gf-nav-link">Food of season and place</a><a href="essay-trees-air.html" class="gf-nav-link">A tree made of air</a><a href="essay-trees-carbon.html" class="gf-nav-link">Trees: a living pump</a><a href="essay-mycorrhiza.html" class="gf-nav-link">How a forest works</a><a href="essay-forest-activism.html" class="gf-nav-link">Forest activism</a><a href="essay-planetary-health.html" class="gf-nav-link">Human health and the planet</a><a href="essay-heat-health.html" class="gf-nav-link">Heat and health</a><a href="essay-forest-medicine.html" class="gf-nav-link">The forest as medicine</a><a href="essay-sponge-city.html" class="gf-nav-link">The city that drinks the rain</a><a href="essay-living-soil.html" class="gf-nav-link">Soil is alive</a><a href="essay-compost-return.html" class="gf-nav-link">The arrow back</a><a href="essay-apartment-compost.html" class="gf-nav-link">Compost in a flat</a><a href="glossary.html" class="gf-nav-link">Glossary</a><a href="method.html" class="gf-nav-link">How these texts are made</a><a href="lab-hyperobject-room.html" class="gf-nav-link">A hyperobject in one room</a><a href="lab-illich-benyus.html" class="gf-nav-link">Illich and Benyus</a><a href="lab-illich-social.html" class="gf-nav-link">Illich and the developer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">The aletheia of plastic</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Heidegger and the mall builder</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton versus Raworth</a><a href="lab-15min-city.html" class="gf-nav-link">A day in a 15-minute city</a><a href="lab-bateson-gpt.html" class="gf-nav-link">Bateson versus ChatGPT</a><a href="lab-benyus-engineer.html" class="gf-nav-link">Benyus and the oil engineer</a></div></div>
+      <div><div class="gf-col-title">Navigation</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Home</a>
+        <a href="about.html" class="gf-nav-link">About</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EcoConsciousness</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

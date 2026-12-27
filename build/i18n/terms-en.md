@@ -211,7 +211,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 96 | **default electricity supplier** | гарантирующий поставщик | … connection has to be arranged with the network company and a contract signed with the **default electricity supplier**, and the meter must be able to record energy in both directions. ([essay-rooftop-solar](https://morgunkonstantin.github.io/ecology-v2/en/essay-rooftop-solar.html)) | Clear, or “supplier of last resort”? |  |
+| 96 | **default electricity supplier** | гарантирующий поставщик | The region’s **default electricity supplier** is obliged to buy this surplus, and the price does not exceed the average wholesale … ([essay-renewable-energy](https://morgunkonstantin.github.io/ecology-v2/en/essay-renewable-energy.html)) | Clear, or “supplier of last resort”? |  |
 | 97 | **vermicompost** | биогумус | … can and cannot go in, common problems and their solutions, where to put the finished **vermicompost**. ([essay-apartment-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-apartment-compost.html)) | Or “worm castings”? |  |
 | 98 | **plate scrapings** | остатки с тарелок | The methods can be combined: bokashi for volume and **plate scrapings**, worms for finished fertiliser ([essay-apartment-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-apartment-compost.html)) | Natural? |  |
 | 99 | **cutting list** | карта раскроя | Draw up exact **cutting lists** before ordering. ([essay-construction-waste](https://morgunkonstantin.github.io/ecology-v2/en/essay-construction-waste.html)) | Usual term? |  |
@@ -228,3 +228,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 105 | **district hot water** | центральное горячее водоснабжение | … the sun and a heat pump work in the Russian climate, what someone living in a flat with **district hot water** can do, and which simple habits save the most. ([essay-hot-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-hot-water.html)) | Clear to British readers? |  |
 | 106 | **the summer shutdown** | летнее отключение воды | The **summer shutdown**. ([essay-hot-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-hot-water.html)) | Clear without more context? |  |
 | 107 | **low-flow shower head** | экономичная лейка | Instantaneous gas heaters are sometimes temperamental with **low-flow shower heads** and with sun-warmed water: at a weak flow the burner cannot turn its flame down and goes … ([essay-hot-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-hot-water.html)) | Usual term? |  |
+
+## Added: rainwater, garden, saving water, renewable energy
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 108 | **calmed inlet** | успокоитель на входе | … gutter and leaf mesh, a downpipe, a leaf catcher, a first flush diverter, a tank with a **calmed inlet**, an overflow with a mosquito-proof flap and a sediment drain tap, a pump, a filter, and … ([essay-rainwater](https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html)) | Usual term? |  |
+| 109 | **first flush diverter** | сброс первой воды | Diagram: a roof with a gutter and leaf mesh, a downpipe, a leaf catcher, a **first flush diverter**, a tank with a calmed inlet, an overflow with a mosquito-proof flap and a sediment drain … ([essay-rainwater](https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html)) | Usual in Britain? |  |
+| 110 | **Sosnowsky’s hogweed** | борщевик Сосновского | **Sosnowsky’s hogweed**, for its part, spread from fields where it had been grown for silage since the late … ([essay-water-wise-garden](https://morgunkonstantin.github.io/ecology-v2/en/essay-water-wise-garden.html)) | Usual spelling? |  |
+| 111 | **header tank** | верхний бак | A **header tank**. ([essay-rainwater](https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html)) | Clear? |  |
+| 112 | **ornamental grasses** | декоративные злаки | … and in sheltered places), wormwood, catmint, yarrow, maiden pink, blue fescue and other **ornamental grasses**, poppy, flax, echinacea, shrubby cinquefoil, juniper, sea buckthorn, lilac, Siberian pea … ([essay-water-wise-garden](https://morgunkonstantin.github.io/ecology-v2/en/essay-water-wise-garden.html)) | Usual term? |  |

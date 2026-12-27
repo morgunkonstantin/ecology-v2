@@ -114,7 +114,11 @@
    "essay-mycorrhiza.html": "How a forest works",
    "essay-living-soil.html": "Soil is alive",
    "essay-compost-return.html": "The arrow back",
-   "essay-hot-water.html": "Hot water"
+   "essay-hot-water.html": "Hot water",
+   "essay-rainwater.html": "Rainwater",
+   "essay-water-wise-garden.html": "A garden without extra water",
+   "essay-water-saving.html": "Saving water",
+   "essay-renewable-energy.html": "Home renewable energy"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -212,8 +216,12 @@
      "essay-hempcrete.html",
      "essay-earth-shelter.html",
      "essay-vernacular.html",
+     "essay-renewable-energy.html",
      "essay-rooftop-solar.html",
      "essay-hot-water.html",
+     "essay-rainwater.html",
+     "essay-water-saving.html",
+     "essay-water-wise-garden.html",
      "essay-construction-waste.html",
      "essay-heritage-buildings.html"
     ]
@@ -399,7 +407,11 @@
    "essay-mycorrhiza.html": "Kako je uređena šuma",
    "essay-living-soil.html": "Zemljište je živo",
    "essay-compost-return.html": "Strelica unazad",
-   "essay-hot-water.html": "Topla voda"
+   "essay-hot-water.html": "Topla voda",
+   "essay-rainwater.html": "Kišnica",
+   "essay-water-wise-garden.html": "Vrt bez viška vode",
+   "essay-water-saving.html": "Ušteda vode",
+   "essay-renewable-energy.html": "Obnovljiva energija kuće"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -497,8 +509,12 @@
      "essay-hempcrete.html",
      "essay-earth-shelter.html",
      "essay-vernacular.html",
+     "essay-renewable-energy.html",
      "essay-rooftop-solar.html",
      "essay-hot-water.html",
+     "essay-rainwater.html",
+     "essay-water-saving.html",
+     "essay-water-wise-garden.html",
      "essay-construction-waste.html",
      "essay-heritage-buildings.html"
     ]
