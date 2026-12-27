@@ -98,7 +98,11 @@
    "essay-consciousness-evolution.html": "The evolution of consciousness",
    "essay-forest-activism.html": "Forest activism",
    "essay-vernacular.html": "Vernacular architecture",
-   "essay-heat-health.html": "Heat and health"
+   "essay-heat-health.html": "Heat and health",
+   "essay-network-states.html": "Network states",
+   "essay-passive-cooling.html": "Passive cooling",
+   "essay-forest-medicine.html": "The forest as medicine",
+   "lab-bateson-gpt.html": "Bateson versus ChatGPT"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -133,7 +137,8 @@
      "essay-eco-anxiety.html",
      "essay-kids-eco-anxiety.html",
      "essay-truth-and-climate.html",
-     "essay-consciousness-evolution.html"
+     "essay-consciousness-evolution.html",
+     "essay-network-states.html"
     ]
    },
    {
@@ -191,6 +196,7 @@
      "essay-straw-bale.html",
      "essay-design-climate.html",
      "essay-passive-heating.html",
+     "essay-passive-cooling.html",
      "essay-hempcrete.html",
      "essay-vernacular.html"
     ]
@@ -225,12 +231,13 @@
      "essay-trees-air.html",
      "essay-forest-activism.html",
      "essay-planetary-health.html",
-     "essay-heat-health.html"
+     "essay-heat-health.html",
+     "essay-forest-medicine.html"
     ]
    },
    {
     "title": "How this site thinks",
-    "sub": "Its vocabulary, its rules, and seven experiments in applying them.",
+    "sub": "Its vocabulary, its rules, and eight experiments in applying them.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -240,7 +247,8 @@
      "lab-heidegger-plastic.html",
      "lab-heidegger-builder.html",
      "lab-morton-raworth.html",
-     "lab-15min-city.html"
+     "lab-15min-city.html",
+     "lab-bateson-gpt.html"
     ]
    }
   ],
@@ -351,7 +359,11 @@
    "essay-consciousness-evolution.html": "Evolucija svesti",
    "essay-forest-activism.html": "Šumski aktivizam",
    "essay-vernacular.html": "Vernakularna arhitektura",
-   "essay-heat-health.html": "Vrućina i zdravlje"
+   "essay-heat-health.html": "Vrućina i zdravlje",
+   "essay-network-states.html": "Mrežne države",
+   "essay-passive-cooling.html": "Pasivno hlađenje",
+   "essay-forest-medicine.html": "Šuma kao lek",
+   "lab-bateson-gpt.html": "Bejtson protiv ChatGPT-ja"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -386,7 +398,8 @@
      "essay-eco-anxiety.html",
      "essay-kids-eco-anxiety.html",
      "essay-truth-and-climate.html",
-     "essay-consciousness-evolution.html"
+     "essay-consciousness-evolution.html",
+     "essay-network-states.html"
     ]
    },
    {
@@ -444,6 +457,7 @@
      "essay-straw-bale.html",
      "essay-design-climate.html",
      "essay-passive-heating.html",
+     "essay-passive-cooling.html",
      "essay-hempcrete.html",
      "essay-vernacular.html"
     ]
@@ -478,12 +492,13 @@
      "essay-trees-air.html",
      "essay-forest-activism.html",
      "essay-planetary-health.html",
-     "essay-heat-health.html"
+     "essay-heat-health.html",
+     "essay-forest-medicine.html"
     ]
    },
    {
     "title": "Kako ovaj sajt misli",
-    "sub": "Njegov rečnik, njegova pravila i sedam ogleda njihove primene.",
+    "sub": "Njegov rečnik, njegova pravila i osam ogleda njihove primene.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -493,7 +508,8 @@
      "lab-heidegger-plastic.html",
      "lab-heidegger-builder.html",
      "lab-morton-raworth.html",
-     "lab-15min-city.html"
+     "lab-15min-city.html",
+     "lab-bateson-gpt.html"
     ]
    }
   ],

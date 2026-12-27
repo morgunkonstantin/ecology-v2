@@ -2143,6 +2143,166 @@
    "ru": "остров тепла",
    "question": "Potvrditi.",
    "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "[Mm]režn[ae] držav",
+   "term": "mrežna država",
+   "ru": "сетевое государство",
+   "question": "Ustaljeno, ili „umrežena država“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "istomišljenika",
+   "term": "zajednica istomišljenika",
+   "ru": "сообщество единомышленников",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "[Ss]tartap-društvo",
+   "term": "startap-društvo",
+   "ru": "стартап-общество",
+   "question": "Ustaljen prevod za startup society?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "iskačući gradovi",
+   "term": "iskačući gradovi",
+   "ru": "всплывающие города (pop-up cities)",
+   "question": "Ili „pop-ap gradovi“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "Gradovi u tranziciji",
+   "term": "Gradovi u tranziciji",
+   "ru": "Города в переходе (Transition Towns)",
+   "question": "Koristi li se drugi naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "kosmolokaln",
+   "term": "kosmolokalno",
+   "ru": "космолокальный",
+   "question": "Razumljivo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "[Dd]igitalna zajednička dobra",
+   "term": "digitalna zajednička dobra",
+   "ru": "цифровое общее",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "efektom okupljanja oko zastave",
+   "term": "efekat okupljanja oko zastave",
+   "ru": "эффект сплочения вокруг флага",
+   "question": "Ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "uzgonska ventilacija",
+   "term": "uzgonska ventilacija",
+   "ru": "вытяжная тяга",
+   "question": "Ustaljen stručni izraz za stack ventilation?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "[Pp]oprečno provetravanje",
+   "term": "poprečno provetravanje",
+   "ru": "сквозное проветривание",
+   "question": "Ili „unakrsno provetravanje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "Solarni dimnjak",
+   "term": "solarni dimnjak",
+   "ru": "солнечная труба",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "zasloni kraj prozora",
+   "term": "istureni uspravni zasloni",
+   "ru": "вертикальные рёбра у окна",
+   "question": "Stručni izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "[Ii]sparivački rashlađivač",
+   "term": "isparivački rashlađivač",
+   "ru": "испарительный охладитель",
+   "question": "Kako se zove u prodavnicama?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "Predkavkazje",
+   "term": "Predkavkazje",
+   "ru": "Предкавказье",
+   "question": "Pravilno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "[Šš]umske kupke",
+   "term": "šumske kupke",
+   "ru": "лесные ванны",
+   "question": "Ili „šumsko kupanje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "[Nn]edostatak prirode",
+   "term": "nedostatak prirode",
+   "ru": "природодефицит (nature deficit)",
+   "question": "Ustaljen prevod Luvovog pojma?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "zelene recepte",
+   "term": "zeleni recepti",
+   "ru": "зелёные рецепты",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "ćelija ubica",
+   "term": "prirodne ćelije ubice",
+   "ru": "натуральные киллеры",
+   "question": "Potvrditi medicinski naziv.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "[Pp]rošireni um",
+   "term": "prošireni um",
+   "ru": "расширенный разум",
+   "question": "Potvrditi (extended mind).",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mrežne države, pasivno hlađenje, šuma kao lek, Bejtson",
+   "find": "[Ee]kologija uma",
+   "term": "ekologija uma",
+   "ru": "экология ума",
+   "question": "Kako glasi naslov srpskog izdanja Bejtsonove knjige?",
+   "answer": ""
   }
  ],
  "en": [
@@ -2816,6 +2976,54 @@
    "term": "box elder",
    "ru": "клён ясенелистный",
    "question": "Or “ash-leaved maple”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: network states, passive cooling, forest as medicine, Bateson",
+   "find": "by something other than fear",
+   "term": "uniting people by something other than fear",
+   "ru": "объединить людей не страхом",
+   "question": "Does the headline read naturally?",
+   "answer": ""
+  },
+  {
+   "group": "Added: network states, passive cooling, forest as medicine, Bateson",
+   "find": "nesting doll",
+   "term": "a nesting doll of responsibility",
+   "ru": "матрёшка ответственности",
+   "question": "Clear, or better “nested responsibility”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: network states, passive cooling, forest as medicine, Bateson",
+   "find": "network of places",
+   "term": "a network of places",
+   "ru": "сеть мест",
+   "question": "Clear as an image?",
+   "answer": ""
+  },
+  {
+   "group": "Added: network states, passive cooling, forest as medicine, Bateson",
+   "find": "[Ss]tack ventilation",
+   "term": "stack ventilation / stack effect",
+   "ru": "вытяжная тяга",
+   "question": "Clear to a general reader?",
+   "answer": ""
+  },
+  {
+   "group": "Added: network states, passive cooling, forest as medicine, Bateson",
+   "find": "[Nn]ature deficit",
+   "term": "nature deficit",
+   "ru": "природодефицит",
+   "question": "Or “nature-deficit disorder”, as in Louv?",
+   "answer": ""
+  },
+  {
+   "group": "Added: network states, passive cooling, forest as medicine, Bateson",
+   "find": "cognitive monoculture forest",
+   "term": "cognitive monoculture forest",
+   "ru": "когнитивный монокультурный лес",
+   "question": "Natural?",
    "answer": ""
   }
  ]
