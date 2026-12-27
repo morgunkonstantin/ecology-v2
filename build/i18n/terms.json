@@ -943,6 +943,110 @@
    "ru": "карта выбросов",
    "question": "„Mapa“ ili „karta“?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Pojmovnik",
+   "term": "pojmovnik",
+   "ru": "глоссарий",
+   "question": "Pojmovnik, rečnik pojmova ili glosar?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "[Aa]letheia",
+   "term": "aletheia (Hajdeger)",
+   "ru": "алетейя",
+   "question": "Ostaviti „aletheia“ ili pisati „aleteja“? Kako se menja kroz padeže?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Otelovljena kognicija",
+   "term": "otelovljena kognicija",
+   "ru": "воплощённое познание",
+   "question": "Kognicija, spoznaja ili saznanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Raspodeljeni um",
+   "term": "raspodeljeni um",
+   "ru": "децентрализованный разум",
+   "question": "Raspodeljeni ili distribuirani um?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "[Ee]ksposom",
+   "term": "eksposom",
+   "ru": "экспозом",
+   "question": "Koristi li se ovaj oblik u srpskoj medicini?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Ultraprerađena hrana",
+   "term": "ultraprerađena hrana",
+   "ru": "ультраобработанные продукты",
+   "question": "Ultraprerađena ili ultraprocesirana hrana?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Večne hemikalije",
+   "term": "večne hemikalije (PFAS)",
+   "ru": "вечные химикаты",
+   "question": "Je li izraz uobičajen?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Odrast",
+   "term": "degrowth / odrast",
+   "ru": "декост",
+   "question": "Odrast, nerast ili ostaviti degrowth?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "wayfaring",
+   "term": "prevoz i putovanje (transport / wayfaring)",
+   "ru": "транспортировка и путешествование",
+   "question": "Ingoldova razlika: „putovanje“ je preširoko. Ima li bolje reči za wayfaring: putništvo, hodočenje, pešačenje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "[Pp]reterani turizam",
+   "term": "preterani turizam",
+   "ru": "овертуризм",
+   "question": "Preterani, prekomerni ili masovni turizam?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Geooznak",
+   "term": "geooznaka",
+   "ru": "геометка",
+   "question": "Geooznaka ili geotag?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "viskoz",
+   "term": "viskoznost (hiperobjekta)",
+   "ru": "вязкость",
+   "question": "Viskoznost, lepljivost ili vezivost kod Mortona?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Terenski popis",
+   "term": "terenski popis",
+   "ru": "полевая опись",
+   "question": "Prirodan naziv metoda?",
+   "answer": ""
   }
  ],
  "en": [
@@ -1240,6 +1344,46 @@
    "term": "the middleman’s tax",
    "ru": "«налог посредника»",
    "question": "Good, or “intermediary’s tax”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "Conviviality",
+   "term": "conviviality (as a glossary heading)",
+   "ru": "конвивиальность",
+   "question": "Is the bare noun clear enough as a heading?",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "Distributed mind",
+   "term": "distributed mind",
+   "ru": "децентрализованный разум",
+   "question": "Or “extended mind”? The text is about Bateson, not Clark.",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "A concrete remainder",
+   "term": "a concrete remainder",
+   "ru": "конкретный остаток",
+   "question": "Does “remainder” work for what survives all objections?",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "tax on the conscientious",
+   "term": "a tax on the conscientious",
+   "ru": "налог на совестливых",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "depth of distinction",
+   "term": "depth of distinction",
+   "ru": "глубина различения",
+   "question": "Or “depth of discernment”?",
    "answer": ""
   }
  ]

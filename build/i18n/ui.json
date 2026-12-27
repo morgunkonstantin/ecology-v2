@@ -28,7 +28,10 @@
    "revision-": "What did not hold up",
    "number-": "One number",
    "thing-": "Biography of a thing",
-   "revisions": "Series"
+   "revisions": "Series",
+   "glossary": "About the site",
+   "method": "About the site",
+   "lab-": "Laboratory"
   },
   "short": {
    "essay-aral-zone.html": "The Aral and the Zone",
@@ -55,7 +58,11 @@
    "essay-virtual-water.html": "Virtual water",
    "essay-bread.html": "Bread",
    "essay-flight-carbon.html": "The plane in the room",
-   "essay-emissions-map.html": "The map of emissions"
+   "essay-emissions-map.html": "The map of emissions",
+   "glossary.html": "Glossary",
+   "method.html": "How these texts are made",
+   "essay-slow-travel.html": "Thirty days in one place",
+   "lab-hyperobject-room.html": "A hyperobject in one room"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -145,7 +152,17 @@
      "essay-diet-carbon.html",
      "essay-virtual-water.html",
      "essay-bread.html",
-     "essay-flight-carbon.html"
+     "essay-flight-carbon.html",
+     "essay-slow-travel.html"
+    ]
+   },
+   {
+    "title": "How this site thinks",
+    "sub": "Its vocabulary, its rules, and one experiment in applying them to a kitchen.",
+    "pages": [
+     "glossary.html",
+     "method.html",
+     "lab-hyperobject-room.html"
     ]
    }
   ],
@@ -182,7 +199,10 @@
    "revision-": "Šta se nije potvrdilo",
    "number-": "Jedan broj",
    "thing-": "Biografija stvari",
-   "revisions": "Serija"
+   "revisions": "Serija",
+   "glossary": "O sajtu",
+   "method": "O sajtu",
+   "lab-": "Laboratorija"
   },
   "short": {
    "essay-aral-zone.html": "Aral i Zona",
@@ -209,7 +229,11 @@
    "essay-virtual-water.html": "Virtuelna voda",
    "essay-bread.html": "Hleb",
    "essay-flight-carbon.html": "Avion u sobi",
-   "essay-emissions-map.html": "Mapa emisija"
+   "essay-emissions-map.html": "Mapa emisija",
+   "glossary.html": "Pojmovnik",
+   "method.html": "Kako nastaju ovi tekstovi",
+   "essay-slow-travel.html": "Trideset dana na jednom mestu",
+   "lab-hyperobject-room.html": "Hiperobjekat u jednoj sobi"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -299,7 +323,17 @@
      "essay-diet-carbon.html",
      "essay-virtual-water.html",
      "essay-bread.html",
-     "essay-flight-carbon.html"
+     "essay-flight-carbon.html",
+     "essay-slow-travel.html"
+    ]
+   },
+   {
+    "title": "Kako ovaj sajt misli",
+    "sub": "Njegov rečnik, njegova pravila i jedan ogled njihove primene na kuhinju.",
+    "pages": [
+     "glossary.html",
+     "method.html",
+     "lab-hyperobject-room.html"
     ]
    }
   ],

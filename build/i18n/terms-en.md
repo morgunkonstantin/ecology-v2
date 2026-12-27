@@ -8,7 +8,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 |---|---|---|---|---|---|
 | 1 | **EcoConsciousness** | ЭкоСознание | — the **EcoConsciousness** editors, The Kitchen series · Food section ([essay-diet-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html)) | Does the name read well, or does it sound like a wellness brand? |  |
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
-| 3 | **What did not hold up** | рубрика «Что не подтвердилось» | A separate series, **What did not hold up**, examines forecasts and beliefs that did not survive contact with the data, including … ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Good name for a series on failed forecasts? |  |
+| 3 | **What did not hold up** | рубрика «Что не подтвердилось» | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
 | 5 | **an honest look** | честный взгляд | Include **an honest look** in our materials: what does not work in environmental discourse ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural, or better “the weak points”, “caveats”? |  |
 
@@ -46,7 +46,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
 | 20 | **curator** | куратор (тот, кто берёт на себя организацию) | They need a **responsible curator**, not a“committee” but a particular person who takes on the organising. ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | Does “curator” work for a person who runs a shared composter, or is “coordinator” / “steward” better? |  |
-| 21 | **What does not fit between state and market** | «Что не помещается между государством и рынком» | **What does not fit between state and market** ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | Natural as a title? |  |
+| 21 | **What does not fit between state and market** | «Что не помещается между государством и рынком» | On the site **What does not fit between state and market** · No one saves the planet alone · The commons as an institution · Network states: … ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Natural as a title? |  |
 | 22 | **entrance hall, landing, yard** | подъезд, лестничная клетка, двор | A free bookshelf in the **entrance hall**. ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | The setting is a block of flats in Eastern Europe. Is that clear to you? |  |
 | 23 | **at the stack** | на трубе | A tonne of sulphur dioxide emitted is a good: it is **measured at the stack**. ([essay-carbon-markets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html)) | Is “stack” clear, or better “smokestack” / “chimney”? |  |
 
@@ -62,7 +62,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 27 | **changes the order of things** | число, которое всё меняет местами | The embodied energy of a house: a number that **changes the order of things** ([number-embodied](https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html)) | Natural in a title? |  |
+| 27 | **changes the order of things** | число, которое всё меняет местами | … materials and types of house · The embodied energy of a house: a number that **changes the order of things** · Clay and earth as a building material · Earthbag: a house of bags filled with earth … ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Natural in a title? |  |
 | 28 | **carbon spike** | углеродный всплеск | The **carbon spike** of demolition, the process emissions of cement, and the order of questions that is worth … ([number-embodied](https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html)) | Clear for a large one-off release from demolition? |  |
 | 29 | **a transition without a transition** | переход без перехода | What happens in a **transition without a transition** ([revision-organic](https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html)) | Does the wordplay work? |  |
 
@@ -72,7 +72,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 |---|---|---|---|---|---|
 | 30 | **the unbuilt metre** | непостроенный метр | Why the **unbuilt metre** is greener than any material, how design makes a small space roomy (Sarah Susanka’s … ([essay-small-house](https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html)) | Clear that a square metre of floor is meant? |  |
 | 31 | **undefinable words** | неопределяемые слова | **Undefinable words** ([essay-greenwashing](https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html)) | Or “words without a definition”? |  |
-| 32 | **what did not hold up** | что не подтвердилось | A separate series, **What did not hold up**, examines forecasts and beliefs that did not survive contact with the data, including … ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the name of a series? |  |
+| 32 | **what did not hold up** | что не подтвердилось | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Natural as the name of a series? |  |
 
 ## Added: climate in four diagrams
 
@@ -88,3 +88,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 35 | **the plane in the room** | самолёт в комнате | This page is an honest conversation about the **plane in the room** and about what follows from it for someone who loves to travel. ([essay-flight-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html)) | Does the play on “the elephant in the room” come through? |  |
 | 36 | **thirsty crops** | водоёмкие культуры | The“middleman’s tax” (water in feed) · Trade in virtual water · **Thirsty crops** in dry lands · The Aral ([essay-virtual-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html)) | Natural? |  |
 | 37 | **the middleman’s tax** | «налог посредника» | To eat plants directly means not paying this“**middleman’s tax**”. ([essay-diet-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html)) | Good, or “intermediary’s tax”? |  |
+
+## Added: glossary, method, slow travel
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 38 | **conviviality (as a glossary heading)** | конвивиальность | … houses that knew their climate · Designing for the climate · Passive cooling · **Conviviality** Related to Embodied energy · Degrowth · Conviviality · Radical monopoly ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Is the bare noun clear enough as a heading? |  |
+| 39 | **distributed mind** | децентрализованный разум | **Distributed mind**: texts 0 ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Or “extended mind”? The text is about Bateson, not Clark. |  |
+| 40 | **a concrete remainder** | конкретный остаток | **A concrete remainder** ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Does “remainder” work for what survives all objections? |  |
+| 41 | **a tax on the conscientious** | налог на совестливых | In this configuration moralising works as a **tax on the conscientious**. ([essay-slow-travel](https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html)) | Natural? |  |
+| 42 | **depth of distinction** | глубина различения | The alternative unit is not a kilometre and not a country but the **depth of distinction**. ([essay-slow-travel](https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html)) | Or “depth of discernment”? |  |
