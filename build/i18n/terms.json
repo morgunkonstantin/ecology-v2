@@ -1047,6 +1047,118 @@
    "ru": "полевая опись",
    "question": "Prirodan naziv metoda?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Kk]ob i laka glina",
+   "term": "kob (cob)",
+   "ru": "саман",
+   "question": "„Kob“, „cob“ ili opisno: zidanje mešavinom gline i slame? Postoji li narodni naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Nn]abijena zemlja",
+   "term": "nabijena zemlja",
+   "ru": "прессованная земля",
+   "question": "U Vojvodini se kaže „naboj“. Da li ga uvesti umesto „nabijena zemlja“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "ćerpič",
+   "term": "ćerpič",
+   "ru": "кирпич-сырец",
+   "question": "Ćerpič ili nepečena cigla?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Kk]onopljin beton",
+   "term": "konopljin beton",
+   "ru": "костробетон",
+   "question": "Konopljin beton, konopljobeton ili hempcrete?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Pp]ozder",
+   "term": "pozder",
+   "ru": "костра",
+   "question": "Je li reč razumljiva?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "Ukopana kuća",
+   "term": "ukopana kuća",
+   "ru": "дом-землянка",
+   "question": "Ukopana kuća ili zemunica? Zemunica zvuči siromaški?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "Kuća-staklenik",
+   "term": "kuća-staklenik",
+   "ru": "дом-теплица",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Ee]konomija krofne",
+   "term": "ekonomija krofne",
+   "ru": "экономика пончика",
+   "question": "Ekonomija krofne, model krofne ili doughnut?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Rr]azdvajanj[aeu] \\(decoupling\\)",
+   "term": "razdvajanje (decoupling)",
+   "ru": "расцепление",
+   "question": "Razdvajanje, raskidanje veze ili dekapling?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "društveni temelj",
+   "term": "društveni temelj / ekološki plafon",
+   "ru": "социальный фундамент / экологический потолок",
+   "question": "Temelj i plafon ili osnova i gornja granica?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Mm]icelijum",
+   "term": "micelijum",
+   "ru": "мицелий, грибница",
+   "question": "Micelijum ili micelija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "polensku groznicu",
+   "term": "polenska groznica",
+   "ru": "сенная лихорадка",
+   "question": "Polenska groznica ili alergijski rinitis?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "recepte za prirodu",
+   "term": "„recepti za prirodu“",
+   "ru": "рецепты на природу",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "Prvi pomak",
+   "term": "prvi pomak",
+   "ru": "сдвиг первый",
+   "question": "Pomak, zaokret ili obrt?",
+   "answer": ""
   }
  ],
  "en": [
@@ -1384,6 +1496,46 @@
    "term": "depth of distinction",
    "ru": "глубина различения",
    "question": "Or “depth of discernment”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "Light clay",
+   "term": "light clay",
+   "ru": "лёгкий саман",
+   "question": "Or “light straw clay”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "Earth-sheltered house",
+   "term": "earth-sheltered house",
+   "ru": "дом-землянка",
+   "question": "Good?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "social foundation",
+   "term": "social foundation · 12 basics",
+   "ru": "социальный фундамент · 12 оснований",
+   "question": "“Basics”, “dimensions”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "First shift",
+   "term": "first shift (section heading of the dialogue)",
+   "ru": "сдвиг первый",
+   "question": "“Shift”, “turn”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "two kinds of incompleteness",
+   "term": "the two kinds of incompleteness converge",
+   "ru": "обе неполноты сходятся",
+   "question": "Natural?",
    "answer": ""
   }
  ]

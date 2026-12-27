@@ -62,7 +62,11 @@
    "glossary.html": "Glossary",
    "method.html": "How these texts are made",
    "essay-slow-travel.html": "Thirty days in one place",
-   "lab-hyperobject-room.html": "A hyperobject in one room"
+   "lab-hyperobject-room.html": "A hyperobject in one room",
+   "essay-building-technologies.html": "What to build from and how",
+   "essay-planetary-health.html": "Human health and the planet",
+   "essay-doughnut.html": "Doughnut economics",
+   "lab-illich-benyus.html": "Illich and Benyus"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -93,13 +97,15 @@
      "essay-place-based.html",
      "term-hyperobject.html",
      "term-conviviality.html",
-     "essay-solastalgia.html"
+     "essay-solastalgia.html",
+     "essay-planetary-health.html"
     ]
    },
    {
     "title": "Economy: who pays",
     "sub": "Where the costs go when the figures look good, and what exists between market and state.",
     "pages": [
+     "essay-doughnut.html",
      "essay-imperial-ecology.html",
      "essay-critical-minerals.html",
      "essay-carbon-markets.html",
@@ -129,6 +135,7 @@
     "title": "House and home",
     "sub": "What a building costs the planet, and how much house a person needs.",
     "pages": [
+     "essay-building-technologies.html",
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
@@ -158,11 +165,12 @@
    },
    {
     "title": "How this site thinks",
-    "sub": "Its vocabulary, its rules, and one experiment in applying them to a kitchen.",
+    "sub": "Its vocabulary, its rules, and two experiments in applying them.",
     "pages": [
      "glossary.html",
      "method.html",
-     "lab-hyperobject-room.html"
+     "lab-hyperobject-room.html",
+     "lab-illich-benyus.html"
     ]
    }
   ],
@@ -233,7 +241,11 @@
    "glossary.html": "Pojmovnik",
    "method.html": "Kako nastaju ovi tekstovi",
    "essay-slow-travel.html": "Trideset dana na jednom mestu",
-   "lab-hyperobject-room.html": "Hiperobjekat u jednoj sobi"
+   "lab-hyperobject-room.html": "Hiperobjekat u jednoj sobi",
+   "essay-building-technologies.html": "Od čega i kako graditi",
+   "essay-planetary-health.html": "Zdravlje čoveka i planete",
+   "essay-doughnut.html": "Ekonomija krofne",
+   "lab-illich-benyus.html": "Ilič i Benjus"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -264,13 +276,15 @@
      "essay-place-based.html",
      "term-hyperobject.html",
      "term-conviviality.html",
-     "essay-solastalgia.html"
+     "essay-solastalgia.html",
+     "essay-planetary-health.html"
     ]
    },
    {
     "title": "Ekonomija: ko plaća",
     "sub": "Kuda odlaze troškovi kada brojke izgledaju dobro i šta postoji između tržišta i države.",
     "pages": [
+     "essay-doughnut.html",
      "essay-imperial-ecology.html",
      "essay-critical-minerals.html",
      "essay-carbon-markets.html",
@@ -300,6 +314,7 @@
     "title": "Kuća i dom",
     "sub": "Koliko zgrada košta planetu i koliko je kuće čoveku potrebno.",
     "pages": [
+     "essay-building-technologies.html",
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
@@ -329,11 +344,12 @@
    },
    {
     "title": "Kako ovaj sajt misli",
-    "sub": "Njegov rečnik, njegova pravila i jedan ogled njihove primene na kuhinju.",
+    "sub": "Njegov rečnik, njegova pravila i dva ogleda njihove primene.",
     "pages": [
      "glossary.html",
      "method.html",
-     "lab-hyperobject-room.html"
+     "lab-hyperobject-room.html",
+     "lab-illich-benyus.html"
     ]
    }
   ],

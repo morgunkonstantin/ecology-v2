@@ -98,3 +98,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 40 | **a concrete remainder** | конкретный остаток | **A concrete remainder** ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Does “remainder” work for what survives all objections? |  |
 | 41 | **a tax on the conscientious** | налог на совестливых | In this configuration moralising works as a **tax on the conscientious**. ([essay-slow-travel](https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html)) | Natural? |  |
 | 42 | **depth of distinction** | глубина различения | The alternative unit is not a kilometre and not a country but the **depth of distinction**. ([essay-slow-travel](https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html)) | Or “depth of discernment”? |  |
+
+## Added: building, health, the doughnut, mycelium
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 43 | **light clay** | лёгкий саман | **Light clay**, where there is much straw and little clay, gives a warm wall with fairly good … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Or “light straw clay”? |  |
+| 44 | **earth-sheltered house** | дом-землянка | **Earth-sheltered house** ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Good? |  |
+| 45 | **social foundation · 12 basics** | социальный фундамент · 12 оснований | Two concentric rings: the inner one is the **social foundation**, the outer one the ecological ceiling. ([essay-doughnut](https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html)) | “Basics”, “dimensions”? |  |
+| 46 | **first shift (section heading of the dialogue)** | сдвиг первый | **First shift** · Benyus admits an open half ([lab-illich-benyus](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html)) | “Shift”, “turn”? |  |
+| 47 | **the two kinds of incompleteness converge** | обе неполноты сходятся | But they have found the place where the **two kinds of incompleteness** converge in one problem, the testing protocol. ([lab-illich-benyus](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html)) | Natural? |  |
