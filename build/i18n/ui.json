@@ -90,7 +90,11 @@
    "lab-15min-city.html": "A day in a 15-minute city",
    "essay-seasonal-food.html": "Food of season and place",
    "essay-carbon-offsets.html": "An honest offset",
-   "essay-design-climate.html": "Designing for the climate"
+   "essay-design-climate.html": "Designing for the climate",
+   "essay-esg.html": "ESG: instrument or signboard",
+   "essay-trees-air.html": "A tree made of air",
+   "essay-passive-heating.html": "Passive heating",
+   "essay-hempcrete.html": "Hempcrete"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -142,7 +146,8 @@
      "essay-right-to-repair.html",
      "lab-degrowth-ecomodern.html",
      "lab-raworth-chinovnik.html",
-     "essay-carbon-offsets.html"
+     "essay-carbon-offsets.html",
+     "essay-esg.html"
     ]
    },
    {
@@ -159,7 +164,8 @@
      "thing-tomato.html",
      "thing-battery.html",
      "thing-server.html",
-     "lab-jacket-biography.html"
+     "lab-jacket-biography.html",
+     "essay-trees-air.html"
     ]
    },
    {
@@ -180,7 +186,9 @@
      "essay-passive-design.html",
      "essay-cob.html",
      "essay-straw-bale.html",
-     "essay-design-climate.html"
+     "essay-design-climate.html",
+     "essay-passive-heating.html",
+     "essay-hempcrete.html"
     ]
    },
    {
@@ -321,7 +329,11 @@
    "lab-15min-city.html": "Dan u petnaestominutnom gradu",
    "essay-seasonal-food.html": "Hrana sezone i mesta",
    "essay-carbon-offsets.html": "Pošten ofset",
-   "essay-design-climate.html": "Projektovanje prema klimi"
+   "essay-design-climate.html": "Projektovanje prema klimi",
+   "essay-esg.html": "ESG: instrument ili izlog",
+   "essay-trees-air.html": "Drvo od vazduha",
+   "essay-passive-heating.html": "Pasivno grejanje",
+   "essay-hempcrete.html": "Konopljin beton"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -373,7 +385,8 @@
      "essay-right-to-repair.html",
      "lab-degrowth-ecomodern.html",
      "lab-raworth-chinovnik.html",
-     "essay-carbon-offsets.html"
+     "essay-carbon-offsets.html",
+     "essay-esg.html"
     ]
    },
    {
@@ -390,7 +403,8 @@
      "thing-tomato.html",
      "thing-battery.html",
      "thing-server.html",
-     "lab-jacket-biography.html"
+     "lab-jacket-biography.html",
+     "essay-trees-air.html"
     ]
    },
    {
@@ -411,7 +425,9 @@
      "essay-passive-design.html",
      "essay-cob.html",
      "essay-straw-bale.html",
-     "essay-design-climate.html"
+     "essay-design-climate.html",
+     "essay-passive-heating.html",
+     "essay-hempcrete.html"
     ]
    },
    {

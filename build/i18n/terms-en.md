@@ -104,7 +104,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
 | 43 | **light clay** | лёгкий саман | **Light clay**, where there is much straw and little clay, gives a warm wall with fairly good … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Or “light straw clay”? |  |
-| 44 | **earth-sheltered house** | дом-землянка | **Earth-sheltered house** ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Good? |  |
+| 44 | **earth-sheltered house** | дом-землянка | … the sun in place of a boiler · Vernacular architecture: houses that knew their climate · **Earth-sheltered house**: the planet as insulation ([essay-passive-heating](https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html)) | Good? |  |
 | 45 | **social foundation · 12 basics** | социальный фундамент · 12 оснований | Two concentric rings: the inner one is the **social foundation**, the outer one the ecological ceiling. ([essay-doughnut](https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html)) | “Basics”, “dimensions”? |  |
 | 46 | **first shift (section heading of the dialogue)** | сдвиг первый | **First shift** · Daniel refuses abstractions ([lab-degrowth-ecomodern](https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html)) | “Shift”, “turn”? |  |
 | 47 | **the two kinds of incompleteness converge** | обе неполноты сходятся | But they have found the place where the **two kinds of incompleteness** converge in one problem, the testing protocol. ([lab-illich-benyus](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html)) | Natural? |  |
@@ -164,3 +164,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 71 | **soaked apples** | мочёные яблоки | December stores from the cellar and freezer, sauerkraut, **soaked apples**, cranberries ([essay-seasonal-food](https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html)) | Clear, or “fermented apples”? |  |
 | 72 | **honest baseline** | честный сценарий | **honest baseline** ([essay-carbon-offsets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html)) | Natural next to “inflated baseline”? |  |
 | 73 | **central Russia** | средняя полоса | And shade and ventilation, which are seldom remembered in **central Russia**, have become important even for Moscow after the hot summer of 2010 and the heatwaves … ([essay-design-climate](https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html)) | Good equivalent? |  |
+
+## Added: ESG, a tree made of air, passive heating, hempcrete
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 74 | **an instrument or a signboard?** | инструмент или вывеска | … Carbon markets: why the mechanism mostly did not work · ESG and sustainable development: **an instrument or a signboard**? · Greenwashing: not a deception but an industry · A tree made of air · Forest activism: … ([essay-carbon-offsets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html)) | Does “signboard” read as “a mere façade”? |  |
+| 75 | **the ladder of maturity** | лестница зрелости | … 17 goals Why now Ratings Whose risk A company’s emissions Greenwashing ESG in Russia The **ladder of maturity** An honest look Summary ([essay-esg](https://morgunkonstantin.github.io/ecology-v2/en/essay-esg.html)) | Natural, or “maturity ladder”? |  |
+| 76 | **the mass must see the sun** | масса должна видеть солнце | The **mass must see the sun** or a source of heat. ([essay-passive-heating](https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html)) | Acceptable as a builder’s phrase? |  |
+| 77 | **heavy storage stoves** | теплоёмкие печи | Modern **heavy storage stoves** and brick screens around stoves continue this logic. ([essay-passive-heating](https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html)) | Or “masonry heaters”? |  |
+| 78 | **lime turns to stone** | известь каменеет | For decades the lime in it absorbs carbon dioxide from the air and **turns to stone**. ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Natural for carbonation of lime? |  |

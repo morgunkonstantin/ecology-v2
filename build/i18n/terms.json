@@ -1863,6 +1863,134 @@
    "ru": "ламели",
    "question": "Jasno širem čitaocu?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "instrument ili izlog",
+   "term": "instrument ili izlog",
+   "ru": "инструмент или вывеска",
+   "question": "„Izlog“ u smislu fasade: jasno, ili bolje „firma“, „paravan“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "dvostruk[a-z]+ materijalnost",
+   "term": "dvostruka materijalnost",
+   "ru": "двойная существенность (double materiality)",
+   "question": "Materijalnost ili „značajnost“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "[Oo]pseg 3",
+   "term": "opseg 3",
+   "ru": "охват 3 (Scope 3)",
+   "question": "Opseg ili „obim“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "trostruk[a-z]+ bilans",
+   "term": "trostruki bilans",
+   "ru": "тройной итог (triple bottom line)",
+   "question": "Ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "[Pp]ovratni talas",
+   "term": "povratni talas",
+   "ru": "откат (backlash)",
+   "question": "Prirodno za politički otpor?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "ukupnom zbrkom",
+   "term": "ukupna zbrka",
+   "ru": "агрегированная путаница (aggregate confusion)",
+   "question": "Dobro prenosi naziv rada?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "Partnerstvom do ciljeva",
+   "term": "nazivi 17 ciljeva UN",
+   "ru": "названия 17 целей ООН",
+   "question": "Proveriti prema zvaničnom srpskom prevodu.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "stoma",
+   "term": "stome",
+   "ru": "устьица",
+   "question": "Stome ili „puči“ za širu publiku?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "opalo lišće",
+   "term": "opalo lišće, stelja",
+   "ru": "опад, подстилка",
+   "question": "Dovoljno jasno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "Velika oksidacija",
+   "term": "Velika oksidacija",
+   "ru": "Великое окисление",
+   "question": "Ustaljen naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "ponor",
+   "term": "ponor ugljenika",
+   "ru": "поглотитель углерода (sink)",
+   "question": "Prirodno i za šumu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "Trombov zid",
+   "term": "Trombov zid",
+   "ru": "стена Тромба",
+   "question": "Potvrditi oblik.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "špaletn",
+   "term": "špaletna",
+   "ru": "откос окна",
+   "question": "Razumljivo svuda?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "Ćerpič",
+   "term": "ćerpič",
+   "ru": "саманный кирпич",
+   "question": "Slaže se s „čerpić“ i drugim oblicima na sajtu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "akumulacione peći",
+   "term": "masivne akumulacione peći",
+   "ru": "теплоёмкие печи",
+   "question": "Ustaljen izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "karbonizacija kreča",
+   "term": "karbonizacija kreča",
+   "ru": "карбонизация извести",
+   "question": "Karbonizacija ili „karbonatizacija“?",
+   "answer": ""
   }
  ],
  "en": [
@@ -2448,6 +2576,46 @@
    "term": "central Russia",
    "ru": "средняя полоса",
    "question": "Good equivalent?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "an instrument or a signboard",
+   "term": "an instrument or a signboard?",
+   "ru": "инструмент или вывеска",
+   "question": "Does “signboard” read as “a mere façade”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "ladder of maturity",
+   "term": "the ladder of maturity",
+   "ru": "лестница зрелости",
+   "question": "Natural, or “maturity ladder”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "mass must see the sun",
+   "term": "the mass must see the sun",
+   "ru": "масса должна видеть солнце",
+   "question": "Acceptable as a builder’s phrase?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "heavy storage stoves",
+   "term": "heavy storage stoves",
+   "ru": "теплоёмкие печи",
+   "question": "Or “masonry heaters”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "turns to stone",
+   "term": "lime turns to stone",
+   "ru": "известь каменеет",
+   "question": "Natural for carbonation of lime?",
    "answer": ""
   }
  ]
