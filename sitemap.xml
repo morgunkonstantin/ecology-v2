@@ -7,7 +7,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -17,7 +17,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -27,49 +27,73 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/about.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/bibliography.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/calc.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/contents.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/corrections.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-a-frame.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-a-frame.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-a-frame.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-a-frame.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-a-frame.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-a-frame.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-a-frame.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-a-frame.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-alternative-building.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-apartment-compost.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -79,7 +103,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-aral-zone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -89,7 +113,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-aral-zone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -99,289 +123,865 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-aral-zone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-biomimicry.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-bread.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-bread.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-bread.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-bread.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-bread.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-bread.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-bread.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-bread.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-bread.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-bread.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-bread.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-bread.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-bread.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-bread.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-bread.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-building-technologies.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-building-technologies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-building-technologies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-building-technologies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-building-technologies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-building-technologies.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-building-technologies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-building-technologies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-carbon-budget.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-budget.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-budget.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-budget.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-budget.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-budget.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-budget.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-budget.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-carbon-cycle.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-cycle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-cycle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-cycle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-cycle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-cycle.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-cycle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-cycle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-carbon-markets.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-markets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-markets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-markets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-markets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-markets.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-markets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-markets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-carbon-offsets.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-offsets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-offsets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-offsets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-offsets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-offsets.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-carbon-offsets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-carbon-offsets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-clay-earth.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-clay-earth.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clay-earth.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-clay-earth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clay-earth.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-clay-earth.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-clay-earth.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clay-earth.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-clay-earth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clay-earth.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-clay-earth.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-clay-earth.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clay-earth.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-clay-earth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clay-earth.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-clean-air.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-clean-electricity.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-clean-electricity.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-clean-electricity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-clean-electricity.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-clean-electricity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-clean-electricity.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-clean-electricity.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-clean-electricity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-climate-anxiety-symptom.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-cob.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-cob.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-cob.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-cob.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-cob.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-cob.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-cob.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-cob.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-commons.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-commons.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-community-power.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-community-survives.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-compost-return.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-consciousness-evolution.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-construction-waste.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-crisis-of-education.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-critical-minerals.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-critical-minerals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-critical-minerals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-critical-minerals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-critical-minerals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-critical-minerals.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-critical-minerals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-critical-minerals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-dacha-compost.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-demarchy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-design-climate.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-design-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-design-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-design-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-design-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-design-climate.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-design-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-design-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-diet-carbon.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-diet-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-diet-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-diet-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-diet-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-diet-carbon.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-diet-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-diet-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-doughnut.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-doughnut.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-doughnut.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-doughnut.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-doughnut.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-doughnut.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-doughnut.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-doughnut.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-earth-shelter.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-earthbag.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-earthbag.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-earthbag.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-earthbag.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-earthbag.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-earthbag.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-earthbag.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-earthbag.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-earthbag.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-earthbag.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-earthbag.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-earthbag.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-earthbag.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-earthbag.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-earthbag.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-earthship.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-eco-anxiety.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-eco-anxiety.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-eco-technologies.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-eco-trail.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-emissions-map.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-emissions-map.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-emissions-map.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-emissions-map.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-emissions-map.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-emissions-map.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-emissions-map.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-emissions-map.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-emissions-map.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-emissions-map.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-emissions-map.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-emissions-map.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-emissions-map.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-emissions-map.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-emissions-map.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-esg.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-esg.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-esg.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-esg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-esg.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-esg.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-esg.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-esg.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-esg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-esg.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-esg.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-esg.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-esg.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-esg.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-esg.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-flight-carbon.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-flight-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-flight-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-flight-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-flight-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-flight-carbon.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-flight-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-flight-carbon.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-forest-activism.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-forest-medicine.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-greenhouse-home.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-greenwashing.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-greenwashing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-greenwashing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-greenwashing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-greenwashing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-greenwashing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-greenwashing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-greenwashing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-heat-health.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-hempcrete.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-hempcrete.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-hempcrete.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-hempcrete.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-hempcrete.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-hempcrete.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-hempcrete.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-hempcrete.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-hempcrete.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-hempcrete.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-hempcrete.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-hempcrete.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-hempcrete.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-hempcrete.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-hempcrete.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-heritage-buildings.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-hot-water.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-imperial-ecology.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-imperial-ecology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-imperial-ecology.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-imperial-ecology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-imperial-ecology.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-imperial-ecology.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-imperial-ecology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-imperial-ecology.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-keeling-curve.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-keeling-curve.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-keeling-curve.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-keeling-curve.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-keeling-curve.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-keeling-curve.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-keeling-curve.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-keeling-curve.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-keeling-curve.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-keeling-curve.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-keeling-curve.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-keeling-curve.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-keeling-curve.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-keeling-curve.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-keeling-curve.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-kids-eco-anxiety.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-kids-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-kids-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-kids-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-kids-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-kids-eco-anxiety.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-kids-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-kids-eco-anxiety.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-knowledge-web.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-kosmologicheskaya-kartina-mira.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -391,7 +991,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kropotkin.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-kropotkin.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kropotkin.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -401,7 +1001,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kropotkin.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-kropotkin.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kropotkin.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -411,169 +1011,409 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kropotkin.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-kropotkin.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-kropotkin.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-leave-no-trace.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-living-soil.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-modular-prefab.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-modular-prefab.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-modular-prefab.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-modular-prefab.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-modular-prefab.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-modular-prefab.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-modular-prefab.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-modular-prefab.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-moneyless-year.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-morning-light.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-morning-light.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-morning-light.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-morning-light.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-morning-light.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-morning-light.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-morning-light.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-morning-light.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-morning-light.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-morning-light.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-morning-light.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-morning-light.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-morning-light.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-morning-light.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-morning-light.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-mycorrhiza.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-nauchnaya-kartina-mira.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-network-states.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-outdoor-school.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-passive-cooling.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-passive-design.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-passive-design.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-design.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-passive-design.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-design.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-design.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-passive-design.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-design.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-passive-design.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-design.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-passive-design.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-passive-design.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-design.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-passive-design.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-design.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-passive-heating.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-passive-heating.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-passive-heating.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-passive-heating.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-passive-heating.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-passive-heating.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-passive-heating.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-passive-heating.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-place-based.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-place-based.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-place-based.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-place-based.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-place-based.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-place-based.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-place-based.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-place-based.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-planetary-health.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-planetary-health.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-planetary-health.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-planetary-health.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-planetary-health.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-planetary-health.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-planetary-health.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-planetary-health.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-planetary-health.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-planetary-health.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-planetary-health.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-planetary-health.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-planetary-health.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-planetary-health.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-planetary-health.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-psychology-basics.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-psychology-history.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-rainwater.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-rammed-earth.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-reclaimed.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-renewable-energy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-right-to-repair.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-right-to-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-right-to-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-right-to-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-right-to-repair.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-right-to-repair.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-right-to-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-right-to-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-right-to-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-right-to-repair.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-right-to-repair.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-right-to-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-right-to-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-right-to-repair.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-right-to-repair.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-rooftop-solar.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-seasonal-food.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-seasonal-food.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-seasonal-food.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-seasonal-food.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-seasonal-food.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-seasonal-food.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-seasonal-food.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-seasonal-food.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-slow-life.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-slow-travel.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-slow-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-slow-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-slow-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-slow-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-slow-travel.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-slow-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-slow-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-small-house.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-small-house.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-small-house.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-small-house.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-small-house.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-small-house.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-small-house.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-small-house.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-sociology-basics.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -583,7 +1423,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-solastalgia.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-solastalgia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-solastalgia.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -593,7 +1433,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-solastalgia.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-solastalgia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-solastalgia.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -603,73 +1443,169 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-solastalgia.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-solastalgia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-solastalgia.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-sponge-city.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-standard-cosmology.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-stone.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-straw-bale.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-straw-bale.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-straw-bale.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-straw-bale.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-straw-bale.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-straw-bale.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-straw-bale.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-straw-bale.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-tech-history.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-ten-discoveries.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-tiny-house-wheels.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-tiny-house-wheels.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tiny-house-wheels.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-tiny-house-wheels.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tiny-house-wheels.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-tiny-house-wheels.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-tiny-house-wheels.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tiny-house-wheels.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-tiny-house-wheels.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tiny-house-wheels.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-tiny-house-wheels.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-tiny-house-wheels.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tiny-house-wheels.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-tiny-house-wheels.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tiny-house-wheels.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-trees-air.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-trees-air.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-air.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-trees-air.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-air.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-air.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-trees-air.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-air.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-trees-air.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-air.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-trees-air.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-trees-air.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-air.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-trees-air.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-air.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-truth-and-climate.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-truth-and-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-truth-and-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-truth-and-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-truth-and-climate.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-truth-and-climate.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-truth-and-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-truth-and-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-truth-and-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-truth-and-climate.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-truth-and-climate.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-truth-and-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-truth-and-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-truth-and-climate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-truth-and-climate.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-van-boat.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-vernacular.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -679,7 +1615,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-vernadsky.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -689,7 +1625,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-vernadsky.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -699,31 +1635,79 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-vernadsky.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-virtual-water.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-virtual-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-virtual-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-virtual-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-virtual-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-virtual-water.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-virtual-water.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-virtual-water.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-water-saving.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-water-wise-garden.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/essay-wood-clt.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-wood-clt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-wood-clt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-wood-clt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-wood-clt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/essay-wood-clt.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-wood-clt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-wood-clt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -733,7 +1717,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-yurt.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-yurt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-yurt.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -743,7 +1727,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-yurt.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-yurt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-yurt.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -753,7 +1737,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-yurt.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-yurt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-yurt.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -763,7 +1747,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-zapovednik.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-zapovednik.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-zapovednik.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -773,7 +1757,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-zapovednik.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-zapovednik.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-zapovednik.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -783,13 +1767,37 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-zapovednik.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-zapovednik.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-zapovednik.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/glossary.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/glossary.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/glossary.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/glossary.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/glossary.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -799,7 +1807,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -809,7 +1817,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -819,127 +1827,391 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-15min-city.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-15min-city.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-15min-city.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-15min-city.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-15min-city.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-15min-city.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-15min-city.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-15min-city.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-15min-city.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-15min-city.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-15min-city.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-15min-city.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-15min-city.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-15min-city.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-15min-city.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-bateson-gpt.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-benyus-engineer.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-degrowth-ecomodern.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-degrowth-ecomodern.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-degrowth-ecomodern.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-degrowth-ecomodern.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-degrowth-ecomodern.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-degrowth-ecomodern.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-degrowth-ecomodern.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-degrowth-ecomodern.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-builder.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-heidegger-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-heidegger-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-heidegger-builder.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-heidegger-builder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-plastic.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-plastic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-heidegger-plastic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-plastic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-heidegger-plastic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-heidegger-plastic.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-plastic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-heidegger-plastic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-hyperobject-room.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-hyperobject-room.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-hyperobject-room.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-hyperobject-room.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-hyperobject-room.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-hyperobject-room.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-hyperobject-room.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-hyperobject-room.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-hyperobject-room.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-hyperobject-room.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-hyperobject-room.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-hyperobject-room.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-hyperobject-room.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-hyperobject-room.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-hyperobject-room.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-illich-benyus.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-illich-benyus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-illich-benyus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-illich-benyus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-illich-benyus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-illich-benyus.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-illich-benyus.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-illich-benyus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-illich-social.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-illich-social.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-illich-social.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-illich-social.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-illich-social.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-illich-social.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-illich-social.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-illich-social.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-jacket-biography.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-jacket-biography.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-jacket-biography.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-jacket-biography.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-jacket-biography.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-jacket-biography.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-jacket-biography.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-jacket-biography.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-morton-raworth.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-morton-raworth.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-morton-raworth.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-morton-raworth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-morton-raworth.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-morton-raworth.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-morton-raworth.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-morton-raworth.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-morton-raworth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-morton-raworth.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-morton-raworth.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-morton-raworth.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-morton-raworth.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-morton-raworth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-morton-raworth.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/lab-raworth-chinovnik.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-raworth-chinovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-raworth-chinovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-raworth-chinovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-raworth-chinovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/lab-raworth-chinovnik.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-raworth-chinovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-raworth-chinovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/map-ecology.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/map-energy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/map-growth.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/map-philosophy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/map-social.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/map.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/method.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/method.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/method.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/method.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/method.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/method.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/method.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/method.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/method.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/method.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/method.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/method.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/method.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/method.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/method.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/news.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -949,7 +2221,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/number-15.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/number-15.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/number-15.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -959,7 +2231,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/number-15.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/number-15.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/number-15.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -969,25 +2241,73 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/number-15.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/number-15.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/number-15.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/number-embodied.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/number-embodied.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/number-embodied.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/number-embodied.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/number-embodied.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/number-embodied.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/number-embodied.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/number-embodied.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/number-third.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/number-third.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/number-third.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/number-third.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/number-third.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/number-third.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/number-third.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/number-third.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/number-third.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/number-third.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/number-third.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/number-third.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/number-third.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/number-third.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/number-third.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/paths.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -997,7 +2317,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/place-curonian.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/place-curonian.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/place-curonian.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1007,7 +2327,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/place-curonian.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/place-curonian.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/place-curonian.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1017,7 +2337,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/place-curonian.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/place-curonian.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/place-curonian.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1027,7 +2347,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/place-kola.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1037,7 +2357,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/place-kola.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1047,13 +2367,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/place-kola.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/places.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1063,7 +2383,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-ehrlich.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-ehrlich.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-ehrlich.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1073,7 +2393,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-ehrlich.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-ehrlich.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-ehrlich.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1083,7 +2403,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-ehrlich.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-ehrlich.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-ehrlich.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1093,7 +2413,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-limits.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-limits.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-limits.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1103,7 +2423,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-limits.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-limits.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-limits.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1113,157 +2433,301 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-limits.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-limits.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-limits.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/revision-nuclear.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/revision-nuclear.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-nuclear.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/revision-nuclear.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-nuclear.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/revision-nuclear.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/revision-nuclear.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-nuclear.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/revision-organic.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/revision-organic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-organic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/revision-organic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-organic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/revision-organic.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/revision-organic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revision-organic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/revisions.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/revisions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revisions.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revisions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revisions.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/revisions.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/revisions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revisions.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revisions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revisions.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/revisions.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/revisions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/revisions.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/revisions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/revisions.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/search.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-architecture.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-community.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-compost.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-construction.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-economy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-ecopsychology.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-education.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-food.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-health.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-humanities.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-lifestyle.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-natural-sciences.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-philosophy.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-psychology-schools.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-psychology.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-science.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-technologies.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/section-travel.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/term-commons.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/term-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/term-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/term-commons.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/term-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-commons.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/term-conviviality.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/term-conviviality.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-conviviality.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-conviviality.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-conviviality.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/term-conviviality.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/term-conviviality.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-conviviality.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-conviviality.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-conviviality.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/term-conviviality.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/term-conviviality.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-conviviality.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-conviviality.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-conviviality.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/term-hyperobject.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/term-hyperobject.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-hyperobject.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-hyperobject.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-hyperobject.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/term-hyperobject.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/term-hyperobject.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-hyperobject.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-hyperobject.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-hyperobject.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/term-hyperobject.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/term-hyperobject.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-hyperobject.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-hyperobject.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-hyperobject.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1273,7 +2737,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-shifting-baseline.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-shifting-baseline.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-shifting-baseline.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1283,7 +2747,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-shifting-baseline.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-shifting-baseline.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-shifting-baseline.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1293,19 +2757,67 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/term-shifting-baseline.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/term-shifting-baseline.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/term-shifting-baseline.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/thing-battery.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/thing-battery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-battery.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/thing-battery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-battery.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/thing-battery.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/thing-battery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-battery.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/thing-battery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-battery.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/thing-battery.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/thing-battery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-battery.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/thing-battery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-battery.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/thing-server.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/thing-server.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-server.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/thing-server.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-server.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/en/thing-server.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/thing-server.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-server.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/thing-server.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-server.html"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://morgunkonstantin.github.io/ecology-v2/sr/thing-server.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/thing-server.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-server.html"/>
+    <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/thing-server.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-server.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1315,7 +2827,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-tomato.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/thing-tomato.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-tomato.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1325,7 +2837,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-tomato.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/thing-tomato.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-tomato.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1335,19 +2847,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-tomato.html"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/thing-tomato.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/thing-tomato.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/thinkers.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://morgunkonstantin.github.io/ecology-v2/tree.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

@@ -1,0 +1,2622 @@
+{
+ "sr": [
+  {
+   "group": "Ime i natpisi",
+   "find": "EkoSvest",
+   "term": "EkoSvest",
+   "ru": "ЭкоСознание",
+   "question": "Da li ime zvuči prirodno i ozbiljno, ili kao naziv kampanje? Bolje: EkoSvest, Eko svest, Ekosvest?",
+   "answer": ""
+  },
+  {
+   "group": "Ime i natpisi",
+   "find": "drugačije sočivo",
+   "term": "drugačije sočivo",
+   "ru": "другая линза",
+   "question": "Da li je „sočivo“ kao slika za način gledanja jasno, ili bi „drugi pogled“ / „druga optika“ bilo prirodnije?",
+   "answer": ""
+  },
+  {
+   "group": "Ime i natpisi",
+   "find": "Šta se nije potvrdilo",
+   "term": "Šta se nije potvrdilo",
+   "ru": "рубрика «Что не подтвердилось»",
+   "question": "Dobar naziv serije o pogrešnim prognozama?",
+   "answer": ""
+  },
+  {
+   "group": "Ime i natpisi",
+   "find": "Jedno mesto kroz vreme",
+   "term": "Jedno mesto kroz vreme",
+   "ru": "формат «Одно место во времени»",
+   "question": "Dobar naziv rubrike?",
+   "answer": ""
+  },
+  {
+   "group": "Ime i natpisi",
+   "find": "pošten pogled",
+   "term": "pošten pogled",
+   "ru": "честный взгляд",
+   "question": "Da li se kaže tako, ili bolje „iskren osvrt“, „bez ulepšavanja“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "pomeranj\\w+ polazne tačke",
+   "term": "pomeranje polazne tačke",
+   "ru": "сдвиг базовой линии (shifting baseline)",
+   "question": "Postoji li ustaljen srpski termin? Mogućnosti: „pomeranje referentne tačke“, „sindrom pomerajuće osnovne linije“.",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "zapovednik",
+   "term": "zapovednik",
+   "ru": "заповедник",
+   "question": "Ostavljeno kao ruska reč, uz objašnjenje „strogi rezervat prirode“. Da li čitaocu smeta?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "etalon",
+   "term": "etalon",
+   "ru": "эталон",
+   "question": "Da li je „etalon“ razumljiv, ili bolje „referentno područje“, „uzor za poređenje“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "izumiranj\\w+ iskustva",
+   "term": "izumiranje iskustva",
+   "ru": "вымирание опыта (extinction of experience)",
+   "question": "Da li je razumljivo ili zvuči kao greška? Alternativa: „nestajanje iskustva“.",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "[Ss]olastalgij",
+   "term": "solastalgija",
+   "ru": "соластальгия",
+   "question": "Da li se u srpskom već koristi ovaj oblik?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "prekoračenj",
+   "term": "prekoračenje",
+   "ru": "перелёт, выход за предел (overshoot)",
+   "question": "Za „Granice rasta“: „prekoračenje“ ili „prebačaj“ / „premašaj“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "preostali ugljenični budžet",
+   "term": "preostali ugljenični budžet",
+   "ru": "остаточный углеродный бюджет",
+   "question": "Ugljenični ili karbonski budžet? Šta se češće koristi u medijima?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "industrijsk\\w+ pusto",
+   "term": "industrijska pustoš",
+   "ru": "индустриальная пустошь (industrial barren)",
+   "question": "Postoji li stručni izraz za zemljište bez vegetacije oko topionice?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "[Žž]iv\\w+ materij",
+   "term": "živa materija",
+   "ru": "живое вещество (Вернадский)",
+   "question": "Da li se kod nas Vernadski prevodi kao „živa materija“ ili „živa tvar“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "[Zz]emljišt\\w+",
+   "term": "zemljište",
+   "ru": "почва",
+   "question": "Svuda pišemo „zemljište“ (nauka o tlu). Da li je negde prirodnije „tlo“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "povratnim spregama",
+   "term": "povratna sprega",
+   "ru": "обратная связь",
+   "question": "Povratna sprega ili povratna veza?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "prednj\\w+ din",
+   "term": "prednja dina",
+   "ru": "авандюна (foredune)",
+   "question": "Koristi li se „prednja dina“ ili „avandina“ / „predina“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "proređena šuma",
+   "term": "proređena šuma",
+   "ru": "редколесье",
+   "question": "Za retku, zakržljalu šumu: „proređena šuma“ ili „retka šuma“ / „šikara“?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "[Ss]liv(?!e)\\w{0,2}\\b",
+   "term": "sliv",
+   "ru": "водосбор (watershed)",
+   "question": "Sliv, slivno područje ili slivna površina, kada se govori o mestu gde čovek živi?",
+   "answer": ""
+  },
+  {
+   "group": "Ekološki termini",
+   "find": "plavnoj šumi",
+   "term": "plavna šuma",
+   "ru": "пойменный лес",
+   "question": "„Plavna šuma“ ili „poplavna šuma“ / „ritska šuma“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Zz]ajedničk\\w+ dobr?\\w+",
+   "term": "zajednička dobra",
+   "ru": "общее, общины (the commons)",
+   "question": "Ustaljeno? U tekstu se smenjuje sa „zajedničko“ kao imenicom: da li to zvuči dobro?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "nije opisao zajedničko, nego ničije",
+   "term": "ne zajedničko, nego ničije",
+   "ru": "не общее, а бесхозное",
+   "question": "Da li je igra rečima jasna?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Pp]ristrasnost preživelih",
+   "term": "pristrasnost preživelih",
+   "ru": "отбор выживших (survivorship bias)",
+   "question": "Ili „greška preživelih“, „pristrasnost usled preživljavanja“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "Ugnežđenost",
+   "term": "ugnežđenost",
+   "ru": "вложенность (nested enterprises)",
+   "question": "Zvuči li prirodno, ili bolje „više nivoa upravljanja“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "Stepenovane sankcije",
+   "term": "stepenovane sankcije",
+   "ru": "ступенчатые санкции",
+   "question": "Stepenovane ili postupne / stupnjevite sankcije?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "etika čamca za spasavanje",
+   "term": "etika čamca za spasavanje",
+   "ru": "этика спасательной шлюпки (lifeboat ethics)",
+   "question": "Postoji li ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "obračun\\w* prema potrošnji",
+   "term": "obračun prema potrošnji",
+   "ru": "учёт по потреблению (consumption-based accounting)",
+   "question": "Obračun ili računovodstvo emisija?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "granic\\w+ obračuna",
+   "term": "granica obračuna",
+   "ru": "граница учёта",
+   "question": "Da li je jasno da je reč o tome šta ulazi u račun, a šta ne?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "utočišta za zagađivače",
+   "term": "utočište za zagađivače",
+   "ru": "гавань загрязнения (pollution haven)",
+   "question": "Postoji li ustaljen prevod hipoteze?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "ekologizmom bogatih",
+   "term": "ekologizam bogatih",
+   "ru": "экологизм богатых (environmentalism of the rich)",
+   "question": "„Ekologizam“ ili „environmentalizam“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "zastavom pogodnosti",
+   "term": "zastava pogodnosti",
+   "ru": "удобный флаг (flag of convenience)",
+   "question": "Uobičajeno, ili se češće kaže „jeftina zastava“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Rr]učn\\w+ eksploatacij",
+   "term": "ručna eksploatacija",
+   "ru": "кустарная добыча (artisanal mining)",
+   "question": "Ili „zanatsko rudarstvo“, „neformalno rudarstvo“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "zamenu toka zalihom",
+   "term": "zamena toka zalihom",
+   "ru": "замена потока запасом (flow / stock)",
+   "question": "Da li je razumljivo bez ekonomskog predznanja?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Ss]lan\\w+ ravnic",
+   "term": "slana ravnica",
+   "ru": "солончак (salt flat, salar)",
+   "question": "Slana ravnica, slano polje, slatina ili „salar“?",
+   "answer": ""
+  },
+  {
+   "group": "Zajednica i ekonomija",
+   "find": "[Ss]lani rastvor",
+   "term": "slani rastvor",
+   "ru": "рассол (brine)",
+   "question": "Slani rastvor, slana voda ili salamura?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "čist\\w+ tranzicij",
+   "term": "čista tranzicija",
+   "ru": "чистый переход",
+   "question": "„Tranzicija“ kod nas podseća na ekonomiju devedesetih. Da li naslov navodi na pogrešan trag bez reči „energetska“?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "[Rr]einhabitacija",
+   "term": "reinhabitacija",
+   "ru": "реинхабитация (reinhabitation)",
+   "question": "Ostaviti stranu reč ili prevesti: „ponovno nastanjivanje“?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "obrazovanje zasnovano na mestu",
+   "term": "obrazovanje zasnovano na mestu",
+   "ru": "place-based education",
+   "question": "Ustaljeno? Drugi izbor: „učenje u lokalnoj sredini“.",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "skriveni kurikulum",
+   "term": "skriveni kurikulum",
+   "ru": "скрытый учебный план",
+   "question": "Skriveni kurikulum ili skriveni program?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "poremećaj nedostatka prirode",
+   "term": "poremećaj nedostatka prirode",
+   "ru": "расстройство от дефицита природы (nature-deficit disorder)",
+   "question": "Postoji li prevod u srpskom izdanju Luvove knjige?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "etik\\w+ zemlje",
+   "term": "etika zemlje",
+   "ru": "земельная этика (land ethic)",
+   "question": "Etika zemlje, etika tla ili zemljišna etika?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "„Krv i tlo“",
+   "term": "„Krv i tlo“",
+   "ru": "«Кровь и почва» (Blut und Boden)",
+   "question": "Da li je to uobičajen prevod nacističke parole?",
+   "answer": ""
+  },
+  {
+   "group": "Mišljenje i obrazovanje",
+   "find": "hiperobjekat",
+   "term": "hiperobjekat",
+   "ru": "гиперобъект (Мортон)",
+   "question": "Hiperobjekat ili hiperobjekt?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "„Uzajamna pomoć",
+   "term": "„Uzajamna pomoć kao činilac evolucije“",
+   "ru": "«Взаимопомощь как фактор эволюции» (Кропоткин)",
+   "question": "Kako glasi naslov srpskog izdanja?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "„Populaciona bomba“",
+   "term": "„Populaciona bomba“",
+   "ru": "«Демографическая бомба» (Эрлих)",
+   "question": "Populaciona ili demografska bomba?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Tragedije zajedničkih dobara",
+   "term": "„Tragedija zajedničkih dobara“",
+   "ru": "«Трагедия общин» (Хардин)",
+   "question": "Ili „Tragedija zajedničkog dobra“, „Tragedija zajedničke ispaše“?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "„Kornjačino ostrvo“",
+   "term": "„Kornjačino ostrvo“",
+   "ru": "«Черепаший остров» (Снайдер)",
+   "question": "Postoji li objavljen prevod zbirke?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Geri Snajder",
+   "term": "Geri Snajder, Ursula Hajze, Ričard Luv",
+   "ru": "Снайдер, Хайзе, Лоув",
+   "question": "Da li su imena pravilno transkribovana?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Piter Dovernj",
+   "term": "Piter Dovernj",
+   "ru": "Питер Довернь (Peter Dauvergne)",
+   "question": "Kako se prezime transkribuje? Prezime je francusko, autor je Kanađanin.",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Gaja Herington",
+   "term": "Gaja Herington, Grejem Tarner",
+   "ru": "Гайя Херрингтон, Грэм Тёрнер",
+   "question": "Da li su imena pravilno transkribovana?",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Mončegorsk i Nikelj",
+   "term": "Mončegorsk, Nikelj, Zapoljarni",
+   "ru": "Мончегорск, Никель, Заполярный",
+   "question": "Nikelj ili Nikel? Naziv grada ne sme da se pomeša s metalom.",
+   "answer": ""
+  },
+  {
+   "group": "Naslovi knjiga i imena",
+   "find": "Kuronska prevlaka",
+   "term": "Kuronska prevlaka",
+   "ru": "Куршская коса",
+   "question": "Kuronska prevlaka, Kurska kosa ili Kuršska kosa?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Ee]ko-sel",
+   "term": "eko-selo",
+   "ru": "экодеревня (ecovillage)",
+   "question": "Eko-selo ili ekoselo? Da li podseća na turizam?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "odgovoran kustos",
+   "term": "kustos zajednice",
+   "ru": "куратор (тот, кто берёт на себя организацию)",
+   "question": "„Kustos“ kod nas asocira na muzej. Bolje „koordinator“, „domaćin“, „nosilac“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "mala zajednička dobra",
+   "term": "malo zajedničko dobro",
+   "ru": "микро-commons",
+   "question": "Zvuči li prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "namerno osnovane zajednice",
+   "term": "namerno osnovana zajednica",
+   "ru": "намеренное сообщество (intentional community)",
+   "question": "Postoji li ustaljen izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Tt]ržišta ugljenika",
+   "term": "tržište ugljenika",
+   "ru": "углеродный рынок (carbon market)",
+   "question": "Tržište ugljenika, ugljenično tržište ili karbonsko tržište?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "kompenzacionim kreditima",
+   "term": "kompenzacioni kredit, kompenzacije",
+   "ru": "углеродный зачёт (carbon offset)",
+   "question": "Da li čitalac „kredit“ shvata kao zajam? Drugi izbor: „ugljenične kompenzacije“, „ofset“.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "dodatnost malo",
+   "term": "dodatnost",
+   "ru": "дополнительность (additionality)",
+   "question": "Koristi li se „dodatnost“ ili „adicionalnost“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "Polazna stanja",
+   "term": "polazno stanje",
+   "ru": "базовая линия (baseline)",
+   "question": "Polazno stanje, referentni scenario ili bazna linija? Uporediti s br. 6.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Gg]ornj\\w+ granic\\w+ emisija",
+   "term": "gornja granica emisija",
+   "ru": "потолок выбросов (cap)",
+   "question": "Prirodno, ili „limit“, „plafon“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Mm]inijaturna kuća na točkovima",
+   "term": "minijaturna kuća na točkovima",
+   "ru": "крошечный дом на колёсах (tiny house)",
+   "question": "„Minijaturna“, „mini-kuća“, „mala kuća“ ili ostaviti „tiny house“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "spavaće galerije",
+   "term": "spavaća galerija",
+   "ru": "спальная антресоль (sleeping loft)",
+   "question": "Galerija, potkrovlje ili „loft“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "[Nn]ajmanji trag",
+   "term": "najmanji trag",
+   "ru": "минимальный след",
+   "question": "Da li je jasno da je reč o ekološkom otisku? Bolje „najmanji otisak“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: zajednička dobra, tržišta ugljenika, kuća na točkovima",
+   "find": "ugrađenoj i pogonskoj energiji",
+   "term": "ugrađena i pogonska energija",
+   "ru": "воплощённая и эксплуатационная энергия (embodied / operational)",
+   "question": "Koji su izrazi uobičajeni u građevinarstvu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Kk]onvivijalnost",
+   "term": "konvivijalnost",
+   "ru": "конвивиальность (conviviality)",
+   "question": "Postoji li ustaljen srpski oblik kod Iliča? Drugi izbor: „druževnost“.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Rr]adikalni monopol",
+   "term": "radikalni monopol",
+   "ru": "радикальная монополия",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "vernakularnu sferu",
+   "term": "vernakularna sfera",
+   "ru": "вернакулярная сфера (vernacular)",
+   "question": "Razumljivo, ili treba objašnjenje u zagradi?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "Lepljivost",
+   "term": "lepljivost",
+   "ru": "вязкость (viscosity, Мортон)",
+   "question": "Lepljivost ili viskoznost? Misli se na to da se predmet „lepi“ za nas.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Rr]avna ontologija",
+   "term": "ravna ontologija",
+   "ru": "плоская онтология (flat ontology)",
+   "question": "Ustaljeno u srpskoj filozofskoj literaturi?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Rr]azvodnjava odgovornost",
+   "term": "razvodnjava odgovornost",
+   "ru": "размывает ответственность",
+   "question": "Prirodno, ili bolje „zamagljuje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "gubitaka i bacanja hrane",
+   "term": "gubici i bacanje hrane",
+   "ru": "потери и выбрасывание еды (food loss and waste)",
+   "question": "Koji se izrazi koriste zvanično? „Otpad od hrane“, „bačena hrana“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "imenioc",
+   "term": "imenilac",
+   "ru": "знаменатель (от чего считается процент)",
+   "question": "Da li je u razgovoru o procentima jasno, ili bolje „osnovica“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "povratnim efektom",
+   "term": "povratni efekat",
+   "ru": "эффект отскока (rebound effect)",
+   "question": "Ustaljen termin? „Efekat odskoka“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "najbolje upotrebiti do",
+   "term": "„najbolje upotrebiti do“",
+   "ru": "«годен до» (best before)",
+   "question": "Da li tako tačno piše na ambalaži u Srbiji?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "energetski zaokret",
+   "term": "energetski zaokret",
+   "ru": "«энергетический поворот» (Energiewende)",
+   "question": "Zaokret, preokret ili energetska tranzicija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "[Pp]rotivčinjeničn",
+   "term": "protivčinjenično",
+   "ru": "контрфактическое (counterfactual)",
+   "question": "Protivčinjenično ili kontrafaktičko?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hiperobjekat, konvivijalnost, trećina hrane, nuklearna energija",
+   "find": "Dobar cilj, štetno sredstvo",
+   "term": "dobar cilj, štetno sredstvo",
+   "ru": "верная цель, вредное средство",
+   "question": "Zvuči li prirodno kao oznaka vrste greške?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "serverskog ormana",
+   "term": "serverski orman",
+   "ru": "серверная стойка (server rack)",
+   "question": "„Orman“, „rek“ ili „stalak“? Reč je u naslovu strane.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Dd]ata-centar",
+   "term": "data-centar",
+   "ru": "центр обработки данных (data centre)",
+   "question": "Data-centar, data centar ili „centar za obradu podataka“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Uu]građena energija",
+   "term": "ugrađena energija",
+   "ru": "воплощённая энергия (embodied energy)",
+   "question": "Tako kažu arhitekte i inženjeri u Srbiji? „Utelovljena energija“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Oo]perativne su",
+   "term": "operativne emisije",
+   "ru": "эксплуатационные выбросы",
+   "question": "Operativne ili eksploatacione?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Uu]gljenični.{0,5}skok",
+   "term": "ugljenični skok",
+   "ru": "углеродный всплеск (carbon spike)",
+   "question": "Jasno, ili bolje „nagli porast emisija“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "obnova",
+   "term": "obnova (zgrade)",
+   "ru": "реконструкция здания",
+   "question": "Obnova, rekonstrukcija ili sanacija? Misli se na suprotnost rušenju.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "[Rr]azlika.{0,8}u prinosima",
+   "term": "razlika u prinosima",
+   "ru": "разрыв урожайности (yield gap)",
+   "question": "Ustaljen termin? „Jaz u prinosima“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "razdvajanja i spajanja",
+   "term": "razdvajanje i spajanje",
+   "ru": "разделение и совмещение (land sparing / sharing)",
+   "question": "Postoji li ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "zelenišnim đubrivom",
+   "term": "zelenišno đubrivo",
+   "ru": "сидераты (green manure)",
+   "question": "Razumljivo čitaocu koji nije agronom?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "združene useve",
+   "term": "združeni usevi",
+   "ru": "совмещённые посевы",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "dugmaste baterije",
+   "term": "dugmaste baterije",
+   "ru": "батарейки-«таблетки»",
+   "question": "Tako se kaže, ili „baterije pločice“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: baterija, serverski orman, ugrađena energija, organska poljoprivreda",
+   "find": "vejpove",
+   "term": "vejpovi",
+   "ru": "вейпы",
+   "question": "Prihvatljivo u eseju, ili „elektronske cigarete“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Gg]rinvošing",
+   "term": "grinvošing",
+   "ru": "гринвошинг",
+   "question": "Reč je u naslovu. Pisati ovako ili „greenwashing“ / „zeleno pranje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "nego delatnost",
+   "term": "nije obmana, nego delatnost",
+   "ru": "не обман, а отрасль (industry)",
+   "question": "Delatnost, industrija ili grana?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Oo]pseg.{0,3} 3",
+   "term": "opseg 3",
+   "ru": "область охвата 3 (Scope 3)",
+   "question": "Tako se kaže u izveštajima firmi u Srbiji?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "negativne selekcije",
+   "term": "negativna selekcija",
+   "ru": "неблагоприятный отбор (adverse selection)",
+   "question": "Ustaljeno u ekonomskoj literaturi?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Pp]ravo.{0,3} na popravku",
+   "term": "pravo na popravku",
+   "ru": "право на ремонт (right to repair)",
+   "question": "Popravka ili popravak?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Uu]parivanje delova",
+   "term": "uparivanje delova",
+   "ru": "спаривание деталей (parts pairing)",
+   "question": "Razumljivo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Ii]ndeks popravljivosti",
+   "term": "indeks popravljivosti",
+   "ru": "индекс ремонтопригодности",
+   "question": "Popravljivost ili „mogućnost popravke“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "planiranog zastarevanja",
+   "term": "planirano zastarevanje",
+   "ru": "плановое устаревание",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "četrdeset kvadrata",
+   "term": "kvadrat (= m²)",
+   "ru": "квадратный метр",
+   "question": "Da li je „kvadrat“ dovoljno neutralno za naslov?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "[Dd]ovoljnost",
+   "term": "dovoljnost",
+   "ru": "достаточность (sufficiency)",
+   "question": "Postoji li bolja reč?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grinvošing, pravo na popravku, mala kuća, revizije",
+   "find": "najekološkij",
+   "term": "najekološkiji",
+   "ru": "самый экологичный",
+   "question": "Prihvatljiv superlativ, ili „ekološki najpovoljniji“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "Kilingova kriva",
+   "term": "Kilingova kriva, Čarls Kiling",
+   "ru": "кривая Килинга",
+   "question": "Uobičajena transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Pp]onori",
+   "term": "ponor (ugljenika)",
+   "ru": "сток углерода (sink)",
+   "question": "„Ponor“ je ustaljeno; razumljivo širem čitaocu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Nn]eto nula",
+   "term": "neto nula",
+   "ru": "ноль нетто (net zero)",
+   "question": "Tako, „nulta neto emisija“ ili net zero?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Kk]ruženje ugljenika",
+   "term": "kruženje ugljenika / ciklus",
+   "ru": "круговорот углерода",
+   "question": "U naslovu „kruženje“, u tekstu „ciklus“: smeta li?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Dd]ekarbonizacija struje",
+   "term": "dekarbonizacija struje",
+   "ru": "обезуглеродить электричество",
+   "question": "Prirodno, ili „proizvodnje struje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "energetsk\\w+ isplativost\\w*",
+   "term": "energetska isplativost",
+   "ru": "энергетическая окупаемость (energy payback)",
+   "question": "Postoji li stručni izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Pp]romenljivost",
+   "term": "promenljivost",
+   "ru": "прерывистость (intermittency)",
+   "question": "Ili „intermitentnost“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Pp]reživar",
+   "term": "preživari",
+   "ru": "жвачные",
+   "question": "Ustaljeno; proverava se samo oblik „metan preživara“.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "nedeljama biljnih ručkova",
+   "term": "biljni ručkovi",
+   "ru": "растительные обеды",
+   "question": "Prirodno, ili „ručkovi bez mesa“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Kk]iselo testo",
+   "term": "kiselo testo (starter i hleb)",
+   "ru": "закваска",
+   "question": "Treba li razlikovati „starter“ / „kvasnu maticu“ od samog testa?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Hh]ladno narastanje",
+   "term": "hladno / završno narastanje",
+   "ru": "холодная расстойка, расстойка",
+   "question": "Tako kažu pekari, ili „fermentacija u frižideru“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Vv]irtueln\\w+ vod",
+   "term": "virtuelna voda",
+   "ru": "виртуальная вода",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Vv]oden\\w+ trag",
+   "term": "vodeni trag",
+   "ru": "водный след",
+   "question": "„Vodeni“ ili „vodni“ otisak/trag?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Žž]edne kulture",
+   "term": "žedne kulture",
+   "ru": "водоёмкие культуры",
+   "question": "Prirodno u slobodnijem stilu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "sramota od letenja",
+   "term": "sramota od letenja (flygskam)",
+   "ru": "флюгскам, «стыдно летать»",
+   "question": "„Sramota“ ili „stid“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Aa]vion u sobi",
+   "term": "avion u sobi",
+   "ru": "самолёт в комнате",
+   "question": "Aluzija na „slona u sobi“: prepoznaje li se?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Mm]apa emisija",
+   "term": "mapa emisija",
+   "ru": "карта выбросов",
+   "question": "„Mapa“ ili „karta“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Pojmovnik",
+   "term": "pojmovnik",
+   "ru": "глоссарий",
+   "question": "Pojmovnik, rečnik pojmova ili glosar?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "[Aa]letheia",
+   "term": "aletheia (Hajdeger)",
+   "ru": "алетейя",
+   "question": "Ostaviti „aletheia“ ili pisati „aleteja“? Kako se menja kroz padeže?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Otelovljena kognicija",
+   "term": "otelovljena kognicija",
+   "ru": "воплощённое познание",
+   "question": "Kognicija, spoznaja ili saznanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Raspodeljeni um",
+   "term": "raspodeljeni um",
+   "ru": "децентрализованный разум",
+   "question": "Raspodeljeni ili distribuirani um?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "[Ee]ksposom",
+   "term": "eksposom",
+   "ru": "экспозом",
+   "question": "Koristi li se ovaj oblik u srpskoj medicini?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Ultraprerađena hrana",
+   "term": "ultraprerađena hrana",
+   "ru": "ультраобработанные продукты",
+   "question": "Ultraprerađena ili ultraprocesirana hrana?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Večne hemikalije",
+   "term": "večne hemikalije (PFAS)",
+   "ru": "вечные химикаты",
+   "question": "Je li izraz uobičajen?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Odrast",
+   "term": "degrowth / odrast",
+   "ru": "декост",
+   "question": "Odrast, nerast ili ostaviti degrowth?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "wayfaring",
+   "term": "prevoz i putovanje (transport / wayfaring)",
+   "ru": "транспортировка и путешествование",
+   "question": "Ingoldova razlika: „putovanje“ je preširoko. Ima li bolje reči za wayfaring: putništvo, hodočenje, pešačenje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "[Pp]reterani turizam",
+   "term": "preterani turizam",
+   "ru": "овертуризм",
+   "question": "Preterani, prekomerni ili masovni turizam?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Geooznak",
+   "term": "geooznaka",
+   "ru": "геометка",
+   "question": "Geooznaka ili geotag?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "viskoz",
+   "term": "viskoznost (hiperobjekta)",
+   "ru": "вязкость",
+   "question": "Viskoznost, lepljivost ili vezivost kod Mortona?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: pojmovnik, metod, sporo putovanje",
+   "find": "Terenski popis",
+   "term": "terenski popis",
+   "ru": "полевая опись",
+   "question": "Prirodan naziv metoda?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Kk]ob i laka glina",
+   "term": "kob (cob)",
+   "ru": "саман",
+   "question": "„Kob“, „cob“ ili opisno: zidanje mešavinom gline i slame? Postoji li narodni naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Nn]abijena zemlja",
+   "term": "nabijena zemlja",
+   "ru": "прессованная земля",
+   "question": "U Vojvodini se kaže „naboj“. Da li ga uvesti umesto „nabijena zemlja“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "ćerpič",
+   "term": "ćerpič",
+   "ru": "кирпич-сырец",
+   "question": "Ćerpič ili nepečena cigla?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Kk]onopljin beton",
+   "term": "konopljin beton",
+   "ru": "костробетон",
+   "question": "Konopljin beton, konopljobeton ili hempcrete?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Pp]ozder",
+   "term": "pozder",
+   "ru": "костра",
+   "question": "Je li reč razumljiva?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "Ukopana kuća",
+   "term": "ukopana kuća",
+   "ru": "дом-землянка",
+   "question": "Ukopana kuća ili zemunica? Zemunica zvuči siromaški?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "Kuća-staklenik",
+   "term": "kuća-staklenik",
+   "ru": "дом-теплица",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Ee]konomija krofne",
+   "term": "ekonomija krofne",
+   "ru": "экономика пончика",
+   "question": "Ekonomija krofne, model krofne ili doughnut?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Rr]azdvajanj[aeu] \\(decoupling\\)",
+   "term": "razdvajanje (decoupling)",
+   "ru": "расцепление",
+   "question": "Razdvajanje, raskidanje veze ili dekapling?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "društveni temelj",
+   "term": "društveni temelj / ekološki plafon",
+   "ru": "социальный фундамент / экологический потолок",
+   "question": "Temelj i plafon ili osnova i gornja granica?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "[Mm]icelijum",
+   "term": "micelijum",
+   "ru": "мицелий, грибница",
+   "question": "Micelijum ili micelija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "polensku groznicu",
+   "term": "polenska groznica",
+   "ru": "сенная лихорадка",
+   "question": "Polenska groznica ili alergijski rinitis?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "recepte za prirodu",
+   "term": "„recepti za prirodu“",
+   "ru": "рецепты на природу",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: gradnja, zdravlje, krofna, micelijum",
+   "find": "Prvi pomak",
+   "term": "prvi pomak",
+   "ru": "сдвиг первый",
+   "question": "Pomak, zaokret ili obrt?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Pp]letar[ai]",
+   "term": "pletara",
+   "ru": "мазанка, плетень с обмазкой",
+   "question": "Pletara, čatmara ili bondruk?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Ee]koanksioznost",
+   "term": "ekoanksioznost",
+   "ru": "экотревога",
+   "question": "Ekoanksioznost, ekološka anksioznost ili eko-strepnja?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "aktivn[ae] nad[ae]",
+   "term": "aktivna nada",
+   "ru": "активная надежда",
+   "question": "Ustaljen prevod knjige „Active Hope“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "poremećaj nedostatka prirode",
+   "term": "poremećaj nedostatka prirode",
+   "ru": "расстройство дефицита природы",
+   "question": "Nedostatak ili deficit?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "zeleno društveno propisivanje",
+   "term": "zeleno društveno propisivanje",
+   "ru": "зелёные социальные назначения",
+   "question": "Postoji li ustaljen prevod za „social prescribing“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Šš]umske kupke",
+   "term": "šumske kupke (šinrin-joku)",
+   "ru": "лесные ванны",
+   "question": "Šumske kupke ili šumsko kupanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Šš]tednj[au] zemljišta",
+   "term": "štednja zemljišta (land sparing)",
+   "ru": "землесбережение",
+   "question": "Štednja, očuvanje ili pošteda zemljišta?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "Pristalica odrasta",
+   "term": "odrast",
+   "ru": "дегроус",
+   "question": "„Odrast“ ili „degrowth“ u razgovoru?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Rr]ad u senci",
+   "term": "rad u senci",
+   "ru": "теневой труд",
+   "question": "Rad u senci ili senovit rad?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "skupštin[ae] stanara",
+   "term": "skupština stanara",
+   "ru": "ТСЖ",
+   "question": "Najbliži naziv u Srbiji: skupština stanara ili stambena zajednica?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "pravo na izlazak",
+   "term": "pravo na izlazak",
+   "ru": "право на выход",
+   "question": "Izlazak ili izlaz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "„Dole škole“",
+   "term": "„Dole škole“",
+   "ru": "«Освобождение от школ»",
+   "question": "Je li to naslov srpskog izdanja Iličeve knjige?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "[Uu]nakrsno lepljen",
+   "term": "unakrsno lepljeno drvo (CLT)",
+   "ru": "перекрёстно-клеёная древесина",
+   "question": "Unakrsno lepljeno ili unakrsno lamelirano drvo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "[Ll]epljeno lamelirano drvo",
+   "term": "lepljeno lamelirano drvo",
+   "ru": "клеёный брус",
+   "question": "Ustaljen naziv u građevini?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "[Šš]um[ao]m? kojom se gazduje",
+   "term": "šuma kojom se gazduje",
+   "ru": "управляемый лес",
+   "question": "Gazdovana, uređena ili šuma kojom se gazduje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "prašuma",
+   "term": "krčenje prašuma",
+   "ru": "сведение первичных лесов",
+   "question": "Prašume ili primarne šume?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "[Cc]irkadijaln",
+   "term": "cirkadijalni ritmovi",
+   "ru": "циркадные ритмы",
+   "question": "Cirkadijalni ili cirkadni?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "suprahijazmatsko jedro",
+   "term": "suprahijazmatsko jedro",
+   "ru": "супрахиазматическое ядро",
+   "question": "Suprahijazmatsko ili suprahijazmatično?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "Hjuberman",
+   "term": "Endru Hjuberman",
+   "ru": "Эндрю Хуберман",
+   "question": "Hjuberman ili Huberman?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "priručnost",
+   "term": "priručnost",
+   "ru": "подручность",
+   "question": "Ustaljen prevod Hajdegerovog pojma Zuhandenheit?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "raskrivanj",
+   "term": "raskrivanje / skrivenost",
+   "ru": "раскрытие / сокрытость",
+   "question": "Raskrivanje ili otkrivanje? Neskrivenost ili ne-skrivenost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "aletheie",
+   "term": "aletheia, aletheie",
+   "ru": "алетейя",
+   "question": "Aletheia ili aleteja, i kako se menja po padežima?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "načinu bivstvovanja",
+   "term": "način bivstvovanja",
+   "ru": "способ бытия",
+   "question": "Bivstvovanje, bitak ili način bivanja?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "zamenik[a]? ministra",
+   "term": "zamenik ministra",
+   "ru": "замминистра",
+   "question": "Zamenik ministra ili državni sekretar? Reč je o ruskom ministarstvu.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "sektor potrebe",
+   "term": "sektor potrebe",
+   "ru": "сектор потребности",
+   "question": "Zvuči li prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "instrument-tabl",
+   "term": "instrument-tabla",
+   "ru": "приборная панель",
+   "question": "Instrument-tabla ili kontrolna tabla?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Ss]uperadobe",
+   "term": "superadobe",
+   "ru": "суперадоб",
+   "question": "Ostaviti „superadobe“ ili „superadob“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "bez oplate",
+   "term": "bez oplate",
+   "ru": "без опалубки",
+   "question": "Ustaljen građevinski izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Dd]ugačk[ai]h? creva",
+   "term": "dugačka creva (sa zemljom)",
+   "ru": "длинные рукава",
+   "question": "Crevo, rukav ili tuba?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "rad na pritisak",
+   "term": "rad na pritisak",
+   "ru": "работа на сжатие",
+   "question": "Pritisak ili sabijanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Mm]ontažna gradnja",
+   "term": "montažna gradnja (prefab)",
+   "ru": "префаб",
+   "question": "Montažna, prefabrikovana ili „prefab“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "prostorni moduli",
+   "term": "prostorni moduli",
+   "ru": "объёмные модули",
+   "question": "Prostorni, zapreminski ili trodimenzionalni?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "na šablonima",
+   "term": "na šablonima",
+   "ru": "по кондукторам",
+   "question": "Ispravan radionički izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Ss]trepnj",
+   "term": "strepnja / anksioznost",
+   "ru": "тревога",
+   "question": "Smenjuju se „anksioznost“ (pojam) i „strepnja“ (živ govor). Je li to prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "usredsređenim na smisao",
+   "term": "suočavanje usredsređeno na smisao",
+   "ru": "копинг, сосредоточенный на смысле",
+   "question": "Ustaljen prevod za „meaning-focused coping“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Rr]aspoloživ[aou]j? zalih",
+   "term": "raspoloživa zaliha",
+   "ru": "наличный запас (Bestand)",
+   "question": "Kako se prevodi Hajdegerov Bestand: stanje, fond, raspoloživa zaliha?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "„postav“",
+   "term": "postav",
+   "ru": "постав (Gestell)",
+   "question": "Postav ili po-stavlje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "ljudi zaboravili da stanuju",
+   "term": "stanovati",
+   "ru": "люди разучились жить",
+   "question": "Stanovati ili prebivati (Wohnen)?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Gg]rađenje, stanovanje, mišljenje",
+   "term": "„Građenje, stanovanje, mišljenje“",
+   "ru": "«Строить — жить — мыслить»",
+   "question": "Ustaljen srpski naslov?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "fud-kort",
+   "term": "fud-kort",
+   "ru": "фуд-корт",
+   "question": "Fud-kort ili „zona s restoranima“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Pp]ostistin",
+   "term": "postistina",
+   "ru": "постправда",
+   "question": "Postistina ili post-istina?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "građanske skupštine",
+   "term": "građanske skupštine",
+   "ru": "гражданские ассамблеи",
+   "question": "Građanske skupštine ili građanska veća?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Dd]emarhij",
+   "term": "demarhija",
+   "ru": "демархия",
+   "question": "Ustaljen oblik?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "A-frame kuć",
+   "term": "A-frame kuća",
+   "ru": "дом-шалаш",
+   "question": "Ostaviti „A-frame“ ili reći „A-kuća“ / „kuća u obliku slova A“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "zabat",
+   "term": "zabat",
+   "ru": "фронтон, торец",
+   "question": "Zabat ili kalkan?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "kosnicima",
+   "term": "kosnici",
+   "ru": "раскосы",
+   "question": "Ispravan izraz za ukrućenja: kosnici, spregovi, dijagonale?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "zateg[au]",
+   "term": "zatega",
+   "ru": "затяжка",
+   "question": "Ustaljen tesarski izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Oo]motač",
+   "term": "omotač zgrade",
+   "ru": "оболочка",
+   "question": "Omotač ili ovojnica?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Hh]ermetičnost",
+   "term": "hermetičnost",
+   "ru": "герметичность",
+   "question": "Hermetičnost, zaptivenost ili vazdušna nepropusnost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Rr]ekuperacij",
+   "term": "rekuperacija",
+   "ru": "рекуперация",
+   "question": "Da li je jasno bez objašnjenja?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Tt]oplotna masa",
+   "term": "toplotna masa",
+   "ru": "тепловая масса",
+   "question": "Toplotna ili termička masa?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Pp]rimarni benzin",
+   "term": "primarni benzin (nafta)",
+   "ru": "нафта",
+   "question": "Ustaljen naziv za naphtha?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "masovn[ae] mod",
+   "term": "masovna moda",
+   "ru": "масс-маркет",
+   "question": "Masovna moda ili „mass market“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Pp]raćenje lanca snabdevanja",
+   "term": "praćenje lanca snabdevanja",
+   "ru": "трассировка цепочки поставок",
+   "question": "Praćenje ili sledljivost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "četiri prozora",
+   "term": "četiri prozora",
+   "ru": "четыре окна (four lenses)",
+   "question": "Prozori, sočiva ili perspektive?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "gradsk[a-z]+ portret",
+   "term": "gradski portret",
+   "ru": "городской портрет",
+   "question": "Prirodno za „city portrait“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "[Nn]elokalnost",
+   "term": "nelokalnost",
+   "ru": "нелокальность",
+   "question": "Ustaljen filozofski termin?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "integritet biosfere",
+   "term": "integritet biosfere",
+   "ru": "целостность биосферы",
+   "question": "Integritet ili celovitost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "nove supstance",
+   "term": "nove supstance",
+   "ru": "новые вещества (novel entities)",
+   "question": "Ustaljen prevod u okviru planetarnih granica?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "međusektorski bilansi",
+   "term": "međusektorski bilansi",
+   "ru": "межотраслевые балансы",
+   "question": "Ili „input-output tabele“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "ugljeničn[a-z]+ budžet",
+   "term": "ugljenični budžet",
+   "ru": "углеродный бюджет",
+   "question": "Budžet ili bilans?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "ugljenični ofset",
+   "term": "ugljenični ofset",
+   "ru": "углеродный офсет",
+   "question": "Ofset, nadoknada ili kompenzacija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "toplana-elektrana",
+   "term": "toplana-elektrana",
+   "ru": "ТЭЦ",
+   "question": "Toplana-elektrana ili „termoelektrana-toplana“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "toplotna podstanica",
+   "term": "toplotna podstanica",
+   "ru": "тепловой пункт",
+   "question": "Ispravan naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "dihtovati",
+   "term": "dihtovati",
+   "ru": "уплотнить",
+   "question": "Previše razgovorno? „Zaptiti“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "[Ll]aka glina",
+   "term": "laka glina",
+   "ru": "лёгкий саман",
+   "question": "Prirodno za Leichtlehm / light clay?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "[Pp]rag ulaska",
+   "term": "prag ulaska",
+   "ru": "порог входа",
+   "question": "Prirodno, ili „ulazni prag“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "„nebraski“",
+   "term": "„nebraski“ noseći način",
+   "ru": "«небраскинская» схема",
+   "question": "Kako glasi pridev od Nebraska?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "ispuna skeleta",
+   "term": "ispuna skeleta",
+   "ru": "заполнение каркаса",
+   "question": "Ustaljen izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "[Bb]ale slame",
+   "term": "bale slame",
+   "ru": "соломенные блоки",
+   "question": "Bale ili blokovi slame?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "petnaestominutn[a-z]+ grad",
+   "term": "petnaestominutni grad",
+   "ru": "15-минутный город",
+   "question": "Prirodno, ili „grad od 15 minuta“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Ss]pavaonic",
+   "term": "spavaonica",
+   "ru": "спальный район",
+   "question": "Da li je pogrdno u ovom kontekstu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "presedanj",
+   "term": "presedanja",
+   "ru": "пересадки",
+   "question": "Ispravan oblik množine?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "„superblok",
+   "term": "superblokovi",
+   "ru": "«суперблоки» Барселоны",
+   "question": "Ustaljen prevod za superilles?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "mikrobilj",
+   "term": "mikrobilje",
+   "ru": "микрозелень",
+   "question": "Ili „mikrozelenje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "močvarna brusnica",
+   "term": "močvarna brusnica",
+   "ru": "клюква",
+   "question": "Razlikuje li se dovoljno od „brusnica“ (брусника)?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "jabuke za čuvanje",
+   "term": "jabuke za čuvanje",
+   "ru": "лёжкие яблоки",
+   "question": "Ili „zimske jabuke“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "kiseljene jabuke",
+   "term": "kiseljene jabuke",
+   "ru": "мочёные яблоки",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "ledenice",
+   "term": "ledenice",
+   "ru": "ледники (погреба со льдом)",
+   "question": "Jasno da je reč o podrumu s ledom?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Pp]olazno stanje",
+   "term": "polazno stanje",
+   "ru": "базовый сценарий",
+   "question": "Ili „osnovni scenario“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Dd]odatnost",
+   "term": "dodatnost",
+   "ru": "дополнительность",
+   "question": "Ustaljen termin za additionality?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "povučen na ime",
+   "term": "povući kredit",
+   "ru": "погасить кредит",
+   "question": "Povući, poništiti ili otpisati?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "biougalj",
+   "term": "biougalj",
+   "ru": "биоуголь",
+   "question": "Biougalj ili „biočar“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Ss]tepen-dan",
+   "term": "stepen-dani",
+   "ru": "градусо-сутки",
+   "question": "Potvrditi oblik i crticu.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Vv]ečiti led",
+   "term": "večiti led",
+   "ru": "вечная мерзлота",
+   "question": "Večiti led ili permafrost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "unakrsno provetravanje",
+   "term": "unakrsno provetravanje",
+   "ru": "сквозное проветривание",
+   "question": "Ustaljen izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "složenih uvala",
+   "term": "uvala (na krovu)",
+   "ru": "ендова",
+   "question": "Ispravan krovopokrivački naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "brisoleji",
+   "term": "brisoleji",
+   "ru": "ламели",
+   "question": "Jasno širem čitaocu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "instrument ili izlog",
+   "term": "instrument ili izlog",
+   "ru": "инструмент или вывеска",
+   "question": "„Izlog“ u smislu fasade: jasno, ili bolje „firma“, „paravan“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "dvostruk[a-z]+ materijalnost",
+   "term": "dvostruka materijalnost",
+   "ru": "двойная существенность (double materiality)",
+   "question": "Materijalnost ili „značajnost“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "[Oo]pseg 3",
+   "term": "opseg 3",
+   "ru": "охват 3 (Scope 3)",
+   "question": "Opseg ili „obim“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "trostruk[a-z]+ bilans",
+   "term": "trostruki bilans",
+   "ru": "тройной итог (triple bottom line)",
+   "question": "Ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "[Pp]ovratni talas",
+   "term": "povratni talas",
+   "ru": "откат (backlash)",
+   "question": "Prirodno za politički otpor?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "ukupnom zbrkom",
+   "term": "ukupna zbrka",
+   "ru": "агрегированная путаница (aggregate confusion)",
+   "question": "Dobro prenosi naziv rada?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "Partnerstvom do ciljeva",
+   "term": "nazivi 17 ciljeva UN",
+   "ru": "названия 17 целей ООН",
+   "question": "Proveriti prema zvaničnom srpskom prevodu.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "stoma",
+   "term": "stome",
+   "ru": "устьица",
+   "question": "Stome ili „puči“ za širu publiku?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "opalo lišće",
+   "term": "opalo lišće, stelja",
+   "ru": "опад, подстилка",
+   "question": "Dovoljno jasno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "Velika oksidacija",
+   "term": "Velika oksidacija",
+   "ru": "Великое окисление",
+   "question": "Ustaljen naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "ponor",
+   "term": "ponor ugljenika",
+   "ru": "поглотитель углерода (sink)",
+   "question": "Prirodno i za šumu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "Trombov zid",
+   "term": "Trombov zid",
+   "ru": "стена Тромба",
+   "question": "Potvrditi oblik.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "špaletn",
+   "term": "špaletna",
+   "ru": "откос окна",
+   "question": "Razumljivo svuda?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "Ćerpič",
+   "term": "ćerpič",
+   "ru": "саманный кирпич",
+   "question": "Slaže se s „čerpić“ i drugim oblicima na sajtu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "akumulacione peći",
+   "term": "masivne akumulacione peći",
+   "ru": "теплоёмкие печи",
+   "question": "Ustaljen izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ESG, drvo od vazduha, pasivno grejanje, konopljin beton",
+   "find": "karbonizacija kreča",
+   "term": "karbonizacija kreča",
+   "ru": "карбонизация извести",
+   "question": "Karbonizacija ili „karbonatizacija“?",
+   "answer": ""
+  }
+ ],
+ "en": [
+  {
+   "group": "Name and labels",
+   "find": "EcoConsciousness",
+   "term": "EcoConsciousness",
+   "ru": "ЭкоСознание",
+   "question": "Does the name read well, or does it sound like a wellness brand?",
+   "answer": ""
+  },
+  {
+   "group": "Name and labels",
+   "find": "a different lens",
+   "term": "a different lens",
+   "ru": "другая линза",
+   "question": "Natural as the site’s central image?",
+   "answer": ""
+  },
+  {
+   "group": "Name and labels",
+   "find": "What did not hold up",
+   "term": "What did not hold up",
+   "ru": "рубрика «Что не подтвердилось»",
+   "question": "Good name for a series on failed forecasts?",
+   "answer": ""
+  },
+  {
+   "group": "Name and labels",
+   "find": "One place over time",
+   "term": "One place over time",
+   "ru": "формат «Одно место во времени»",
+   "question": "Good label for a series?",
+   "answer": ""
+  },
+  {
+   "group": "Name and labels",
+   "find": "[Aa]n honest look",
+   "term": "an honest look",
+   "ru": "честный взгляд",
+   "question": "Natural, or better “the weak points”, “caveats”?",
+   "answer": ""
+  },
+  {
+   "group": "Ecology",
+   "find": "zapovednik",
+   "term": "zapovednik",
+   "ru": "заповедник",
+   "question": "Kept as a Russian word with an explanation. Is that comfortable to read?",
+   "answer": ""
+  },
+  {
+   "group": "Ecology",
+   "find": "industrial barren",
+   "term": "industrial barren",
+   "ru": "индустриальная пустошь",
+   "question": "Used in the scientific literature; is it clear to a general reader?",
+   "answer": ""
+  },
+  {
+   "group": "Ecology",
+   "find": "living matter",
+   "term": "living matter",
+   "ru": "живое вещество (Вернадский)",
+   "question": "Standard in English translations of Vernadsky?",
+   "answer": ""
+  },
+  {
+   "group": "Ecology",
+   "find": "answer for the biosphere",
+   "term": "answer for the biosphere",
+   "ru": "отвечать за биосферу",
+   "question": "“Answer for” or “take responsibility for”?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "not a commons but something ownerless",
+   "term": "not a commons but something ownerless",
+   "ru": "не общее, а бесхозное",
+   "question": "Does “ownerless” work here, or is “an open-access free-for-all” clearer?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "third option beside market and state",
+   "term": "a third option beside market and state",
+   "ru": "третья инстанция помимо рынка и государства",
+   "question": "Natural wording?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "replacing a flow with a stock",
+   "term": "replacing a flow with a stock",
+   "ru": "замена потока запасом",
+   "question": "Clear without a background in economics?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "accounting boundary",
+   "term": "the accounting boundary",
+   "ru": "граница учёта",
+   "question": "Clear that this is about what gets counted?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "[Aa]rtisanal min",
+   "term": "artisanal mining",
+   "ru": "кустарная добыча",
+   "question": "Standard term, but does it sound too pleasant for the conditions described?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "Where the dirt went",
+   "term": "Where the dirt went",
+   "ru": "«Куда уехала грязь»",
+   "question": "Does “dirt” work for pollution in a title, or is “Where the pollution went” better?",
+   "answer": ""
+  },
+  {
+   "group": "Community and economy",
+   "find": "You were allowed to, and we are not",
+   "term": "“You were allowed to, and we are not”",
+   "ru": "«Вам было можно, а нам нельзя»",
+   "question": "Idiomatic? Alternative: “You got to do it, so why can’t we?”",
+   "answer": ""
+  },
+  {
+   "group": "Education",
+   "find": "moving in where you already live",
+   "term": "moving in where you already live",
+   "ru": "заселиться туда, где уже живёшь",
+   "question": "Does the paradox come across?",
+   "answer": ""
+  },
+  {
+   "group": "Education",
+   "find": "Programme essay",
+   "term": "Programme essay",
+   "ru": "программное эссе",
+   "question": "Understandable as a label, or better “Position essay”?",
+   "answer": ""
+  },
+  {
+   "group": "Education",
+   "find": "list of errands",
+   "term": "a list of errands",
+   "ru": "список поручений",
+   "question": "Right tone?",
+   "answer": ""
+  },
+  {
+   "group": "Added: commons, carbon markets, tiny house",
+   "find": "responsible curator",
+   "term": "curator",
+   "ru": "куратор (тот, кто берёт на себя организацию)",
+   "question": "Does “curator” work for a person who runs a shared composter, or is “coordinator” / “steward” better?",
+   "answer": ""
+  },
+  {
+   "group": "Added: commons, carbon markets, tiny house",
+   "find": "What does not fit between state and market",
+   "term": "What does not fit between state and market",
+   "ru": "«Что не помещается между государством и рынком»",
+   "question": "Natural as a title?",
+   "answer": ""
+  },
+  {
+   "group": "Added: commons, carbon markets, tiny house",
+   "find": "entrance hall",
+   "term": "entrance hall, landing, yard",
+   "ru": "подъезд, лестничная клетка, двор",
+   "question": "The setting is a block of flats in Eastern Europe. Is that clear to you?",
+   "answer": ""
+  },
+  {
+   "group": "Added: commons, carbon markets, tiny house",
+   "find": "[Mm]easured at the stack",
+   "term": "at the stack",
+   "ru": "на трубе",
+   "question": "Is “stack” clear, or better “smokestack” / “chimney”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: hyperobject, conviviality, a third of all food, nuclear power",
+   "find": "Right goal, harmful means",
+   "term": "right goal, harmful means",
+   "ru": "верная цель, вредное средство",
+   "question": "Natural as a label for a type of mistake?",
+   "answer": ""
+  },
+  {
+   "group": "Added: hyperobject, conviviality, a third of all food, nuclear power",
+   "find": "moved on from it",
+   "term": "has moved on from it",
+   "ru": "от него отказалась",
+   "question": "Is it clear that the organisation replaced the number with better ones?",
+   "answer": ""
+  },
+  {
+   "group": "Added: hyperobject, conviviality, a third of all food, nuclear power",
+   "find": "Closing nuclear first",
+   "term": "closing nuclear first",
+   "ru": "закрывать сначала атом",
+   "question": "Is “nuclear” as a noun acceptable in an essay?",
+   "answer": ""
+  },
+  {
+   "group": "Added: battery, server rack, embodied energy, organic farming",
+   "find": "changes the order of things",
+   "term": "changes the order of things",
+   "ru": "число, которое всё меняет местами",
+   "question": "Natural in a title?",
+   "answer": ""
+  },
+  {
+   "group": "Added: battery, server rack, embodied energy, organic farming",
+   "find": "[Cc]arbon spike",
+   "term": "carbon spike",
+   "ru": "углеродный всплеск",
+   "question": "Clear for a large one-off release from demolition?",
+   "answer": ""
+  },
+  {
+   "group": "Added: battery, server rack, embodied energy, organic farming",
+   "find": "transition without a transition",
+   "term": "a transition without a transition",
+   "ru": "переход без перехода",
+   "question": "Does the wordplay work?",
+   "answer": ""
+  },
+  {
+   "group": "Added: greenwashing, right to repair, small house, revisions",
+   "find": "unbuilt metre",
+   "term": "the unbuilt metre",
+   "ru": "непостроенный метр",
+   "question": "Clear that a square metre of floor is meant?",
+   "answer": ""
+  },
+  {
+   "group": "Added: greenwashing, right to repair, small house, revisions",
+   "find": "Undefinable words",
+   "term": "undefinable words",
+   "ru": "неопределяемые слова",
+   "question": "Or “words without a definition”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: greenwashing, right to repair, small house, revisions",
+   "find": "What did not hold up",
+   "term": "what did not hold up",
+   "ru": "что не подтвердилось",
+   "question": "Natural as the name of a series?",
+   "answer": ""
+  },
+  {
+   "group": "Added: climate in four diagrams",
+   "find": "one arrow",
+   "term": "one arrow too many",
+   "ru": "одна лишняя стрелка",
+   "question": "Clear and natural as a title?",
+   "answer": ""
+  },
+  {
+   "group": "Added: climate in four diagrams",
+   "find": "the atom crowd",
+   "term": "the atom (= nuclear power)",
+   "ru": "атом",
+   "question": "Old-fashioned? “Nuclear” in running text?",
+   "answer": ""
+  },
+  {
+   "group": "Added: food, water, travel, the map of emissions",
+   "find": "plane in the room",
+   "term": "the plane in the room",
+   "ru": "самолёт в комнате",
+   "question": "Does the play on “the elephant in the room” come through?",
+   "answer": ""
+  },
+  {
+   "group": "Added: food, water, travel, the map of emissions",
+   "find": "[Tt]hirsty crops",
+   "term": "thirsty crops",
+   "ru": "водоёмкие культуры",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: food, water, travel, the map of emissions",
+   "find": "middleman’s tax",
+   "term": "the middleman’s tax",
+   "ru": "«налог посредника»",
+   "question": "Good, or “intermediary’s tax”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "Conviviality",
+   "term": "conviviality (as a glossary heading)",
+   "ru": "конвивиальность",
+   "question": "Is the bare noun clear enough as a heading?",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "Distributed mind",
+   "term": "distributed mind",
+   "ru": "децентрализованный разум",
+   "question": "Or “extended mind”? The text is about Bateson, not Clark.",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "A concrete remainder",
+   "term": "a concrete remainder",
+   "ru": "конкретный остаток",
+   "question": "Does “remainder” work for what survives all objections?",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "tax on the conscientious",
+   "term": "a tax on the conscientious",
+   "ru": "налог на совестливых",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: glossary, method, slow travel",
+   "find": "depth of distinction",
+   "term": "depth of distinction",
+   "ru": "глубина различения",
+   "question": "Or “depth of discernment”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "Light clay",
+   "term": "light clay",
+   "ru": "лёгкий саман",
+   "question": "Or “light straw clay”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "Earth-sheltered house",
+   "term": "earth-sheltered house",
+   "ru": "дом-землянка",
+   "question": "Good?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "social foundation",
+   "term": "social foundation · 12 basics",
+   "ru": "социальный фундамент · 12 оснований",
+   "question": "“Basics”, “dimensions”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "First shift",
+   "term": "first shift (section heading of the dialogue)",
+   "ru": "сдвиг первый",
+   "question": "“Shift”, “turn”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: building, health, the doughnut, mycelium",
+   "find": "two kinds of incompleteness",
+   "term": "the two kinds of incompleteness converge",
+   "ru": "обе неполноты сходятся",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: clay, eco-anxiety, degrowth, Illich and the developer",
+   "find": "good boots and a broad hat",
+   "term": "good boots and a broad hat",
+   "ru": "хорошие сапоги и широкая шляпа",
+   "question": "The English saying is “good boots and a good hat”; keep “broad”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: clay, eco-anxiety, degrowth, Illich and the developer",
+   "find": "third leg",
+   "term": "third leg of the therapeutic stool",
+   "ru": "третья нога терапевтического треугольника",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: clay, eco-anxiety, degrowth, Illich and the developer",
+   "find": "can be put down",
+   "term": "a tool that can be put down",
+   "ru": "инструмент, который можно отложить",
+   "question": "“Put down”, “set aside”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: clay, eco-anxiety, degrowth, Illich and the developer",
+   "find": "right to leave",
+   "term": "the right to leave",
+   "ru": "право на выход",
+   "question": "Or “right to exit”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: wood, morning light, Raworth, aletheia",
+   "find": "un-concealed",
+   "term": "the un-concealed",
+   "ru": "не-сокрытое",
+   "question": "“Un-concealed” or “unconcealed”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: wood, morning light, Raworth, aletheia",
+   "find": "self-aletheia",
+   "term": "self-aletheia",
+   "ru": "самоалетейя",
+   "question": "Acceptable coinage?",
+   "answer": ""
+  },
+  {
+   "group": "Added: wood, morning light, Raworth, aletheia",
+   "find": "carbon deficit",
+   "term": "work at a carbon deficit",
+   "ru": "работать в минус по углероду",
+   "question": "Or simply “be carbon-negative”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: wood, morning light, Raworth, aletheia",
+   "find": "sector of need",
+   "term": "sector of need",
+   "ru": "сектор потребности",
+   "question": "Natural? “Area of need”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "timber stock",
+   "term": "timber stock",
+   "ru": "лесозаготовительный фонд",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "mall builder",
+   "term": "mall builder / shopping centre",
+   "ru": "строитель ТЦ",
+   "question": "“Mall” in the title and “shopping centre” in the text: is the mix acceptable?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "[Ee]nframing",
+   "term": "enframing",
+   "ru": "постав (Gestell)",
+   "question": "Keep the standard “enframing”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "volumetric modul",
+   "term": "volumetric modules",
+   "ru": "объёмные модули",
+   "question": "Usual trade term?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "near, honestly, together",
+   "term": "near, honestly, together",
+   "ru": "рядом, честно, вместе",
+   "question": "Better: “close, honest, together”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: truth, A-frame, passive design, jacket",
+   "find": "[Dd]emarchy",
+   "term": "demarchy",
+   "ru": "демархия",
+   "question": "Clear without a gloss, or better “sortition”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: truth, A-frame, passive design, jacket",
+   "find": "ridged hut",
+   "term": "ridged hut",
+   "ru": "двускатный шалаш",
+   "question": "Natural for the ancient roof-to-the-ground shelter?",
+   "answer": ""
+  },
+  {
+   "group": "Added: truth, A-frame, passive design, jacket",
+   "find": "machinists",
+   "term": "machinists",
+   "ru": "швеи",
+   "question": "British usage; acceptable for all readers, or “garment workers”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: truth, A-frame, passive design, jacket",
+   "find": "[Hh]eat recovery",
+   "term": "heat recovery",
+   "ru": "рекуперация",
+   "question": "Keep, or “heat-recovery ventilation”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: Morton and Raworth, carbon budget, cob, straw",
+   "find": "note in the margin",
+   "term": "A note in the margin",
+   "ru": "комментарий на полях",
+   "question": "Natural as a recurring label?",
+   "answer": ""
+  },
+  {
+   "group": "Added: Morton and Raworth, carbon budget, cob, straw",
+   "find": "light clay",
+   "term": "light clay",
+   "ru": "лёгкий саман",
+   "question": "“Light clay” or “light straw clay”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: Morton and Raworth, carbon budget, cob, straw",
+   "find": "filled frame",
+   "term": "filled frame",
+   "ru": "заполнение каркаса",
+   "question": "Or the trade term “infill”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: Morton and Raworth, carbon budget, cob, straw",
+   "find": "heating substation",
+   "term": "heating substation",
+   "ru": "тепловой пункт",
+   "question": "Clear to a reader without district heating?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "commuter district",
+   "term": "commuter district",
+   "ru": "спальный район",
+   "question": "Natural for a large housing estate, or “dormitory district”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "keeping apples",
+   "term": "keeping apples",
+   "ru": "лёжкие яблоки",
+   "question": "Natural, or “storage apples”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "soaked apples",
+   "term": "soaked apples",
+   "ru": "мочёные яблоки",
+   "question": "Clear, or “fermented apples”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "honest baseline",
+   "term": "honest baseline",
+   "ru": "честный сценарий",
+   "question": "Natural next to “inflated baseline”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "central Russia",
+   "term": "central Russia",
+   "ru": "средняя полоса",
+   "question": "Good equivalent?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "an instrument or a signboard",
+   "term": "an instrument or a signboard?",
+   "ru": "инструмент или вывеска",
+   "question": "Does “signboard” read as “a mere façade”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "ladder of maturity",
+   "term": "the ladder of maturity",
+   "ru": "лестница зрелости",
+   "question": "Natural, or “maturity ladder”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "mass must see the sun",
+   "term": "the mass must see the sun",
+   "ru": "масса должна видеть солнце",
+   "question": "Acceptable as a builder’s phrase?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "heavy storage stoves",
+   "term": "heavy storage stoves",
+   "ru": "теплоёмкие печи",
+   "question": "Or “masonry heaters”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ESG, a tree made of air, passive heating, hempcrete",
+   "find": "turns to stone",
+   "term": "lime turns to stone",
+   "ru": "известь каменеет",
+   "question": "Natural for carbonation of lime?",
+   "answer": ""
+  }
+ ]
+}

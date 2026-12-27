@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../lab-heidegger-plastic.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The aletheia of plastic: Laboratory No. 01 — EcoConsciousness</title>
+  <meta name="description" content="Applying Heidegger’s aletheia to an everyday plastic object. A philosophical laboratory.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-plastic.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/lab-heidegger-plastic.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The aletheia of plastic: Laboratory No. 01">
+  <meta property="og:description" content="Applying Heidegger’s aletheia to an everyday plastic object. A philosophical laboratory.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/heidegger-plastic-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A woman holds a plastic bottle, and behind it stretches its path: a quarry and an oil derrick, a chemical plant, a factory, a ship, a lorry, a shop and a landfill.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --ink: #1c2b1e; --ink-light: #3d5240; --moss: #4a7c59; --fern: #6ea87e; --sage: #a8c5a0; --mist: #d4e6d0; --cream: #f3ede3; --warm: #ece5d6; --paper: #faf6ef; --gold: #b8924a; --clay: #c4956a; --rust: #7a4f2e; }
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); font-family: 'Jost', sans-serif; font-weight: 300; overflow-x: hidden; }
+.breadcrumb a { color: var(--moss); text-decoration: none; }
+.lab-hero { padding: 9rem 4rem 4rem; max-width: 1100px; margin: 0 auto; position: relative; }
+.lab-tag { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); margin-bottom: 2rem; }
+.lab-tag::before { content: ''; display: block; width: 24px; height: 1px; background: var(--fern); }
+.lab-hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 300; line-height: 1.05; color: var(--ink); margin-bottom: 1.5rem; }
+.lab-hero h1 em { font-style: italic; color: var(--moss); }
+.lab-subtitle { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-style: italic; color: var(--ink-light); margin-bottom: 2.5rem; max-width: 800px; line-height: 1.5; }
+.lab-meta { display: flex; gap: 3rem; align-items: center; padding: 1.2rem 0; border-top: 1px solid rgba(74,124,89,0.18); border-bottom: 1px solid rgba(74,124,89,0.18); }
+.lab-meta-item { font-size: 0.78rem; color: var(--ink-light); }
+.lab-meta-item strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.3rem; font-weight: 400; }
+.experiment-frame { max-width: 760px; margin: 4rem auto; padding: 0 4rem; }
+.experiment-block { margin-bottom: 4rem; }
+.experiment-header { display: grid; grid-template-columns: 90px 1fr; gap: 1.5rem; align-items: baseline; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(74,124,89,0.18); }
+.experiment-num { font-family: 'Cormorant Garamond', serif; font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--clay); }
+.experiment-title { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; color: var(--ink); line-height: 1.15; }
+.experiment-title em { font-style: italic; color: var(--moss); }
+.experiment-block p { font-family: 'Cormorant Garamond', serif; font-size: 1.12rem; line-height: 1.75; color: var(--ink); margin-bottom: 1.3rem; font-weight: 400; }
+em.term { font-style: italic; color: var(--moss); font-weight: 400; }
+.setup-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: rgba(74,124,89,0.15); margin: 1.5rem 0 2.5rem; }
+.setup-cell { background: var(--paper); padding: 1.5rem 1.4rem; }
+.setup-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); margin-bottom: 0.6rem; }
+.setup-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--ink); margin-bottom: 0.3rem; }
+.setup-name em { font-style: italic; color: var(--moss); }
+.setup-desc { font-size: 0.82rem; line-height: 1.65; color: var(--ink-light); }
+.lab-quote { margin: 2.5rem 0; padding: 0 0 0 2rem; border-left: 2px solid var(--fern); }
+.lab-quote p { font-family: 'Cormorant Garamond', serif !important; font-size: 1.25rem !important; font-style: italic; color: var(--ink-light) !important; line-height: 1.5 !important; margin-bottom: 0.7rem !important; }
+.lab-quote cite { font-family: 'Jost', sans-serif; font-style: normal; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--moss); }
+.numbers-strip { background: var(--ink); margin: 3rem -4rem; padding: 3rem 4rem; }
+.numbers-strip-inner { max-width: 760px; margin: 0 auto; }
+.numbers-strip h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 300; font-style: italic; color: var(--cream); margin-bottom: 1.5rem; }
+.numbers-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(255,255,255,0.06); }
+.number-cell { background: rgba(255,255,255,0.03); padding: 1.6rem 1.2rem; }
+.number-val { font-family: 'Cormorant Garamond', serif; font-size: 2.3rem; font-weight: 300; color: var(--fern); line-height: 1; margin-bottom: 0.5rem; }
+.number-desc { font-size: 0.78rem; line-height: 1.6; color: rgba(211,230,208,0.7); }
+.numbers-source { font-size: 0.7rem; color: var(--sage); margin-top: 1rem; letter-spacing: 0.08em; }
+.observation { background: var(--cream); margin: 3rem 0; padding: 2rem 2rem 2rem 2.5rem; border-left: 3px solid var(--moss); position: relative; }
+.observation::before { content: 'Observation'; position: absolute; top: -0.7rem; left: 2.2rem; font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); background: var(--paper); padding: 0 0.6rem; }
+.observation p { font-family: 'Cormorant Garamond', serif !important; font-size: 1.15rem !important; font-style: italic; color: var(--ink) !important; line-height: 1.55 !important; margin: 0 !important; }
+.hypothesis { background: var(--paper); margin: 3rem 0; padding: 2rem 2rem 2rem 2.5rem; border-left: 3px solid var(--clay); position: relative; }
+.hypothesis::before { content: 'Hypothesis'; position: absolute; top: -0.7rem; left: 2.2rem; font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--clay); background: var(--paper); padding: 0 0.6rem; }
+.hypothesis p { font-family: 'Cormorant Garamond', serif !important; font-size: 1.1rem !important; color: var(--ink) !important; line-height: 1.6 !important; margin-bottom: 0.7rem !important; font-weight: 400; }
+.signature { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid rgba(74,124,89,0.18); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+.signature-author { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; color: var(--ink-light); }
+.signature-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.signature-tag { font-size: 0.65rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--moss); border: 1px solid rgba(74,124,89,0.25); padding: 0.2rem 0.7rem; }
+.related { background: var(--cream); padding: 4rem 4rem; border-top: 1px solid rgba(74,124,89,0.15); }
+.related-inner { max-width: 1100px; margin: 0 auto; }
+.related-label { font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--moss); margin-bottom: 1.5rem; }
+.related-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(74,124,89,0.15); }
+.related-card { background: var(--cream); padding: 1.6rem; text-decoration: none; transition: background 0.25s; }
+.related-card:hover { background: var(--warm); }
+.related-card-kind { font-size: 0.65rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--clay); margin-bottom: 0.5rem; }
+.related-card-title { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: var(--ink); line-height: 1.3; }
+.reading-bar { position: fixed; top: 0; left: 0; height: 2px; background: var(--moss); z-index: 200; width: 0%; transition: width 0.1s linear; }
+@media (max-width: 720px) {
+  .lab-hero, .experiment-frame, .related {
+    padding-left: 1.5rem; padding-right: 1.5rem;
+  }
+  .numbers-strip{ margin-left: -1.5rem; margin-right: -1.5rem; padding-left: 1.5rem; padding-right: 1.5rem; }
+.numbers-grid, .setup-grid, .related-grid { grid-template-columns: 1fr; }
+.lab-meta { flex-direction: column; gap: 1rem; align-items: flex-start; }
+}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"The aletheia of plastic: Laboratory No. 01","headline":"The aletheia of plastic: Laboratory No. 01","description":"Applying Heidegger’s aletheia to an everyday plastic object. A philosophical laboratory.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/heidegger-plastic-og.jpg","author":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/lab-heidegger-plastic.html","inLanguage":"ru"},"datePublished":"2026-05-19","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"The aletheia of plastic: Laboratory No. 01","item":"https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../lab-heidegger-plastic.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="lab-heidegger-plastic.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/lab-heidegger-plastic.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">The aletheia of plastic: Laboratory No. 01</span></nav>
+
+<div class="reading-bar" id="readingBar"></div>
+
+
+<figure class="hero-cover hero-cover--essay" style="--cover-x-mobile:12%;">
+  <img src="../assets/img/heidegger-plastic-hero-2000.webp"
+       srcset="../assets/img/heidegger-plastic-hero-1200.webp 1200w, ../assets/img/heidegger-plastic-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="A woman holds a plastic bottle, and behind it stretches its path: a quarry and an oil derrick, a chemical plant, a factory, a ship, a lorry, a shop and a landfill.">
+</figure>
+
+<section class="lab-hero">
+  <div class="lab-tag">Laboratory · Experiment No. 01</div>
+  <h1>The aletheia <em>of plastic</em></h1>
+  <p class="lab-subtitle">What Heidegger would say about a bag in the ocean. An experiment in applying one ancient Greek word to one of the most modern problems, and why this is not an intellectual game.</p>
+  <div class="lab-meta">
+    <div class="lab-meta-item">
+      <strong>Section</strong> Philosophy / Laboratory
+    </div>
+    <div class="lab-meta-item">
+      <strong>Instrument</strong> <a class="term" href="glossary.html#aleteyya">Aletheia</a> (Heidegger)
+    </div>
+    <div class="lab-meta-item">
+      <strong>Object</strong> Plastic pollution
+    </div>
+    <div class="lab-meta-item">
+      <strong>Date</strong> May 2026
+    </div>
+  </div>
+</section>
+
+
+<div class="experiment-frame">
+
+<div class="experiment-block">
+<div class="experiment-header">
+  <div class="experiment-num">00 · Introduction</div>
+  <h2 class="experiment-title">Why take an ancient Greek<br>word for a modern problem</h2>
+</div>
+
+<p>“Laboratory” is a series in the Philosophy section in which philosophical concepts are applied to concrete ecological problems. Not as metaphors. As <em class="term">working tools</em>. We take an idea, apply it to reality and look at what it opens up.</p>
+
+<p>Today we take <em class="term">aletheia</em>, one of the most enigmatic concepts of the twentieth century, which Martin Heidegger drew out of pre-Socratic Greece and made to work again. And we apply it to plastic.</p>
+
+<p>It sounds like an academic joke. It is not a joke.</p>
+
+</div>
+
+
+<div class="experiment-block">
+<div class="experiment-header">
+  <div class="experiment-num">01 · Reagents</div>
+  <h2 class="experiment-title">What we are<br><em>mixing</em></h2>
+</div>
+
+<div class="setup-grid">
+  <div class="setup-cell">
+    <div class="setup-label">The instrument of thought</div>
+    <div class="setup-name"><em>Aletheia</em>, ἀλήθεια</div>
+    <div class="setup-desc">An ancient Greek word that literally means “the un-concealed”. It consists of the prefix <em>a-</em> (negation) and the root <em>lethe</em> (concealment, oblivion, the river Lethe). Heidegger uses this word for his understanding of truth: truth is not the correspondence of a judgement to a thing but an event in which something comes out of concealment into the open. Truth happens; it can be seen, like a sunrise.</div>
+  </div>
+  <div class="setup-cell">
+    <div class="setup-label">The object of study</div>
+    <div class="setup-name">Plastic</div>
+    <div class="setup-desc">A synthetic polymer invented at the beginning of the twentieth century. It takes from decades to hundreds of years to break down, depending on type and environment; the estimates are very imprecise. Production is about 400 million tonnes a year. It has been found in the placenta, in the snow of Antarctica, in brain tissue, on mountain peaks. One of the most ubiquitous materials created by human beings.</div>
+  </div>
+</div>
+
+</div>
+
+
+<div class="experiment-block">
+<div class="experiment-header">
+  <div class="experiment-num">02 · First observation</div>
+  <h2 class="experiment-title">Plastic is<br><em>the un-concealed that has become invisible</em></h2>
+</div>
+
+<p>The paradox of plastic is that we are surrounded by it and do not see it. Bags, packaging, clothing (60% of the fibres in the modern textile industry are synthetic), furniture, tableware, telephones. Every object you have touched in the past ten minutes very probably contains plastic. It is not concealed; it is literally before our eyes and in our hands. And still we do not see it.</p>
+
+<p>In “Being and Time” Heidegger described exactly this phenomenon, though not with plastic as the example. He called it <em class="term">readiness-to-hand</em>: the objects we use <em class="term">withdraw</em> into inconspicuousness at the moment of use. A hammer is visible to a joiner only when it is broken. While it works, it is as if it were not there; there is the head of the nail being driven into the wood.</p>
+
+<div class="observation">
+  <p>Plastic is a substance that has become so “ready-to-hand” that it has turned into a habitat. We do not see it because it is everywhere. The un-concealed has become invisible.</p>
+</div>
+
+</div>
+
+
+<div class="numbers-strip">
+  <div class="numbers-strip-inner">
+    <h3>The scale of “the un-concealed that has become invisible”</h3>
+    <div class="numbers-grid">
+      <div class="number-cell">
+        <div class="number-val">400 m</div>
+        <div class="number-desc">tonnes of plastic are produced in the world every year</div>
+      </div>
+      <div class="number-cell">
+        <div class="number-val">63%</div>
+        <div class="number-desc">of plastic waste is short-lived things: packaging, consumer goods, textiles</div>
+      </div>
+      <div class="number-cell">
+        <div class="number-val">9%</div>
+        <div class="number-desc">of plastic waste is recycled; the rest is in landfills, in incinerators and in nature</div>
+      </div>
+      <div class="number-cell">
+        <div class="number-val">10⁵</div>
+        <div class="number-desc">the order of magnitude of the microplastic particles a person takes in per year with water, food and air (an estimate)</div>
+      </div>
+      <div class="number-cell">
+        <div class="number-val">1000</div>
+        <div class="number-desc">years and more: the upper estimates for the most durable items</div>
+      </div>
+      <div class="number-cell">
+        <div class="number-val">∞</div>
+        <div class="number-desc">the time horizon of the consequences: microplastic is already built into the geological record</div>
+      </div>
+    </div>
+    <div class="numbers-source">Sources: OECD Global Plastics Outlook 2022, Cox et al. 2019, Chamas et al. 2020</div>
+  </div>
+</div>
+
+
+<div class="experiment-block">
+<div class="experiment-header">
+  <div class="experiment-num">03 · Second observation</div>
+  <h2 class="experiment-title">Concealment happens<br><em>through habit</em></h2>
+</div>
+
+<p>Heidegger has a second move, even more important for our case. He distinguishes <em class="term">aletheia</em> and <em class="term">lethe</em>, unconcealment and concealment, as two aspects of one movement. For something to open up, something must be hidden. When we see a table, we do not see the atoms of which it consists. When we use words, we do not see the grammar that makes them possible.</p>
+
+<p>Plastic is concealed from us by the very way in which modern everyday life is unconcealed. It is the invisible infrastructure of a “convenient life”. For the morning coffee to be “the same” as yesterday, a plastic cup is needed. For the shop to be “the same”, packaging is needed. For health care to be “the same”, disposable syringes are needed. Convenience is precisely a form of concealment.</p>
+
+<p>And when plastic suddenly becomes visible, for example in footage of a turtle with a straw stuck in its nose or in a photograph of a beach on an uninhabited island strewn with bags, we experience this as <em class="term">an event of aletheia</em>. Something comes out of concealment into the open. This is not “new information”; we knew it all anyway. It is precisely an event of <em class="term">showing</em>.</p>
+
+<div class="lab-quote">
+  <p>Truth is above all a question, not an answer. In uncovering things we find not only objects but ourselves as well</p>
+  <cite>After Heidegger, in our paraphrase</cite>
+</div>
+
+<p>Here the Heideggerian move works with particular precision. When we see the turtle and the plastic, we see not only plastic and not only a turtle. We see <em class="term">ourselves</em>, a society whose convenience is built on invisible destruction. The aletheia of plastic is always a self-aletheia.</p>
+
+</div>
+
+
+<div class="experiment-block">
+<div class="experiment-header">
+  <div class="experiment-num">04 · Third observation</div>
+  <h2 class="experiment-title">Why statistics<br><em>do not show</em></h2>
+</div>
+
+<p>This explains a strange thing: decades of publications about plastic, endless figures (400 million tonnes a year!), scientific reports, and at the same time mass consumption does not fall. Why?</p>
+
+<p>Because figures do not bring plastic out of concealment. They transfer it to <em class="term">another level of concealment</em>, the statistical one. “400 million tonnes” is an abstraction. No one has seen 400 million tonnes. No one can feel 400 million tonnes. The figure seems impressive, then becomes habitual, then goes back into the background.</p>
+
+<p>In the book “<a class="term" href="glossary.html#giperobekt">Hyperobjects</a>” Timothy Morton describes a similar property: a hyperobject is not wholly given in any one of its manifestations. From this we draw a conclusion: it resists summation. It cannot be “seen” through a sum, because perception does not take the sum in. A hyperobject needs <em class="term">a local event of aletheia</em>. A particular turtle. A particular beach. A particular shot in which the concealed becomes visible.</p>
+
+<div class="hypothesis">
+  <p>If this is true, the strategy of ecological activism must change. Not “more data”: data do not work. But <em class="term">more events</em>. Not persuasion through a figure but the arranging of encounters in which the concealed becomes un-concealed.</p>
+  <p>This is aletheia as a practice.</p>
+</div>
+
+</div>
+
+
+<div class="experiment-block">
+<div class="experiment-header">
+  <div class="experiment-num">05 · Result of the experiment</div>
+  <h2 class="experiment-title">What we<br><em>have discovered</em></h2>
+</div>
+
+<p>We took a philosophical concept twenty-five centuries old and applied it to a problem that did not exist a hundred years ago. What did we get?</p>
+
+<p>First, an explanation of the paradox: why a society flooded with information about plastic goes on producing it. It is not a matter of ignorance. It is a matter of <em class="term">plastic’s way of being in our everyday life</em>: it is concealed through convenience. Information does not oppose this way of being; it is built into it.</p>
+
+<p>Second, a working hypothesis: events of showing do what statistics do not. Films about plastic in the ocean have made the subject a matter of general conversation. But the hypothesis has to be tested: in an experiment of 2020 viewers of “Blue Planet II” learned more but chose the same packaging as before. To show is not yet to change; aletheia opens the door but does not lead one through it.</p>
+
+<p>Third, an unexpected conclusion about philosophy itself: a concept that seemed purely academic has turned out to work in practice. <em class="term">Aletheia</em> is not a way of finding a beautiful name for “truth”. It is a tool that makes it possible to understand how our relation to the concealed is arranged and what has to be done for it to change.</p>
+
+<div class="observation">
+  <p>Heidegger did not write about plastic. But he gave us a word with which we can for the first time describe precisely what is happening with plastic. This is the work of philosophy in an ecological age: to lend its tools to the future without knowing what they will be needed for.</p>
+</div>
+
+<div class="signature">
+  <div class="signature-author">— the EcoConsciousness editors, Laboratory</div>
+  <div class="signature-tags">
+    <span class="signature-tag">Heidegger</span> <span class="signature-tag">Aletheia</span> <span class="signature-tag">Hyperobject</span> <span class="signature-tag">Plastic</span>
+  </div>
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<section class="related"><div class="related-inner"><div class="related-label">Read on</div><div class="related-grid"><a href="lab-heidegger-builder.html" class="related-card"><img class="card-thumb" src="../assets/img/heidegger-builder-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Laboratory</div><div class="related-card-title">Heidegger and the builder of a shopping centre: Laboratory No. 07</div></a><a href="lab-morton-raworth.html" class="related-card"><img class="card-thumb" src="../assets/img/morton-raworth-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Laboratory</div><div class="related-card-title">The ring that is not there: Morton versus Raworth</div></a><a href="lab-15min-city.html" class="related-card"><img class="card-thumb" src="../assets/img/15min-city-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Laboratory</div><div class="related-card-title">A day in a 15-minute city: Laboratory No. 04</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Texts</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">The Aral and the Zone</a><a href="place-curonian.html" class="gf-nav-link">The Curonian Spit</a><a href="place-kola.html" class="gf-nav-link">Monchegorsk and Nikel</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadsky</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin in Siberia</a><a href="term-shifting-baseline.html" class="gf-nav-link">Shifting baseline</a><a href="essay-place-based.html" class="gf-nav-link">Gary Snyder’s six questions</a><a href="term-hyperobject.html" class="gf-nav-link">Hyperobject</a><a href="term-conviviality.html" class="gf-nav-link">Conviviality</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgia</a><a href="essay-planetary-health.html" class="gf-nav-link">Human health and the planet</a><a href="essay-eco-anxiety.html" class="gf-nav-link">What happens to us</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Eco-anxiety in children</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Truth and ecology</a><a href="essay-doughnut.html" class="gf-nav-link">Doughnut economics</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Where the dirt went</a><a href="essay-critical-minerals.html" class="gf-nav-link">Lithium and cobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Carbon markets</a><a href="term-commons.html" class="gf-nav-link">The commons</a><a href="essay-commons.html" class="gf-nav-link">Between state and market</a><a href="essay-greenwashing.html" class="gf-nav-link">Greenwashing</a><a href="essay-right-to-repair.html" class="gf-nav-link">The right to repair</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">A dispute about decoupling</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Raworth and the official</a><a href="essay-carbon-offsets.html" class="gf-nav-link">An honest offset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument or signboard</a><a href="revisions.html" class="gf-nav-link">What did not hold up</a><a href="revision-limits.html" class="gf-nav-link">The Limits to Growth</a><a href="revision-ehrlich.html" class="gf-nav-link">Paul Ehrlich’s Population Bomb</a><a href="revision-nuclear.html" class="gf-nav-link">The anti-nuclear movement</a><a href="revision-organic.html" class="gf-nav-link">Can organic farming feed the world?</a><a href="number-15.html" class="gf-nav-link">One and a half degrees</a><a href="number-third.html" class="gf-nav-link">A third of all food</a><a href="thing-tomato.html" class="gf-nav-link">Biography of a winter tomato</a><a href="thing-battery.html" class="gf-nav-link">Biography of an AA battery</a><a href="thing-server.html" class="gf-nav-link">Biography of a server rack</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biography of a jacket</a><a href="essay-trees-air.html" class="gf-nav-link">A tree made of air</a><a href="essay-building-technologies.html" class="gf-nav-link">What to build from and how</a><a href="number-embodied.html" class="gf-nav-link">The embodied energy of a house</a><a href="essay-small-house.html" class="gf-nav-link">The small house</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">A tiny house on wheels</a><a href="essay-yurt.html" class="gf-nav-link">The yurt</a><a href="essay-clay-earth.html" class="gf-nav-link">Clay and earth</a><a href="essay-wood-clt.html" class="gf-nav-link">Wood and CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Morning light</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modular house</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame house</a><a href="essay-passive-design.html" class="gf-nav-link">Passive design</a><a href="essay-cob.html" class="gf-nav-link">Cob</a><a href="essay-straw-bale.html" class="gf-nav-link">Straw bales</a><a href="essay-design-climate.html" class="gf-nav-link">Designing for the climate</a><a href="essay-passive-heating.html" class="gf-nav-link">Passive heating</a><a href="essay-hempcrete.html" class="gf-nav-link">Hempcrete</a><a href="essay-keeling-curve.html" class="gf-nav-link">The Keeling Curve</a><a href="essay-carbon-cycle.html" class="gf-nav-link">The carbon cycle</a><a href="essay-emissions-map.html" class="gf-nav-link">The map of emissions</a><a href="essay-clean-electricity.html" class="gf-nav-link">Clean electricity</a><a href="essay-diet-carbon.html" class="gf-nav-link">The footprint of a plate</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtual water</a><a href="essay-bread.html" class="gf-nav-link">Bread</a><a href="essay-flight-carbon.html" class="gf-nav-link">The plane in the room</a><a href="essay-slow-travel.html" class="gf-nav-link">Thirty days in one place</a><a href="essay-carbon-budget.html" class="gf-nav-link">A personal carbon budget</a><a href="essay-seasonal-food.html" class="gf-nav-link">Food of season and place</a><a href="glossary.html" class="gf-nav-link">Glossary</a><a href="method.html" class="gf-nav-link">How these texts are made</a><a href="lab-hyperobject-room.html" class="gf-nav-link">A hyperobject in one room</a><a href="lab-illich-benyus.html" class="gf-nav-link">Illich and Benyus</a><a href="lab-illich-social.html" class="gf-nav-link">Illich and the developer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">The aletheia of plastic</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Heidegger and the mall builder</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton versus Raworth</a><a href="lab-15min-city.html" class="gf-nav-link">A day in a 15-minute city</a></div></div>
+      <div><div class="gf-col-title">Navigation</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Home</a>
+        <a href="about.html" class="gf-nav-link">About</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EcoConsciousness</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

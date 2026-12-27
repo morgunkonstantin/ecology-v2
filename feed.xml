@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Fri, 25 Dec 2026 15:51:55 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 14:05:46 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -374,7 +374,7 @@
     <title>Общее как институт</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/term-commons.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/term-commons.html</guid>
-    <description>Хардин описал не общее, а бесхозное. Восемь условий устойчивости по Элинор Остром, третья инстанция помимо рынка и государства — и три возражения, включая отбор выживших.</description>
+    <description>Хардин описал не общее, а бесхозное. Восемь условий устойчивости по Элинор Остром, третья инстанция помимо рынка и государства — и четыре возражения, включая отбор выживших.</description>
     <category>Эссе</category>
     <pubDate>Thu, 30 Jul 2026 09:00:00 +0000</pubDate>
   </item>
@@ -766,7 +766,7 @@
     <title>Глина и земля как строительный материал</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-clay-earth.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-clay-earth.html</guid>
-    <description>Глина и земля — самый распространённый строительный материал на планете, из которого живёт треть человечества. Семья земляных техник (саман, адобе, прессованная земля, earthbag, штукатурка), свойства (регуляция влажности, тепловая масса, здоровье), почти нулевая воплощённая энергия и полный возврат в почву, и единственная слабость — вода.</description>
+    <description>Глина и земля — один из самых древних и распространённых строительных материалов на планете, в домах из которого живут 650–700 миллионов человек. Семья земляных техник (саман, адобе, прессованная земля, earthbag, штукатурка), свойства (регуляция влажности, тепловая масса, здоровье), почти нулевая воплощённая энергия и полный возврат в почву, и единственная слабость — вода.</description>
     <category>Эссе</category>
     <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
   </item>
@@ -838,7 +838,7 @@
     <title>Earthbag: дом из мешков с землёй</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-earthbag.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-earthbag.html</guid>
-    <description>Earthbag (земля в мешках) — стена из грунта, вынутого под фундамент: мешки с местным суглинком, колючая проволока, купол без опалубки. Суперадоб Надера Халили, физика тепловой массы и купола, почти нулевая воплощённая энергия и честные ограничения.</description>
+    <description>Earthbag (земля в мешках) — стена из грунта, вынутого под фундамент: мешки с местным суглинком, колючая проволока, купол без опалубки. Суперадоб Надера Халили, физика тепловой массы и купола, низкая воплощённая энергия и честные ограничения.</description>
     <category>Эссе</category>
     <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
   </item>
@@ -862,7 +862,7 @@
     <title>Карта выбросов: где на самом деле углерод</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-emissions-map.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-emissions-map.html</guid>
-    <description>Откуда на самом деле берутся выбросы: карта по секторам (данные Our World in Data). Две трети — энергия (промышленность, транспорт, здания), пятая часть — еда и землепользование, а отходы с пластиком лишь ~3%. Почему пластик и переработка не главный рычаг, ложная развилка «личное или системное», и где рычаг на самом деле — чистое электричество.</description>
+    <description>Откуда на самом деле берутся выбросы: карта по секторам (данные Our World in Data). Две трети — энергия (промышленность, транспорт, здания), пятая часть — еда и землепользование, а отходы лишь ~3%. Почему пластик и переработка не главный рычаг, ложная развилка «личное или системное», и где рычаг на самом деле — чистое электричество.</description>
     <category>Эссе</category>
     <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
   </item>
@@ -998,7 +998,7 @@
     <title>Соломенные блоки (straw-bale): отход, который греет</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-straw-bale.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-straw-bale.html</guid>
-    <description>Соломенные блоки (straw-bale) — спрессованные тюки соломы как огромные кирпичи, оштукатуренные с двух сторон: выдающаяся изоляция, счета за отопление в разы ниже, запасённый углерод, пожаробезопасность в штукатурке. Несущая «небраскинская» схема и заполнение каркаса, история с 1890-х, и главный враг — вода.</description>
+    <description>Соломенные блоки (straw-bale) — спрессованные тюки соломы как огромные кирпичи, оштукатуренные с двух сторон: выдающаяся изоляция, счета за отопление заметно ниже, запасённый углерод, пожаробезопасность в штукатурке. Несущая «небраскинская» схема и заполнение каркаса, история с 1890-х, и главный враг — вода.</description>
     <category>Эссе</category>
     <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
   </item>
@@ -1014,7 +1014,7 @@
     <title>Истина — главный вопрос экологии</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-truth-and-climate.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-truth-and-climate.html</guid>
-    <description>Экологический кризис как кризис восприятия и языка. Алетейя, постправда, граждане'ские ассамблеи.</description>
+    <description>Экологический кризис как кризис восприятия и языка. Алетейя, постправда, гражданские ассамблеи.</description>
     <category>Эссе</category>
     <pubDate>Tue, 19 May 2026 09:00:00 +0000</pubDate>
   </item>
@@ -1046,7 +1046,7 @@
     <title>Дерево и массивные панели (CLT): материал, который растёт</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-wood-clt.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-wood-clt.html</guid>
-    <description>Дерево — единственный несущий материал, который растёт сам и поглощает углерод при производстве. Формы от сруба и каркаса до перекрёстно-клеёных панелей CLT, снявших вековой потолок высоты; свойства, отрицательный углеродный баланс — и одно жёсткое условие: ответственное происхождение леса.</description>
+    <description>Дерево — единственный несущий материал, который растёт сам и при росте поглощает углерод. Формы от сруба и каркаса до перекрёстно-клеёных панелей CLT, снявших вековой потолок высоты; свойства, отрицательный углеродный баланс — и одно жёсткое условие: ответственное происхождение леса.</description>
     <category>Эссе</category>
     <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
   </item>

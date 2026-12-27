@@ -27,12 +27,74 @@
    "term-": "Concept",
    "revision-": "What did not hold up",
    "number-": "One number",
-   "thing-": "Biography of a thing"
+   "thing-": "Biography of a thing",
+   "revisions": "Series",
+   "glossary": "About the site",
+   "method": "About the site",
+   "lab-": "Laboratory"
   },
   "short": {
    "essay-aral-zone.html": "The Aral and the Zone",
    "number-15.html": "One and a half degrees",
-   "essay-solastalgia.html": "Solastalgia"
+   "essay-solastalgia.html": "Solastalgia",
+   "essay-imperial-ecology.html": "Where the dirt went",
+   "essay-place-based.html": "Gary Snyder’s six questions",
+   "term-commons.html": "The commons",
+   "essay-critical-minerals.html": "Lithium and cobalt",
+   "essay-commons.html": "Between state and market",
+   "essay-carbon-markets.html": "Carbon markets",
+   "essay-tiny-house-wheels.html": "A tiny house on wheels",
+   "revision-nuclear.html": "The anti-nuclear movement",
+   "number-third.html": "A third of all food",
+   "revision-organic.html": "Can organic farming feed the world?",
+   "number-embodied.html": "The embodied energy of a house",
+   "essay-small-house.html": "The small house",
+   "essay-right-to-repair.html": "The right to repair",
+   "essay-greenwashing.html": "Greenwashing",
+   "essay-keeling-curve.html": "The Keeling Curve",
+   "essay-carbon-cycle.html": "The carbon cycle",
+   "essay-clean-electricity.html": "Clean electricity",
+   "essay-diet-carbon.html": "The footprint of a plate",
+   "essay-virtual-water.html": "Virtual water",
+   "essay-bread.html": "Bread",
+   "essay-flight-carbon.html": "The plane in the room",
+   "essay-emissions-map.html": "The map of emissions",
+   "glossary.html": "Glossary",
+   "method.html": "How these texts are made",
+   "essay-slow-travel.html": "Thirty days in one place",
+   "lab-hyperobject-room.html": "A hyperobject in one room",
+   "essay-building-technologies.html": "What to build from and how",
+   "essay-planetary-health.html": "Human health and the planet",
+   "essay-doughnut.html": "Doughnut economics",
+   "lab-illich-benyus.html": "Illich and Benyus",
+   "essay-clay-earth.html": "Clay and earth",
+   "essay-eco-anxiety.html": "What happens to us",
+   "lab-degrowth-ecomodern.html": "A dispute about decoupling",
+   "lab-illich-social.html": "Illich and the developer",
+   "essay-wood-clt.html": "Wood and CLT",
+   "essay-morning-light.html": "Morning light",
+   "lab-raworth-chinovnik.html": "Raworth and the official",
+   "lab-heidegger-plastic.html": "The aletheia of plastic",
+   "essay-earthbag.html": "Earthbag",
+   "essay-modular-prefab.html": "Modular house",
+   "essay-kids-eco-anxiety.html": "Eco-anxiety in children",
+   "lab-heidegger-builder.html": "Heidegger and the mall builder",
+   "essay-truth-and-climate.html": "Truth and ecology",
+   "essay-a-frame.html": "A-frame house",
+   "essay-passive-design.html": "Passive design",
+   "lab-jacket-biography.html": "Biography of a jacket",
+   "lab-morton-raworth.html": "Morton versus Raworth",
+   "essay-carbon-budget.html": "A personal carbon budget",
+   "essay-cob.html": "Cob",
+   "essay-straw-bale.html": "Straw bales",
+   "lab-15min-city.html": "A day in a 15-minute city",
+   "essay-seasonal-food.html": "Food of season and place",
+   "essay-carbon-offsets.html": "An honest offset",
+   "essay-design-climate.html": "Designing for the climate",
+   "essay-esg.html": "ESG: instrument or signboard",
+   "essay-trees-air.html": "A tree made of air",
+   "essay-passive-heating.html": "Passive heating",
+   "essay-hempcrete.html": "Hempcrete"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -60,22 +122,121 @@
      "essay-vernadsky.html",
      "essay-kropotkin.html",
      "term-shifting-baseline.html",
-     "essay-solastalgia.html"
+     "essay-place-based.html",
+     "term-hyperobject.html",
+     "term-conviviality.html",
+     "essay-solastalgia.html",
+     "essay-planetary-health.html",
+     "essay-eco-anxiety.html",
+     "essay-kids-eco-anxiety.html",
+     "essay-truth-and-climate.html"
+    ]
+   },
+   {
+    "title": "Economy: who pays",
+    "sub": "Where the costs go when the figures look good, and what exists between market and state.",
+    "pages": [
+     "essay-doughnut.html",
+     "essay-imperial-ecology.html",
+     "essay-critical-minerals.html",
+     "essay-carbon-markets.html",
+     "term-commons.html",
+     "essay-commons.html",
+     "essay-greenwashing.html",
+     "essay-right-to-repair.html",
+     "lab-degrowth-ecomodern.html",
+     "lab-raworth-chinovnik.html",
+     "essay-carbon-offsets.html",
+     "essay-esg.html"
     ]
    },
    {
     "title": "Numbers, forecasts and things",
     "sub": "Where a famous figure came from, what a famous book really said, and how an everyday object is made.",
     "pages": [
+     "revisions.html",
      "revision-limits.html",
      "revision-ehrlich.html",
+     "revision-nuclear.html",
+     "revision-organic.html",
      "number-15.html",
+     "number-third.html",
      "thing-tomato.html",
-     "essay-yurt.html"
+     "thing-battery.html",
+     "thing-server.html",
+     "lab-jacket-biography.html",
+     "essay-trees-air.html"
+    ]
+   },
+   {
+    "title": "House and home",
+    "sub": "What a building costs the planet, how much house a person needs, and how to let the morning in.",
+    "pages": [
+     "essay-building-technologies.html",
+     "number-embodied.html",
+     "essay-small-house.html",
+     "essay-tiny-house-wheels.html",
+     "essay-yurt.html",
+     "essay-clay-earth.html",
+     "essay-wood-clt.html",
+     "essay-morning-light.html",
+     "essay-earthbag.html",
+     "essay-modular-prefab.html",
+     "essay-a-frame.html",
+     "essay-passive-design.html",
+     "essay-cob.html",
+     "essay-straw-bale.html",
+     "essay-design-climate.html",
+     "essay-passive-heating.html",
+     "essay-hempcrete.html"
+    ]
+   },
+   {
+    "title": "Climate in four diagrams",
+    "sub": "How we know, why it builds up, and which levers weigh the most.",
+    "pages": [
+     "essay-keeling-curve.html",
+     "essay-carbon-cycle.html",
+     "essay-emissions-map.html",
+     "essay-clean-electricity.html"
+    ]
+   },
+   {
+    "title": "The plate and the road",
+    "sub": "What we eat, how we travel and how much one person can emit.",
+    "pages": [
+     "essay-diet-carbon.html",
+     "essay-virtual-water.html",
+     "essay-bread.html",
+     "essay-flight-carbon.html",
+     "essay-slow-travel.html",
+     "essay-carbon-budget.html",
+     "essay-seasonal-food.html"
+    ]
+   },
+   {
+    "title": "How this site thinks",
+    "sub": "Its vocabulary, its rules, and seven experiments in applying them.",
+    "pages": [
+     "glossary.html",
+     "method.html",
+     "lab-hyperobject-room.html",
+     "lab-illich-benyus.html",
+     "lab-illich-social.html",
+     "lab-heidegger-plastic.html",
+     "lab-heidegger-builder.html",
+     "lab-morton-raworth.html",
+     "lab-15min-city.html"
     ]
    }
   ],
-  "idea": "Idea"
+  "idea": "Idea",
+  "photo": "Photo viewer",
+  "cases": "Cases",
+  "css": {
+   "Наблюдение": "Observation",
+   "Гипотеза": "Hypothesis"
+  }
  },
  "sr": {
   "site": "EkoSvest",
@@ -105,12 +266,74 @@
    "term-": "Pojam",
    "revision-": "Šta se nije potvrdilo",
    "number-": "Jedan broj",
-   "thing-": "Biografija stvari"
+   "thing-": "Biografija stvari",
+   "revisions": "Serija",
+   "glossary": "O sajtu",
+   "method": "O sajtu",
+   "lab-": "Laboratorija"
   },
   "short": {
    "essay-aral-zone.html": "Aral i Zona",
    "number-15.html": "Stepen i po",
-   "essay-solastalgia.html": "Solastalgija"
+   "essay-solastalgia.html": "Solastalgija",
+   "essay-imperial-ecology.html": "Kuda je otišla prljavština",
+   "essay-place-based.html": "Šest pitanja Gerija Snajdera",
+   "term-commons.html": "Zajednička dobra",
+   "essay-critical-minerals.html": "Litijum i kobalt",
+   "essay-commons.html": "Između države i tržišta",
+   "essay-carbon-markets.html": "Tržišta ugljenika",
+   "essay-tiny-house-wheels.html": "Minijaturna kuća na točkovima",
+   "revision-nuclear.html": "Antinuklearni pokret",
+   "number-third.html": "Trećina hrane",
+   "revision-organic.html": "Organska poljoprivreda",
+   "number-embodied.html": "Ugrađena energija kuće",
+   "essay-small-house.html": "Mala kuća",
+   "essay-right-to-repair.html": "Pravo na popravku",
+   "essay-greenwashing.html": "Grinvošing",
+   "essay-keeling-curve.html": "Kilingova kriva",
+   "essay-carbon-cycle.html": "Kruženje ugljenika",
+   "essay-clean-electricity.html": "Čista struja",
+   "essay-diet-carbon.html": "Trag tanjira",
+   "essay-virtual-water.html": "Virtuelna voda",
+   "essay-bread.html": "Hleb",
+   "essay-flight-carbon.html": "Avion u sobi",
+   "essay-emissions-map.html": "Mapa emisija",
+   "glossary.html": "Pojmovnik",
+   "method.html": "Kako nastaju ovi tekstovi",
+   "essay-slow-travel.html": "Trideset dana na jednom mestu",
+   "lab-hyperobject-room.html": "Hiperobjekat u jednoj sobi",
+   "essay-building-technologies.html": "Od čega i kako graditi",
+   "essay-planetary-health.html": "Zdravlje čoveka i planete",
+   "essay-doughnut.html": "Ekonomija krofne",
+   "lab-illich-benyus.html": "Ilič i Benjus",
+   "essay-clay-earth.html": "Glina i zemlja",
+   "essay-eco-anxiety.html": "Šta se događa s nama",
+   "lab-degrowth-ecomodern.html": "Spor o razdvajanju",
+   "lab-illich-social.html": "Ilič i programer",
+   "essay-wood-clt.html": "Drvo i CLT",
+   "essay-morning-light.html": "Jutarnja svetlost",
+   "lab-raworth-chinovnik.html": "Ravort i činovnik",
+   "lab-heidegger-plastic.html": "Aletheia plastike",
+   "essay-earthbag.html": "Earthbag",
+   "essay-modular-prefab.html": "Modularna kuća",
+   "essay-kids-eco-anxiety.html": "Ekoanksioznost kod dece",
+   "lab-heidegger-builder.html": "Hajdeger i graditelj",
+   "essay-truth-and-climate.html": "Istina i ekologija",
+   "essay-a-frame.html": "A-frame kuća",
+   "essay-passive-design.html": "Pasivni dizajn",
+   "lab-jacket-biography.html": "Biografija jakne",
+   "lab-morton-raworth.html": "Morton protiv Ravort",
+   "essay-carbon-budget.html": "Lični ugljenični budžet",
+   "essay-cob.html": "Kob",
+   "essay-straw-bale.html": "Bale slame",
+   "lab-15min-city.html": "Dan u petnaestominutnom gradu",
+   "essay-seasonal-food.html": "Hrana sezone i mesta",
+   "essay-carbon-offsets.html": "Pošten ofset",
+   "essay-design-climate.html": "Projektovanje prema klimi",
+   "essay-esg.html": "ESG: instrument ili izlog",
+   "essay-trees-air.html": "Drvo od vazduha",
+   "essay-passive-heating.html": "Pasivno grejanje",
+   "essay-hempcrete.html": "Konopljin beton"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -138,21 +361,120 @@
      "essay-vernadsky.html",
      "essay-kropotkin.html",
      "term-shifting-baseline.html",
-     "essay-solastalgia.html"
+     "essay-place-based.html",
+     "term-hyperobject.html",
+     "term-conviviality.html",
+     "essay-solastalgia.html",
+     "essay-planetary-health.html",
+     "essay-eco-anxiety.html",
+     "essay-kids-eco-anxiety.html",
+     "essay-truth-and-climate.html"
+    ]
+   },
+   {
+    "title": "Ekonomija: ko plaća",
+    "sub": "Kuda odlaze troškovi kada brojke izgledaju dobro i šta postoji između tržišta i države.",
+    "pages": [
+     "essay-doughnut.html",
+     "essay-imperial-ecology.html",
+     "essay-critical-minerals.html",
+     "essay-carbon-markets.html",
+     "term-commons.html",
+     "essay-commons.html",
+     "essay-greenwashing.html",
+     "essay-right-to-repair.html",
+     "lab-degrowth-ecomodern.html",
+     "lab-raworth-chinovnik.html",
+     "essay-carbon-offsets.html",
+     "essay-esg.html"
     ]
    },
    {
     "title": "Brojevi, prognoze i stvari",
     "sub": "Odakle je došao čuveni broj, šta je zaista pisalo u čuvenoj knjizi i kako nastaje svakodnevna stvar.",
     "pages": [
+     "revisions.html",
      "revision-limits.html",
      "revision-ehrlich.html",
+     "revision-nuclear.html",
+     "revision-organic.html",
      "number-15.html",
+     "number-third.html",
      "thing-tomato.html",
-     "essay-yurt.html"
+     "thing-battery.html",
+     "thing-server.html",
+     "lab-jacket-biography.html",
+     "essay-trees-air.html"
+    ]
+   },
+   {
+    "title": "Kuća i dom",
+    "sub": "Koliko zgrada košta planetu, koliko je kuće čoveku potrebno i kako pustiti jutro unutra.",
+    "pages": [
+     "essay-building-technologies.html",
+     "number-embodied.html",
+     "essay-small-house.html",
+     "essay-tiny-house-wheels.html",
+     "essay-yurt.html",
+     "essay-clay-earth.html",
+     "essay-wood-clt.html",
+     "essay-morning-light.html",
+     "essay-earthbag.html",
+     "essay-modular-prefab.html",
+     "essay-a-frame.html",
+     "essay-passive-design.html",
+     "essay-cob.html",
+     "essay-straw-bale.html",
+     "essay-design-climate.html",
+     "essay-passive-heating.html",
+     "essay-hempcrete.html"
+    ]
+   },
+   {
+    "title": "Klima u četiri dijagrama",
+    "sub": "Kako znamo, zašto se gomila i koje su poluge najteže.",
+    "pages": [
+     "essay-keeling-curve.html",
+     "essay-carbon-cycle.html",
+     "essay-emissions-map.html",
+     "essay-clean-electricity.html"
+    ]
+   },
+   {
+    "title": "Tanjir i put",
+    "sub": "Šta jedemo, kako putujemo i koliko jedan čovek može da emituje.",
+    "pages": [
+     "essay-diet-carbon.html",
+     "essay-virtual-water.html",
+     "essay-bread.html",
+     "essay-flight-carbon.html",
+     "essay-slow-travel.html",
+     "essay-carbon-budget.html",
+     "essay-seasonal-food.html"
+    ]
+   },
+   {
+    "title": "Kako ovaj sajt misli",
+    "sub": "Njegov rečnik, njegova pravila i sedam ogleda njihove primene.",
+    "pages": [
+     "glossary.html",
+     "method.html",
+     "lab-hyperobject-room.html",
+     "lab-illich-benyus.html",
+     "lab-illich-social.html",
+     "lab-heidegger-plastic.html",
+     "lab-heidegger-builder.html",
+     "lab-morton-raworth.html",
+     "lab-15min-city.html"
     ]
    }
   ],
-  "idea": "Ideja"
+  "idea": "Ideja",
+  "photo": "Pregled fotografije",
+  "cases": "Slučajevi",
+  "css": {
+   "Наблюдение": "Zapažanje",
+   "Гипотеза": "Hipoteza"
+  }
  }
 }

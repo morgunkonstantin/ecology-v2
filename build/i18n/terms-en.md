@@ -1,0 +1,176 @@
+# Words and terms to check: English
+
+The texts were translated from Russian. Please look at the expressions below: do they sound natural, and is there an established English term? A number and a better version is enough, for example “6: strict nature reserve”. If it is fine, write “6: yes”.
+
+## Name and labels
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 1 | **EcoConsciousness** | ЭкоСознание | — the **EcoConsciousness** editors, The Kitchen series · Food section ([essay-diet-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html)) | Does the name read well, or does it sound like a wellness brand? |  |
+| 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
+| 3 | **What did not hold up** | рубрика «Что не подтвердилось» | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Good name for a series on failed forecasts? |  |
+| 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
+| 5 | **an honest look** | честный взгляд | … Where we are now A worked example Heating What a tonne weighs Big levers Your footprint **An honest look** Summary ([essay-carbon-budget](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html)) | Natural, or better “the weak points”, “caveats”? |  |
+
+## Ecology
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 6 | **zapovednik** | заповедник | A **zapovednik**, as first conceived, is protected because it does not need us. ([essay-zapovednik](https://morgunkonstantin.github.io/ecology-v2/en/essay-zapovednik.html)) | Kept as a Russian word with an explanation. Is that comfortable to read? |  |
+| 7 | **industrial barren** | индустриальная пустошь | An **industrial barren** as the most studied site of its kind in the world. ([place-kola](https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html)) | Used in the scientific literature; is it clear to a general reader? |  |
+| 8 | **living matter** | живое вещество (Вернадский) | The biosphere as a product of life, **living matter** as a measurable quantity, Gaia compared with Vernadsky, and why the noosphere remains … ([essay-vernadsky](https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html)) | Standard in English translations of Vernadsky? |  |
+| 9 | **answer for the biosphere** | отвечать за биосферу | Gary Snyder, bioregionalism and place-based education: why you cannot **answer for the biosphere** without knowing where your tap water comes from. ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | “Answer for” or “take responsibility for”? |  |
+
+## Community and economy
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 10 | **not a commons but something ownerless** | не общее, а бесхозное | What Hardin described was **not a commons but something ownerless**. ([term-commons](https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html)) | Does “ownerless” work here, or is “an open-access free-for-all” clearer? |  |
+| 11 | **a third option beside market and state** | третья инстанция помимо рынка и государства | Elinor Ostrom’s eight conditions of durability, a **third option beside market and state**, and four objections, survivorship bias among them. ([term-commons](https://morgunkonstantin.github.io/ecology-v2/en/term-commons.html)) | Natural wording? |  |
+| 12 | **replacing a flow with a stock** | замена потока запасом | It would be more accurate to describe it as **replacing a flow with a stock**: instead of fuel that has to be burned continuously, metal that has to be mined once and … ([essay-critical-minerals](https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html)) | Clear without a background in economics? |  |
+| 13 | **the accounting boundary** | граница учёта | … at closely, almost every ecological problem turns out to be a question of where the **accounting boundary** runs. ([essay-imperial-ecology](https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html)) | Clear that this is about what gets counted? |  |
+| 14 | **artisanal mining** | кустарная добыча | **Artisanal mining** in Congo, water in the Atacama, nickel smelted with coal, and the comparison of scale … ([essay-critical-minerals](https://morgunkonstantin.github.io/ecology-v2/en/essay-critical-minerals.html)) | Standard term, but does it sound too pleasant for the conditions described? |  |
+| 15 | **Where the dirt went** | «Куда уехала грязь» | **Where the dirt went**. ([essay-imperial-ecology](https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html)) | Does “dirt” work for pollution in a title, or is “Where the pollution went” better? |  |
+| 16 | **“You were allowed to, and we are not”** | «Вам было можно, а нам нельзя» | Objection“**You were allowed to, and we are not**” ([essay-imperial-ecology](https://morgunkonstantin.github.io/ecology-v2/en/essay-imperial-ecology.html)) | Idiomatic? Alternative: “You got to do it, so why can’t we?” |  |
+
+## Education
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 17 | **moving in where you already live** | заселиться туда, где уже живёшь | Concept Reinhabitation: **moving in where you already live** ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Does the paradox come across? |  |
+| 18 | **Programme essay** | программное эссе | Type **Programme essay** ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | Understandable as a label, or better “Position essay”? |  |
+| 19 | **a list of errands** | список поручений | The six questions are worth putting to yourself not as a test but as a **list of errands**. ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Right tone? |  |
+
+## Added: commons, carbon markets, tiny house
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 20 | **curator** | куратор (тот, кто берёт на себя организацию) | They need a **responsible curator**, not a“committee” but a particular person who takes on the organising. ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | Does “curator” work for a person who runs a shared composter, or is “coordinator” / “steward” better? |  |
+| 21 | **What does not fit between state and market** | «Что не помещается между государством и рынком» | On the site **What does not fit between state and market** · No one saves the planet alone · The commons as an institution · Network states: … ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Natural as a title? |  |
+| 22 | **entrance hall, landing, yard** | подъезд, лестничная клетка, двор | … all the information about electricians is now in the app and not on the wall of the **entrance hall**? ([lab-illich-social](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html)) | The setting is a block of flats in Eastern Europe. Is that clear to you? |  |
+| 23 | **at the stack** | на трубе | A tonne of sulphur dioxide emitted is a good: it is **measured at the stack**. ([essay-carbon-markets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html)) | Is “stack” clear, or better “smokestack” / “chimney”? |  |
+
+## Added: hyperobject, conviviality, a third of all food, nuclear power
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 24 | **right goal, harmful means** | верная цель, вредное средство | Type 03 · **Right goal, harmful means** ([revision-nuclear](https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html)) | Natural as a label for a type of mistake? |  |
+| 25 | **has moved on from it** | от него отказалась | The organisation that produced this number has **moved on from it**, and the number lives on. ([number-third](https://morgunkonstantin.github.io/ecology-v2/en/number-third.html)) | Is it clear that the organisation replaced the number with better ones? |  |
+| 26 | **closing nuclear first** | закрывать сначала атом | **Closing nuclear first**, and not coal, meant that new carbon-free generation was replacing generation that was … ([revision-nuclear](https://morgunkonstantin.github.io/ecology-v2/en/revision-nuclear.html)) | Is “nuclear” as a noun acceptable in an essay? |  |
+
+## Added: battery, server rack, embodied energy, organic farming
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 27 | **changes the order of things** | число, которое всё меняет местами | … materials and types of house · The embodied energy of a house: a number that **changes the order of things** · Clay and earth as a building material · Earthbag: a house of bags filled with earth … ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Natural in a title? |  |
+| 28 | **carbon spike** | углеродный всплеск | The **carbon spike** of demolition, the process emissions of cement, and the order of questions that is worth … ([number-embodied](https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html)) | Clear for a large one-off release from demolition? |  |
+| 29 | **a transition without a transition** | переход без перехода | What happens in a **transition without a transition** ([revision-organic](https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html)) | Does the wordplay work? |  |
+
+## Added: greenwashing, right to repair, small house, revisions
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 30 | **the unbuilt metre** | непостроенный метр | Why the **unbuilt metre** is greener than any material, how design makes a small space roomy (Sarah Susanka’s … ([essay-small-house](https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html)) | Clear that a square metre of floor is meant? |  |
+| 31 | **undefinable words** | неопределяемые слова | **Undefinable words** ([essay-greenwashing](https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html)) | Or “words without a definition”? |  |
+| 32 | **what did not hold up** | что не подтвердилось | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Natural as the name of a series? |  |
+
+## Added: climate in four diagrams
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 33 | **one arrow too many** | одна лишняя стрелка | … thought: for millennia carbon went round in a circle, balancing itself, and people added **one arrow** to this circle, a flow of ancient carbon from under the ground into the air, with no … ([essay-carbon-cycle](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html)) | Clear and natural as a title? |  |
+| 34 | **the atom (= nuclear power)** | атом | … fossil fuel emits tens of times more than everything else, while sun, wind, water and **the atom crowd** close to zero. ([essay-clean-electricity](https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html)) | Old-fashioned? “Nuclear” in running text? |  |
+
+## Added: food, water, travel, the map of emissions
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 35 | **the plane in the room** | самолёт в комнате | This page is an honest conversation about the **plane in the room** and about what follows from it for someone who loves to travel. ([essay-flight-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html)) | Does the play on “the elephant in the room” come through? |  |
+| 36 | **thirsty crops** | водоёмкие культуры | The“middleman’s tax” (water in feed) · Trade in virtual water · **Thirsty crops** in dry lands · The Aral ([essay-virtual-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html)) | Natural? |  |
+| 37 | **the middleman’s tax** | «налог посредника» | To eat plants directly means not paying this“**middleman’s tax**”. ([essay-diet-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html)) | Good, or “intermediary’s tax”? |  |
+
+## Added: glossary, method, slow travel
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 38 | **conviviality (as a glossary heading)** | конвивиальность | … houses that knew their climate · Designing for the climate · Passive cooling · **Conviviality** Related to Embodied energy · Degrowth · Conviviality · Radical monopoly ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Is the bare noun clear enough as a heading? |  |
+| 39 | **distributed mind** | децентрализованный разум | **Distributed mind**: texts 0 ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Or “extended mind”? The text is about Bateson, not Clark. |  |
+| 40 | **a concrete remainder** | конкретный остаток | **A concrete remainder** ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Does “remainder” work for what survives all objections? |  |
+| 41 | **a tax on the conscientious** | налог на совестливых | In this configuration moralising works as a **tax on the conscientious**. ([essay-slow-travel](https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html)) | Natural? |  |
+| 42 | **depth of distinction** | глубина различения | The alternative unit is not a kilometre and not a country but the **depth of distinction**. ([essay-slow-travel](https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html)) | Or “depth of discernment”? |  |
+
+## Added: building, health, the doughnut, mycelium
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 43 | **light clay** | лёгкий саман | **Light clay**, where there is much straw and little clay, gives a warm wall with fairly good … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Or “light straw clay”? |  |
+| 44 | **earth-sheltered house** | дом-землянка | … the sun in place of a boiler · Vernacular architecture: houses that knew their climate · **Earth-sheltered house**: the planet as insulation ([essay-passive-heating](https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html)) | Good? |  |
+| 45 | **social foundation · 12 basics** | социальный фундамент · 12 оснований | Two concentric rings: the inner one is the **social foundation**, the outer one the ecological ceiling. ([essay-doughnut](https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html)) | “Basics”, “dimensions”? |  |
+| 46 | **first shift (section heading of the dialogue)** | сдвиг первый | **First shift** · Daniel refuses abstractions ([lab-degrowth-ecomodern](https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html)) | “Shift”, “turn”? |  |
+| 47 | **the two kinds of incompleteness converge** | обе неполноты сходятся | But they have found the place where the **two kinds of incompleteness** converge in one problem, the testing protocol. ([lab-illich-benyus](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html)) | Natural? |  |
+
+## Added: clay, eco-anxiety, degrowth, Illich and the developer
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 48 | **good boots and a broad hat** | хорошие сапоги и широкая шляпа | Where it fits Walls, plasters, floors; any climate with protection from direct rain,“**good boots and a broad hat**”. ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | The English saying is “good boots and a good hat”; keep “broad”? |  |
+| 49 | **third leg of the therapeutic stool** | третья нога терапевтического треугольника | It is the **third leg** of the therapeutic stool, which was missing for a long time. ([essay-eco-anxiety](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html)) | Natural? |  |
+| 50 | **a tool that can be put down** | инструмент, который можно отложить | First: a convivial tool **can be put down** without destroying your life. ([lab-illich-social](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html)) | “Put down”, “set aside”? |  |
+| 51 | **the right to leave** | право на выход | If users produce the value, they should have the **right to leave** the tool with that value. ([lab-illich-social](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html)) | Or “right to exit”? |  |
+
+## Added: wood, morning light, Raworth, aletheia
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 52 | **the un-concealed** | не-сокрытое | An ancient Greek word that literally means“the **un-concealed**”. ([lab-heidegger-plastic](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html)) | “Un-concealed” or “unconcealed”? |  |
+| 53 | **self-aletheia** | самоалетейя | The aletheia of plastic is always a **self-aletheia**. ([lab-heidegger-plastic](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html)) | Acceptable coinage? |  |
+| 54 | **work at a carbon deficit** | работать в минус по углероду | Here wood has a trump card that neither concrete nor steel has: it can work at a **carbon deficit**. ([essay-wood-clt](https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html)) | Or simply “be carbon-negative”? |  |
+| 55 | **sector of need** | сектор потребности | Raworth works in a language where the basic unit is the“**sector of need**”. ([lab-raworth-chinovnik](https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html)) | Natural? “Area of need”? |  |
+
+## Added: earthbag, modular house, children, Heidegger and the builder
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 56 | **timber stock** | лесозаготовительный фонд | A forest ceases to be a forest and becomes a“**timber stock**”. ([lab-heidegger-builder](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html)) | Natural? |  |
+| 57 | **mall builder / shopping centre** | строитель ТЦ | Heidegger and the **mall builder** ([lab-heidegger-builder](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html)) | “Mall” in the title and “shopping centre” in the text: is the mix acceptable? |  |
+| 58 | **enframing** | постав (Gestell) | Concepts Bestand · Place vs space · Building, dwelling, thinking · **Enframing** ([lab-heidegger-builder](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html)) | Keep the standard “enframing”? |  |
+| 59 | **volumetric modules** | объёмные модули | … and prefab house means assembly in a workshop instead of construction on site: panels or **volumetric modules**, precision and dryness, passive-level airtightness, installation in hours. ([essay-modular-prefab](https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html)) | Usual trade term? |  |
+| 60 | **near, honestly, together** | рядом, честно, вместе | Summary: **near, honestly, together** ([essay-kids-eco-anxiety](https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html)) | Better: “close, honest, together”? |  |
+
+## Added: truth, A-frame, passive design, jacket
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 61 | **demarchy** | демархия | Topics Aletheia · Heidegger · Post-truth · **Demarchy** ([essay-truth-and-climate](https://morgunkonstantin.github.io/ecology-v2/en/essay-truth-and-climate.html)) | Clear without a gloss, or better “sortition”? |  |
+| 62 | **ridged hut** | двускатный шалаш | the ancient form of the **ridged hut** · the boom in holiday A-frames in the 1950s and 60s · the symbol of the“cabin in the … ([essay-a-frame](https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html)) | Natural for the ancient roof-to-the-ground shelter? |  |
+| 63 | **machinists** | швеи | The fabric is cut to patterns, and **machinists** assemble the jacket on a production line. ([lab-jacket-biography](https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html)) | British usage; acceptable for all readers, or “garment workers”? |  |
+| 64 | **heat recovery** | рекуперация | … insulated envelope, airtightness, windows as solar collectors, ventilation with **heat recovery**, under which the need for heating falls to about ten watts per square metre on the … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Keep, or “heat-recovery ventilation”? |  |
+
+## Added: Morton and Raworth, carbon budget, cob, straw
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 65 | **A note in the margin** | комментарий на полях | A **note in the margin**. ([lab-morton-raworth](https://morgunkonstantin.github.io/ecology-v2/en/lab-morton-raworth.html)) | Natural as a recurring label? |  |
+| 66 | **light clay** | лёгкий саман | How heavy cob differs from **light clay** (mass versus insulation), why the cob houses of Devon live for five centuries, and the … ([essay-cob](https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html)) | “Light clay” or “light straw clay”? |  |
+| 67 | **filled frame** | заполнение каркаса | The load-bearing“Nebraska” method and the **filled frame**, a history since the 1890s, and the main enemy: water. ([essay-straw-bale](https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html)) | Or the trade term “infill”? |  |
+| 68 | **heating substation** | тепловой пункт | The most effective things are done together: an automatic **heating substation** with weather control, insulation of the façade and roof during major repairs, a shared … ([essay-carbon-budget](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html)) | Clear to a reader without district heating? |  |
+
+## Added: 15-minute city, seasonal food, offsets, climate design
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 69 | **commuter district** | спальный район | The first day: a typical Moscow **commuter district** where transport is unavoidable. ([lab-15min-city](https://morgunkonstantin.github.io/ecology-v2/en/lab-15min-city.html)) | Natural for a large housing estate, or “dormitory district”? |  |
+| 70 | **keeping apples** | лёжкие яблоки | January potatoes, carrots, beetroot, cabbage, onions, pumpkin, **keeping apples**; sauerkraut, pickles, frozen berries ([essay-seasonal-food](https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html)) | Natural, or “storage apples”? |  |
+| 71 | **soaked apples** | мочёные яблоки | December stores from the cellar and freezer, sauerkraut, **soaked apples**, cranberries ([essay-seasonal-food](https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html)) | Clear, or “fermented apples”? |  |
+| 72 | **honest baseline** | честный сценарий | **honest baseline** ([essay-carbon-offsets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html)) | Natural next to “inflated baseline”? |  |
+| 73 | **central Russia** | средняя полоса | And shade and ventilation, which are seldom remembered in **central Russia**, have become important even for Moscow after the hot summer of 2010 and the heatwaves … ([essay-design-climate](https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html)) | Good equivalent? |  |
+
+## Added: ESG, a tree made of air, passive heating, hempcrete
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 74 | **an instrument or a signboard?** | инструмент или вывеска | … Carbon markets: why the mechanism mostly did not work · ESG and sustainable development: **an instrument or a signboard**? · Greenwashing: not a deception but an industry · A tree made of air · Forest activism: … ([essay-carbon-offsets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html)) | Does “signboard” read as “a mere façade”? |  |
+| 75 | **the ladder of maturity** | лестница зрелости | … 17 goals Why now Ratings Whose risk A company’s emissions Greenwashing ESG in Russia The **ladder of maturity** An honest look Summary ([essay-esg](https://morgunkonstantin.github.io/ecology-v2/en/essay-esg.html)) | Natural, or “maturity ladder”? |  |
+| 76 | **the mass must see the sun** | масса должна видеть солнце | The **mass must see the sun** or a source of heat. ([essay-passive-heating](https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html)) | Acceptable as a builder’s phrase? |  |
+| 77 | **heavy storage stoves** | теплоёмкие печи | Modern **heavy storage stoves** and brick screens around stoves continue this logic. ([essay-passive-heating](https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html)) | Or “masonry heaters”? |  |
+| 78 | **lime turns to stone** | известь каменеет | For decades the lime in it absorbs carbon dioxide from the air and **turns to stone**. ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Natural for carbonation of lime? |  |

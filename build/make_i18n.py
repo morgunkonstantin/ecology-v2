@@ -209,7 +209,12 @@ def card(lang, page, with_desc=False):
 
 
 def related(lang, page):
-    """Три соседа: сначала из той же группы, затем из остальных."""
+    """Три соседа: сначала из той же группы, затем из остальных. У рубрики — её разборы."""
+    if page == "revisions.html":
+        cases = [p for p in pages_of(lang) if p.startswith("revision-")]
+        return ('<section class="related"><div class="related-inner"><div class="related-label">%s</div>'
+                '<div class="related-grid">%s</div></div></section>'
+                % (UI[lang]["cases"], "".join(card(lang, p) for p in cases)))
     groups = [[p for p in g["pages"]] for g in UI[lang]["groups"]]
     own = next((g for g in groups if page in g), [])
     i = own.index(page) if page in own else 0
@@ -224,7 +229,10 @@ def related(lang, page):
 def styles_of(lang, src):
     css = "\n".join(re.findall(r"(?s)<style.*?</style>", src[:src.index("</head>")]))
     # подпись врезки задана прямо в стилях: content:'Идея'
-    return css.replace("content:'Идея'", "content:'%s'" % UI[lang]["idea"])
+    css = css.replace("content:'Идея'", "content:'%s'" % UI[lang]["idea"])
+    for ru, tr in UI[lang]["css"].items():
+        css = css.replace("content: '%s'" % ru, "content: '%s'" % tr)
+    return css
 
 
 def build_page(lang, page):
@@ -236,11 +244,15 @@ def build_page(lang, page):
               % (lang, page, len(missing), "; ".join(m[:60] for m in missing[:3])))
         return False
     title = tr[info["title"]]
+    # подпись окна галереи задана внутри скрипта страницы
+    src = src.replace('"aria-label","Просмотр фотографии"', '"aria-label","%s"' % ui["photo"])
     body = relink(core.walk(core.main_part(src), lambda x: tr[x]), lang, page)
+    if lang == "en":  # десятичный знак в подписях диаграмм
+        body = re.sub(r'(-val">[^<]*?\d),(\d)', r'\1.\2', body)
     top, foot = chrome(lang, page, src)
     crumb = ('<nav class="breadcrumb" aria-label="%s"><a href="index.html">%s</a> <span class="bc-sep">→</span> '
              '<span class="bc-current">%s</span></nav>' % (ui["crumbs"], ui["home"], e(title)))
-    tail = related(lang, page) if info["kind"] == "article" else ""
+    tail = related(lang, page) if info["kind"] == "article" or page == "revisions.html" else ""
     out = (head(lang, page, title, tr[info["description"]],
                 tr.get(info.get("og_image_alt"), ui["site_title"]), styles_of(lang, src))
            + top + '<main id="content" tabindex="-1">\n' + crumb + body + tail + "\n</main>" + foot)
