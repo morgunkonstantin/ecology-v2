@@ -154,3 +154,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 66 | **light clay** | лёгкий саман | How heavy cob differs from **light clay** (mass versus insulation), why the cob houses of Devon live for five centuries, and the … ([essay-cob](https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html)) | “Light clay” or “light straw clay”? |  |
 | 67 | **filled frame** | заполнение каркаса | The load-bearing“Nebraska” method and the **filled frame**, a history since the 1890s, and the main enemy: water. ([essay-straw-bale](https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html)) | Or the trade term “infill”? |  |
 | 68 | **heating substation** | тепловой пункт | The most effective things are done together: an automatic **heating substation** with weather control, insulation of the façade and roof during major repairs, a shared … ([essay-carbon-budget](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html)) | Clear to a reader without district heating? |  |
+
+## Added: 15-minute city, seasonal food, offsets, climate design
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 69 | **commuter district** | спальный район | The first day: a typical Moscow **commuter district** where transport is unavoidable. ([lab-15min-city](https://morgunkonstantin.github.io/ecology-v2/en/lab-15min-city.html)) | Natural for a large housing estate, or “dormitory district”? |  |
+| 70 | **keeping apples** | лёжкие яблоки | January potatoes, carrots, beetroot, cabbage, onions, pumpkin, **keeping apples**; sauerkraut, pickles, frozen berries ([essay-seasonal-food](https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html)) | Natural, or “storage apples”? |  |
+| 71 | **soaked apples** | мочёные яблоки | December stores from the cellar and freezer, sauerkraut, **soaked apples**, cranberries ([essay-seasonal-food](https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html)) | Clear, or “fermented apples”? |  |
+| 72 | **honest baseline** | честный сценарий | **honest baseline** ([essay-carbon-offsets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html)) | Natural next to “inflated baseline”? |  |
+| 73 | **central Russia** | средняя полоса | And shade and ventilation, which are seldom remembered in **central Russia**, have become important even for Moscow after the hot summer of 2010 and the heatwaves … ([essay-design-climate](https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html)) | Good equivalent? |  |

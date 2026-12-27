@@ -1719,6 +1719,150 @@
    "ru": "соломенные блоки",
    "question": "Bale ili blokovi slame?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "petnaestominutn[a-z]+ grad",
+   "term": "petnaestominutni grad",
+   "ru": "15-минутный город",
+   "question": "Prirodno, ili „grad od 15 minuta“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Ss]pavaonic",
+   "term": "spavaonica",
+   "ru": "спальный район",
+   "question": "Da li je pogrdno u ovom kontekstu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "presedanj",
+   "term": "presedanja",
+   "ru": "пересадки",
+   "question": "Ispravan oblik množine?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "„superblok",
+   "term": "superblokovi",
+   "ru": "«суперблоки» Барселоны",
+   "question": "Ustaljen prevod za superilles?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "mikrobilj",
+   "term": "mikrobilje",
+   "ru": "микрозелень",
+   "question": "Ili „mikrozelenje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "močvarna brusnica",
+   "term": "močvarna brusnica",
+   "ru": "клюква",
+   "question": "Razlikuje li se dovoljno od „brusnica“ (брусника)?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "jabuke za čuvanje",
+   "term": "jabuke za čuvanje",
+   "ru": "лёжкие яблоки",
+   "question": "Ili „zimske jabuke“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "kiseljene jabuke",
+   "term": "kiseljene jabuke",
+   "ru": "мочёные яблоки",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "ledenice",
+   "term": "ledenice",
+   "ru": "ледники (погреба со льдом)",
+   "question": "Jasno da je reč o podrumu s ledom?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Pp]olazno stanje",
+   "term": "polazno stanje",
+   "ru": "базовый сценарий",
+   "question": "Ili „osnovni scenario“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Dd]odatnost",
+   "term": "dodatnost",
+   "ru": "дополнительность",
+   "question": "Ustaljen termin za additionality?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "povučen na ime",
+   "term": "povući kredit",
+   "ru": "погасить кредит",
+   "question": "Povući, poništiti ili otpisati?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "biougalj",
+   "term": "biougalj",
+   "ru": "биоуголь",
+   "question": "Biougalj ili „biočar“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Ss]tepen-dan",
+   "term": "stepen-dani",
+   "ru": "градусо-сутки",
+   "question": "Potvrditi oblik i crticu.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "[Vv]ečiti led",
+   "term": "večiti led",
+   "ru": "вечная мерзлота",
+   "question": "Večiti led ili permafrost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "unakrsno provetravanje",
+   "term": "unakrsno provetravanje",
+   "ru": "сквозное проветривание",
+   "question": "Ustaljen izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "složenih uvala",
+   "term": "uvala (na krovu)",
+   "ru": "ендова",
+   "question": "Ispravan krovopokrivački naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: petnaestominutni grad, sezonska hrana, ofseti, klima",
+   "find": "brisoleji",
+   "term": "brisoleji",
+   "ru": "ламели",
+   "question": "Jasno širem čitaocu?",
+   "answer": ""
   }
  ],
  "en": [
@@ -2264,6 +2408,46 @@
    "term": "heating substation",
    "ru": "тепловой пункт",
    "question": "Clear to a reader without district heating?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "commuter district",
+   "term": "commuter district",
+   "ru": "спальный район",
+   "question": "Natural for a large housing estate, or “dormitory district”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "keeping apples",
+   "term": "keeping apples",
+   "ru": "лёжкие яблоки",
+   "question": "Natural, or “storage apples”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "soaked apples",
+   "term": "soaked apples",
+   "ru": "мочёные яблоки",
+   "question": "Clear, or “fermented apples”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "honest baseline",
+   "term": "honest baseline",
+   "ru": "честный сценарий",
+   "question": "Natural next to “inflated baseline”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: 15-minute city, seasonal food, offsets, climate design",
+   "find": "central Russia",
+   "term": "central Russia",
+   "ru": "средняя полоса",
+   "question": "Good equivalent?",
    "answer": ""
   }
  ]

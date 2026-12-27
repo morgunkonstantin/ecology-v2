@@ -86,7 +86,11 @@
    "lab-morton-raworth.html": "Morton versus Raworth",
    "essay-carbon-budget.html": "A personal carbon budget",
    "essay-cob.html": "Cob",
-   "essay-straw-bale.html": "Straw bales"
+   "essay-straw-bale.html": "Straw bales",
+   "lab-15min-city.html": "A day in a 15-minute city",
+   "essay-seasonal-food.html": "Food of season and place",
+   "essay-carbon-offsets.html": "An honest offset",
+   "essay-design-climate.html": "Designing for the climate"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -137,7 +141,8 @@
      "essay-greenwashing.html",
      "essay-right-to-repair.html",
      "lab-degrowth-ecomodern.html",
-     "lab-raworth-chinovnik.html"
+     "lab-raworth-chinovnik.html",
+     "essay-carbon-offsets.html"
     ]
    },
    {
@@ -174,7 +179,8 @@
      "essay-a-frame.html",
      "essay-passive-design.html",
      "essay-cob.html",
-     "essay-straw-bale.html"
+     "essay-straw-bale.html",
+     "essay-design-climate.html"
     ]
    },
    {
@@ -196,12 +202,13 @@
      "essay-bread.html",
      "essay-flight-carbon.html",
      "essay-slow-travel.html",
-     "essay-carbon-budget.html"
+     "essay-carbon-budget.html",
+     "essay-seasonal-food.html"
     ]
    },
    {
     "title": "How this site thinks",
-    "sub": "Its vocabulary, its rules, and six experiments in applying them.",
+    "sub": "Its vocabulary, its rules, and seven experiments in applying them.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -210,7 +217,8 @@
      "lab-illich-social.html",
      "lab-heidegger-plastic.html",
      "lab-heidegger-builder.html",
-     "lab-morton-raworth.html"
+     "lab-morton-raworth.html",
+     "lab-15min-city.html"
     ]
    }
   ],
@@ -309,7 +317,11 @@
    "lab-morton-raworth.html": "Morton protiv Ravort",
    "essay-carbon-budget.html": "Lični ugljenični budžet",
    "essay-cob.html": "Kob",
-   "essay-straw-bale.html": "Bale slame"
+   "essay-straw-bale.html": "Bale slame",
+   "lab-15min-city.html": "Dan u petnaestominutnom gradu",
+   "essay-seasonal-food.html": "Hrana sezone i mesta",
+   "essay-carbon-offsets.html": "Pošten ofset",
+   "essay-design-climate.html": "Projektovanje prema klimi"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -360,7 +372,8 @@
      "essay-greenwashing.html",
      "essay-right-to-repair.html",
      "lab-degrowth-ecomodern.html",
-     "lab-raworth-chinovnik.html"
+     "lab-raworth-chinovnik.html",
+     "essay-carbon-offsets.html"
     ]
    },
    {
@@ -397,7 +410,8 @@
      "essay-a-frame.html",
      "essay-passive-design.html",
      "essay-cob.html",
-     "essay-straw-bale.html"
+     "essay-straw-bale.html",
+     "essay-design-climate.html"
     ]
    },
    {
@@ -419,12 +433,13 @@
      "essay-bread.html",
      "essay-flight-carbon.html",
      "essay-slow-travel.html",
-     "essay-carbon-budget.html"
+     "essay-carbon-budget.html",
+     "essay-seasonal-food.html"
     ]
    },
    {
     "title": "Kako ovaj sajt misli",
-    "sub": "Njegov rečnik, njegova pravila i šest ogleda njihove primene.",
+    "sub": "Njegov rečnik, njegova pravila i sedam ogleda njihove primene.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -433,7 +448,8 @@
      "lab-illich-social.html",
      "lab-heidegger-plastic.html",
      "lab-heidegger-builder.html",
-     "lab-morton-raworth.html"
+     "lab-morton-raworth.html",
+     "lab-15min-city.html"
     ]
    }
   ],

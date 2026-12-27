@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-design-climate.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Designing for the climate — EcoConsciousness</title>
+  <meta name="description" content="How to design a house for your climate: degree days, Russia’s five climates, six levers of passive design, sun, wind, snow and permafrost, the microclimate of the plot and a checklist before the project.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-design-climate.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-design-climate.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Designing for the climate">
+  <meta property="og:description" content="How to design a house for your climate: degree days, Russia’s five climates, six levers of passive design, sun, wind, snow and permafrost, the microclimate of the plot and a checklist before the project.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/design-climate-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A woman at a table draws a house with the arcs of the sun by season and the lines of the wind above it.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+.methods-table{margin:2rem 0;border:1px solid rgba(74,124,89,.15);overflow-x:auto;}
+.methods-row{display:grid;grid-template-columns:180px repeat(4,1fr);gap:0;border-bottom:1px solid rgba(74,124,89,.1);min-width:760px;}
+.methods-row:last-child{border-bottom:none;}
+.methods-row.header{background:var(--ink);}
+.methods-row.header > div{color:var(--sage);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:.9rem 1rem;}
+.methods-row > div{background:var(--paper);padding:.95rem 1rem;font-size:.85rem;color:var(--ink-light);line-height:1.5;border-right:1px solid rgba(74,124,89,.08);}
+.content-section.alt .methods-row > div{background:var(--cream);}
+.methods-row > div:last-child{border-right:none;}
+.methods-row > .method-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.methods-row.header > .method-name{color:var(--sage);font-style:normal;}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.season-card{background:var(--paper);padding:1.8rem 1.5rem;transition:background .25s;display:flex;flex-direction:column;}
+.content-section.alt .season-card{background:var(--cream);}
+.season-card:hover{background:var(--warm);}
+.season-icon{font-size:1.9rem;margin-bottom:.7rem;line-height:1;}
+.season-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink);margin-bottom:.2rem;}
+.season-name em{font-style:italic;color:var(--moss);}
+.season-months{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem;}
+.season-actions{font-size:.83rem;line-height:1.7;color:var(--ink-light);margin-bottom:.8rem;}
+.season-watch{font-size:.78rem;line-height:1.6;color:var(--ink-light);padding-top:.7rem;border-top:1px dashed rgba(74,124,89,.18);margin-top:auto;}
+.season-watch strong{color:var(--rust);font-weight:400;}
+.timeline{margin:2rem 0;position:relative;border-left:1px solid rgba(74,124,89,.2);padding-left:2rem;}
+.timeline-item{margin-bottom:2rem;position:relative;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:.3rem;width:9px;height:9px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 3px var(--paper);}
+.content-section.alt .timeline-item::before{box-shadow:0 0 0 3px var(--cream);}
+.timeline-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.4rem;}
+.timeline-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);margin-bottom:.5rem;line-height:1.3;}
+.timeline-name em{font-style:italic;color:var(--moss);}
+.timeline-desc{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+.timeline-desc em{font-style:italic;color:var(--moss);}
+.case-block{background:var(--ink);padding:4rem 3.5rem;margin:2rem 0;}
+.case-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;}
+.case-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--cream);line-height:1.25;margin-bottom:1.3rem;}
+.case-block h3 em{font-style:italic;color:var(--fern);}
+.case-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;color:rgba(211,230,208,.75);margin-bottom:1rem;}
+.case-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);}
+.case-stat{background:rgba(255,255,255,.04);padding:1.4rem 1.2rem;text-align:center;}
+.case-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--fern);font-weight:300;line-height:1;margin-bottom:.4rem;}
+.case-stat-lbl{font-size:.72rem;color:rgba(211,230,208,.65);line-height:1.5;}
+.case-link{display:inline-flex;align-items:center;gap:.6rem;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fern);text-decoration:none;border-bottom:1px solid rgba(110,168,126,.4);padding-bottom:.3rem;margin-top:1rem;}
+.case-link:hover{border-color:var(--fern);}
+@media(max-width:800px){ .case-inner{grid-template-columns:1fr;gap:2rem;} .case-block{padding:2.5rem 1.5rem;} .seasons-grid{grid-template-columns:1fr 1fr;} .methods-row{grid-template-columns:140px repeat(4,1fr);min-width:660px;} }
+@media(max-width:540px){ .seasons-grid{grid-template-columns:1fr;} .case-stats{grid-template-columns:1fr 1fr;} }
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.cycle-card{background:var(--paper);padding:1.8rem 1.6rem;text-align:center;transition:background .25s;}
+.content-section.alt .cycle-card{background:var(--cream);}
+.cycle-card:hover{background:var(--warm);}
+.cycle-step{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.cycle-icon{font-size:2rem;margin-bottom:.8rem;line-height:1;}
+.cycle-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.5rem;}
+.cycle-name em{font-style:italic;color:var(--moss);}
+.cycle-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.can-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0;}
+.can-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:400;margin-bottom:1rem;}
+.can-col.yes h4{color:var(--moss);}
+.can-col.no h4{color:var(--rust);}
+.can-list{list-style:none;display:flex;flex-direction:column;gap:0;}
+.can-item{font-size:.85rem;line-height:1.6;color:var(--ink-light);padding:.45rem 0;border-bottom:1px dashed rgba(74,124,89,.12);}
+.can-item:last-child{border-bottom:none;}
+.can-item::before{margin-right:.5rem;}
+.can-col.yes .can-item::before{content:'✓';color:var(--fern);}
+.can-col.no .can-item::before{content:'✗';color:var(--rust);}
+.soil-block{background:var(--ink);padding:4rem 3.5rem;margin:3rem 0;}
+.soil-inner{max-width:720px;margin:0 auto;}
+.soil-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;font-style:italic;color:var(--cream);line-height:1.3;margin-bottom:1.5rem;}
+.soil-block h3 em{color:var(--fern);}
+.soil-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(211,230,208,.75);margin-bottom:1.2rem;}
+.soil-block p:last-child{margin-bottom:0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.stat-card{background:var(--paper);padding:1.6rem 1.2rem;text-align:center;}
+.content-section.alt .stat-card{background:var(--cream);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.q-list{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;}
+.q-item{padding:1.2rem 0;border-bottom:1px solid rgba(74,124,89,.1);}
+.q-item:last-child{border-bottom:none;}
+.q-question{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem;font-weight:400;}
+.q-question em{font-style:italic;color:var(--moss);}
+.q-answer{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:800px){ .cycle-grid{grid-template-columns:1fr 1fr;} .can-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .soil-block{padding:2.5rem 1.5rem;} }
+@media(max-width:540px){ .cycle-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+.section-num{font-family:'Cormorant Garamond',serif;font-size:0.85rem;letter-spacing:0.3em;color:var(--moss);margin-bottom:1rem;font-style:italic;}
+.disc-meta{font-family:'Jost',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:var(--ink-light);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(74,124,89,0.15);font-weight:300;line-height:1.7;}
+.content-section p{font-size:1rem;line-height:1.85;color:var(--ink);margin-top:1.2rem;}
+.content-section p strong{color:var(--moss);font-weight:500;}
+.content-section p em{font-style:italic;color:var(--ink-light);}
+.content-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:0.5rem;}
+.content-section h2 em{color:var(--moss);font-style:italic;display:block;}
+</style>
+<style>
+/* ── Источники: единый блок для всех эссе и лабораторий ── */
+.sources{margin:5rem 0 0;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.2);}
+.src-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;margin-bottom:1.6rem;}
+.src-title small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--clay-text);font-weight:400;margin-bottom:.6rem;}
+.src-list{list-style:none;counter-reset:src;padding:0;margin:0;}
+.src-list li{position:relative;padding-left:2.4rem;margin-bottom:1.1rem;font-size:.86rem;
+  line-height:1.7;color:var(--ink-light);}
+.src-list li::before{counter-increment:src;content:counter(src,decimal-leading-zero);
+  position:absolute;left:0;top:.15rem;font-family:'Jost',sans-serif;font-size:.66rem;
+  letter-spacing:.1em;color:var(--sage-text);}
+.src-a{color:var(--ink);}
+/* ── Ссылка на термин глоссария ── */
+a.term{color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text);}
+a.term:hover{border-bottom-style:solid;color:var(--moss);}
+/* ── Вопросы-врезка ── */
+.quiz{background:var(--warm);padding:2.2rem 2.4rem;margin:2.5rem 0;border-left:3px solid var(--moss);}
+.quiz ol{margin:0;padding-left:1.4rem;}
+.quiz li{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.6;
+  color:var(--ink);margin-bottom:.9rem;}
+.quiz li:last-child{margin-bottom:0;}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Designing for the climate","headline":"Designing for the climate","description":"How to design a house for your climate: degree days, Russia’s five climates, six levers of passive design, sun, wind, snow and permafrost, the microclimate of the plot and a checklist before the project.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/design-climate-og.jpg","author":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-design-climate.html","inLanguage":"ru"},"datePublished":"2026-11-02","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Designing for the climate","item":"https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../essay-design-climate.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="essay-design-climate.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/essay-design-climate.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">Designing for the climate</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:35%;">
+  <img src="../assets/img/design-climate-hero-2000.webp"
+       srcset="../assets/img/design-climate-hero-1200.webp 1200w, ../assets/img/design-climate-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="714" fetchpriority="high" decoding="async"
+       alt="A woman at a table draws a house with the arcs of the sun by season and the lines of the wind above it.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Practical essay with infographics · Construction · “A house for its climate” series, part 1</div>
+    <h1>Designing<br><em>for the climate:</em><br>from Sochi to Yakutsk</h1>
+    <p class="hero-lead">One and the same standard cottage from a catalogue is built today both near Krasnodar and near Novosibirsk. Yet the difference in climate between these cities is greater than between Moscow and London. A house that does not know its climate fights it all its life with boilers, air conditioners and energy bills. A house designed for its climate uses the sun, the wind, the earth and shade as allies. Let us look at where climate design begins, what climates Russia has and which solutions work in each of them.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">The main idea</div><div class="meta-value">First the climate and the plot, then the plan of the house · the cheapest decisions are made at the sketch stage</div></div>
+    <div><div class="meta-label">The main number</div><div class="meta-value">Heating degree days: ≈ 1,300 in Sochi, ≈ 4,600 in Moscow, ≈ 10,000 in Yakutsk</div></div>
+    <div><div class="meta-label">The series</div><div class="meta-value">The first article in a series about a house that works with the climate: heating, cooling, energy, water, materials</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#why" class="active">Why</a> <a href="#numbers">Climate in numbers</a> <a href="#zones">Russia’s five climates</a> <a href="#levers">Levers</a> <a href="#sun">Sun</a> <a href="#wind">Wind, snow, permafrost</a> <a href="#site">The plot</a> <a href="#future">The future climate</a> <a href="#check">Checklist</a> <a href="#honest">An honest look</a> <a href="#outro">Summary</a>
+</div>
+
+<section class="content-section" id="why">
+  <div style="max-width:820px;">
+    <div class="section-num">00</div>
+    <div class="disc-meta">why the climate is the first item of the brief</div>
+    <h2>A house that <em>knows where it stands</em></h2>
+    <p>The traditional houses of different peoples answered their climate with surprising precision. The northern izba with a huge stove in the centre, small windows and a farmyard under the same roof. The southern mazanka with thick clay walls that keep the cool by day and give back warmth at night. The Yakut balagan, coated with clay and dung, with its windows facing south. We wrote about this in detail in the essay <a href="../essay-vernacular.html" hreflang="ru">“Vernacular architecture”</a>.</p>
+    <p>In the twentieth century cheap energy made it possible to forget about the climate: any house could be warmed with a boiler and cooled with an air conditioner. Standard designs became the same from the Baltic to the Pacific. The price is huge heating bills, flats that overheat in summer, corners that freeze, and the emissions we wrote about in the essay <a href="essay-carbon-budget.html">“One and a half tonnes”</a>: heating is one of the main items in the carbon footprint of people in Russia.</p>
+    <p>Climate design brings back the old logic at a new level of knowledge. Its main principle is simple: decisions made at the sketch stage, the orientation of the house, its shape, the size and position of the windows, the overhangs, the layout, cost almost nothing but determine how much energy the house will use for the next hundred years. Correcting them later is very expensive or impossible. The Australian government guide Your Home, on which we rely in this series, begins with this very idea, and it is equally true for Australia and for Russia.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="numbers">
+  <div style="max-width:880px;">
+    <div class="section-num">01</div>
+    <div class="disc-meta">how to measure how “cold” a climate is</div>
+    <h2>Climate <em>in numbers</em></h2>
+    <p>To compare climates, engineers use the notion of <strong>heating degree days (HDD)</strong>. They take the difference between the temperature inside the house (usually +20 °C) and the average outdoor temperature over the heating season and multiply it by the length of that season in days. The result is a number proportional to how much heat the house will lose over the winter. The larger it is, the more important insulation is and the less mistakes are forgiven.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Heating degree days in Russian cities</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Sochi</div><div class="ar-row-b"><div class="ar-fill" style="width:12%;background:#6ea87e"></div></div><div class="ar-row-v">≈ 1 300</div></div>
+        <div class="ar-row"><div class="ar-row-l">Krasnodar</div><div class="ar-row-b"><div class="ar-fill" style="width:26%;background:#6ea87e"></div></div><div class="ar-row-v">≈ 2 700</div></div>
+        <div class="ar-row"><div class="ar-row-l">Kaliningrad</div><div class="ar-row-b"><div class="ar-fill" style="width:35%;background:#b8924a"></div></div><div class="ar-row-v">≈ 3 600</div></div>
+        <div class="ar-row"><div class="ar-row-l">Moscow</div><div class="ar-row-b"><div class="ar-fill" style="width:45%;background:#b8924a"></div></div><div class="ar-row-v">≈ 4 600</div></div>
+        <div class="ar-row"><div class="ar-row-l">Yekaterinburg</div><div class="ar-row-b"><div class="ar-fill" style="width:55%;background:#c4956a"></div></div><div class="ar-row-v">≈ 5 600</div></div>
+        <div class="ar-row"><div class="ar-row-l">Novosibirsk</div><div class="ar-row-b"><div class="ar-fill" style="width:61%;background:#c4956a"></div></div><div class="ar-row-v">≈ 6 200</div></div>
+        <div class="ar-row"><div class="ar-row-l">Murmansk</div><div class="ar-row-b"><div class="ar-fill" style="width:63%;background:#6e8fa8"></div></div><div class="ar-row-v">≈ 6 400</div></div>
+        <div class="ar-row"><div class="ar-row-l">Yakutsk</div><div class="ar-row-b"><div class="ar-fill" style="width:100%;background:#3d5240"></div></div><div class="ar-row-v">≈ 10 200</div></div>
+      </div>
+      <div class="ar-cap">°C·days at an indoor temperature of +20 °C · calculated from average temperatures and the length of the heating season in the Russian code SP 131.13330 “Building Climatology” · rounded</div>
+    </div>
+    <p>The difference is almost eightfold. This means that a house in Yakutsk with the same insulation will lose eight times more heat over the winter than the same house in Sochi. So the Russian thermal protection code (SP 50.13330) requires a different thermal resistance for walls, roofs and windows depending on the degree days: in Yakutsk a wall has to be about twice as “warm” as in Krasnodar.</p>
+    <p>But degree days alone are not enough. Design also depends on the summer heat and how long it lasts, the daily temperature swing (huge in the steppe and the desert, small by the sea), humidity, the number of sunny days in winter, the direction and strength of the winds, the snow load, the depth of ground freezing and the presence of permafrost. All these data for hundreds of cities are collected in the same code on building climatology, and it is worth opening before you open a catalogue of house designs.</p>
+  </div>
+</section>
+
+<section class="content-section" id="zones">
+  <div style="max-width:900px;">
+    <div class="section-num">02</div>
+    <div class="disc-meta">a simplified map for an architect</div>
+    <h2>Russia’s <em>five climates</em></h2>
+    <p>The official climatic zoning for building in Russia is detailed, with dozens of subzones. To understand the main strategies it can be simplified to five types. The Australian guide does the same for its own country and distinguishes eight climate zones; our logic is the same, only the climates are different.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Five climates and the main task of a house in each</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th>Climate</th><th>Where</th><th>Main task</th><th>Key solutions</th></tr></thead>
+        <tbody>
+          <tr><td>Warm and humid</td><td>The Black Sea coast of the Caucasus, southern Crimea</td><td>not to overheat in summer, to avoid damp</td><td>shade, cross-ventilation, light-coloured lightweight façades, protection from moisture, moderate insulation</td></tr>
+          <tr><td>Steppe: hot summer, cold winter</td><td>The Lower Volga, the southern Urals, the steppes north of the Caucasus, southern Siberia</td><td>to warm up in winter and keep cool in summer; a large daily swing</td><td>thermal mass, good insulation, overhangs above south-facing windows, night ventilation, protection from hot dry winds</td></tr>
+          <tr><td>Temperate</td><td>the centre of European Russia, the North-West, Kaliningrad</td><td>a long but not extreme winter; humidity</td><td>insulation and airtightness, living rooms facing south, protection from moisture and mould, shade for west-facing windows</td></tr>
+          <tr><td>Sharply continental, cold</td><td>the Urals, Siberia, Transbaikalia, the Far East away from the sea</td><td>long frosts down to −40 °C, but plenty of winter sun</td><td>very strong insulation, compact form, entrance lobbies, triple glazing, south-facing windows for the sun</td></tr>
+          <tr><td>Northern, with permafrost</td><td>the Arctic, Yakutia, northern Siberia</td><td>extreme cold, polar night, permafrost, blizzards</td><td>an extremely compact house, as few north-facing windows as possible, a ventilated space under the floor above permafrost, protection from snowdrifts</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">An editorial simplification based on SP 131.13330 (climatic regions I–IV) · within each type there are important local differences: coast, mountains, valleys</div>
+    </div>
+    <p>The most underrated climate on this list is the steppe. Many people on the Volga or in the southern Urals design a house only “against the winter” and then suffer in summer: at +35 °C in the shade a well-insulated house with large unshaded west-facing windows turns into an oven, and the insulation only prevents it from cooling at night. What is needed here is a house with two modes: in winter a closed thermos that catches the sun; in summer a shaded, massive house ventilated at night.</p>
+    <p>The second frequent mistake is carrying “northern” logic to the south. On the Black Sea coast thick insulation and airtightness matter less than shade, moving air and the fight against damp and mould. And a dark metal roof without a ventilated gap there is a guarantee of a red-hot attic.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="levers">
+  <div style="max-width:900px;">
+    <div class="section-num">03</div>
+    <div class="disc-meta">the same tools with different weights</div>
+    <h2>Six <em>levers</em></h2>
+    <p>An architect who designs for the climate has in essence six tools: orientation, the shape of the house, insulation and airtightness, windows, thermal mass, shade and ventilation. We described each of them in detail in the essay <a href="essay-passive-design.html">“Six principles of passive design”</a>. But in different climates their importance varies greatly.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">How important each lever is in different climates</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th>Lever</th><th>Warm and humid</th><th>Steppe</th><th>Temperate</th><th>Cold</th><th>Northern</th></tr></thead>
+        <tbody>
+          <tr><td>Orientation to the south</td><td>●●○</td><td>●●●</td><td>●●●</td><td>●●●</td><td>●●○</td></tr>
+          <tr><td>Compact form</td><td>●○○</td><td>●●○</td><td>●●○</td><td>●●●</td><td>●●●</td></tr>
+          <tr><td>Insulation and airtightness</td><td>●○○</td><td>●●●</td><td>●●●</td><td>●●●</td><td>●●●</td></tr>
+          <tr><td>Windows: size and quality</td><td>●●○</td><td>●●●</td><td>●●●</td><td>●●●</td><td>●●●</td></tr>
+          <tr><td>Thermal mass</td><td>●○○</td><td>●●●</td><td>●●○</td><td>●●○</td><td>●○○</td></tr>
+          <tr><td>Shade in summer</td><td>●●●</td><td>●●●</td><td>●●○</td><td>●○○</td><td>○○○</td></tr>
+          <tr><td>Ventilation and cooling</td><td>●●●</td><td>●●●</td><td>●●○</td><td>●○○</td><td>○○○</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">●●● decisive factor · ●○○ secondary · ○○○ almost unimportant · editorial estimate based on the principles of climate design</div>
+    </div>
+    <p>The table shows the main thing. Across the whole of Russia except the far south, <strong>insulation and airtightness</strong> come first: they are the foundation without which the other techniques do not work. Windows matter everywhere, but in different ways: in the south so as not to let in surplus sun, in the north so as not to let out heat. And shade and ventilation, which are seldom remembered in central Russia, have become important even for Moscow after the hot summer of 2010 and the heatwaves that followed; more on this below.</p>
+  </div>
+</section>
+
+<section class="content-section" id="sun">
+  <div style="max-width:880px;">
+    <div class="section-num">04</div>
+    <div class="disc-meta">geometry worth knowing</div>
+    <h2>The sun: <em>high and low</em></h2>
+    <p>At noon the sun stands highest above the horizon, and its height is easy to calculate: on the day of the summer solstice it is 90° minus the latitude plus 23.4°, on the day of the winter solstice 90° minus the latitude minus 23.4°. This is simple school geometry, but important things for a house follow from it.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The height of the noon sun in summer and winter</div>
+      <div class="ar-scroll">
+      <svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Height of the sun at noon: Sochi, 70 degrees in summer, 23 in winter; Moscow, 58 in summer, 11 in winter; Yakutsk, 51 in summer, 4.5 in winter" style="width:100%;height:auto;display:block;">
+        <g font-family="Jost,sans-serif" fill="#1c2b1e">
+          <g transform="translate(40,0)">
+            <line x1="0" y1="240" x2="200" y2="240" stroke="#8a6a3e" stroke-width="2"/>
+            <rect x="20" y="200" width="50" height="40" fill="#d8bd85"/><path d="M14 202 L45 180 L76 202 Z" fill="#8a6a3e"/>
+            <path d="M45 240 L 108 66" stroke="#c4956a" stroke-width="3"/>
+            <circle cx="108" cy="66" r="10" fill="#e3b34a"/>
+            <path d="M45 240 L 215 168" stroke="#6e8fa8" stroke-width="3"/>
+            <circle cx="200" cy="174" r="8" fill="#e3b34a" opacity=".7"/>
+            <text x="120" y="70" font-size="13">summer 70°</text>
+            <text x="150" y="160" font-size="13">winter 23°</text>
+            <text x="60" y="280" font-size="15" font-weight="500">Sochi, 43.6° N</text>
+          </g>
+          <g transform="translate(290,0)">
+            <line x1="0" y1="240" x2="200" y2="240" stroke="#8a6a3e" stroke-width="2"/>
+            <rect x="20" y="200" width="50" height="40" fill="#d8bd85"/><path d="M14 202 L45 180 L76 202 Z" fill="#8a6a3e"/>
+            <path d="M45 240 L 139 90" stroke="#c4956a" stroke-width="3"/>
+            <circle cx="139" cy="90" r="10" fill="#e3b34a"/>
+            <path d="M45 240 L 215 207" stroke="#6e8fa8" stroke-width="3"/>
+            <circle cx="200" cy="210" r="8" fill="#e3b34a" opacity=".7"/>
+            <text x="150" y="92" font-size="13">summer 58°</text>
+            <text x="140" y="196" font-size="13">winter 11°</text>
+            <text x="50" y="280" font-size="15" font-weight="500">Moscow, 55.8° N</text>
+          </g>
+          <g transform="translate(540,0)">
+            <line x1="0" y1="240" x2="200" y2="240" stroke="#8a6a3e" stroke-width="2"/>
+            <rect x="20" y="200" width="50" height="40" fill="#d8bd85"/><path d="M14 202 L45 180 L76 202 Z" fill="#8a6a3e"/>
+            <path d="M45 240 L 154 105" stroke="#c4956a" stroke-width="3"/>
+            <circle cx="154" cy="105" r="10" fill="#e3b34a"/>
+            <path d="M45 240 L 215 227" stroke="#6e8fa8" stroke-width="3"/>
+            <circle cx="200" cy="228" r="8" fill="#e3b34a" opacity=".7"/>
+            <text x="120" y="96" font-size="13">summer 51°</text>
+            <text x="120" y="215" font-size="13">winter 4.5°</text>
+            <text x="50" y="280" font-size="15" font-weight="500">Yakutsk, 62° N</text>
+          </g>
+        </g>
+      </svg>
+      </div>
+      <div class="ar-cap">Height of the sun at noon on the solstices · the angles in the diagram are true · beyond the Arctic Circle the sun does not rise at all in winter</div>
+    </div>
+    <p><strong>In the south</strong> the noon sun in summer stands almost overhead, and in winter it is high enough to warm well. The difference between summer and winter itself, about 47°, is the same in Sochi and in Yakutsk, but in the south it is easier to use. This is a gift to an architect: a canopy or balcony of the right depth above a south-facing window shades the window completely from the high sun in summer and lets the low winter sun deep into the room. In Sochi or Krasnodar both the summer and the winter task can be solved this way for free and without any automation.</p>
+    <p><strong>In central Russia</strong> the winter sun is low, and the days are short and often overcast. South-facing windows still give a noticeable gain of heat in spring and autumn, and on sunny frosty days even in January. But the main thing here is not so much to “catch” the sun as not to lose heat through the windows, especially on the north side. How to arrange passive solar heating is described in detail in the next article of the series, <a href="../essay-passive-heating.html" hreflang="ru">“Passive heating”</a>.</p>
+    <p><strong>In Siberia</strong> the situation is unexpected. Winters there are colder but much sunnier than in European Russia: the anticyclone brings clear skies and frost. So large south-facing windows with good glazing work better in Irkutsk or Ulan-Ude than in Moscow or St Petersburg, where there is hardly any sun in winter. <strong>In the Far North</strong> there is no winter sun at all, and windows are seen above all as a source of light in summer and of heat loss in winter.</p>
+    <p>One more important detail is <strong>west-facing windows</strong>. In summer the evening sun strikes them low and horizontally, canopies do not help, and by the evening the house has already warmed up during the day. It is the west-facing bedrooms and kitchens that become the stuffiest rooms. The solution is fewer windows to the west, vertical louvres, external blinds or trees on that side of the house.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="wind">
+  <div style="max-width:820px;">
+    <div class="section-num">05</div>
+    <div class="disc-meta">what blows heat away and piles up drifts</div>
+    <h2>Wind, snow <em>and permafrost</em></h2>
+    <p><strong>Wind</strong> in winter increases heat loss: it blows through gaps, cools the walls and draws warm air out through leaks. So in windy places, in the steppe, on the coast, on open hills, it is important to know the prevailing direction of the winter winds (it is shown by the wind rose in climate handbooks) and to protect the house from that side. A blank wall with service rooms works well, as do a garage or storeroom on the windward side, a lobby at the entrance and, of course, trees. A windbreak of firs and shrubs weakens the wind over a distance several times its own height. This is the same idea as the steppe shelterbelts of Dokuchaev, which we wrote about in the essay <a href="../essay-living-soil.html" hreflang="ru">“Soil is alive”</a>, only on the scale of one plot.</p>
+    <p>In summer the wind is, on the contrary, an ally. In a hot climate a house is placed so that the summer winds pass through it: windows in opposite walls, an open layout, high openings for the hot air to escape.</p>
+    <p><strong>Snow</strong> is a special Russian theme. Snow on the roof is a good insulator but also a huge load: in some parts of Siberia and the Urals the design snow load is several times greater than in the south, and it is built into the structure of the roof. Blizzards pile up drifts on the leeward side of the house, so it is better not to put the entrance and gates there. A roof of simple shape without complicated valleys leaks less and suffers less from ice. And icicles and ice on the eaves are almost always a sign that heat is escaping from the house through a poorly insulated roof and melting the snow.</p>
+    <p><strong>Permafrost</strong> covers about two thirds of Russia’s territory. A house placed directly on frozen ground heats it, the permafrost beneath thaws, and the building sinks and cracks. So in Yakutsk and Norilsk buildings are set on piles, with a ventilated space left beneath them where the winter frost freely cools the ground. As the climate warms, the permafrost retreats, and many buildings in the North that were built on the assumption that it was stable are already being damaged. Anyone designing in the North today has to allow for the climate that will exist in thirty to fifty years, not the one that existed when the neighbouring houses were built.</p>
+  </div>
+</section>
+
+<section class="content-section" id="site">
+  <div style="max-width:820px;">
+    <div class="section-num">06</div>
+    <div class="disc-meta">the climate of one plot</div>
+    <h2>The microclimate <em>of the plot</em></h2>
+    <p>The climate of the city is only the beginning. On one and the same plot the difference between the best and the worst place for a house can be noticeable. Before you site a house, it is worth living on the plot for at least several seasons, or at least walking round it attentively at different times of year and day.</p>
+    <ul class="ar-list">
+      <li><b>Slope.</b> A south-facing slope gets more sun and is warmer; a north-facing one is colder and holds snow longer. In a cold climate a house on a southern slope gains tens of per cent of solar energy.</li>
+      <li><b>Low ground.</b> Cold air is heavier than warm air and at night flows down into low places like water. A house at the bottom of a hollow or on a flood plain will be colder and will suffer more from fog, damp and frosts. The best place is the middle of the slope.</li>
+      <li><b>Trees.</b> Deciduous trees on the south and west sides give shade in summer and in winter, having shed their leaves, let the sun through. Conifers on the north and windward sides protect from the wind. Old trees are worth saving during construction: they give the house what would otherwise have to be bought later.</li>
+      <li><b>Neighbouring buildings.</b> A tall building to the south can block the sun for the whole winter. This is worth checking before you buy the plot: in winter the sun is low and shadows are long, several times the height of the building.</li>
+      <li><b>Water and soil.</b> Shallow groundwater, clay or peat determine the foundation and the cellar, and so whether the heat of the ground can be used.</li>
+      <li><b>The city.</b> The centre of a large city is several degrees warmer than its surroundings: this is the heat island. In winter it is a small plus, in summer a serious minus, which we wrote about in the essay <a href="../essay-heat-health.html" hreflang="ru">“Heat and health”</a>.</li>
+    </ul>
+    <p>Inside the house climate thinking continues in the <strong>layout</strong>. The living room and kitchen, where most daytime hours are spent, face south or south-east. Bedrooms face east: the morning sun wakes you gently, and by the evening they are not overheated. To the north go storerooms, bathrooms, stairs, wardrobes and the boiler room: they act as a buffer between the warm rooms and the cold side. In a cold climate it is useful to divide the house into zones that can be heated separately, and a lobby at the entrance is a must.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="future">
+  <div style="max-width:820px;">
+    <div class="section-num">07</div>
+    <div class="disc-meta">a house stands for a hundred years, the climate changes faster</div>
+    <h2>Designing <em>for the future climate</em></h2>
+    <p>Climate handbooks describe the past: average data for the last decades. But a house built now will still be standing in the 2070s and in 2100. Russia is warming about two and a half times faster than the planet on average. Winters are becoming milder and the heating season shorter, but summer heatwaves are stronger and longer, downpours heavier, and the permafrost in the North is retreating.</p>
+    <p>For design this means several things. Even in central Russia it is worth providing protection from summer overheating: external shading on south- and west-facing windows, the possibility of cross-ventilation, a light-coloured roof. In regions where air conditioning used to be unnecessary, it is better to allow space in advance for a heat pump that heats in winter and cools in summer. Gutters and drains should be sized for heavier downpours than today’s, and the plot made able to absorb water, which we wrote about in the essay <a href="../essay-sponge-city.html" hreflang="ru">“The city that drinks the rain”</a>. The good news is that insulation that helps in winter also helps in summer, if the house is shaded and ventilated.</p>
+  </div>
+</section>
+
+<section class="content-section" id="check">
+  <div style="max-width:880px;">
+    <div class="section-num">08</div>
+    <div class="disc-meta">before you choose a design</div>
+    <h2>Checklist <em>for a climate project</em></h2>
+    <div class="ar-panel">
+      <div class="ar-sub">Ten questions before design begins</div>
+      <ol class="ar-list">
+        <li><b>What is my climate?</b> Degree days, summer maximums, the daily swing, humidity: from the code “Building Climatology”.</li>
+        <li><b>How much winter sun is there?</b> A clear frosty winter or an overcast damp one: this determines how large to make the south-facing windows.</li>
+        <li><b>Where do the winds blow from?</b> Winter ones, to know what to protect against; summer ones, to know what to ventilate with.</li>
+        <li><b>Where is south on the plot</b> and what shades it: neighbours, trees, terrain, in winter and in summer.</li>
+        <li><b>Where are the low places and where does water flow</b> after rain and in spring.</li>
+        <li><b>What is the soil</b> and how deep does it freeze; is there permafrost or shallow groundwater.</li>
+        <li><b>What shape to choose?</b> The colder it is, the more compact, without unnecessary projections, bay windows and complicated roofs.</li>
+        <li><b>How to arrange the rooms:</b> daytime ones to the south, buffer ones to the north, bedrooms to the east.</li>
+        <li><b>How to protect the windows from the summer sun:</b> canopies on the south, vertical screens on the west.</li>
+        <li><b>What will the climate be in 50 years:</b> hotter, with downpours, with retreating permafrost.</li>
+      </ol>
+      <div class="ar-cap">An editorial checklist based on the Your Home guide (Australian Government) and Russian building codes</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="honest">
+  <div style="max-width:820px;">
+    <div class="section-num">09</div>
+    <div class="disc-meta">criticism of the topic</div>
+    <h2>An honest <em>look</em></h2>
+    <p><strong>On an urban plot there is little choice.</strong> A narrow plot in a cottage estate, the street on the north, neighbours three metres away, and orienting the house “as it should be” is no longer possible. But even then there is something to be gained from the layout, the size of the windows and their protection.</p>
+    <p><strong>A standard design is cheaper at the start.</strong> An individual climate project costs money and time, and many people who build have neither. But the difference in heating and cooling bills over twenty or thirty years usually exceeds the cost of the design many times over.</p>
+    <p><strong>Codes set the minimum, not the optimum.</strong> SP 50.13330 requires a certain level of insulation but says nothing about orientation, shade and summer overheating. A house can comply fully with the codes and still be uncomfortable and wasteful.</p>
+    <p><strong>Climate is not the only factor.</strong> The view from the window, street noise, the position of the road and the neighbours matter too, and sometimes a compromise has to be made. The task is not to follow the climate blindly but to know what you pay for each compromise.</p>
+  </div>
+</section>
+
+<section class="content-section" id="outro">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <h2>Summary: <em>first the climate, then the plan</em></h2>
+    <p>A house designed for its climate does not need complicated technology; it simply has less to fight against. It is worth beginning with numbers: degree days, summer heat, winds and sun. Then comes the plot: slope, low ground, trees, neighbours. And only then the plan of the house, in which the form, windows, overhangs and rooms answer the questions the climate asks. These decisions cost almost nothing on a sketch and a great deal if they are forgotten.</p>
+    <p>This is the first article in the series “A house for its climate”. Next come passive heating, passive cooling, energy, hot water, materials, waste, and water in the house and garden.</p>
+    <p style="margin-top:2rem;">Read also: <a href="../essay-passive-heating.html" hreflang="ru">Passive heating: sun, mass and a warm envelope</a> · <a href="../essay-passive-cooling.html" hreflang="ru">Passive cooling: coolness without an air conditioner</a> · <a href="essay-passive-design.html">Six principles of passive design</a> · <a href="../essay-vernacular.html" hreflang="ru">Vernacular architecture: houses that knew their climate</a> · <a href="number-embodied.html">The embodied energy of a house</a> · <a href="essay-small-house.html">The small house: forty square metres designed like a hundred</a> · <a href="../essay-heat-health.html" hreflang="ru">Heat and health</a></p>
+    <div class="sources">
+      <div class="src-title"><small>Sources</small>What the text is based on</div>
+      <ol class="src-list" id="src">
+        <li>Your Home: Australia's guide to environmentally sustainable homes (Australian Government), Passive design section: Design for climate.</li>
+        <li>SP 131.13330.2020 “Building Climatology” (Russian building code).</li>
+        <li>SP 50.13330.2012 “Thermal Protection of Buildings” (as amended; Russian building code).</li>
+        <li><span class="src-a">Olgyay V.</span> Design with Climate: Bioclimatic Approach to Architectural Regionalism (1963; reissued 2015).</li>
+        <li><span class="src-a">Givoni B.</span> Climate Considerations in Building and Urban Design (1998).</li>
+        <li>Roshydromet. Report on climate risks in the territory of the Russian Federation; annual reports on the features of the climate.</li>
+        <li><span class="src-a">Streletskiy D. A. et al.</span> (2019). Assessment of climate change impacts on buildings, structures and infrastructure in the Russian regions on permafrost. Environmental Research Letters 14, 025003.</li>
+      </ol>
+    </div>
+    <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
+      — the EcoConsciousness editors, Construction section
+    </div>
+  </div>
+</section>
+
+<style>
+.ar-panel{background:var(--warm);border:1px solid rgba(74,124,89,.18);padding:1.6rem 1.4rem 1.1rem;margin:1.8rem 0;}
+.ar-sub{font-family:'Jost',sans-serif;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1rem;text-align:center;}
+.ar-cap{font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.08em;color:var(--sage-text,#6b8a70);text-align:center;margin-top:.9rem;line-height:1.6;}
+.ar-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.ar-list{list-style:none;padding:0;margin:1.2rem 0;}
+.ar-list li{padding:.7rem 0 .7rem 1.1rem;border-left:2px solid var(--fern);margin-bottom:.6rem;line-height:1.75;}
+.ar-rows{display:flex;flex-direction:column;gap:.65rem;}
+.ar-row{display:grid;grid-template-columns:200px 1fr 84px;align-items:center;gap:.9rem;}
+.ar-row-l{font-size:.85rem;color:var(--ink);line-height:1.35;}
+.ar-row-l small{display:block;color:var(--ink-light);font-size:.72rem;}
+.ar-row-b{background:rgba(74,124,89,.08);height:24px;border-radius:2px;overflow:hidden;}
+.ar-fill{height:100%;}
+.ar-row-v{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);text-align:right;}
+.ar-grid{display:grid;gap:.6rem;}
+.ar-g2{grid-template-columns:repeat(2,1fr);}.ar-g3{grid-template-columns:repeat(3,1fr);}.ar-g4{grid-template-columns:repeat(4,1fr);}
+.ar-card{background:var(--paper);border:1px solid rgba(74,124,89,.22);border-top:4px solid var(--c,#6ea87e);padding:.85rem .95rem;}
+.ar-card-n{font-family:'Cormorant Garamond',serif;font-size:1.7rem;line-height:1;color:var(--c,#4a7c59);}
+.ar-card-h{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin:.25rem 0 .3rem;line-height:1.25;}
+.ar-card-d{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card ul{margin:.2rem 0 0;padding-left:1.05rem;font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card li{margin-bottom:.25rem;}
+.ar-dark{background:#4a7c59;border-color:#4a7c59;}
+.ar-dark .ar-card-n{color:#d3e6d0;}.ar-dark .ar-card-h{color:#faf6ef;}.ar-dark .ar-card-d,.ar-dark ul{color:rgba(250,246,239,.85);}
+.ar-warn{background:#f3e5dc;border-color:rgba(122,79,46,.3);--c:#7a4f2e;}
+.ar-table{width:100%;border-collapse:collapse;font-size:.8rem;line-height:1.45;min-width:620px;}
+.ar-table th{font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);text-align:left;padding:.5rem .6rem;border-bottom:1px solid rgba(74,124,89,.3);font-weight:500;}
+.ar-table td{padding:.55rem .6rem;border-bottom:1px solid rgba(74,124,89,.12);color:var(--ink-light);vertical-align:top;}
+.ar-table th,.ar-table td{overflow-wrap:normal;word-break:normal;}
+.ar-table td:first-child{color:var(--ink);font-weight:500;}
+.ar-stack{display:flex;height:46px;border-radius:3px;overflow:hidden;font-family:'Jost',sans-serif;font-size:.74rem;color:#faf6ef;}
+.ar-stack>div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 .25rem;}
+.ar-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin-top:.7rem;font-size:.74rem;color:var(--ink-light);}
+.ar-legend span{display:inline-flex;align-items:center;gap:.4rem;}
+.ar-legend i{display:inline-block;width:12px;height:12px;}
+.ar-check{margin:0;padding-left:1.4rem;}
+.ar-check li{margin-bottom:.6rem;line-height:1.6;font-size:.9rem;color:var(--ink-light);}
+.ar-check b{color:var(--ink);font-weight:500;}
+.ar-months{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;}
+.ar-m{background:var(--paper);border:1px solid rgba(74,124,89,.2);border-top:4px solid var(--c,#6ea87e);padding:.6rem .65rem;font-size:.72rem;line-height:1.45;color:var(--ink-light);}
+.ar-m b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:500;color:var(--ink);margin-bottom:.15rem;}
+.ar-h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem;color:var(--ink);}
+@media(max-width:860px){ .ar-g4{grid-template-columns:repeat(2,1fr);} .ar-g3{grid-template-columns:repeat(2,1fr);} .ar-months{grid-template-columns:repeat(3,1fr);} }
+@media(max-width:700px){
+  .ar-scroll svg{min-width:620px;}
+  .ar-row{grid-template-columns:1fr 76px;}
+  .ar-row-l{grid-column:1 / -1;}
+  .ar-g2,.ar-g3,.ar-g4{grid-template-columns:1fr;}
+  .ar-months{grid-template-columns:repeat(2,1fr);}
+  .ar-stack{font-size:.62rem;}
+}
+</style>
+<section class="related"><div class="related-inner"><div class="related-label">Read on</div><div class="related-grid"><a href="essay-building-technologies.html" class="related-card"><img class="card-thumb" src="../assets/img/building-technologies-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">What to build from and how: technologies, materials and types of house</div></a><a href="number-embodied.html" class="related-card"><img class="card-thumb" src="../assets/img/embodied-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">One number</div><div class="related-card-title">The embodied energy of a house: a number that changes the order of things</div></a><a href="essay-small-house.html" class="related-card"><img class="card-thumb" src="../assets/img/small-house-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">The small house: forty square metres designed like a hundred</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Texts</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">The Aral and the Zone</a><a href="place-curonian.html" class="gf-nav-link">The Curonian Spit</a><a href="place-kola.html" class="gf-nav-link">Monchegorsk and Nikel</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadsky</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin in Siberia</a><a href="term-shifting-baseline.html" class="gf-nav-link">Shifting baseline</a><a href="essay-place-based.html" class="gf-nav-link">Gary Snyder’s six questions</a><a href="term-hyperobject.html" class="gf-nav-link">Hyperobject</a><a href="term-conviviality.html" class="gf-nav-link">Conviviality</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgia</a><a href="essay-planetary-health.html" class="gf-nav-link">Human health and the planet</a><a href="essay-eco-anxiety.html" class="gf-nav-link">What happens to us</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Eco-anxiety in children</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Truth and ecology</a><a href="essay-doughnut.html" class="gf-nav-link">Doughnut economics</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Where the dirt went</a><a href="essay-critical-minerals.html" class="gf-nav-link">Lithium and cobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Carbon markets</a><a href="term-commons.html" class="gf-nav-link">The commons</a><a href="essay-commons.html" class="gf-nav-link">Between state and market</a><a href="essay-greenwashing.html" class="gf-nav-link">Greenwashing</a><a href="essay-right-to-repair.html" class="gf-nav-link">The right to repair</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">A dispute about decoupling</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Raworth and the official</a><a href="essay-carbon-offsets.html" class="gf-nav-link">An honest offset</a><a href="revisions.html" class="gf-nav-link">What did not hold up</a><a href="revision-limits.html" class="gf-nav-link">The Limits to Growth</a><a href="revision-ehrlich.html" class="gf-nav-link">Paul Ehrlich’s Population Bomb</a><a href="revision-nuclear.html" class="gf-nav-link">The anti-nuclear movement</a><a href="revision-organic.html" class="gf-nav-link">Can organic farming feed the world?</a><a href="number-15.html" class="gf-nav-link">One and a half degrees</a><a href="number-third.html" class="gf-nav-link">A third of all food</a><a href="thing-tomato.html" class="gf-nav-link">Biography of a winter tomato</a><a href="thing-battery.html" class="gf-nav-link">Biography of an AA battery</a><a href="thing-server.html" class="gf-nav-link">Biography of a server rack</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biography of a jacket</a><a href="essay-building-technologies.html" class="gf-nav-link">What to build from and how</a><a href="number-embodied.html" class="gf-nav-link">The embodied energy of a house</a><a href="essay-small-house.html" class="gf-nav-link">The small house</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">A tiny house on wheels</a><a href="essay-yurt.html" class="gf-nav-link">The yurt</a><a href="essay-clay-earth.html" class="gf-nav-link">Clay and earth</a><a href="essay-wood-clt.html" class="gf-nav-link">Wood and CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Morning light</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modular house</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame house</a><a href="essay-passive-design.html" class="gf-nav-link">Passive design</a><a href="essay-cob.html" class="gf-nav-link">Cob</a><a href="essay-straw-bale.html" class="gf-nav-link">Straw bales</a><a href="essay-design-climate.html" class="gf-nav-link">Designing for the climate</a><a href="essay-keeling-curve.html" class="gf-nav-link">The Keeling Curve</a><a href="essay-carbon-cycle.html" class="gf-nav-link">The carbon cycle</a><a href="essay-emissions-map.html" class="gf-nav-link">The map of emissions</a><a href="essay-clean-electricity.html" class="gf-nav-link">Clean electricity</a><a href="essay-diet-carbon.html" class="gf-nav-link">The footprint of a plate</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtual water</a><a href="essay-bread.html" class="gf-nav-link">Bread</a><a href="essay-flight-carbon.html" class="gf-nav-link">The plane in the room</a><a href="essay-slow-travel.html" class="gf-nav-link">Thirty days in one place</a><a href="essay-carbon-budget.html" class="gf-nav-link">A personal carbon budget</a><a href="essay-seasonal-food.html" class="gf-nav-link">Food of season and place</a><a href="glossary.html" class="gf-nav-link">Glossary</a><a href="method.html" class="gf-nav-link">How these texts are made</a><a href="lab-hyperobject-room.html" class="gf-nav-link">A hyperobject in one room</a><a href="lab-illich-benyus.html" class="gf-nav-link">Illich and Benyus</a><a href="lab-illich-social.html" class="gf-nav-link">Illich and the developer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">The aletheia of plastic</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Heidegger and the mall builder</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton versus Raworth</a><a href="lab-15min-city.html" class="gf-nav-link">A day in a 15-minute city</a></div></div>
+      <div><div class="gf-col-title">Navigation</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Home</a>
+        <a href="about.html" class="gf-nav-link">About</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EcoConsciousness</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>
