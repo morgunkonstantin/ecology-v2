@@ -130,7 +130,11 @@
    "essay-eco-trail.html": "An ecological trail by the school",
    "essay-biomimicry.html": "Biomimicry",
    "essay-greenhouse-home.html": "Greenhouse house",
-   "essay-moneyless-year.html": "A year without money"
+   "essay-moneyless-year.html": "A year without money",
+   "essay-slow-life.html": "Slower does not mean lazier",
+   "essay-stone.html": "Natural stone",
+   "essay-alternative-building.html": "Six ways to build a house differently",
+   "essay-community-survives.html": "What a community needs"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -180,6 +184,7 @@
      "essay-carbon-markets.html",
      "term-commons.html",
      "essay-commons.html",
+     "essay-community-survives.html",
      "essay-moneyless-year.html",
      "essay-greenwashing.html",
      "essay-right-to-repair.html",
@@ -211,6 +216,8 @@
     "sub": "What a building costs the planet, how much house a person needs, and how to let the morning in.",
     "pages": [
      "essay-building-technologies.html",
+     "essay-alternative-building.html",
+     "essay-stone.html",
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
@@ -263,6 +270,7 @@
      "essay-virtual-water.html",
      "essay-bread.html",
      "essay-flight-carbon.html",
+     "essay-slow-life.html",
      "essay-slow-travel.html",
      "essay-leave-no-trace.html",
      "essay-carbon-budget.html",
@@ -447,7 +455,11 @@
    "essay-eco-trail.html": "Ekološka staza kraj škole",
    "essay-biomimicry.html": "Biomimikrija",
    "essay-greenhouse-home.html": "Kuća-staklenik",
-   "essay-moneyless-year.html": "Godina bez novca"
+   "essay-moneyless-year.html": "Godina bez novca",
+   "essay-slow-life.html": "Sporije ne znači lenje",
+   "essay-stone.html": "Prirodni kamen",
+   "essay-alternative-building.html": "Šest načina da se kuća izgradi drugačije",
+   "essay-community-survives.html": "Šta je zajednici potrebno"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -497,6 +509,7 @@
      "essay-carbon-markets.html",
      "term-commons.html",
      "essay-commons.html",
+     "essay-community-survives.html",
      "essay-moneyless-year.html",
      "essay-greenwashing.html",
      "essay-right-to-repair.html",
@@ -528,6 +541,8 @@
     "sub": "Koliko zgrada košta planetu, koliko je kuće čoveku potrebno i kako pustiti jutro unutra.",
     "pages": [
      "essay-building-technologies.html",
+     "essay-alternative-building.html",
+     "essay-stone.html",
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
@@ -580,6 +595,7 @@
      "essay-virtual-water.html",
      "essay-bread.html",
      "essay-flight-carbon.html",
+     "essay-slow-life.html",
      "essay-slow-travel.html",
      "essay-leave-no-trace.html",
      "essay-carbon-budget.html",

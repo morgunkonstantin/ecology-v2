@@ -3335,6 +3335,166 @@
    "ru": "Марк Бойл",
    "question": "Transkripcija?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "Dovoljnost",
+   "term": "dovoljnost (sufficiency)",
+   "ru": "достаточность",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "[Mm]ottainai",
+   "term": "mottainai",
+   "ru": "моттаинаи",
+   "question": "Ostaviti neprevedeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "[Bb]ar[kc][aiu] ukusa",
+   "term": "„Barka ukusa“",
+   "ru": "«Ковчег вкуса» (Ark of Taste)",
+   "question": "Postoji li ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "Kapsula-garderoba",
+   "term": "kapsula-garderoba",
+   "ru": "капсульный гардероб",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "Volovsko srce",
+   "term": "sorta paradajza Volovsko srce",
+   "ru": "сорт томата «Бычье сердце»",
+   "question": "Tačan naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "Vangari Matai",
+   "term": "Vangari Matai",
+   "ru": "Вангари Маатаи (Maathai)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "Tomas Prinsen",
+   "term": "Tomas Prinsen",
+   "ru": "Томас Принсен (Princen)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "zid[a-z]* u suvo",
+   "term": "zidanje u suvo",
+   "ru": "сухая кладка",
+   "question": "Ustaljeno? Ili „suvozid“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "[Ll]omljen[iog]* kamen",
+   "term": "lomljen kamen",
+   "ru": "бут",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "truli u",
+   "term": "truli (Apulija)",
+   "ru": "трулли",
+   "question": "Množina „truli“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "škrilj",
+   "term": "škriljac",
+   "ru": "сланец",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "sokl",
+   "term": "sokla",
+   "ru": "цоколь",
+   "question": "Ili „sokl“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "akumulator[a-z]* toplote",
+   "term": "akumulator toplote",
+   "ru": "тепловой аккумулятор",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "[Uu]kopana kuća",
+   "term": "ukopana kuća",
+   "ru": "землянка (earth-sheltered)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "stavkirke",
+   "term": "stavkirke",
+   "ru": "ставкирки, деревянные церкви Норвегии",
+   "question": "Ili „stavkirke“ prevesti opisno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "Bengt Varne",
+   "term": "Bengt Varne",
+   "ru": "Бенгт Варне (Warne)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "namerno osnovan",
+   "term": "namerno osnovana zajednica",
+   "ru": "намеренная община (intentional community)",
+   "question": "Postoji li bolji izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "[Ss]ociokratija",
+   "term": "sociokratija, holakratija",
+   "ru": "социократия, холакратия",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "nestrukturisanost",
+   "term": "nestrukturisanost",
+   "ru": "бесструктурность (structurelessness)",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: spori život, kamen, šest načina gradnje, opstanak zajednica",
+   "find": "strukturnim sukobom",
+   "term": "strukturni sukob",
+   "ru": "структурный конфликт",
+   "question": "Ili „strukturni konflikt“?",
+   "answer": ""
   }
  ],
  "en": [
@@ -4344,6 +4504,46 @@
    "term": "“Diary of slowing down”",
    "ru": "рубрика «Дневник замедления»",
    "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: slow living, stone, six ways to build, community survival",
+   "find": "Programme essay",
+   "term": "programme essay",
+   "ru": "программное эссе",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: slow living, stone, six ways to build, community survival",
+   "find": "dry masonry",
+   "term": "dry masonry",
+   "ru": "сухая кладка",
+   "question": "Or “dry-stone walling”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: slow living, stone, six ways to build, community survival",
+   "find": "mortared masonry",
+   "term": "mortared masonry",
+   "ru": "кладка на растворе",
+   "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: slow living, stone, six ways to build, community survival",
+   "find": "heat store",
+   "term": "heat store",
+   "ru": "тепловой аккумулятор",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: slow living, stone, six ways to build, community survival",
+   "find": "Oxheart",
+   "term": "Oxheart tomato",
+   "ru": "сорт «Бычье сердце»",
+   "question": "Confirm.",
    "answer": ""
   }
  ]

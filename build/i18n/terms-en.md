@@ -6,7 +6,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 1 | **EcoConsciousness** | ЭкоСознание | — the **EcoConsciousness** editors, The Kitchen series · Food section ([essay-diet-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html)) | Does the name read well, or does it sound like a wellness brand? |  |
+| 1 | **EcoConsciousness** | ЭкоСознание | — the **EcoConsciousness** editors, a column of the Community section ([essay-community-survives](https://morgunkonstantin.github.io/ecology-v2/en/essay-community-survives.html)) | Does the name read well, or does it sound like a wellness brand? |  |
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
 | 3 | **What did not hold up** | рубрика «Что не подтвердилось» | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
@@ -104,7 +104,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
 | 43 | **light clay** | лёгкий саман | **Light clay**, where there is much straw and little clay, gives a warm wall with fairly good … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Or “light straw clay”? |  |
-| 44 | **earth-sheltered house** | дом-землянка | **Earth-sheltered house**: the oldest insulation is the planet itself ([essay-earth-shelter](https://morgunkonstantin.github.io/ecology-v2/en/essay-earth-shelter.html)) | Good? |  |
+| 44 | **earth-sheltered house** | дом-землянка | **Earth-sheltered house**, earthbag, earthship, A-frame, greenhouse house, modular house: six alternative … ([essay-alternative-building](https://morgunkonstantin.github.io/ecology-v2/en/essay-alternative-building.html)) | Good? |  |
 | 45 | **social foundation · 12 basics** | социальный фундамент · 12 оснований | Two concentric rings: the inner one is the **social foundation**, the outer one the ecological ceiling. ([essay-doughnut](https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html)) | “Basics”, “dimensions”? |  |
 | 46 | **first shift (section heading of the dialogue)** | сдвиг первый | **First shift** · Daniel refuses abstractions ([lab-degrowth-ecomodern](https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html)) | “Shift”, “turn”? |  |
 | 47 | **the two kinds of incompleteness converge** | обе неполноты сходятся | But they have found the place where the **two kinds of incompleteness** converge in one problem, the testing protocol. ([lab-illich-benyus](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html)) | Natural? |  |
@@ -144,7 +144,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 61 | **demarchy** | демархия | … not to fall apart · Nobody saves the planet alone · The commons as an institution · **Demarchy**: what if decisions were made by lot? · GDP measures speed. ([essay-network-states](https://morgunkonstantin.github.io/ecology-v2/en/essay-network-states.html)) | Clear without a gloss, or better “sortition”? |  |
 | 62 | **ridged hut** | двускатный шалаш | the ancient form of the **ridged hut** · the boom in holiday A-frames in the 1950s and 60s · the symbol of the“cabin in the … ([essay-a-frame](https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html)) | Natural for the ancient roof-to-the-ground shelter? |  |
 | 63 | **machinists** | швеи | The fabric is cut to patterns, and **machinists** assemble the jacket on a production line. ([lab-jacket-biography](https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html)) | British usage; acceptable for all readers, or “garment workers”? |  |
-| 64 | **heat recovery** | рекуперация | … insulated envelope, airtightness, windows as solar collectors, ventilation with **heat recovery**, under which the need for heating falls to about ten watts per square metre on the … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Keep, or “heat-recovery ventilation”? |  |
+| 64 | **heat recovery** | рекуперация | The earthship uses modern technologies: solar panels, **heat recovery**, water harvesting. ([essay-alternative-building](https://morgunkonstantin.github.io/ecology-v2/en/essay-alternative-building.html)) | Keep, or “heat-recovery ventilation”? |  |
 
 ## Added: Morton and Raworth, carbon budget, cob, straw
 
@@ -163,7 +163,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 70 | **keeping apples** | лёжкие яблоки | January potatoes, carrots, beetroot, cabbage, onions, pumpkin, **keeping apples**; sauerkraut, pickles, frozen berries ([essay-seasonal-food](https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html)) | Natural, or “storage apples”? |  |
 | 71 | **soaked apples** | мочёные яблоки | December stores from the cellar and freezer, sauerkraut, **soaked apples**, cranberries ([essay-seasonal-food](https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html)) | Clear, or “fermented apples”? |  |
 | 72 | **honest baseline** | честный сценарий | **honest baseline** ([essay-carbon-offsets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html)) | Natural next to “inflated baseline”? |  |
-| 73 | **central Russia** | средняя полоса | In **central Russia** the agent of late blight overwinters mainly in potato tubers and not in dried haulm. ([essay-dacha-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-dacha-compost.html)) | Good equivalent? |  |
+| 73 | **central Russia** | средняя полоса | … of the place: +8 to +12°C in a mild climate, only a few degrees above zero in **central Russia**. ([essay-alternative-building](https://morgunkonstantin.github.io/ecology-v2/en/essay-alternative-building.html)) | Good equivalent? |  |
 
 ## Added: ESG, a tree made of air, passive heating, hempcrete
 
@@ -202,7 +202,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
 | 91 | **compensatory planting** | компенсационное озеленение | Often, when an old tree is felled,“**compensatory planting**” is promised: ten young ones in its place. ([essay-sponge-city](https://morgunkonstantin.github.io/ecology-v2/en/essay-sponge-city.html)) | Usual term? |  |
-| 92 | **topping** | кронирование | … race: it suggests asking not“how much can I afford” but“how much do I really need”, and s**topping** at an honest answer. ([essay-small-house](https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html)) | Clear, or “lopping” in British English? |  |
+| 92 | **topping** | кронирование | … locally available materials, and offers in return a dwelling that does not need constant **topping** up from outside. ([essay-alternative-building](https://morgunkonstantin.github.io/ecology-v2/en/essay-alternative-building.html)) | Clear, or “lopping” in British English? |  |
 | 93 | **water squares** | водные площади | Rotterdam now has“**water squares**”: by day they are sports grounds and playgrounds, and in a downpour they fill with water … ([essay-sponge-city](https://morgunkonstantin.github.io/ecology-v2/en/essay-sponge-city.html)) | Clear? |  |
 | 94 | **a living pump** | живой насос | Trees: a **living pump** for carbon ([essay-trees-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-carbon.html)) | Does the headline read naturally? |  |
 | 95 | **the oil business** | нефтянка | Thirty years in the **oil business**: he has worked his way up from driller in Western Siberia to chief engineer. ([lab-benyus-engineer](https://morgunkonstantin.github.io/ecology-v2/en/lab-benyus-engineer.html)) | Right register for an engineer talking? |  |
@@ -267,3 +267,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 124 | **greenhouse house** | дом-теплица | **Greenhouse house** (an attached sunspace): the sun in place of a boiler ([essay-greenhouse-home](https://morgunkonstantin.github.io/ecology-v2/en/essay-greenhouse-home.html)) | Natural? |  |
 | 125 | **sunspace** | пристроенный солярий | Greenhouse house (an attached **sunspace**): the sun in place of a boiler ([essay-greenhouse-home](https://morgunkonstantin.github.io/ecology-v2/en/essay-greenhouse-home.html)) | Confirm. |  |
 | 126 | **“Diary of slowing down”** | рубрика «Дневник замедления» | Essay ·“**Diary of slowing down**” column ([essay-moneyless-year](https://morgunkonstantin.github.io/ecology-v2/en/essay-moneyless-year.html)) | Natural? |  |
+
+## Added: slow living, stone, six ways to build, community survival
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 127 | **programme essay** | программное эссе | Type **Programme essay** ([essay-biomimicry](https://morgunkonstantin.github.io/ecology-v2/en/essay-biomimicry.html)) | Natural? |  |
+| 128 | **dry masonry** | сухая кладка | … masses that can be put on a foundation, and the most durable of all materials: houses of **dry masonry** without mortar stand for centuries. ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Or “dry-stone walling”? |  |
+| 129 | **mortared masonry** | кладка на растворе | Dry masonry versus **mortared masonry**, stone as a heat store, why its whole footprint lies in transport, endless reuse, and … ([essay-stone](https://morgunkonstantin.github.io/ecology-v2/en/essay-stone.html)) | Confirm. |  |
+| 130 | **heat store** | тепловой аккумулятор | Where it fits Where stone is local; plinths, walls, **heat stores** inside passive houses. ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Natural? |  |
+| 131 | **Oxheart tomato** | сорт «Бычье сердце» | Eat food that has a name.“A supermarket tomato” is a faceless object.“An **Oxheart** tomato from Mikhail next door, who has been growing tomatoes for fifteen years” is a … ([essay-slow-life](https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-life.html)) | Confirm. |  |
