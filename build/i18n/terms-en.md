@@ -136,3 +136,12 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 58 | **enframing** | постав (Gestell) | Concepts Bestand · Place vs space · Building, dwelling, thinking · **Enframing** ([lab-heidegger-builder](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html)) | Keep the standard “enframing”? |  |
 | 59 | **volumetric modules** | объёмные модули | … and prefab house means assembly in a workshop instead of construction on site: panels or **volumetric modules**, precision and dryness, passive-level airtightness, installation in hours. ([essay-modular-prefab](https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html)) | Usual trade term? |  |
 | 60 | **near, honestly, together** | рядом, честно, вместе | Summary: **near, honestly, together** ([essay-kids-eco-anxiety](https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html)) | Better: “close, honest, together”? |  |
+
+## Added: truth, A-frame, passive design, jacket
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 61 | **demarchy** | демархия | Topics Aletheia · Heidegger · Post-truth · **Demarchy** ([essay-truth-and-climate](https://morgunkonstantin.github.io/ecology-v2/en/essay-truth-and-climate.html)) | Clear without a gloss, or better “sortition”? |  |
+| 62 | **ridged hut** | двускатный шалаш | the ancient form of the **ridged hut** · the boom in holiday A-frames in the 1950s and 60s · the symbol of the“cabin in the … ([essay-a-frame](https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html)) | Natural for the ancient roof-to-the-ground shelter? |  |
+| 63 | **machinists** | швеи | The fabric is cut to patterns, and **machinists** assemble the jacket on a production line. ([lab-jacket-biography](https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html)) | British usage; acceptable for all readers, or “garment workers”? |  |
+| 64 | **heat recovery** | рекуперация | … insulated envelope, airtightness, windows as solar collectors, ventilation with **heat recovery**, under which the need for heating falls to about ten watts per square metre on the … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Keep, or “heat-recovery ventilation”? |  |

@@ -78,7 +78,11 @@
    "essay-earthbag.html": "Earthbag",
    "essay-modular-prefab.html": "Modular house",
    "essay-kids-eco-anxiety.html": "Eco-anxiety in children",
-   "lab-heidegger-builder.html": "Heidegger and the mall builder"
+   "lab-heidegger-builder.html": "Heidegger and the mall builder",
+   "essay-truth-and-climate.html": "Truth and ecology",
+   "essay-a-frame.html": "A-frame house",
+   "essay-passive-design.html": "Passive design",
+   "lab-jacket-biography.html": "Biography of a jacket"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -112,7 +116,8 @@
      "essay-solastalgia.html",
      "essay-planetary-health.html",
      "essay-eco-anxiety.html",
-     "essay-kids-eco-anxiety.html"
+     "essay-kids-eco-anxiety.html",
+     "essay-truth-and-climate.html"
     ]
    },
    {
@@ -144,7 +149,8 @@
      "number-third.html",
      "thing-tomato.html",
      "thing-battery.html",
-     "thing-server.html"
+     "thing-server.html",
+     "lab-jacket-biography.html"
     ]
    },
    {
@@ -160,7 +166,9 @@
      "essay-wood-clt.html",
      "essay-morning-light.html",
      "essay-earthbag.html",
-     "essay-modular-prefab.html"
+     "essay-modular-prefab.html",
+     "essay-a-frame.html",
+     "essay-passive-design.html"
     ]
    },
    {
@@ -285,7 +293,11 @@
    "essay-earthbag.html": "Earthbag",
    "essay-modular-prefab.html": "Modularna kuća",
    "essay-kids-eco-anxiety.html": "Ekoanksioznost kod dece",
-   "lab-heidegger-builder.html": "Hajdeger i graditelj"
+   "lab-heidegger-builder.html": "Hajdeger i graditelj",
+   "essay-truth-and-climate.html": "Istina i ekologija",
+   "essay-a-frame.html": "A-frame kuća",
+   "essay-passive-design.html": "Pasivni dizajn",
+   "lab-jacket-biography.html": "Biografija jakne"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -319,7 +331,8 @@
      "essay-solastalgia.html",
      "essay-planetary-health.html",
      "essay-eco-anxiety.html",
-     "essay-kids-eco-anxiety.html"
+     "essay-kids-eco-anxiety.html",
+     "essay-truth-and-climate.html"
     ]
    },
    {
@@ -351,7 +364,8 @@
      "number-third.html",
      "thing-tomato.html",
      "thing-battery.html",
-     "thing-server.html"
+     "thing-server.html",
+     "lab-jacket-biography.html"
     ]
    },
    {
@@ -367,7 +381,9 @@
      "essay-wood-clt.html",
      "essay-morning-light.html",
      "essay-earthbag.html",
-     "essay-modular-prefab.html"
+     "essay-modular-prefab.html",
+     "essay-a-frame.html",
+     "essay-passive-design.html"
     ]
    },
    {

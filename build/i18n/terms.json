@@ -1479,6 +1479,118 @@
    "ru": "фуд-корт",
    "question": "Fud-kort ili „zona s restoranima“?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Pp]ostistin",
+   "term": "postistina",
+   "ru": "постправда",
+   "question": "Postistina ili post-istina?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "građanske skupštine",
+   "term": "građanske skupštine",
+   "ru": "гражданские ассамблеи",
+   "question": "Građanske skupštine ili građanska veća?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Dd]emarhij",
+   "term": "demarhija",
+   "ru": "демархия",
+   "question": "Ustaljen oblik?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "A-frame kuć",
+   "term": "A-frame kuća",
+   "ru": "дом-шалаш",
+   "question": "Ostaviti „A-frame“ ili reći „A-kuća“ / „kuća u obliku slova A“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "zabat",
+   "term": "zabat",
+   "ru": "фронтон, торец",
+   "question": "Zabat ili kalkan?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "kosnicima",
+   "term": "kosnici",
+   "ru": "раскосы",
+   "question": "Ispravan izraz za ukrućenja: kosnici, spregovi, dijagonale?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "zateg[au]",
+   "term": "zatega",
+   "ru": "затяжка",
+   "question": "Ustaljen tesarski izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Oo]motač",
+   "term": "omotač zgrade",
+   "ru": "оболочка",
+   "question": "Omotač ili ovojnica?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Hh]ermetičnost",
+   "term": "hermetičnost",
+   "ru": "герметичность",
+   "question": "Hermetičnost, zaptivenost ili vazdušna nepropusnost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Rr]ekuperacij",
+   "term": "rekuperacija",
+   "ru": "рекуперация",
+   "question": "Da li je jasno bez objašnjenja?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Tt]oplotna masa",
+   "term": "toplotna masa",
+   "ru": "тепловая масса",
+   "question": "Toplotna ili termička masa?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Pp]rimarni benzin",
+   "term": "primarni benzin (nafta)",
+   "ru": "нафта",
+   "question": "Ustaljen naziv za naphtha?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "masovn[ae] mod",
+   "term": "masovna moda",
+   "ru": "масс-маркет",
+   "question": "Masovna moda ili „mass market“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: istina, A-frame, pasivni dizajn, jakna",
+   "find": "[Pp]raćenje lanca snabdevanja",
+   "term": "praćenje lanca snabdevanja",
+   "ru": "трассировка цепочки поставок",
+   "question": "Praćenje ili sledljivost?",
+   "answer": ""
   }
  ],
  "en": [
@@ -1960,6 +2072,38 @@
    "term": "near, honestly, together",
    "ru": "рядом, честно, вместе",
    "question": "Better: “close, honest, together”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: truth, A-frame, passive design, jacket",
+   "find": "[Dd]emarchy",
+   "term": "demarchy",
+   "ru": "демархия",
+   "question": "Clear without a gloss, or better “sortition”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: truth, A-frame, passive design, jacket",
+   "find": "ridged hut",
+   "term": "ridged hut",
+   "ru": "двускатный шалаш",
+   "question": "Natural for the ancient roof-to-the-ground shelter?",
+   "answer": ""
+  },
+  {
+   "group": "Added: truth, A-frame, passive design, jacket",
+   "find": "machinists",
+   "term": "machinists",
+   "ru": "швеи",
+   "question": "British usage; acceptable for all readers, or “garment workers”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: truth, A-frame, passive design, jacket",
+   "find": "[Hh]eat recovery",
+   "term": "heat recovery",
+   "ru": "рекуперация",
+   "question": "Keep, or “heat-recovery ventilation”?",
    "answer": ""
   }
  ]
