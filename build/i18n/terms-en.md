@@ -10,7 +10,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
 | 3 | **What did not hold up** | рубрика «Что не подтвердилось» | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
-| 5 | **an honest look** | честный взгляд | Include **an honest look** in our materials: what does not work in environmental discourse ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural, or better “the weak points”, “caveats”? |  |
+| 5 | **an honest look** | честный взгляд | What it is Scale By age What to say Hope Acting together At school When help is needed **An honest look** Summary ([essay-kids-eco-anxiety](https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html)) | Natural, or better “the weak points”, “caveats”? |  |
 
 ## Ecology
 
@@ -126,3 +126,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 53 | **self-aletheia** | самоалетейя | The aletheia of plastic is always a **self-aletheia**. ([lab-heidegger-plastic](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html)) | Acceptable coinage? |  |
 | 54 | **work at a carbon deficit** | работать в минус по углероду | Here wood has a trump card that neither concrete nor steel has: it can work at a **carbon deficit**. ([essay-wood-clt](https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html)) | Or simply “be carbon-negative”? |  |
 | 55 | **sector of need** | сектор потребности | Raworth works in a language where the basic unit is the“**sector of need**”. ([lab-raworth-chinovnik](https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html)) | Natural? “Area of need”? |  |
+
+## Added: earthbag, modular house, children, Heidegger and the builder
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 56 | **timber stock** | лесозаготовительный фонд | A forest ceases to be a forest and becomes a“**timber stock**”. ([lab-heidegger-builder](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html)) | Natural? |  |
+| 57 | **mall builder / shopping centre** | строитель ТЦ | Heidegger and the **mall builder** ([lab-heidegger-builder](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html)) | “Mall” in the title and “shopping centre” in the text: is the mix acceptable? |  |
+| 58 | **enframing** | постав (Gestell) | Concepts Bestand · Place vs space · Building, dwelling, thinking · **Enframing** ([lab-heidegger-builder](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-builder.html)) | Keep the standard “enframing”? |  |
+| 59 | **volumetric modules** | объёмные модули | … and prefab house means assembly in a workshop instead of construction on site: panels or **volumetric modules**, precision and dryness, passive-level airtightness, installation in hours. ([essay-modular-prefab](https://morgunkonstantin.github.io/ecology-v2/en/essay-modular-prefab.html)) | Usual trade term? |  |
+| 60 | **near, honestly, together** | рядом, честно, вместе | Summary: **near, honestly, together** ([essay-kids-eco-anxiety](https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html)) | Better: “close, honest, together”? |  |

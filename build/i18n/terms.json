@@ -1367,6 +1367,118 @@
    "ru": "приборная панель",
    "question": "Instrument-tabla ili kontrolna tabla?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Ss]uperadobe",
+   "term": "superadobe",
+   "ru": "суперадоб",
+   "question": "Ostaviti „superadobe“ ili „superadob“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "bez oplate",
+   "term": "bez oplate",
+   "ru": "без опалубки",
+   "question": "Ustaljen građevinski izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Dd]ugačk[ai]h? creva",
+   "term": "dugačka creva (sa zemljom)",
+   "ru": "длинные рукава",
+   "question": "Crevo, rukav ili tuba?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "rad na pritisak",
+   "term": "rad na pritisak",
+   "ru": "работа на сжатие",
+   "question": "Pritisak ili sabijanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Mm]ontažna gradnja",
+   "term": "montažna gradnja (prefab)",
+   "ru": "префаб",
+   "question": "Montažna, prefabrikovana ili „prefab“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "prostorni moduli",
+   "term": "prostorni moduli",
+   "ru": "объёмные модули",
+   "question": "Prostorni, zapreminski ili trodimenzionalni?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "na šablonima",
+   "term": "na šablonima",
+   "ru": "по кондукторам",
+   "question": "Ispravan radionički izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Ss]trepnj",
+   "term": "strepnja / anksioznost",
+   "ru": "тревога",
+   "question": "Smenjuju se „anksioznost“ (pojam) i „strepnja“ (živ govor). Je li to prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "usredsređenim na smisao",
+   "term": "suočavanje usredsređeno na smisao",
+   "ru": "копинг, сосредоточенный на смысле",
+   "question": "Ustaljen prevod za „meaning-focused coping“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Rr]aspoloživ[aou]j? zalih",
+   "term": "raspoloživa zaliha",
+   "ru": "наличный запас (Bestand)",
+   "question": "Kako se prevodi Hajdegerov Bestand: stanje, fond, raspoloživa zaliha?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "„postav“",
+   "term": "postav",
+   "ru": "постав (Gestell)",
+   "question": "Postav ili po-stavlje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "ljudi zaboravili da stanuju",
+   "term": "stanovati",
+   "ru": "люди разучились жить",
+   "question": "Stanovati ili prebivati (Wohnen)?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "[Gg]rađenje, stanovanje, mišljenje",
+   "term": "„Građenje, stanovanje, mišljenje“",
+   "ru": "«Строить — жить — мыслить»",
+   "question": "Ustaljen srpski naslov?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: earthbag, modularna kuća, deca, Hajdeger i graditelj",
+   "find": "fud-kort",
+   "term": "fud-kort",
+   "ru": "фуд-корт",
+   "question": "Fud-kort ili „zona s restoranima“?",
+   "answer": ""
   }
  ],
  "en": [
@@ -1808,6 +1920,46 @@
    "term": "sector of need",
    "ru": "сектор потребности",
    "question": "Natural? “Area of need”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "timber stock",
+   "term": "timber stock",
+   "ru": "лесозаготовительный фонд",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "mall builder",
+   "term": "mall builder / shopping centre",
+   "ru": "строитель ТЦ",
+   "question": "“Mall” in the title and “shopping centre” in the text: is the mix acceptable?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "[Ee]nframing",
+   "term": "enframing",
+   "ru": "постав (Gestell)",
+   "question": "Keep the standard “enframing”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "volumetric modul",
+   "term": "volumetric modules",
+   "ru": "объёмные модули",
+   "question": "Usual trade term?",
+   "answer": ""
+  },
+  {
+   "group": "Added: earthbag, modular house, children, Heidegger and the builder",
+   "find": "near, honestly, together",
+   "term": "near, honestly, together",
+   "ru": "рядом, честно, вместе",
+   "question": "Better: “close, honest, together”?",
    "answer": ""
   }
  ]

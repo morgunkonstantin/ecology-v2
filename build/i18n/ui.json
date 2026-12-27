@@ -74,7 +74,11 @@
    "essay-wood-clt.html": "Wood and CLT",
    "essay-morning-light.html": "Morning light",
    "lab-raworth-chinovnik.html": "Raworth and the official",
-   "lab-heidegger-plastic.html": "The aletheia of plastic"
+   "lab-heidegger-plastic.html": "The aletheia of plastic",
+   "essay-earthbag.html": "Earthbag",
+   "essay-modular-prefab.html": "Modular house",
+   "essay-kids-eco-anxiety.html": "Eco-anxiety in children",
+   "lab-heidegger-builder.html": "Heidegger and the mall builder"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -107,7 +111,8 @@
      "term-conviviality.html",
      "essay-solastalgia.html",
      "essay-planetary-health.html",
-     "essay-eco-anxiety.html"
+     "essay-eco-anxiety.html",
+     "essay-kids-eco-anxiety.html"
     ]
    },
    {
@@ -153,7 +158,9 @@
      "essay-yurt.html",
      "essay-clay-earth.html",
      "essay-wood-clt.html",
-     "essay-morning-light.html"
+     "essay-morning-light.html",
+     "essay-earthbag.html",
+     "essay-modular-prefab.html"
     ]
    },
    {
@@ -179,14 +186,15 @@
    },
    {
     "title": "How this site thinks",
-    "sub": "Its vocabulary, its rules, and four experiments in applying them.",
+    "sub": "Its vocabulary, its rules, and five experiments in applying them.",
     "pages": [
      "glossary.html",
      "method.html",
      "lab-hyperobject-room.html",
      "lab-illich-benyus.html",
      "lab-illich-social.html",
-     "lab-heidegger-plastic.html"
+     "lab-heidegger-plastic.html",
+     "lab-heidegger-builder.html"
     ]
    }
   ],
@@ -273,7 +281,11 @@
    "essay-wood-clt.html": "Drvo i CLT",
    "essay-morning-light.html": "Jutarnja svetlost",
    "lab-raworth-chinovnik.html": "Ravort i činovnik",
-   "lab-heidegger-plastic.html": "Aletheia plastike"
+   "lab-heidegger-plastic.html": "Aletheia plastike",
+   "essay-earthbag.html": "Earthbag",
+   "essay-modular-prefab.html": "Modularna kuća",
+   "essay-kids-eco-anxiety.html": "Ekoanksioznost kod dece",
+   "lab-heidegger-builder.html": "Hajdeger i graditelj"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -306,7 +318,8 @@
      "term-conviviality.html",
      "essay-solastalgia.html",
      "essay-planetary-health.html",
-     "essay-eco-anxiety.html"
+     "essay-eco-anxiety.html",
+     "essay-kids-eco-anxiety.html"
     ]
    },
    {
@@ -352,7 +365,9 @@
      "essay-yurt.html",
      "essay-clay-earth.html",
      "essay-wood-clt.html",
-     "essay-morning-light.html"
+     "essay-morning-light.html",
+     "essay-earthbag.html",
+     "essay-modular-prefab.html"
     ]
    },
    {
@@ -378,14 +393,15 @@
    },
    {
     "title": "Kako ovaj sajt misli",
-    "sub": "Njegov rečnik, njegova pravila i četiri ogleda njihove primene.",
+    "sub": "Njegov rečnik, njegova pravila i pet ogleda njihove primene.",
     "pages": [
      "glossary.html",
      "method.html",
      "lab-hyperobject-room.html",
      "lab-illich-benyus.html",
      "lab-illich-social.html",
-     "lab-heidegger-plastic.html"
+     "lab-heidegger-plastic.html",
+     "lab-heidegger-builder.html"
     ]
    }
   ],
