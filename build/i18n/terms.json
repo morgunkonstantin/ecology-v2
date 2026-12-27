@@ -2303,6 +2303,158 @@
    "ru": "экология ума",
    "question": "Kako glasi naslov srpskog izdanja Bejtsonove knjige?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "grad-sunđer",
+   "term": "grad-sunđer",
+   "ru": "город-губка",
+   "question": "Ustaljeno, ili „sunđerasti grad“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "ostrvo toplote",
+   "term": "gradsko ostrvo toplote",
+   "ru": "городской остров тепла",
+   "question": "Ili „urbano toplotno ostrvo“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "[Kk]išna bašta",
+   "term": "kišna bašta",
+   "ru": "дождевой сад",
+   "question": "Ili „kišni vrt“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "Biokanal",
+   "term": "biokanal",
+   "ru": "биоканава (bioswale)",
+   "question": "Kako se zove u struci?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "[Vv]odeni trgovi",
+   "term": "vodeni trgovi",
+   "ru": "водные площади",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "[Pp]ropusne podloge",
+   "term": "propusne podloge",
+   "ru": "проницаемые покрытия",
+   "question": "Stručni izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "vršikanje",
+   "term": "vršikanje",
+   "ru": "кронирование (topping)",
+   "question": "Ustaljen izraz za ovakvu rezidbu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "skupštine stanara",
+   "term": "skupština stanara",
+   "ru": "собрание собственников",
+   "question": "Potvrditi pravni naziv.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "Konejnendejk",
+   "term": "Sesil Konejnendejk",
+   "ru": "Сесил Конейнендейк",
+   "question": "Pravilna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "Kungđen",
+   "term": "Ju Kungđen",
+   "ru": "Юй Концзянь",
+   "question": "Pravilna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "Džengdžou",
+   "term": "Džengdžou",
+   "ru": "Чжэнчжоу",
+   "question": "Pravilna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "biotičke pumpe",
+   "term": "biotička pumpa",
+   "ru": "биотический насос",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "ponor",
+   "term": "ponor ugljenika",
+   "ru": "сток углерода",
+   "question": "Ustaljeno za carbon sink?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "micelijum",
+   "term": "micelijum",
+   "ru": "грибница",
+   "question": "Razumljivo, ili „podgoblje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "[Uu]kopana kuća",
+   "term": "ukopana kuća",
+   "ru": "дом-землянка (earth-sheltered)",
+   "question": "Ili „zemunica“, „zemljom pokrivena kuća“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "kuće od busena",
+   "term": "kuća od busena",
+   "ru": "дерновый дом",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "raspoloživom zalihom",
+   "term": "raspoloživa zaliha",
+   "ru": "наличный запас (Bestand)",
+   "question": "Kako je u srpskim prevodima Hajdegera?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "osa drvarica",
+   "term": "osa drvarica",
+   "ru": "рогохвост",
+   "question": "Tačan naziv za Siricidae?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: grad-sunđer, drveće i ugljenik, ukopana kuća, Benjus",
+   "find": "arhej",
+   "term": "arheje",
+   "ru": "археи",
+   "question": "Potvrditi.",
+   "answer": ""
   }
  ],
  "en": [
@@ -3024,6 +3176,46 @@
    "term": "cognitive monoculture forest",
    "ru": "когнитивный монокультурный лес",
    "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: sponge city, trees and carbon, earth shelter, Benyus",
+   "find": "compensatory planting",
+   "term": "compensatory planting",
+   "ru": "компенсационное озеленение",
+   "question": "Usual term?",
+   "answer": ""
+  },
+  {
+   "group": "Added: sponge city, trees and carbon, earth shelter, Benyus",
+   "find": "topping",
+   "term": "topping",
+   "ru": "кронирование",
+   "question": "Clear, or “lopping” in British English?",
+   "answer": ""
+  },
+  {
+   "group": "Added: sponge city, trees and carbon, earth shelter, Benyus",
+   "find": "water squares",
+   "term": "water squares",
+   "ru": "водные площади",
+   "question": "Clear?",
+   "answer": ""
+  },
+  {
+   "group": "Added: sponge city, trees and carbon, earth shelter, Benyus",
+   "find": "living pump",
+   "term": "a living pump",
+   "ru": "живой насос",
+   "question": "Does the headline read naturally?",
+   "answer": ""
+  },
+  {
+   "group": "Added: sponge city, trees and carbon, earth shelter, Benyus",
+   "find": "oil business",
+   "term": "the oil business",
+   "ru": "нефтянка",
+   "question": "Right register for an engineer talking?",
    "answer": ""
   }
  ]

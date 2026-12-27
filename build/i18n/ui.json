@@ -102,7 +102,11 @@
    "essay-network-states.html": "Network states",
    "essay-passive-cooling.html": "Passive cooling",
    "essay-forest-medicine.html": "The forest as medicine",
-   "lab-bateson-gpt.html": "Bateson versus ChatGPT"
+   "lab-bateson-gpt.html": "Bateson versus ChatGPT",
+   "essay-sponge-city.html": "The city that drinks the rain",
+   "essay-trees-carbon.html": "Trees: a living pump",
+   "essay-earth-shelter.html": "Earth-sheltered house",
+   "lab-benyus-engineer.html": "Benyus and the oil engineer"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -198,6 +202,7 @@
      "essay-passive-heating.html",
      "essay-passive-cooling.html",
      "essay-hempcrete.html",
+     "essay-earth-shelter.html",
      "essay-vernacular.html"
     ]
    },
@@ -229,15 +234,17 @@
     "sub": "What a tree is made of, how to grow one, and how our health depends on the world around us.",
     "pages": [
      "essay-trees-air.html",
+     "essay-trees-carbon.html",
      "essay-forest-activism.html",
      "essay-planetary-health.html",
      "essay-heat-health.html",
-     "essay-forest-medicine.html"
+     "essay-forest-medicine.html",
+     "essay-sponge-city.html"
     ]
    },
    {
     "title": "How this site thinks",
-    "sub": "Its vocabulary, its rules, and eight experiments in applying them.",
+    "sub": "Its vocabulary, its rules, and nine experiments in applying them.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -248,7 +255,8 @@
      "lab-heidegger-builder.html",
      "lab-morton-raworth.html",
      "lab-15min-city.html",
-     "lab-bateson-gpt.html"
+     "lab-bateson-gpt.html",
+     "lab-benyus-engineer.html"
     ]
    }
   ],
@@ -363,7 +371,11 @@
    "essay-network-states.html": "Mrežne države",
    "essay-passive-cooling.html": "Pasivno hlađenje",
    "essay-forest-medicine.html": "Šuma kao lek",
-   "lab-bateson-gpt.html": "Bejtson protiv ChatGPT-ja"
+   "lab-bateson-gpt.html": "Bejtson protiv ChatGPT-ja",
+   "essay-sponge-city.html": "Grad koji pije kišu",
+   "essay-trees-carbon.html": "Drveće: živa pumpa",
+   "essay-earth-shelter.html": "Ukopana kuća",
+   "lab-benyus-engineer.html": "Benjus i naftni inženjer"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -459,6 +471,7 @@
      "essay-passive-heating.html",
      "essay-passive-cooling.html",
      "essay-hempcrete.html",
+     "essay-earth-shelter.html",
      "essay-vernacular.html"
     ]
    },
@@ -490,15 +503,17 @@
     "sub": "Od čega je drvo, kako ga odgajiti i koliko naše zdravlje zavisi od sveta oko nas.",
     "pages": [
      "essay-trees-air.html",
+     "essay-trees-carbon.html",
      "essay-forest-activism.html",
      "essay-planetary-health.html",
      "essay-heat-health.html",
-     "essay-forest-medicine.html"
+     "essay-forest-medicine.html",
+     "essay-sponge-city.html"
     ]
    },
    {
     "title": "Kako ovaj sajt misli",
-    "sub": "Njegov rečnik, njegova pravila i osam ogleda njihove primene.",
+    "sub": "Njegov rečnik, njegova pravila i devet ogleda njihove primene.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -509,7 +524,8 @@
      "lab-heidegger-builder.html",
      "lab-morton-raworth.html",
      "lab-15min-city.html",
-     "lab-bateson-gpt.html"
+     "lab-bateson-gpt.html",
+     "lab-benyus-engineer.html"
     ]
    }
   ],

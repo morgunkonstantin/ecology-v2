@@ -248,7 +248,11 @@ def build_page(lang, page):
     src = src.replace('"aria-label","Просмотр фотографии"', '"aria-label","%s"' % ui["photo"])
     body = relink(core.walk(core.main_part(src), lambda x: tr[x]), lang, page)
     if lang == "en":  # десятичный знак в подписях диаграмм
-        body = re.sub(r'(-val">[^<]*?\d),(\d)', r'\1.\2', body)
+        # Десятичные запятые в видимом тексте (не в разметке и стилях); 1,000 — тысячи, их не трогаем
+        body = ''.join(
+            p if p.startswith('<') else
+            re.sub(r'(?<![\d,.])(\d{1,3}),(?!\d{3}(?!\d))(\d+)', r'\1.\2', p)
+            for p in re.split(r'(<script.*?</script>|<style.*?</style>|<[^>]+>)', body, flags=re.S))
     top, foot = chrome(lang, page, src)
     crumb = ('<nav class="breadcrumb" aria-label="%s"><a href="index.html">%s</a> <span class="bc-sep">→</span> '
              '<span class="bc-current">%s</span></nav>' % (ui["crumbs"], ui["home"], e(title)))

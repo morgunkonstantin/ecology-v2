@@ -104,7 +104,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
 | 43 | **light clay** | лёгкий саман | **Light clay**, where there is much straw and little clay, gives a warm wall with fairly good … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Or “light straw clay”? |  |
-| 44 | **earth-sheltered house** | дом-землянка | … the sun in place of a boiler · Vernacular architecture: houses that knew their climate · **Earth-sheltered house**: the planet as insulation ([essay-passive-heating](https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-heating.html)) | Good? |  |
+| 44 | **earth-sheltered house** | дом-землянка | **Earth-sheltered house**: the oldest insulation is the planet itself ([essay-earth-shelter](https://morgunkonstantin.github.io/ecology-v2/en/essay-earth-shelter.html)) | Good? |  |
 | 45 | **social foundation · 12 basics** | социальный фундамент · 12 оснований | Two concentric rings: the inner one is the **social foundation**, the outer one the ecological ceiling. ([essay-doughnut](https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html)) | “Basics”, “dimensions”? |  |
 | 46 | **first shift (section heading of the dialogue)** | сдвиг первый | **First shift** · Daniel refuses abstractions ([lab-degrowth-ecomodern](https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html)) | “Shift”, “turn”? |  |
 | 47 | **the two kinds of incompleteness converge** | обе неполноты сходятся | But they have found the place where the **two kinds of incompleteness** converge in one problem, the testing protocol. ([lab-illich-benyus](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html)) | Natural? |  |
@@ -196,3 +196,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 88 | **stack ventilation / stack effect** | вытяжная тяга | On the right: **stack ventilation**, cool air enters through the lower windows on the shaded side, warm air rises and leaves … ([essay-passive-cooling](https://morgunkonstantin.github.io/ecology-v2/en/essay-passive-cooling.html)) | Clear to a general reader? |  |
 | 89 | **nature deficit** | природодефицит | Topics Eco-anxiety · Solastalgia · Biophilia · **Nature deficit** · Ecotherapy ([essay-eco-anxiety](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html)) | Or “nature-deficit disorder”, as in Louv? |  |
 | 90 | **cognitive monoculture forest** | когнитивный монокультурный лес | … through one tool, using the same patterns of answers and the same sources, that is a **cognitive monoculture forest**. ([lab-bateson-gpt](https://morgunkonstantin.github.io/ecology-v2/en/lab-bateson-gpt.html)) | Natural? |  |
+
+## Added: sponge city, trees and carbon, earth shelter, Benyus
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 91 | **compensatory planting** | компенсационное озеленение | Often, when an old tree is felled,“**compensatory planting**” is promised: ten young ones in its place. ([essay-sponge-city](https://morgunkonstantin.github.io/ecology-v2/en/essay-sponge-city.html)) | Usual term? |  |
+| 92 | **topping** | кронирование | … race: it suggests asking not“how much can I afford” but“how much do I really need”, and s**topping** at an honest answer. ([essay-small-house](https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html)) | Clear, or “lopping” in British English? |  |
+| 93 | **water squares** | водные площади | Rotterdam now has“**water squares**”: by day they are sports grounds and playgrounds, and in a downpour they fill with water … ([essay-sponge-city](https://morgunkonstantin.github.io/ecology-v2/en/essay-sponge-city.html)) | Clear? |  |
+| 94 | **a living pump** | живой насос | Trees: a **living pump** for carbon ([essay-trees-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-carbon.html)) | Does the headline read naturally? |  |
+| 95 | **the oil business** | нефтянка | Thirty years in the **oil business**: he has worked his way up from driller in Western Siberia to chief engineer. ([lab-benyus-engineer](https://morgunkonstantin.github.io/ecology-v2/en/lab-benyus-engineer.html)) | Right register for an engineer talking? |  |
