@@ -3175,6 +3175,166 @@
    "ru": "разборка вместо сноса",
    "question": "Prirodno?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "radna akcija",
+   "term": "radna akcija",
+   "ru": "субботник",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "[Hh]ranilic",
+   "term": "hranilica za ptice",
+   "ru": "кормушка",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "javor osvajač",
+   "term": "javor osvajač",
+   "ru": "клён-захватчик",
+   "question": "Razumljivo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "jasenolisni javor",
+   "term": "jasenolisni javor",
+   "ru": "клён ясенелистный (Acer negundo)",
+   "question": "Tačan naziv? Ili „negundovac“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "koraste",
+   "term": "korasti, listasti i žbunasti lišajevi",
+   "ru": "накипные, листоватые, кустистые лишайники",
+   "question": "Ustaljeni termini?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "lihenoindikacij",
+   "term": "lihenoindikacija",
+   "ru": "лихеноиндикация",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "participativnog budžetiranja",
+   "term": "participativno budžetiranje",
+   "ru": "инициативное бюджетирование",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "podražavanj",
+   "term": "podražavanje (prirodi)",
+   "ru": "подражание",
+   "question": "Ili „oponašanje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "vodomara",
+   "term": "kljun vodomara",
+   "ru": "клюв зимородка",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "[Tt]ermitnja",
+   "term": "termitnjak",
+   "ru": "термитник",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "efekat rebara",
+   "term": "efekat rebara",
+   "ru": "эффект рифления (riblet)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "Benjus",
+   "term": "Džanin Benjus",
+   "ru": "Дженин Бенюс (Benyus)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "Nakacu",
+   "term": "Eidži Nakacu",
+   "ru": "Эйдзи Накацу",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "oproštajnica",
+   "term": "radi kao oproštajnica",
+   "ru": "работает как индульгенция",
+   "question": "Ili „indulgencija“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "staklena veranda",
+   "term": "dograđena staklena veranda",
+   "ru": "пристроенный солярий (sunspace)",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "tampon-zon",
+   "term": "tampon-zona",
+   "ru": "буферная зона",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "kamp-prikolic",
+   "term": "kamp-prikolica",
+   "ru": "фургон (caravan)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "[Ff]riganizam",
+   "term": "friganizam",
+   "ru": "фриганизм",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "[Ee]konomija dara",
+   "term": "ekonomija dara",
+   "ru": "подарочная экономика",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: ekološka staza, biomimikrija, kuća-staklenik, godina bez novca",
+   "find": "Bojl",
+   "term": "Mark Bojl",
+   "ru": "Марк Бойл",
+   "question": "Transkripcija?",
+   "answer": ""
   }
  ],
  "en": [
@@ -4144,6 +4304,46 @@
    "term": "fire pit",
    "ru": "кострище",
    "question": "Or “fire ring”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ecological trail, biomimicry, greenhouse house, a year without money",
+   "find": "ecological trail",
+   "term": "ecological trail",
+   "ru": "экологическая тропа",
+   "question": "Or “nature trail”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ecological trail, biomimicry, greenhouse house, a year without money",
+   "find": "[Ii]nvader maple",
+   "term": "invader maple",
+   "ru": "клён-захватчик",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ecological trail, biomimicry, greenhouse house, a year without money",
+   "find": "Greenhouse house",
+   "term": "greenhouse house",
+   "ru": "дом-теплица",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: ecological trail, biomimicry, greenhouse house, a year without money",
+   "find": "sunspace",
+   "term": "sunspace",
+   "ru": "пристроенный солярий",
+   "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: ecological trail, biomimicry, greenhouse house, a year without money",
+   "find": "Diary of slowing down",
+   "term": "“Diary of slowing down”",
+   "ru": "рубрика «Дневник замедления»",
+   "question": "Natural?",
    "answer": ""
   }
  ]

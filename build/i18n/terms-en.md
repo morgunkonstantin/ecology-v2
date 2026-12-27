@@ -38,7 +38,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
 | 17 | **moving in where you already live** | заселиться туда, где уже живёшь | Concept Reinhabitation: **moving in where you already live** ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Does the paradox come across? |  |
-| 18 | **Programme essay** | программное эссе | Type **Programme essay** ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | Understandable as a label, or better “Position essay”? |  |
+| 18 | **Programme essay** | программное эссе | Type **Programme essay** ([essay-biomimicry](https://morgunkonstantin.github.io/ecology-v2/en/essay-biomimicry.html)) | Understandable as a label, or better “Position essay”? |  |
 | 19 | **a list of errands** | список поручений | The six questions are worth putting to yourself not as a test but as a **list of errands**. ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | Right tone? |  |
 
 ## Added: commons, carbon markets, tiny house
@@ -184,7 +184,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 81 | **“our own people”** | «свои» | Values and opinions are largely taken from family, colleagues, country,“**our own people**”. ([essay-consciousness-evolution](https://morgunkonstantin.github.io/ecology-v2/en/essay-consciousness-evolution.html)) | Is the in-group sense clear? |  |
 | 82 | **tree passport** | паспорт дерева | October sowing in bottles, gathering rowan and maple seeds; a“**tree passport**” for every pupil ([essay-forest-activism](https://morgunkonstantin.github.io/ecology-v2/en/essay-forest-activism.html)) | Natural for a school project? |  |
 | 83 | **cooling centres** | пункты охлаждения | Some cities open special“**cooling centres**” during extreme heat. ([essay-heat-health](https://morgunkonstantin.github.io/ecology-v2/en/essay-heat-health.html)) | “Cooling centres” or “cool spaces” for a British reader? |  |
-| 84 | **box elder** | клён ясенелистный | The **box elder**, an American guest that grows fast and multiplies easily, has become an aggressive … ([essay-forest-activism](https://morgunkonstantin.github.io/ecology-v2/en/essay-forest-activism.html)) | Or “ash-leaved maple”? |  |
+| 84 | **box elder** | клён ясенелистный | **box elder** and other invasive species: why foreign plants drive out native ones ([essay-eco-trail](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-trail.html)) | Or “ash-leaved maple”? |  |
 
 ## Added: network states, passive cooling, forest as medicine, Bateson
 
@@ -252,8 +252,18 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 117 | **school forestries** | школьные лесничества | … and Germany, Forest School and udeskole, the Russian tradition of young naturalists and **school forestries**, what research says about children’s eyesight, attention and stress, an outdoor lesson … ([essay-outdoor-school](https://morgunkonstantin.github.io/ecology-v2/en/essay-outdoor-school.html)) | Clear? |  |
-| 118 | **young naturalists** | юннаты | … of Denmark and Germany, Forest School and udeskole, the Russian tradition of **young naturalists** and school forestries, what research says about children’s eyesight, attention and … ([essay-outdoor-school](https://morgunkonstantin.github.io/ecology-v2/en/essay-outdoor-school.html)) | Clear? |  |
+| 117 | **school forestries** | школьные лесничества | … schools have kept ecological trails from the Soviet days of young naturalists and **school forestries**, often neglected but easily brought back to life. ([essay-eco-trail](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-trail.html)) | Clear? |  |
+| 118 | **young naturalists** | юннаты | Many Russian schools have kept ecological trails from the Soviet days of **young naturalists** and school forestries, often neglected but easily brought back to life. ([essay-eco-trail](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-trail.html)) | Clear? |  |
 | 119 | **Reused materials** | Вторичные материалы | The essay“**Reused materials**: the energy has already been spent” is about architecture made from them. ([essay-construction-waste](https://morgunkonstantin.github.io/ecology-v2/en/essay-construction-waste.html)) | Or “reclaimed”, “salvaged”? |  |
 | 120 | **dry thunderstorms** | сухие грозы | In summer forests are more often set alight by **dry thunderstorms**, but in spring and autumn the main culprit is people: according to Rosleskhoz, the … ([essay-leave-no-trace](https://morgunkonstantin.github.io/ecology-v2/en/essay-leave-no-trace.html)) | Usual term? |  |
 | 121 | **fire pit** | кострище | An A-frame with a glazed gable at dusk, a **fire pit** and wooden armchairs in front of it. ([essay-a-frame](https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html)) | Or “fire ring”? |  |
+
+## Added: ecological trail, biomimicry, greenhouse house, a year without money
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 122 | **ecological trail** | экологическая тропа | A step-by-step plan for a school to make an **ecological trail** in one season: the route, eight stops, signs, pupils’ observations and a plan for the … ([essay-eco-trail](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-trail.html)) | Or “nature trail”? |  |
+| 123 | **invader maple** | клён-захватчик | … nature” but about its meeting with the city: a tree that has broken through asphalt, an **invader maple**, a puddle after a downpour, a compost bin. ([essay-eco-trail](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-trail.html)) | Natural? |  |
+| 124 | **greenhouse house** | дом-теплица | **Greenhouse house** (an attached sunspace): the sun in place of a boiler ([essay-greenhouse-home](https://morgunkonstantin.github.io/ecology-v2/en/essay-greenhouse-home.html)) | Natural? |  |
+| 125 | **sunspace** | пристроенный солярий | Greenhouse house (an attached **sunspace**): the sun in place of a boiler ([essay-greenhouse-home](https://morgunkonstantin.github.io/ecology-v2/en/essay-greenhouse-home.html)) | Confirm. |  |
+| 126 | **“Diary of slowing down”** | рубрика «Дневник замедления» | Essay ·“**Diary of slowing down**” column ([essay-moneyless-year](https://morgunkonstantin.github.io/ecology-v2/en/essay-moneyless-year.html)) | Natural? |  |
