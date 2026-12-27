@@ -47,7 +47,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 |---|---|---|---|---|---|
 | 20 | **curator** | куратор (тот, кто берёт на себя организацию) | They need a **responsible curator**, not a“committee” but a particular person who takes on the organising. ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | Does “curator” work for a person who runs a shared composter, or is “coordinator” / “steward” better? |  |
 | 21 | **What does not fit between state and market** | «Что не помещается между государством и рынком» | On the site **What does not fit between state and market** · No one saves the planet alone · The commons as an institution · Network states: … ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Natural as a title? |  |
-| 22 | **entrance hall, landing, yard** | подъезд, лестничная клетка, двор | A free bookshelf in the **entrance hall**. ([essay-commons](https://morgunkonstantin.github.io/ecology-v2/en/essay-commons.html)) | The setting is a block of flats in Eastern Europe. Is that clear to you? |  |
+| 22 | **entrance hall, landing, yard** | подъезд, лестничная клетка, двор | … all the information about electricians is now in the app and not on the wall of the **entrance hall**? ([lab-illich-social](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html)) | The setting is a block of flats in Eastern Europe. Is that clear to you? |  |
 | 23 | **at the stack** | на трубе | A tonne of sulphur dioxide emitted is a good: it is **measured at the stack**. ([essay-carbon-markets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-markets.html)) | Is “stack” clear, or better “smokestack” / “chimney”? |  |
 
 ## Added: hyperobject, conviviality, a third of all food, nuclear power
@@ -106,5 +106,14 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 43 | **light clay** | лёгкий саман | **Light clay**, where there is much straw and little clay, gives a warm wall with fairly good … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Or “light straw clay”? |  |
 | 44 | **earth-sheltered house** | дом-землянка | **Earth-sheltered house** ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Good? |  |
 | 45 | **social foundation · 12 basics** | социальный фундамент · 12 оснований | Two concentric rings: the inner one is the **social foundation**, the outer one the ecological ceiling. ([essay-doughnut](https://morgunkonstantin.github.io/ecology-v2/en/essay-doughnut.html)) | “Basics”, “dimensions”? |  |
-| 46 | **first shift (section heading of the dialogue)** | сдвиг первый | **First shift** · Benyus admits an open half ([lab-illich-benyus](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html)) | “Shift”, “turn”? |  |
+| 46 | **first shift (section heading of the dialogue)** | сдвиг первый | **First shift** · Daniel refuses abstractions ([lab-degrowth-ecomodern](https://morgunkonstantin.github.io/ecology-v2/en/lab-degrowth-ecomodern.html)) | “Shift”, “turn”? |  |
 | 47 | **the two kinds of incompleteness converge** | обе неполноты сходятся | But they have found the place where the **two kinds of incompleteness** converge in one problem, the testing protocol. ([lab-illich-benyus](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-benyus.html)) | Natural? |  |
+
+## Added: clay, eco-anxiety, degrowth, Illich and the developer
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 48 | **good boots and a broad hat** | хорошие сапоги и широкая шляпа | Where it fits Walls, plasters, floors; any climate with protection from direct rain,“**good boots and a broad hat**”. ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | The English saying is “good boots and a good hat”; keep “broad”? |  |
+| 49 | **third leg of the therapeutic stool** | третья нога терапевтического треугольника | It is the **third leg** of the therapeutic stool, which was missing for a long time. ([essay-eco-anxiety](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html)) | Natural? |  |
+| 50 | **a tool that can be put down** | инструмент, который можно отложить | First: a convivial tool **can be put down** without destroying your life. ([lab-illich-social](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html)) | “Put down”, “set aside”? |  |
+| 51 | **the right to leave** | право на выход | If users produce the value, they should have the **right to leave** the tool with that value. ([lab-illich-social](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html)) | Or “right to exit”? |  |

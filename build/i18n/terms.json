@@ -1159,6 +1159,102 @@
    "ru": "сдвиг первый",
    "question": "Pomak, zaokret ili obrt?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Pp]letar[ai]",
+   "term": "pletara",
+   "ru": "мазанка, плетень с обмазкой",
+   "question": "Pletara, čatmara ili bondruk?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Ee]koanksioznost",
+   "term": "ekoanksioznost",
+   "ru": "экотревога",
+   "question": "Ekoanksioznost, ekološka anksioznost ili eko-strepnja?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "aktivn[ae] nad[ae]",
+   "term": "aktivna nada",
+   "ru": "активная надежда",
+   "question": "Ustaljen prevod knjige „Active Hope“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "poremećaj nedostatka prirode",
+   "term": "poremećaj nedostatka prirode",
+   "ru": "расстройство дефицита природы",
+   "question": "Nedostatak ili deficit?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "zeleno društveno propisivanje",
+   "term": "zeleno društveno propisivanje",
+   "ru": "зелёные социальные назначения",
+   "question": "Postoji li ustaljen prevod za „social prescribing“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Šš]umske kupke",
+   "term": "šumske kupke (šinrin-joku)",
+   "ru": "лесные ванны",
+   "question": "Šumske kupke ili šumsko kupanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Šš]tednj[au] zemljišta",
+   "term": "štednja zemljišta (land sparing)",
+   "ru": "землесбережение",
+   "question": "Štednja, očuvanje ili pošteda zemljišta?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "Pristalica odrasta",
+   "term": "odrast",
+   "ru": "дегроус",
+   "question": "„Odrast“ ili „degrowth“ u razgovoru?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "[Rr]ad u senci",
+   "term": "rad u senci",
+   "ru": "теневой труд",
+   "question": "Rad u senci ili senovit rad?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "skupštin[ae] stanara",
+   "term": "skupština stanara",
+   "ru": "ТСЖ",
+   "question": "Najbliži naziv u Srbiji: skupština stanara ili stambena zajednica?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "pravo na izlazak",
+   "term": "pravo na izlazak",
+   "ru": "право на выход",
+   "question": "Izlazak ili izlaz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: glina, ekoanksioznost, odrast, Ilič i programer",
+   "find": "„Dole škole“",
+   "term": "„Dole škole“",
+   "ru": "«Освобождение от школ»",
+   "question": "Je li to naslov srpskog izdanja Iličeve knjige?",
+   "answer": ""
   }
  ],
  "en": [
@@ -1536,6 +1632,38 @@
    "term": "the two kinds of incompleteness converge",
    "ru": "обе неполноты сходятся",
    "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: clay, eco-anxiety, degrowth, Illich and the developer",
+   "find": "good boots and a broad hat",
+   "term": "good boots and a broad hat",
+   "ru": "хорошие сапоги и широкая шляпа",
+   "question": "The English saying is “good boots and a good hat”; keep “broad”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: clay, eco-anxiety, degrowth, Illich and the developer",
+   "find": "third leg",
+   "term": "third leg of the therapeutic stool",
+   "ru": "третья нога терапевтического треугольника",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: clay, eco-anxiety, degrowth, Illich and the developer",
+   "find": "can be put down",
+   "term": "a tool that can be put down",
+   "ru": "инструмент, который можно отложить",
+   "question": "“Put down”, “set aside”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: clay, eco-anxiety, degrowth, Illich and the developer",
+   "find": "right to leave",
+   "term": "the right to leave",
+   "ru": "право на выход",
+   "question": "Or “right to exit”?",
    "answer": ""
   }
  ]

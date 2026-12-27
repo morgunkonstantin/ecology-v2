@@ -66,7 +66,11 @@
    "essay-building-technologies.html": "What to build from and how",
    "essay-planetary-health.html": "Human health and the planet",
    "essay-doughnut.html": "Doughnut economics",
-   "lab-illich-benyus.html": "Illich and Benyus"
+   "lab-illich-benyus.html": "Illich and Benyus",
+   "essay-clay-earth.html": "Clay and earth",
+   "essay-eco-anxiety.html": "What happens to us",
+   "lab-degrowth-ecomodern.html": "A dispute about decoupling",
+   "lab-illich-social.html": "Illich and the developer"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -98,7 +102,8 @@
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
-     "essay-planetary-health.html"
+     "essay-planetary-health.html",
+     "essay-eco-anxiety.html"
     ]
    },
    {
@@ -112,7 +117,8 @@
      "term-commons.html",
      "essay-commons.html",
      "essay-greenwashing.html",
-     "essay-right-to-repair.html"
+     "essay-right-to-repair.html",
+     "lab-degrowth-ecomodern.html"
     ]
    },
    {
@@ -139,7 +145,8 @@
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
-     "essay-yurt.html"
+     "essay-yurt.html",
+     "essay-clay-earth.html"
     ]
    },
    {
@@ -165,12 +172,13 @@
    },
    {
     "title": "How this site thinks",
-    "sub": "Its vocabulary, its rules, and two experiments in applying them.",
+    "sub": "Its vocabulary, its rules, and three experiments in applying them.",
     "pages": [
      "glossary.html",
      "method.html",
      "lab-hyperobject-room.html",
-     "lab-illich-benyus.html"
+     "lab-illich-benyus.html",
+     "lab-illich-social.html"
     ]
    }
   ],
@@ -245,7 +253,11 @@
    "essay-building-technologies.html": "Od čega i kako graditi",
    "essay-planetary-health.html": "Zdravlje čoveka i planete",
    "essay-doughnut.html": "Ekonomija krofne",
-   "lab-illich-benyus.html": "Ilič i Benjus"
+   "lab-illich-benyus.html": "Ilič i Benjus",
+   "essay-clay-earth.html": "Glina i zemlja",
+   "essay-eco-anxiety.html": "Šta se događa s nama",
+   "lab-degrowth-ecomodern.html": "Spor o razdvajanju",
+   "lab-illich-social.html": "Ilič i programer"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -277,7 +289,8 @@
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
-     "essay-planetary-health.html"
+     "essay-planetary-health.html",
+     "essay-eco-anxiety.html"
     ]
    },
    {
@@ -291,7 +304,8 @@
      "term-commons.html",
      "essay-commons.html",
      "essay-greenwashing.html",
-     "essay-right-to-repair.html"
+     "essay-right-to-repair.html",
+     "lab-degrowth-ecomodern.html"
     ]
    },
    {
@@ -318,7 +332,8 @@
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
-     "essay-yurt.html"
+     "essay-yurt.html",
+     "essay-clay-earth.html"
     ]
    },
    {
@@ -344,12 +359,13 @@
    },
    {
     "title": "Kako ovaj sajt misli",
-    "sub": "Njegov rečnik, njegova pravila i dva ogleda njihove primene.",
+    "sub": "Njegov rečnik, njegova pravila i tri ogleda njihove primene.",
     "pages": [
      "glossary.html",
      "method.html",
      "lab-hyperobject-room.html",
-     "lab-illich-benyus.html"
+     "lab-illich-benyus.html",
+     "lab-illich-social.html"
     ]
    }
   ],
