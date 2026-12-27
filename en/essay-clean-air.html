@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-clean-air.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The air we breathe — EcoConsciousness</title>
+  <meta name="description" content="What PM2.5 and nitrogen dioxide are, why the WHO tightened its guidelines in 2021, what sources of pollution there are at home and what really helps us breathe cleaner air.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-air.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-clean-air.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-air.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-clean-air.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-air.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The air we breathe">
+  <meta property="og:description" content="What PM2.5 and nitrogen dioxide are, why the WHO tightened its guidelines in 2021, what sources of pollution there are at home and what really helps us breathe cleaner air.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-air.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/clean-air-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A woman opens a window in a room with plants and an air purifier; outside is a green city.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+.methods-table{margin:2rem 0;border:1px solid rgba(74,124,89,.15);overflow-x:auto;}
+.methods-row{display:grid;grid-template-columns:180px repeat(4,1fr);gap:0;border-bottom:1px solid rgba(74,124,89,.1);min-width:760px;}
+.methods-row:last-child{border-bottom:none;}
+.methods-row.header{background:var(--ink);}
+.methods-row.header > div{color:var(--sage);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:.9rem 1rem;}
+.methods-row > div{background:var(--paper);padding:.95rem 1rem;font-size:.85rem;color:var(--ink-light);line-height:1.5;border-right:1px solid rgba(74,124,89,.08);}
+.content-section.alt .methods-row > div{background:var(--cream);}
+.methods-row > div:last-child{border-right:none;}
+.methods-row > .method-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.methods-row.header > .method-name{color:var(--sage);font-style:normal;}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.season-card{background:var(--paper);padding:1.8rem 1.5rem;transition:background .25s;display:flex;flex-direction:column;}
+.content-section.alt .season-card{background:var(--cream);}
+.season-card:hover{background:var(--warm);}
+.season-icon{font-size:1.9rem;margin-bottom:.7rem;line-height:1;}
+.season-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink);margin-bottom:.2rem;}
+.season-name em{font-style:italic;color:var(--moss);}
+.season-months{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem;}
+.season-actions{font-size:.83rem;line-height:1.7;color:var(--ink-light);margin-bottom:.8rem;}
+.season-watch{font-size:.78rem;line-height:1.6;color:var(--ink-light);padding-top:.7rem;border-top:1px dashed rgba(74,124,89,.18);margin-top:auto;}
+.season-watch strong{color:var(--rust);font-weight:400;}
+.timeline{margin:2rem 0;position:relative;border-left:1px solid rgba(74,124,89,.2);padding-left:2rem;}
+.timeline-item{margin-bottom:2rem;position:relative;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:.3rem;width:9px;height:9px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 3px var(--paper);}
+.content-section.alt .timeline-item::before{box-shadow:0 0 0 3px var(--cream);}
+.timeline-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.4rem;}
+.timeline-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);margin-bottom:.5rem;line-height:1.3;}
+.timeline-name em{font-style:italic;color:var(--moss);}
+.timeline-desc{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+.timeline-desc em{font-style:italic;color:var(--moss);}
+.case-block{background:var(--ink);padding:4rem 3.5rem;margin:2rem 0;}
+.case-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;}
+.case-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--cream);line-height:1.25;margin-bottom:1.3rem;}
+.case-block h3 em{font-style:italic;color:var(--fern);}
+.case-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;color:rgba(211,230,208,.75);margin-bottom:1rem;}
+.case-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);}
+.case-stat{background:rgba(255,255,255,.04);padding:1.4rem 1.2rem;text-align:center;}
+.case-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--fern);font-weight:300;line-height:1;margin-bottom:.4rem;}
+.case-stat-lbl{font-size:.72rem;color:rgba(211,230,208,.65);line-height:1.5;}
+.case-link{display:inline-flex;align-items:center;gap:.6rem;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fern);text-decoration:none;border-bottom:1px solid rgba(110,168,126,.4);padding-bottom:.3rem;margin-top:1rem;}
+.case-link:hover{border-color:var(--fern);}
+@media(max-width:800px){ .case-inner{grid-template-columns:1fr;gap:2rem;} .case-block{padding:2.5rem 1.5rem;} .seasons-grid{grid-template-columns:1fr 1fr;} .methods-row{grid-template-columns:140px repeat(4,1fr);min-width:660px;} }
+@media(max-width:540px){ .seasons-grid{grid-template-columns:1fr;} .case-stats{grid-template-columns:1fr 1fr;} }
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.cycle-card{background:var(--paper);padding:1.8rem 1.6rem;text-align:center;transition:background .25s;}
+.content-section.alt .cycle-card{background:var(--cream);}
+.cycle-card:hover{background:var(--warm);}
+.cycle-step{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.cycle-icon{font-size:2rem;margin-bottom:.8rem;line-height:1;}
+.cycle-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.5rem;}
+.cycle-name em{font-style:italic;color:var(--moss);}
+.cycle-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.can-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0;}
+.can-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:400;margin-bottom:1rem;}
+.can-col.yes h4{color:var(--moss);}
+.can-col.no h4{color:var(--rust);}
+.can-list{list-style:none;display:flex;flex-direction:column;gap:0;}
+.can-item{font-size:.85rem;line-height:1.6;color:var(--ink-light);padding:.45rem 0;border-bottom:1px dashed rgba(74,124,89,.12);}
+.can-item:last-child{border-bottom:none;}
+.can-item::before{margin-right:.5rem;}
+.can-col.yes .can-item::before{content:'✓';color:var(--fern);}
+.can-col.no .can-item::before{content:'✗';color:var(--rust);}
+.soil-block{background:var(--ink);padding:4rem 3.5rem;margin:3rem 0;}
+.soil-inner{max-width:720px;margin:0 auto;}
+.soil-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;font-style:italic;color:var(--cream);line-height:1.3;margin-bottom:1.5rem;}
+.soil-block h3 em{color:var(--fern);}
+.soil-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(211,230,208,.75);margin-bottom:1.2rem;}
+.soil-block p:last-child{margin-bottom:0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.stat-card{background:var(--paper);padding:1.6rem 1.2rem;text-align:center;}
+.content-section.alt .stat-card{background:var(--cream);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.q-list{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;}
+.q-item{padding:1.2rem 0;border-bottom:1px solid rgba(74,124,89,.1);}
+.q-item:last-child{border-bottom:none;}
+.q-question{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem;font-weight:400;}
+.q-question em{font-style:italic;color:var(--moss);}
+.q-answer{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:800px){ .cycle-grid{grid-template-columns:1fr 1fr;} .can-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .soil-block{padding:2.5rem 1.5rem;} }
+@media(max-width:540px){ .cycle-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+.section-num{font-family:'Cormorant Garamond',serif;font-size:0.85rem;letter-spacing:0.3em;color:var(--moss);margin-bottom:1rem;font-style:italic;}
+.disc-meta{font-family:'Jost',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:var(--ink-light);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(74,124,89,0.15);font-weight:300;line-height:1.7;}
+.content-section p{font-size:1rem;line-height:1.85;color:var(--ink);margin-top:1.2rem;}
+.content-section p strong{color:var(--moss);font-weight:500;}
+.content-section p em{font-style:italic;color:var(--ink-light);}
+.content-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:0.5rem;}
+.content-section h2 em{color:var(--moss);font-style:italic;display:block;}
+</style>
+<style>
+/* ── Источники: единый блок для всех эссе и лабораторий ── */
+.sources{margin:5rem 0 0;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.2);}
+.src-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;margin-bottom:1.6rem;}
+.src-title small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--clay-text);font-weight:400;margin-bottom:.6rem;}
+.src-list{list-style:none;counter-reset:src;padding:0;margin:0;}
+.src-list li{position:relative;padding-left:2.4rem;margin-bottom:1.1rem;font-size:.86rem;
+  line-height:1.7;color:var(--ink-light);}
+.src-list li::before{counter-increment:src;content:counter(src,decimal-leading-zero);
+  position:absolute;left:0;top:.15rem;font-family:'Jost',sans-serif;font-size:.66rem;
+  letter-spacing:.1em;color:var(--sage-text);}
+.src-a{color:var(--ink);}
+/* ── Ссылка на термин глоссария ── */
+a.term{color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text);}
+a.term:hover{border-bottom-style:solid;color:var(--moss);}
+/* ── Вопросы-врезка ── */
+.quiz{background:var(--warm);padding:2.2rem 2.4rem;margin:2.5rem 0;border-left:3px solid var(--moss);}
+.quiz ol{margin:0;padding-left:1.4rem;}
+.quiz li{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.6;
+  color:var(--ink);margin-bottom:.9rem;}
+.quiz li:last-child{margin-bottom:0;}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"The air we breathe","headline":"The air we breathe","description":"What PM2.5 and nitrogen dioxide are, why the WHO tightened its guidelines in 2021, what sources of pollution there are at home and what really helps us breathe cleaner air.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-air.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/clean-air-og.jpg","author":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-clean-air.html","inLanguage":"ru"},"datePublished":"2026-11-01","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"The air we breathe","item":"https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-air.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../essay-clean-air.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="essay-clean-air.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/essay-clean-air.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">The air we breathe</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:40%;">
+  <img src="../assets/img/clean-air-hero-2000.webp"
+       srcset="../assets/img/clean-air-hero-1200.webp 1200w, ../assets/img/clean-air-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="714" fetchpriority="high" decoding="async"
+       alt="A woman opens a window in a room with plants and an air purifier; outside is a green city.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Practical essay with infographics · Health</div>
+    <h1>The air<br><em>we</em><br>breathe</h1>
+    <p class="hero-lead">A person can go for weeks without food and days without water, but only minutes without air. And yet we hardly think about what we breathe. By the estimate of the World Health Organization, almost the whole population of the Earth breathes air that does not meet its guidelines, and air pollution is one of the main environmental risks to health. Let us look at what exactly surrounds us outdoors and at home, how to read an air quality index and what can be done to breathe cleaner air.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">Scale</div><div class="meta-value">About 7 million premature deaths a year are linked to outdoor and indoor air pollution</div></div>
+    <div><div class="meta-label">The main enemy</div><div class="meta-value">Fine particles, PM2.5: 30 times thinner than a hair, they penetrate deep into the lungs and into the blood</div></div>
+    <div><div class="meta-label">What helps</div><div class="meta-value">Proper airing · a hood over the cooker · a HEPA filter · a respirator in smoke</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#invisible" class="active">The invisible</a> <a href="#outdoor">Outdoors</a> <a href="#indoor">At home</a> <a href="#index">Quality index</a> <a href="#co2">CO₂ in a room</a> <a href="#smoke">Wildfire smoke</a> <a href="#school">At school</a> <a href="#protect">How to protect yourself</a> <a href="#honest">An honest look</a> <a href="#outro">Summary</a>
+</div>
+
+<section class="content-section" id="invisible">
+  <div style="max-width:820px;">
+    <div class="section-num">00</div>
+    <div class="disc-meta">what makes air that looks clean dangerous</div>
+    <h2>An invisible <em>threat</em></h2>
+    <p>The most dangerous thing in polluted air is what we do not see. Fine particles less than 2.5 micrometres in diameter, known as PM2.5, are about thirty times thinner than a human hair. They form when fuel is burned in engines, boiler houses and stoves and in forest fires, and also from dust and chemical reactions in the atmosphere. Such particles penetrate deep into the lungs, and the finest into the blood.</p>
+    <p>The consequences are not only coughs and asthma. Breathing polluted air for many years raises the risk of heart attacks, strokes, lung cancer and chronic lung disease and, according to recent evidence, affects children’s development and brain health. The WHO estimates that outdoor and indoor air pollution together are linked to about seven million premature deaths a year.</p>
+    <p>In 2021 the WHO tightened its guidelines because new studies had shown that there is harm even at concentrations earlier considered safe.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The WHO air quality guidelines have become stricter</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">PM2.5, annual mean<small>2005 guideline</small></div><div class="ar-row-b"><div class="ar-fill" style="width:25%;background:#c4956a"></div></div><div class="ar-row-v">10 µg/m³</div></div>
+        <div class="ar-row"><div class="ar-row-l">PM2.5, annual mean<small>2021 guideline</small></div><div class="ar-row-b"><div class="ar-fill" style="width:12.5%;background:#4a7c59"></div></div><div class="ar-row-v">5 µg/m³</div></div>
+        <div class="ar-row"><div class="ar-row-l">Nitrogen dioxide NO₂<small>2005 guideline</small></div><div class="ar-row-b"><div class="ar-fill" style="width:100%;background:#c4956a"></div></div><div class="ar-row-v">40 µg/m³</div></div>
+        <div class="ar-row"><div class="ar-row-l">Nitrogen dioxide NO₂<small>2021 guideline</small></div><div class="ar-row-b"><div class="ar-fill" style="width:25%;background:#4a7c59"></div></div><div class="ar-row-v">10 µg/m³</div></div>
+      </div>
+      <div class="ar-cap">WHO Global Air Quality Guidelines, 2021 · by the WHO’s estimate, 99% of the world’s population lives where these guidelines are not met</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="outdoor">
+  <div style="max-width:820px;">
+    <div class="section-num">01</div>
+    <div class="disc-meta">transport, heating, industry, fires</div>
+    <h2>Out <em>of doors</em></h2>
+    <p>In cities the main sources are cars (especially diesel ones), boiler houses and private stoves, industry and construction dust. In summer they are joined by the smoke of forest and peat fires, which the wind can bring from hundreds of kilometres away. Moscow in 2010 and Siberian cities in recent years know well what this is like.</p>
+    <p>In a number of Russia’s industrial cities, from Norilsk to Krasnoyarsk, where “black sky” sets in on windless winter days, air quality has long been the main topic for residents. Since 2019 a federal programme to cut emissions in the most polluted cities has been in operation. By the end of 2026 emissions in the twelve cities of the first wave had fallen by about a fifth, according to preliminary official figures. But the air itself, by the assessment of the consultants Kept, became cleaner in only two of them, and in three even dirtier. Still, the very fact that air is spoken of as a problem of health and not only of ecology is a step forward.</p>
+    <p>An important detail: pollution is very uneven. Along a major road concentrations of particles and nitrogen dioxide can be several times higher than in a courtyard two hundred metres away. Choosing quiet streets and parks rather than avenues for a walk with a child or a run noticeably reduces what we breathe.</p>
+  </div>
+</section>
+
+<section class="content-section" id="indoor">
+  <div style="max-width:880px;">
+    <div class="section-num">02</div>
+    <div class="disc-meta">the air at home can be dirtier than outdoors</div>
+    <h2>At home</h2>
+    <p>We spend most of our lives indoors, and the air there is sometimes worse than outside.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Sources of pollution at home</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#c4956a"><div class="ar-card-h">Gas cooker</div><div class="ar-card-d">gives off nitrogen dioxide and fine particles; in a kitchen without a hood concentrations can be higher than beside a road</div></div>
+        <div class="ar-card" style="--c:#7a4f2e"><div class="ar-card-h">Stove, fireplace, candles, incense</div><div class="ar-card-d">the smoke contains many fine particles; a faulty stove also gives carbon monoxide, which is deadly</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-h">Frying in a pan</div><div class="ar-card-d">smoke from oil is a source of particles on any cooker</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-h">Household chemicals and new furniture</div><div class="ar-card-d">aerosols, air fresheners, varnishes and glue give off volatile organic compounds</div></div>
+        <div class="ar-card" style="--c:#6ea87e"><div class="ar-card-h">Damp and mould</div><div class="ar-card-d">mould spores cause allergies and flare-ups of asthma</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-h">Stuffiness</div><div class="ar-card-d">high CO₂ in itself is hardly poisonous, but it shows that the room is not aired and everything else is building up in it</div></div>
+      </div>
+      <div class="ar-cap">Smoking indoors is the strongest source of pollution of all · any suspicion of a gas leak or carbon monoxide is a reason to go out at once and call the emergency services (in Russia 104 or 112)</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="index">
+  <div style="max-width:880px;">
+    <div class="section-num">03</div>
+    <div class="disc-meta">how to tell what the air is like today</div>
+    <h2>The air <em>quality index</em></h2>
+    <p>Many weather apps and special services show an air quality index (AQI) based on monitoring stations and sensors. Scales differ slightly from country to country, but the logic is the same: the higher the number, the greater the danger.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The air quality scale and what to do</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">0–50</div><div class="ar-card-h">Good</div><div class="ar-card-d">you can walk, air rooms and do sport outdoors</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-n">51–100</div><div class="ar-card-h">Moderate</div><div class="ar-card-d">very sensitive people should cut down on long exertion outdoors</div></div>
+        <div class="ar-card" style="--c:#d0802f"><div class="ar-card-n">101–150</div><div class="ar-card-h">Unhealthy for sensitive groups</div><div class="ar-card-d">children, older people and those with asthma or heart disease should be less active outdoors</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-n">151–200</div><div class="ar-card-h">Unhealthy</div><div class="ar-card-d">everyone should limit exertion outdoors; close the windows, turn on a purifier</div></div>
+        <div class="ar-card" style="--c:#7a3b6b"><div class="ar-card-n">201–300</div><div class="ar-card-h">Very unhealthy</div><div class="ar-card-d">stay at home if possible; outdoors, an FFP2 or N95 respirator</div></div>
+        <div class="ar-card" style="--c:#5b2433"><div class="ar-card-n">&gt; 300</div><div class="ar-card-h">Hazardous</div><div class="ar-card-d">an emergency: follow the instructions of the authorities, protect children and the sick</div></div>
+      </div>
+      <div class="ar-cap">On the AQI scale of the US Environmental Protection Agency, which many international apps use</div>
+    </div>
+    <p><strong>Where the figures come from.</strong> In Russia official measurements are made by the stations of Roshydromet, the state weather service, and by regional monitoring networks. There are few of them, and far from every district has one. So in recent years public sensor networks have appeared: residents install inexpensive particle meters on their balconies themselves, and the data are gathered on shared maps, for example in the international project sensor.community, formerly Luftdaten. Such maps are less accurate than official stations but far more detailed: they show how smoke from an area of private houses or an industrial zone spreads across the districts on a windless evening.</p>
+    <p>When reading the map remember three things. First, look at the trend over several hours and not at a single value: sensors “jump”. Second, in high humidity, fog and drizzle inexpensive sensors read too high. Third, the index is usually calculated from the most dangerous pollutant, most often particles; gases such as nitrogen dioxide are not seen by inexpensive sensors at all.</p>
+  </div>
+</section>
+
+<section class="content-section" id="co2">
+  <div style="max-width:880px;">
+    <div class="section-num">04</div>
+    <div class="disc-meta">a gauge of stuffiness</div>
+    <h2>Carbon dioxide <em>in a room</em></h2>
+    <p>Outdoor air now contains almost 430 parts per million (ppm) of carbon dioxide. Indoors its concentration grows with every breath out: in a closed bedroom it easily exceeds 2,000 ppm overnight, and so it does in a classroom of thirty after a lesson without airing. CO₂ itself in such amounts is not poisonous, but it is the best indicator of how well the air in a room is renewed. Where there is a lot of CO₂, vapours, smells and viruses breathed out by people build up as well.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">What an indoor CO₂ sensor shows</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Outdoors<small>for comparison</small></div><div class="ar-row-b"><div class="ar-fill" style="width:17%;background:#4a7c59"></div></div><div class="ar-row-v">≈ 420</div></div>
+        <div class="ar-row"><div class="ar-row-l">A well aired room</div><div class="ar-row-b"><div class="ar-fill" style="width:32%;background:#6ea87e"></div></div><div class="ar-row-v">&lt; 800</div></div>
+        <div class="ar-row"><div class="ar-row-l">Time to open a window</div><div class="ar-row-b"><div class="ar-fill" style="width:48%;background:#b8924a"></div></div><div class="ar-row-v">1000+</div></div>
+        <div class="ar-row"><div class="ar-row-l">Stuffy: heavy head, sleepiness</div><div class="ar-row-b"><div class="ar-fill" style="width:80%;background:#c4956a"></div></div><div class="ar-row-v">1500+</div></div>
+        <div class="ar-row"><div class="ar-row-l">A closed bedroom or a classroom after a lesson</div><div class="ar-row-b"><div class="ar-fill" style="width:100%;background:#c5364a"></div></div><div class="ar-row-v">&gt; 2000</div></div>
+      </div>
+      <div class="ar-cap">ppm: parts per million · guide values from recommendations for ventilation design (GOST 30494, EN 16798, ASHRAE) · the thresholds are conventional</div>
+    </div>
+    <p>A CO₂ sensor is one of the most useful inexpensive purchases for a home, school or office. One thing matters when choosing: it must have a genuine infrared (NDIR) sensor. Cheap devices marked “eCO₂” actually measure volatile organic compounds and merely convert them into “carbon dioxide”; their figures cannot be trusted.</p>
+    <p>Studies of how stuffiness affects thinking give different results: in some experiments people solved problems noticeably worse at 1,500–2,500 ppm, in others no difference was found. But everyone agrees on one thing: in well ventilated rooms people fall ill less often and feel better. The bedroom is a separate matter: if the window is closed at night, one often wakes with a headache and sleep is worse. Even a door left ajar or a slightly tilted window helps noticeably.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="smoke">
+  <div style="max-width:820px;">
+    <div class="section-num">05</div>
+    <div class="disc-meta">when forests burn hundreds of kilometres away</div>
+    <h2>Wildfire <em>smoke</em></h2>
+    <p>Forest and peat fires are the most abrupt source of air pollution. Their smoke travels hundreds and thousands of kilometres, and on such days concentrations of particles in cities can be tens of times above the WHO guidelines. Siberia, Yakutia, Transbaikalia, the Urals and the Russian Far East have gone through such episodes almost every summer in recent years, and with warming the fire season is getting longer.</p>
+    <p>If the city is covered in smoke:</p>
+    <ul class="ar-list">
+      <li><b>Make a “clean room”.</b> Choose one room, close its windows and doors and turn on an air purifier. If you have none, build your own: tape four dense ventilation filters (class F7–F9 or MERV 13) to an ordinary box fan to form a cube: the fan lies on top and blows upwards, and the bottom is closed with cardboard or a fifth filter. Such a “Corsi–Rosenthal box” is inexpensive and in tests cleans the air no worse than many purifiers on sale.</li>
+      <li><b>Do not add pollution.</b> On smoky days do not fry over an open flame, burn candles or use a vacuum cleaner without a good filter.</li>
+      <li><b>Outdoors, a respirator.</b> FFP2 or N95, fitting tightly to the face. Cloth and medical masks give almost no protection from smoke.</li>
+      <li><b>Protect the vulnerable.</b> For children, pregnant women, older people and those with heart and lung disease it is especially important to stay in the clean room and not do sport outdoors. Children breathe faster and take in more air per kilogram of weight than adults.</li>
+      <li><b>Watch how you feel.</b> Shortness of breath, chest pain or a severe cough are reasons to see a doctor and not to put up with it.</li>
+    </ul>
+    <p>Smoke and heat often come together: how to get through heat is the subject of the essay <a href="essay-heat-health.html">“Heat and health”</a>. Why it matters not to start fires through one’s own fault is explained in the essay <a href="../essay-leave-no-trace.html" hreflang="ru">“A holiday without a trace”</a>.</p>
+  </div>
+</section>
+
+<section class="content-section" id="school">
+  <div style="max-width:820px;">
+    <div class="section-num">06</div>
+    <div class="disc-meta">where children spend half the day</div>
+    <h2>Air <em>at school</em></h2>
+    <p>Studies in different countries show the same thing time after time: in most classrooms the air is renewed less than it should be. Windows are closed against draughts and noise, ventilation in old buildings works badly or not at all, and in a room of thirty CO₂ rises above 2,000 ppm by the end of a lesson. By the sixth lesson children are tired not only from studying.</p>
+    <p>What teachers and parents can do: put a CO₂ sensor in the classroom and air it at every break, opening the windows wide; where possible hold some lessons outdoors (see the essay <a href="../essay-outdoor-school.html" hreflang="ru">“A school under the open sky”</a>); press for repairs to the ventilation; see that parents’ cars do not stand by the school with their engines running. And schools beside busy roads can plant dense hedges on the road side: studies show that they lower the concentration of particles in the schoolyard.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="protect">
+  <div style="max-width:820px;">
+    <div class="section-num">07</div>
+    <div class="disc-meta">what really helps</div>
+    <h2>How to <em>breathe cleaner air</em></h2>
+    <ul class="ar-list">
+      <li><b>Air rooms properly.</b> Short and wide: windows fully open for 5–10 minutes several times a day are better than a small pane left open all the time. On days of smog, and at rush hour near a road, air early in the morning or late in the evening.</li>
+      <li><b>A hood over the cooker.</b> Turn it on every time you cook, especially on a gas cooker and when frying; it is better if it takes the air outside and does not merely filter it.</li>
+      <li><b>A purifier with a HEPA filter.</b> It really does reduce fine particles. Its output (CADR, m³/h) should be about 10–12 times the area of the room in square metres. A simple home-made alternative is built from a fan and four good filters.</li>
+      <li><b>A respirator, not a medical mask.</b> In smoke from fires, FFP2/N95 respirators that fit tightly to the face give protection.</li>
+      <li><b>Fewer sources at home.</b> Do not smoke indoors, burn candles and incense less often, choose household chemicals without aerosols, keep the stove and gas heater in good order, install a carbon monoxide detector.</li>
+      <li><b>Fight damp.</b> Air the bathroom, dry laundry outside the living room or with airing, repair leaks.</li>
+    </ul>
+    <p>And on the scale of a city the best remedy is what we wrote about in the essay <a href="essay-sponge-city.html">“The city that drinks the rain”</a> and <a href="essay-clean-electricity.html">on clean electricity</a>: less burning of fuel, more public transport and trees, especially along roads and by schools.</p>
+  </div>
+</section>
+
+<section class="content-section" id="honest">
+  <div style="max-width:820px;">
+    <div class="section-num">08</div>
+    <div class="disc-meta">criticism of the topic</div>
+    <h2>An honest <em>look</em></h2>
+    <p><strong>House plants hardly clean the air.</strong> The popular myth rests on old experiments in small closed chambers. Recalculation for real flats showed that to match ordinary airing one would need between ten and a thousand plants per square metre. Plants please the eye but do not replace a window and a filter.</p>
+    <p><strong>Cheap sensors lie but are useful.</strong> Home particle meters often show inaccurate absolute figures, especially in high humidity. But they catch changes well: you can see particles rise after frying and fall after airing.</p>
+    <p><strong>Personal protection does not replace clean air for all.</strong> Not everyone can afford a purifier and a respirator, and pollution hits hardest those who live near factories and major roads. The solution lies in cutting emissions and not only in individual filters.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="outro">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <h2>Summary: <em>every breath matters</em></h2>
+    <p>We take more than twenty thousand breaths a day and pay attention to almost none of them. Polluted air is an invisible but very real threat to health. You can protect yourself from it at home, with airing, a hood, a filter and less smoke, and outdoors, by choosing your route and watching the quality index. But the main way is shared by all: less burning, more greenery and clean energy.</p>
+    <p style="margin-top:2rem;">Read also: <a href="essay-passive-cooling.html">Passive cooling: coolness without an air conditioner</a> · <a href="essay-heat-health.html">Heat and health</a> · <a href="essay-sponge-city.html">The city that drinks the rain</a> · <a href="essay-clean-electricity.html">Clean electricity</a> · <a href="essay-planetary-health.html">Human health is the health of the planet</a> · <a href="essay-forest-medicine.html">The forest as medicine: the healing power of nature</a></p>
+    <div class="sources">
+      <div class="src-title"><small>Sources</small>What the text is based on</div>
+      <ol class="src-list" id="src">
+        <li>WHO (2021). WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide.</li>
+        <li>WHO: Ambient (outdoor) air pollution; Household air pollution, fact sheets, mortality estimates.</li>
+        <li>U.S. EPA — AirNow: Air Quality Index (AQI) Basics; Guide to Air Cleaners in the Home.</li>
+        <li><span class="src-a">Cummings B. E., Waring M. S.</span> (2020). Potted plants do not improve indoor air quality: a review and analysis of reported VOC removal efficiencies. Journal of Exposure Science &amp; Environmental Epidemiology 30, 253–261.</li>
+        <li><span class="src-a">Lebel E. D. et al.</span> (2022). Methane and NOx emissions from natural gas stoves, cooktops, and ovens in residential homes. Environmental Science &amp; Technology 56, 2529–2539.</li>
+        <li>The federal project “Clean Air”: since 2019 within the national project “Ecology”, since 2025 within “Ecological Well-being” (Russia).</li>
+        <li><span class="src-a">Allen J. G. et al.</span> (2016). Associations of cognitive function scores with carbon dioxide, ventilation, and volatile organic compound exposures in office workers. Environmental Health Perspectives 124, 805–812.</li>
+        <li>U.S. EPA: Research on DIY Air Cleaners to Reduce Wildfire Smoke Indoors; instructions for building a Corsi–Rosenthal box.</li>
+        <li><span class="src-a">Fisk W. J.</span> (2017). The ventilation problem in schools: literature review. Indoor Air 27, 1039–1051.</li>
+        <li><span class="src-a">Abhijith K. V. et al.</span> (2017). Air pollution abatement performances of green infrastructure in open road and built-up street canyon environments – a review. Atmospheric Environment 162, 71–86.</li>
+      </ol>
+    </div>
+    <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
+      — the EcoConsciousness editors, Health section
+    </div>
+  </div>
+</section>
+
+<style>
+.ar-panel{background:var(--warm);border:1px solid rgba(74,124,89,.18);padding:1.6rem 1.4rem 1.1rem;margin:1.8rem 0;}
+.ar-sub{font-family:'Jost',sans-serif;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1rem;text-align:center;}
+.ar-cap{font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.08em;color:var(--sage-text,#6b8a70);text-align:center;margin-top:.9rem;line-height:1.6;}
+.ar-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.ar-list{list-style:none;padding:0;margin:1.2rem 0;}
+.ar-list li{padding:.7rem 0 .7rem 1.1rem;border-left:2px solid var(--fern);margin-bottom:.6rem;line-height:1.75;}
+.ar-rows{display:flex;flex-direction:column;gap:.65rem;}
+.ar-row{display:grid;grid-template-columns:200px 1fr 84px;align-items:center;gap:.9rem;}
+.ar-row-l{font-size:.85rem;color:var(--ink);line-height:1.35;}
+.ar-row-l small{display:block;color:var(--ink-light);font-size:.72rem;}
+.ar-row-b{background:rgba(74,124,89,.08);height:24px;border-radius:2px;overflow:hidden;}
+.ar-fill{height:100%;}
+.ar-row-v{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);text-align:right;}
+.ar-grid{display:grid;gap:.6rem;}
+.ar-g2{grid-template-columns:repeat(2,1fr);}.ar-g3{grid-template-columns:repeat(3,1fr);}.ar-g4{grid-template-columns:repeat(4,1fr);}
+.ar-card{background:var(--paper);border:1px solid rgba(74,124,89,.22);border-top:4px solid var(--c,#6ea87e);padding:.85rem .95rem;}
+.ar-card-n{font-family:'Cormorant Garamond',serif;font-size:1.7rem;line-height:1;color:var(--c,#4a7c59);}
+.ar-card-h{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin:.25rem 0 .3rem;line-height:1.25;}
+.ar-card-d{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card ul{margin:.2rem 0 0;padding-left:1.05rem;font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card li{margin-bottom:.25rem;}
+.ar-dark{background:#4a7c59;border-color:#4a7c59;}
+.ar-dark .ar-card-n{color:#d3e6d0;}.ar-dark .ar-card-h{color:#faf6ef;}.ar-dark .ar-card-d,.ar-dark ul{color:rgba(250,246,239,.85);}
+.ar-warn{background:#f3e5dc;border-color:rgba(122,79,46,.3);--c:#7a4f2e;}
+.ar-table{width:100%;border-collapse:collapse;font-size:.8rem;line-height:1.45;min-width:620px;}
+.ar-table th{font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);text-align:left;padding:.5rem .6rem;border-bottom:1px solid rgba(74,124,89,.3);font-weight:500;}
+.ar-table td{padding:.55rem .6rem;border-bottom:1px solid rgba(74,124,89,.12);color:var(--ink-light);vertical-align:top;}
+.ar-table td:first-child{color:var(--ink);font-weight:500;}
+.ar-table th,.ar-table td{overflow-wrap:normal;word-break:normal;}
+.ar-stack{display:flex;height:46px;border-radius:3px;overflow:hidden;font-family:'Jost',sans-serif;font-size:.74rem;color:#faf6ef;}
+.ar-stack>div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 .25rem;}
+.ar-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin-top:.7rem;font-size:.74rem;color:var(--ink-light);}
+.ar-legend span{display:inline-flex;align-items:center;gap:.4rem;}
+.ar-legend i{display:inline-block;width:12px;height:12px;}
+.ar-check{margin:0;padding-left:1.4rem;}
+.ar-check li{margin-bottom:.6rem;line-height:1.6;font-size:.9rem;color:var(--ink-light);}
+.ar-check b{color:var(--ink);font-weight:500;}
+.ar-months{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;}
+.ar-m{background:var(--paper);border:1px solid rgba(74,124,89,.2);border-top:4px solid var(--c,#6ea87e);padding:.6rem .65rem;font-size:.72rem;line-height:1.45;color:var(--ink-light);}
+.ar-m b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:500;color:var(--ink);margin-bottom:.15rem;}
+.ar-h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem;color:var(--ink);}
+@media(max-width:860px){ .ar-g4{grid-template-columns:repeat(2,1fr);} .ar-g3{grid-template-columns:repeat(2,1fr);} .ar-months{grid-template-columns:repeat(3,1fr);} }
+@media(max-width:700px){
+  .ar-scroll svg{min-width:620px;}
+  .ar-row{grid-template-columns:1fr 76px;}
+  .ar-row-l{grid-column:1 / -1;}
+  .ar-g2,.ar-g3,.ar-g4{grid-template-columns:1fr;}
+  .ar-months{grid-template-columns:repeat(2,1fr);}
+  .ar-stack{font-size:.62rem;}
+}
+</style>
+<section class="related"><div class="related-inner"><div class="related-label">Read on</div><div class="related-grid"><a href="essay-forest-medicine.html" class="related-card"><img class="card-thumb" src="../assets/img/forest-medicine-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">The forest as medicine: the healing power of nature</div></a><a href="essay-sponge-city.html" class="related-card"><img class="card-thumb" src="../assets/img/sponge-city-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">The city that drinks the rain</div></a><a href="essay-living-soil.html" class="related-card"><img class="card-thumb" src="../assets/img/living-soil-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">Soil is alive</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Texts</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">The Aral and the Zone</a><a href="place-curonian.html" class="gf-nav-link">The Curonian Spit</a><a href="place-kola.html" class="gf-nav-link">Monchegorsk and Nikel</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadsky</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin in Siberia</a><a href="term-shifting-baseline.html" class="gf-nav-link">Shifting baseline</a><a href="essay-place-based.html" class="gf-nav-link">Gary Snyder’s six questions</a><a href="term-hyperobject.html" class="gf-nav-link">Hyperobject</a><a href="term-conviviality.html" class="gf-nav-link">Conviviality</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgia</a><a href="essay-eco-anxiety.html" class="gf-nav-link">What happens to us</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Eco-anxiety in children</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Truth and ecology</a><a href="essay-consciousness-evolution.html" class="gf-nav-link">The evolution of consciousness</a><a href="essay-network-states.html" class="gf-nav-link">Network states</a><a href="essay-doughnut.html" class="gf-nav-link">Doughnut economics</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Where the dirt went</a><a href="essay-critical-minerals.html" class="gf-nav-link">Lithium and cobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Carbon markets</a><a href="term-commons.html" class="gf-nav-link">The commons</a><a href="essay-commons.html" class="gf-nav-link">Between state and market</a><a href="essay-greenwashing.html" class="gf-nav-link">Greenwashing</a><a href="essay-right-to-repair.html" class="gf-nav-link">The right to repair</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">A dispute about decoupling</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Raworth and the official</a><a href="essay-carbon-offsets.html" class="gf-nav-link">An honest offset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument or signboard</a><a href="revisions.html" class="gf-nav-link">What did not hold up</a><a href="revision-limits.html" class="gf-nav-link">The Limits to Growth</a><a href="revision-ehrlich.html" class="gf-nav-link">Paul Ehrlich’s Population Bomb</a><a href="revision-nuclear.html" class="gf-nav-link">The anti-nuclear movement</a><a href="revision-organic.html" class="gf-nav-link">Can organic farming feed the world?</a><a href="number-15.html" class="gf-nav-link">One and a half degrees</a><a href="number-third.html" class="gf-nav-link">A third of all food</a><a href="thing-tomato.html" class="gf-nav-link">Biography of a winter tomato</a><a href="thing-battery.html" class="gf-nav-link">Biography of an AA battery</a><a href="thing-server.html" class="gf-nav-link">Biography of a server rack</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biography of a jacket</a><a href="essay-building-technologies.html" class="gf-nav-link">What to build from and how</a><a href="number-embodied.html" class="gf-nav-link">The embodied energy of a house</a><a href="essay-small-house.html" class="gf-nav-link">The small house</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">A tiny house on wheels</a><a href="essay-yurt.html" class="gf-nav-link">The yurt</a><a href="essay-clay-earth.html" class="gf-nav-link">Clay and earth</a><a href="essay-wood-clt.html" class="gf-nav-link">Wood and CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Morning light</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modular house</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame house</a><a href="essay-passive-design.html" class="gf-nav-link">Passive design</a><a href="essay-cob.html" class="gf-nav-link">Cob</a><a href="essay-straw-bale.html" class="gf-nav-link">Straw bales</a><a href="essay-design-climate.html" class="gf-nav-link">Designing for the climate</a><a href="essay-passive-heating.html" class="gf-nav-link">Passive heating</a><a href="essay-passive-cooling.html" class="gf-nav-link">Passive cooling</a><a href="essay-hempcrete.html" class="gf-nav-link">Hempcrete</a><a href="essay-earth-shelter.html" class="gf-nav-link">Earth-sheltered house</a><a href="essay-earthship.html" class="gf-nav-link">Earthship</a><a href="essay-vernacular.html" class="gf-nav-link">Vernacular architecture</a><a href="essay-eco-technologies.html" class="gf-nav-link">Eco-technologies</a><a href="essay-renewable-energy.html" class="gf-nav-link">Home renewable energy</a><a href="essay-rooftop-solar.html" class="gf-nav-link">Solar panels on the roof</a><a href="essay-hot-water.html" class="gf-nav-link">Hot water</a><a href="essay-rainwater.html" class="gf-nav-link">Rainwater</a><a href="essay-water-saving.html" class="gf-nav-link">Saving water</a><a href="essay-water-wise-garden.html" class="gf-nav-link">A garden without extra water</a><a href="essay-construction-waste.html" class="gf-nav-link">Building without rubbish</a><a href="essay-heritage-buildings.html" class="gf-nav-link">The greenest building</a><a href="essay-keeling-curve.html" class="gf-nav-link">The Keeling Curve</a><a href="essay-carbon-cycle.html" class="gf-nav-link">The carbon cycle</a><a href="essay-emissions-map.html" class="gf-nav-link">The map of emissions</a><a href="essay-clean-electricity.html" class="gf-nav-link">Clean electricity</a><a href="essay-diet-carbon.html" class="gf-nav-link">The footprint of a plate</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtual water</a><a href="essay-bread.html" class="gf-nav-link">Bread</a><a href="essay-flight-carbon.html" class="gf-nav-link">The plane in the room</a><a href="essay-slow-travel.html" class="gf-nav-link">Thirty days in one place</a><a href="essay-carbon-budget.html" class="gf-nav-link">A personal carbon budget</a><a href="essay-seasonal-food.html" class="gf-nav-link">Food of season and place</a><a href="essay-trees-air.html" class="gf-nav-link">A tree made of air</a><a href="essay-trees-carbon.html" class="gf-nav-link">Trees: a living pump</a><a href="essay-mycorrhiza.html" class="gf-nav-link">How a forest works</a><a href="essay-forest-activism.html" class="gf-nav-link">Forest activism</a><a href="essay-planetary-health.html" class="gf-nav-link">Human health and the planet</a><a href="essay-heat-health.html" class="gf-nav-link">Heat and health</a><a href="essay-clean-air.html" class="gf-nav-link">The air we breathe</a><a href="essay-forest-medicine.html" class="gf-nav-link">The forest as medicine</a><a href="essay-sponge-city.html" class="gf-nav-link">The city that drinks the rain</a><a href="essay-living-soil.html" class="gf-nav-link">Soil is alive</a><a href="essay-compost-return.html" class="gf-nav-link">The arrow back</a><a href="essay-apartment-compost.html" class="gf-nav-link">Compost in a flat</a><a href="essay-dacha-compost.html" class="gf-nav-link">Compost at the country house</a><a href="glossary.html" class="gf-nav-link">Glossary</a><a href="method.html" class="gf-nav-link">How these texts are made</a><a href="lab-hyperobject-room.html" class="gf-nav-link">A hyperobject in one room</a><a href="lab-illich-benyus.html" class="gf-nav-link">Illich and Benyus</a><a href="lab-illich-social.html" class="gf-nav-link">Illich and the developer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">The aletheia of plastic</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Heidegger and the mall builder</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton versus Raworth</a><a href="lab-15min-city.html" class="gf-nav-link">A day in a 15-minute city</a><a href="lab-bateson-gpt.html" class="gf-nav-link">Bateson versus ChatGPT</a><a href="lab-benyus-engineer.html" class="gf-nav-link">Benyus and the oil engineer</a></div></div>
+      <div><div class="gf-col-title">Navigation</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Home</a>
+        <a href="about.html" class="gf-nav-link">About</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EcoConsciousness</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

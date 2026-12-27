@@ -2895,6 +2895,150 @@
    "ru": "деловая древесина",
    "question": "Potvrditi.",
    "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "topl[aeu] lej[aeu]",
+   "term": "topla leja",
+   "ru": "тёплая грядка",
+   "question": "Ustaljeno? („visoka topla leja“?)",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "termokomposter",
+   "term": "termokomposter",
+   "ru": "термокомпостер",
+   "question": "Koristi li se?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "skokuni",
+   "term": "skokuni",
+   "ru": "ногохвостки (Collembola)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "[Kk]upusna kila",
+   "term": "kupusna kila",
+   "ru": "кила капусты",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "test s dragušcem",
+   "term": "test s dragušcem",
+   "ru": "тест кресс-салата",
+   "question": "Razumljivo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "[Bb]ela slačica",
+   "term": "bela slačica",
+   "ru": "горчица белая",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "grahorica",
+   "term": "grahorica",
+   "ru": "вика",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "kvržičnim bakterijama",
+   "term": "kvržične bakterije",
+   "ru": "клубеньковые бактерии",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "bez prekopavanja",
+   "term": "povrtnjak bez prekopavanja",
+   "ru": "огород без перекопки (no-dig)",
+   "question": "Ustaljen izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "[Pp]rečišćivač",
+   "term": "prečišćivač vazduha",
+   "ru": "очиститель воздуха",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "Korsi–Rozentalov",
+   "term": "Korsi–Rozentalova kutija",
+   "ru": "куб Корси — Розенталя",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "[Zz]agušljivo",
+   "term": "zagušljivost",
+   "ru": "духота",
+   "question": "Prirodno za naslov?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "kućna ložišta",
+   "term": "kućna ložišta",
+   "ru": "частные печи",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "pufer tla",
+   "term": "toplotni pufer tla",
+   "ru": "буфер грунта",
+   "question": "Razumljivo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "krupnoblokovsk",
+   "term": "krupnoblokovska tehnologija",
+   "ru": "крупноблочная технология (lumpy)",
+   "question": "Postoji li bolji izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "[Gg]ranularnost",
+   "term": "granularnost",
+   "ru": "гранулярность",
+   "question": "Razumljivo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "ukrupnjavanj",
+   "term": "ukrupnjavanje",
+   "ru": "укрупнение (upscaling)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kompost na vikendici, vazduh, Earthship, ekotehnologije",
+   "find": "stop[aeu] učenja",
+   "term": "stopa učenja",
+   "ru": "скорость обучения (learning rate)",
+   "question": "Potvrditi.",
+   "answer": ""
   }
  ],
  "en": [
@@ -3792,6 +3936,38 @@
    "term": "ornamental grasses",
    "ru": "декоративные злаки",
    "question": "Usual term?",
+   "answer": ""
+  },
+  {
+   "group": "Added: country compost, air, Earthship, eco-technologies",
+   "find": "warm bed",
+   "term": "warm bed",
+   "ru": "тёплая грядка",
+   "question": "Or “hotbed”, “hügelkultur bed”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: country compost, air, Earthship, eco-technologies",
+   "find": "haulm",
+   "term": "haulm",
+   "ru": "ботва",
+   "question": "Too rare? “Plant tops”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: country compost, air, Earthship, eco-technologies",
+   "find": "lumpy",
+   "term": "lumpy",
+   "ru": "крупноблочная технология",
+   "question": "The term of Wilson et al.; clear?",
+   "answer": ""
+  },
+  {
+   "group": "Added: country compost, air, Earthship, eco-technologies",
+   "find": "scaling up",
+   "term": "scaling up",
+   "ru": "укрупнение",
+   "question": "Clear against “replication”?",
    "answer": ""
   }
  ]

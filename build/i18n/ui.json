@@ -118,7 +118,11 @@
    "essay-rainwater.html": "Rainwater",
    "essay-water-wise-garden.html": "A garden without extra water",
    "essay-water-saving.html": "Saving water",
-   "essay-renewable-energy.html": "Home renewable energy"
+   "essay-renewable-energy.html": "Home renewable energy",
+   "essay-dacha-compost.html": "Compost at the country house",
+   "essay-clean-air.html": "The air we breathe",
+   "essay-earthship.html": "Earthship",
+   "essay-eco-technologies.html": "Eco-technologies"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -215,7 +219,9 @@
      "essay-passive-cooling.html",
      "essay-hempcrete.html",
      "essay-earth-shelter.html",
+     "essay-earthship.html",
      "essay-vernacular.html",
+     "essay-eco-technologies.html",
      "essay-renewable-energy.html",
      "essay-rooftop-solar.html",
      "essay-hot-water.html",
@@ -259,11 +265,13 @@
      "essay-forest-activism.html",
      "essay-planetary-health.html",
      "essay-heat-health.html",
+     "essay-clean-air.html",
      "essay-forest-medicine.html",
      "essay-sponge-city.html",
      "essay-living-soil.html",
      "essay-compost-return.html",
-     "essay-apartment-compost.html"
+     "essay-apartment-compost.html",
+     "essay-dacha-compost.html"
     ]
    },
    {
@@ -411,7 +419,11 @@
    "essay-rainwater.html": "Kišnica",
    "essay-water-wise-garden.html": "Vrt bez viška vode",
    "essay-water-saving.html": "Ušteda vode",
-   "essay-renewable-energy.html": "Obnovljiva energija kuće"
+   "essay-renewable-energy.html": "Obnovljiva energija kuće",
+   "essay-dacha-compost.html": "Kompost na vikendici",
+   "essay-clean-air.html": "Vazduh koji dišemo",
+   "essay-earthship.html": "Earthship",
+   "essay-eco-technologies.html": "Ekotehnologije"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -508,7 +520,9 @@
      "essay-passive-cooling.html",
      "essay-hempcrete.html",
      "essay-earth-shelter.html",
+     "essay-earthship.html",
      "essay-vernacular.html",
+     "essay-eco-technologies.html",
      "essay-renewable-energy.html",
      "essay-rooftop-solar.html",
      "essay-hot-water.html",
@@ -552,11 +566,13 @@
      "essay-forest-activism.html",
      "essay-planetary-health.html",
      "essay-heat-health.html",
+     "essay-clean-air.html",
      "essay-forest-medicine.html",
      "essay-sponge-city.html",
      "essay-living-soil.html",
      "essay-compost-return.html",
-     "essay-apartment-compost.html"
+     "essay-apartment-compost.html",
+     "essay-dacha-compost.html"
     ]
    },
    {

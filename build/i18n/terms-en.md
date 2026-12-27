@@ -163,7 +163,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 70 | **keeping apples** | лёжкие яблоки | January potatoes, carrots, beetroot, cabbage, onions, pumpkin, **keeping apples**; sauerkraut, pickles, frozen berries ([essay-seasonal-food](https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html)) | Natural, or “storage apples”? |  |
 | 71 | **soaked apples** | мочёные яблоки | December stores from the cellar and freezer, sauerkraut, **soaked apples**, cranberries ([essay-seasonal-food](https://morgunkonstantin.github.io/ecology-v2/en/essay-seasonal-food.html)) | Clear, or “fermented apples”? |  |
 | 72 | **honest baseline** | честный сценарий | **honest baseline** ([essay-carbon-offsets](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-offsets.html)) | Natural next to “inflated baseline”? |  |
-| 73 | **central Russia** | средняя полоса | And shade and ventilation, which are seldom remembered in **central Russia**, have become important even for Moscow after the hot summer of 2010 and the heatwaves … ([essay-design-climate](https://morgunkonstantin.github.io/ecology-v2/en/essay-design-climate.html)) | Good equivalent? |  |
+| 73 | **central Russia** | средняя полоса | In **central Russia** the agent of late blight overwinters mainly in potato tubers and not in dried haulm. ([essay-dacha-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-dacha-compost.html)) | Good equivalent? |  |
 
 ## Added: ESG, a tree made of air, passive heating, hempcrete
 
@@ -238,3 +238,12 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 110 | **Sosnowsky’s hogweed** | борщевик Сосновского | **Sosnowsky’s hogweed**, for its part, spread from fields where it had been grown for silage since the late … ([essay-water-wise-garden](https://morgunkonstantin.github.io/ecology-v2/en/essay-water-wise-garden.html)) | Usual spelling? |  |
 | 111 | **header tank** | верхний бак | A **header tank**. ([essay-rainwater](https://morgunkonstantin.github.io/ecology-v2/en/essay-rainwater.html)) | Clear? |  |
 | 112 | **ornamental grasses** | декоративные злаки | … and in sheltered places), wormwood, catmint, yarrow, maiden pink, blue fescue and other **ornamental grasses**, poppy, flax, echinacea, shrubby cinquefoil, juniper, sea buckthorn, lilac, Siberian pea … ([essay-water-wise-garden](https://morgunkonstantin.github.io/ecology-v2/en/essay-water-wise-garden.html)) | Usual term? |  |
+
+## Added: country compost, air, Earthship, eco-technologies
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 113 | **warm bed** | тёплая грядка | … water: taps, showers, toilets and leaks · Compost at the country house: from a heap to a **warm bed** · Soil is alive: who works beneath our feet · Ecological anxiety in children: how to … ([essay-apartment-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-apartment-compost.html)) | Or “hotbed”, “hügelkultur bed”? |  |
+| 114 | **haulm** | ботва | In autumn bonfires of leaves and **haulm** burn at country houses, and in spring the same gardeners buy bags of peat and fertiliser. ([essay-dacha-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-dacha-compost.html)) | Too rare? “Plant tops”? |  |
+| 115 | **lumpy** | крупноблочная технология | A technology is **lumpy** if the unit is large, expensive and indivisible and growth is achieved by increasing its … ([essay-eco-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-technologies.html)) | The term of Wilson et al.; clear? |  |
+| 116 | **scaling up** | укрупнение | Topics Granularity · Learning curves · Replication versus **scaling up** ([essay-eco-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-technologies.html)) | Clear against “replication”? |  |
