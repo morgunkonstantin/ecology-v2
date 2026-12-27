@@ -180,7 +180,7 @@ Tekstovi su prevedeni s ruskog. Molimo vas da pogledate izraze u tabeli: da li z
 | Br. | Naš izbor | Original | U tekstu | Pitanje | Odgovor |
 |---|---|---|---|---|---|
 | 119 | **pojmovnik** | глоссарий | **Pojmovnik** ([glossary](https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html)) | Pojmovnik, rečnik pojmova ili glosar? |  |
-| 120 | **aletheia (Hajdeger)** | алетейя | 28 ključnih pojmova: **aletheia**, hiperobjekat, solastalgija, degrowth, biofilija i drugi, alati za precizno mišljenje. ([glossary](https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html)) | Ostaviti „aletheia“ ili pisati „aleteja“? Kako se menja kroz padeže? |  |
+| 120 | **aletheia (Hajdeger)** | алетейя | 31 ključni pojam: **aletheia**, hiperobjekat, solastalgija, degrowth, biofilija i drugi, alati za precizno mišljenje. ([glossary](https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html)) | Ostaviti „aletheia“ ili pisati „aleteja“? Kako se menja kroz padeže? |  |
 | 121 | **otelovljena kognicija** | воплощённое познание | … udžbenik ekologije Povezano sa Place-based education · Commons / Zajednička dobra · **Otelovljena kognicija** · Hiperobjekat ([glossary](https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html)) | Kognicija, spoznaja ili saznanje? |  |
 | 122 | **raspodeljeni um** | децентрализованный разум | **Raspodeljeni um**: broj tekstova 0 ([glossary](https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html)) | Raspodeljeni ili distribuirani um? |  |
 | 123 | **eksposom** | экспозом | Doprinos gena zdravlju procenjuje se na 10–30%, ostalo je **eksposom**. ([glossary](https://morgunkonstantin.github.io/ecology-v2/sr/glossary.html)) | Koristi li se ovaj oblik u srpskoj medicini? |  |
