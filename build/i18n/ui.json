@@ -51,7 +51,11 @@
    "essay-keeling-curve.html": "The Keeling Curve",
    "essay-carbon-cycle.html": "The carbon cycle",
    "essay-clean-electricity.html": "Clean electricity",
-   "essay-diet-carbon.html": "The footprint of a plate"
+   "essay-diet-carbon.html": "The footprint of a plate",
+   "essay-virtual-water.html": "Virtual water",
+   "essay-bread.html": "Bread",
+   "essay-flight-carbon.html": "The plane in the room",
+   "essay-emissions-map.html": "The map of emissions"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -130,8 +134,18 @@
     "pages": [
      "essay-keeling-curve.html",
      "essay-carbon-cycle.html",
-     "essay-clean-electricity.html",
-     "essay-diet-carbon.html"
+     "essay-emissions-map.html",
+     "essay-clean-electricity.html"
+    ]
+   },
+   {
+    "title": "The plate and the road",
+    "sub": "What we eat and how we travel: the two levers a person holds every day.",
+    "pages": [
+     "essay-diet-carbon.html",
+     "essay-virtual-water.html",
+     "essay-bread.html",
+     "essay-flight-carbon.html"
     ]
    }
   ],
@@ -191,7 +205,11 @@
    "essay-keeling-curve.html": "Kilingova kriva",
    "essay-carbon-cycle.html": "Kruženje ugljenika",
    "essay-clean-electricity.html": "Čista struja",
-   "essay-diet-carbon.html": "Trag tanjira"
+   "essay-diet-carbon.html": "Trag tanjira",
+   "essay-virtual-water.html": "Virtuelna voda",
+   "essay-bread.html": "Hleb",
+   "essay-flight-carbon.html": "Avion u sobi",
+   "essay-emissions-map.html": "Mapa emisija"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -270,8 +288,18 @@
     "pages": [
      "essay-keeling-curve.html",
      "essay-carbon-cycle.html",
-     "essay-clean-electricity.html",
-     "essay-diet-carbon.html"
+     "essay-emissions-map.html",
+     "essay-clean-electricity.html"
+    ]
+   },
+   {
+    "title": "Tanjir i put",
+    "sub": "Šta jedemo i kako putujemo: dve poluge koje su nam svakog dana u rukama.",
+    "pages": [
+     "essay-diet-carbon.html",
+     "essay-virtual-water.html",
+     "essay-bread.html",
+     "essay-flight-carbon.html"
     ]
    }
   ],

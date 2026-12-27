@@ -80,3 +80,11 @@ The texts were translated from Russian. Please look at the expressions below: do
 |---|---|---|---|---|---|
 | 33 | **one arrow too many** | одна лишняя стрелка | … thought: for millennia carbon went round in a circle, balancing itself, and people added **one arrow** to this circle, a flow of ancient carbon from under the ground into the air, with no … ([essay-carbon-cycle](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html)) | Clear and natural as a title? |  |
 | 34 | **the atom (= nuclear power)** | атом | … fossil fuel emits tens of times more than everything else, while sun, wind, water and **the atom crowd** close to zero. ([essay-clean-electricity](https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html)) | Old-fashioned? “Nuclear” in running text? |  |
+
+## Added: food, water, travel, the map of emissions
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 35 | **the plane in the room** | самолёт в комнате | This page is an honest conversation about the **plane in the room** and about what follows from it for someone who loves to travel. ([essay-flight-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-flight-carbon.html)) | Does the play on “the elephant in the room” come through? |  |
+| 36 | **thirsty crops** | водоёмкие культуры | The“middleman’s tax” (water in feed) · Trade in virtual water · **Thirsty crops** in dry lands · The Aral ([essay-virtual-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-virtual-water.html)) | Natural? |  |
+| 37 | **the middleman’s tax** | «налог посредника» | To eat plants directly means not paying this“**middleman’s tax**”. ([essay-diet-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html)) | Good, or “intermediary’s tax”? |  |

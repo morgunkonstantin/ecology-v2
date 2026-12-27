@@ -879,6 +879,70 @@
    "ru": "растительные обеды",
    "question": "Prirodno, ili „ručkovi bez mesa“?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Kk]iselo testo",
+   "term": "kiselo testo (starter i hleb)",
+   "ru": "закваска",
+   "question": "Treba li razlikovati „starter“ / „kvasnu maticu“ od samog testa?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Hh]ladno narastanje",
+   "term": "hladno / završno narastanje",
+   "ru": "холодная расстойка, расстойка",
+   "question": "Tako kažu pekari, ili „fermentacija u frižideru“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Vv]irtueln\\w+ vod",
+   "term": "virtuelna voda",
+   "ru": "виртуальная вода",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Vv]oden\\w+ trag",
+   "term": "vodeni trag",
+   "ru": "водный след",
+   "question": "„Vodeni“ ili „vodni“ otisak/trag?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Žž]edne kulture",
+   "term": "žedne kulture",
+   "ru": "водоёмкие культуры",
+   "question": "Prirodno u slobodnijem stilu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "sramota od letenja",
+   "term": "sramota od letenja (flygskam)",
+   "ru": "флюгскам, «стыдно летать»",
+   "question": "„Sramota“ ili „stid“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Aa]vion u sobi",
+   "term": "avion u sobi",
+   "ru": "самолёт в комнате",
+   "question": "Aluzija na „slona u sobi“: prepoznaje li se?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: hrana, voda, putovanja, mapa emisija",
+   "find": "[Mm]apa emisija",
+   "term": "mapa emisija",
+   "ru": "карта выбросов",
+   "question": "„Mapa“ ili „karta“?",
+   "answer": ""
   }
  ],
  "en": [
@@ -1152,6 +1216,30 @@
    "term": "the atom (= nuclear power)",
    "ru": "атом",
    "question": "Old-fashioned? “Nuclear” in running text?",
+   "answer": ""
+  },
+  {
+   "group": "Added: food, water, travel, the map of emissions",
+   "find": "plane in the room",
+   "term": "the plane in the room",
+   "ru": "самолёт в комнате",
+   "question": "Does the play on “the elephant in the room” come through?",
+   "answer": ""
+  },
+  {
+   "group": "Added: food, water, travel, the map of emissions",
+   "find": "[Tt]hirsty crops",
+   "term": "thirsty crops",
+   "ru": "водоёмкие культуры",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: food, water, travel, the map of emissions",
+   "find": "middleman’s tax",
+   "term": "the middleman’s tax",
+   "ru": "«налог посредника»",
+   "question": "Good, or “intermediary’s tax”?",
    "answer": ""
   }
  ]
