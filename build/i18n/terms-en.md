@@ -16,7 +16,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 6 | **zapovednik** | заповедник | A **zapovednik**, as first conceived, is protected because it does not need us. ([essay-zapovednik](https://morgunkonstantin.github.io/ecology-v2/en/essay-zapovednik.html)) | Kept as a Russian word with an explanation. Is that comfortable to read? |  |
+| 6 | **zapovednik** | заповедник | As a rule you cannot simply walk into a **zapovednik**, a strict nature reserve: most of its territory is closed to tourists, and visits are … ([essay-leave-no-trace](https://morgunkonstantin.github.io/ecology-v2/en/essay-leave-no-trace.html)) | Kept as a Russian word with an explanation. Is that comfortable to read? |  |
 | 7 | **industrial barren** | индустриальная пустошь | An **industrial barren** as the most studied site of its kind in the world. ([place-kola](https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html)) | Used in the scientific literature; is it clear to a general reader? |  |
 | 8 | **living matter** | живое вещество (Вернадский) | The biosphere as a product of life, **living matter** as a measurable quantity, Gaia compared with Vernadsky, and why the noosphere remains … ([essay-vernadsky](https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html)) | Standard in English translations of Vernadsky? |  |
 | 9 | **answer for the biosphere** | отвечать за биосферу | Gary Snyder, bioregionalism and place-based education: why you cannot **answer for the biosphere** without knowing where your tap water comes from. ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | “Answer for” or “take responsibility for”? |  |
@@ -247,3 +247,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 114 | **haulm** | ботва | In autumn bonfires of leaves and **haulm** burn at country houses, and in spring the same gardeners buy bags of peat and fertiliser. ([essay-dacha-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-dacha-compost.html)) | Too rare? “Plant tops”? |  |
 | 115 | **lumpy** | крупноблочная технология | A technology is **lumpy** if the unit is large, expensive and indivisible and growth is achieved by increasing its … ([essay-eco-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-technologies.html)) | The term of Wilson et al.; clear? |  |
 | 116 | **scaling up** | укрупнение | Topics Granularity · Learning curves · Replication versus **scaling up** ([essay-eco-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-technologies.html)) | Clear against “replication”? |  |
+
+## Added: holiday without a trace, outdoor school, reuse, rammed earth
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 117 | **school forestries** | школьные лесничества | … and Germany, Forest School and udeskole, the Russian tradition of young naturalists and **school forestries**, what research says about children’s eyesight, attention and stress, an outdoor lesson … ([essay-outdoor-school](https://morgunkonstantin.github.io/ecology-v2/en/essay-outdoor-school.html)) | Clear? |  |
+| 118 | **young naturalists** | юннаты | … of Denmark and Germany, Forest School and udeskole, the Russian tradition of **young naturalists** and school forestries, what research says about children’s eyesight, attention and … ([essay-outdoor-school](https://morgunkonstantin.github.io/ecology-v2/en/essay-outdoor-school.html)) | Clear? |  |
+| 119 | **Reused materials** | Вторичные материалы | The essay“**Reused materials**: the energy has already been spent” is about architecture made from them. ([essay-construction-waste](https://morgunkonstantin.github.io/ecology-v2/en/essay-construction-waste.html)) | Or “reclaimed”, “salvaged”? |  |
+| 120 | **dry thunderstorms** | сухие грозы | In summer forests are more often set alight by **dry thunderstorms**, but in spring and autumn the main culprit is people: according to Rosleskhoz, the … ([essay-leave-no-trace](https://morgunkonstantin.github.io/ecology-v2/en/essay-leave-no-trace.html)) | Usual term? |  |
+| 121 | **fire pit** | кострище | An A-frame with a glazed gable at dusk, a **fire pit** and wooden armchairs in front of it. ([essay-a-frame](https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html)) | Or “fire ring”? |  |

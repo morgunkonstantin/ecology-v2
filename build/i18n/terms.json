@@ -3039,6 +3039,142 @@
    "ru": "скорость обучения (learning rate)",
    "question": "Potvrditi.",
    "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "ne ostavljaj trag",
+   "term": "„ne ostavljaj trag“",
+   "ru": "Leave No Trace",
+   "question": "Postoji li ustaljen srpski naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "zgarišt",
+   "term": "zgarište",
+   "ru": "кострище",
+   "question": "Ili „ognjište“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "[Pp]linski rešo",
+   "term": "plinski rešo",
+   "ru": "газовая горелка (походная)",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "žrtvovani. proplanak",
+   "term": "„žrtvovani“ proplanak",
+   "ru": "«жертвенная» поляна (sacrifice site)",
+   "question": "Razumljivo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "kolotra[gz]",
+   "term": "kolotrag",
+   "ru": "колея",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "suve oluje s grmljavinom",
+   "term": "suve oluje s grmljavinom",
+   "ru": "сухие грозы",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "školsk[aei][^ ]* šumarij",
+   "term": "školska šumarija",
+   "ru": "школьное лесничество",
+   "question": "Razumljivo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "mladih prirodnjaka",
+   "term": "mladi prirodnjaci",
+   "ru": "юннаты",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "ekskurzion[ae] metod",
+   "term": "ekskurziona metoda",
+   "ru": "экскурсионный метод",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "petrovog krsta",
+   "term": "petrov krst",
+   "ru": "вороний глаз (Paris quadrifolia)",
+   "question": "Tačan naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "likovca",
+   "term": "likovac",
+   "ru": "волчеягодник (Daphne mezereum)",
+   "question": "Tačan naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "kratkovidost",
+   "term": "kratkovidost",
+   "ru": "близорукость",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "[Pp]onovo upotrebljen",
+   "term": "ponovo upotrebljeni materijal",
+   "ru": "вторичный материал (reclaimed)",
+   "question": "Prirodno? Dugačko je.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "oplat[aeiu]",
+   "term": "oplata",
+   "ru": "опалубка",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "tapijala",
+   "term": "tapijal",
+   "ru": "тапиаль",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "Koantero",
+   "term": "Fransoa Koantero",
+   "ru": "Франсуа Куантеро (Cointeraux)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: odmor bez traga, škola napolju, ponovna upotreba, nabijena zemlja",
+   "find": "[Rr]astavljanje umesto rušenja",
+   "term": "rastavljanje umesto rušenja",
+   "ru": "разборка вместо сноса",
+   "question": "Prirodno?",
+   "answer": ""
   }
  ],
  "en": [
@@ -3968,6 +4104,46 @@
    "term": "scaling up",
    "ru": "укрупнение",
    "question": "Clear against “replication”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: holiday without a trace, outdoor school, reuse, rammed earth",
+   "find": "school forestries",
+   "term": "school forestries",
+   "ru": "школьные лесничества",
+   "question": "Clear?",
+   "answer": ""
+  },
+  {
+   "group": "Added: holiday without a trace, outdoor school, reuse, rammed earth",
+   "find": "young naturalists",
+   "term": "young naturalists",
+   "ru": "юннаты",
+   "question": "Clear?",
+   "answer": ""
+  },
+  {
+   "group": "Added: holiday without a trace, outdoor school, reuse, rammed earth",
+   "find": "Reused materials",
+   "term": "Reused materials",
+   "ru": "Вторичные материалы",
+   "question": "Or “reclaimed”, “salvaged”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: holiday without a trace, outdoor school, reuse, rammed earth",
+   "find": "dry thunderstorms",
+   "term": "dry thunderstorms",
+   "ru": "сухие грозы",
+   "question": "Usual term?",
+   "answer": ""
+  },
+  {
+   "group": "Added: holiday without a trace, outdoor school, reuse, rammed earth",
+   "find": "fire pit",
+   "term": "fire pit",
+   "ru": "кострище",
+   "question": "Or “fire ring”?",
    "answer": ""
   }
  ]

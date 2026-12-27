@@ -122,7 +122,11 @@
    "essay-dacha-compost.html": "Compost at the country house",
    "essay-clean-air.html": "The air we breathe",
    "essay-earthship.html": "Earthship",
-   "essay-eco-technologies.html": "Eco-technologies"
+   "essay-eco-technologies.html": "Eco-technologies",
+   "essay-leave-no-trace.html": "A holiday without a trace",
+   "essay-outdoor-school.html": "A school under the open sky",
+   "essay-reclaimed.html": "Reused materials",
+   "essay-rammed-earth.html": "Rammed earth"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -208,6 +212,7 @@
      "essay-clay-earth.html",
      "essay-wood-clt.html",
      "essay-morning-light.html",
+     "essay-rammed-earth.html",
      "essay-earthbag.html",
      "essay-modular-prefab.html",
      "essay-a-frame.html",
@@ -229,6 +234,7 @@
      "essay-water-saving.html",
      "essay-water-wise-garden.html",
      "essay-construction-waste.html",
+     "essay-reclaimed.html",
      "essay-heritage-buildings.html"
     ]
    },
@@ -251,6 +257,7 @@
      "essay-bread.html",
      "essay-flight-carbon.html",
      "essay-slow-travel.html",
+     "essay-leave-no-trace.html",
      "essay-carbon-budget.html",
      "essay-seasonal-food.html"
     ]
@@ -263,6 +270,7 @@
      "essay-trees-carbon.html",
      "essay-mycorrhiza.html",
      "essay-forest-activism.html",
+     "essay-outdoor-school.html",
      "essay-planetary-health.html",
      "essay-heat-health.html",
      "essay-clean-air.html",
@@ -423,7 +431,11 @@
    "essay-dacha-compost.html": "Kompost na vikendici",
    "essay-clean-air.html": "Vazduh koji dišemo",
    "essay-earthship.html": "Earthship",
-   "essay-eco-technologies.html": "Ekotehnologije"
+   "essay-eco-technologies.html": "Ekotehnologije",
+   "essay-leave-no-trace.html": "Odmor bez traga",
+   "essay-outdoor-school.html": "Škola pod otvorenim nebom",
+   "essay-reclaimed.html": "Ponovo upotrebljeni materijali",
+   "essay-rammed-earth.html": "Nabijena zemlja"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -509,6 +521,7 @@
      "essay-clay-earth.html",
      "essay-wood-clt.html",
      "essay-morning-light.html",
+     "essay-rammed-earth.html",
      "essay-earthbag.html",
      "essay-modular-prefab.html",
      "essay-a-frame.html",
@@ -530,6 +543,7 @@
      "essay-water-saving.html",
      "essay-water-wise-garden.html",
      "essay-construction-waste.html",
+     "essay-reclaimed.html",
      "essay-heritage-buildings.html"
     ]
    },
@@ -552,6 +566,7 @@
      "essay-bread.html",
      "essay-flight-carbon.html",
      "essay-slow-travel.html",
+     "essay-leave-no-trace.html",
      "essay-carbon-budget.html",
      "essay-seasonal-food.html"
     ]
@@ -564,6 +579,7 @@
      "essay-trees-carbon.html",
      "essay-mycorrhiza.html",
      "essay-forest-activism.html",
+     "essay-outdoor-school.html",
      "essay-planetary-health.html",
      "essay-heat-health.html",
      "essay-clean-air.html",
