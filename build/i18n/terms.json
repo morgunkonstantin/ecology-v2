@@ -807,6 +807,78 @@
    "ru": "самый экологичный",
    "question": "Prihvatljiv superlativ, ili „ekološki najpovoljniji“?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "Kilingova kriva",
+   "term": "Kilingova kriva, Čarls Kiling",
+   "ru": "кривая Килинга",
+   "question": "Uobičajena transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Pp]onori",
+   "term": "ponor (ugljenika)",
+   "ru": "сток углерода (sink)",
+   "question": "„Ponor“ je ustaljeno; razumljivo širem čitaocu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Nn]eto nula",
+   "term": "neto nula",
+   "ru": "ноль нетто (net zero)",
+   "question": "Tako, „nulta neto emisija“ ili net zero?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Kk]ruženje ugljenika",
+   "term": "kruženje ugljenika / ciklus",
+   "ru": "круговорот углерода",
+   "question": "U naslovu „kruženje“, u tekstu „ciklus“: smeta li?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Dd]ekarbonizacija struje",
+   "term": "dekarbonizacija struje",
+   "ru": "обезуглеродить электричество",
+   "question": "Prirodno, ili „proizvodnje struje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "energetsk\\w+ isplativost\\w*",
+   "term": "energetska isplativost",
+   "ru": "энергетическая окупаемость (energy payback)",
+   "question": "Postoji li stručni izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Pp]romenljivost",
+   "term": "promenljivost",
+   "ru": "прерывистость (intermittency)",
+   "question": "Ili „intermitentnost“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "[Pp]reživar",
+   "term": "preživari",
+   "ru": "жвачные",
+   "question": "Ustaljeno; proverava se samo oblik „metan preživara“.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: klima u dijagramima",
+   "find": "nedeljama biljnih ručkova",
+   "term": "biljni ručkovi",
+   "ru": "растительные обеды",
+   "question": "Prirodno, ili „ručkovi bez mesa“?",
+   "answer": ""
   }
  ],
  "en": [
@@ -1064,6 +1136,22 @@
    "term": "what did not hold up",
    "ru": "что не подтвердилось",
    "question": "Natural as the name of a series?",
+   "answer": ""
+  },
+  {
+   "group": "Added: climate in four diagrams",
+   "find": "one arrow",
+   "term": "one arrow too many",
+   "ru": "одна лишняя стрелка",
+   "question": "Clear and natural as a title?",
+   "answer": ""
+  },
+  {
+   "group": "Added: climate in four diagrams",
+   "find": "the atom crowd",
+   "term": "the atom (= nuclear power)",
+   "ru": "атом",
+   "question": "Old-fashioned? “Nuclear” in running text?",
    "answer": ""
   }
  ]

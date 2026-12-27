@@ -47,7 +47,11 @@
    "number-embodied.html": "The embodied energy of a house",
    "essay-small-house.html": "The small house",
    "essay-right-to-repair.html": "The right to repair",
-   "essay-greenwashing.html": "Greenwashing"
+   "essay-greenwashing.html": "Greenwashing",
+   "essay-keeling-curve.html": "The Keeling Curve",
+   "essay-carbon-cycle.html": "The carbon cycle",
+   "essay-clean-electricity.html": "Clean electricity",
+   "essay-diet-carbon.html": "The footprint of a plate"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -119,6 +123,16 @@
      "essay-tiny-house-wheels.html",
      "essay-yurt.html"
     ]
+   },
+   {
+    "title": "Climate in four diagrams",
+    "sub": "How we know, why it builds up, and which levers weigh the most.",
+    "pages": [
+     "essay-keeling-curve.html",
+     "essay-carbon-cycle.html",
+     "essay-clean-electricity.html",
+     "essay-diet-carbon.html"
+    ]
    }
   ],
   "idea": "Idea",
@@ -173,7 +187,11 @@
    "number-embodied.html": "Ugrađena energija kuće",
    "essay-small-house.html": "Mala kuća",
    "essay-right-to-repair.html": "Pravo na popravku",
-   "essay-greenwashing.html": "Grinvošing"
+   "essay-greenwashing.html": "Grinvošing",
+   "essay-keeling-curve.html": "Kilingova kriva",
+   "essay-carbon-cycle.html": "Kruženje ugljenika",
+   "essay-clean-electricity.html": "Čista struja",
+   "essay-diet-carbon.html": "Trag tanjira"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -244,6 +262,16 @@
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
      "essay-yurt.html"
+    ]
+   },
+   {
+    "title": "Klima u četiri dijagrama",
+    "sub": "Kako znamo, zašto se gomila i koje su poluge najteže.",
+    "pages": [
+     "essay-keeling-curve.html",
+     "essay-carbon-cycle.html",
+     "essay-clean-electricity.html",
+     "essay-diet-carbon.html"
     ]
    }
   ],

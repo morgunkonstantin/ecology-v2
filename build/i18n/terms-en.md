@@ -6,7 +6,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 1 | **EcoConsciousness** | ЭкоСознание | A regular series of **EcoConsciousness**: forecasts and claims of the ecological movement that did not survive checking. ([revisions](https://morgunkonstantin.github.io/ecology-v2/en/revisions.html)) | Does the name read well, or does it sound like a wellness brand? |  |
+| 1 | **EcoConsciousness** | ЭкоСознание | — the **EcoConsciousness** editors, The Kitchen series · Food section ([essay-diet-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-diet-carbon.html)) | Does the name read well, or does it sound like a wellness brand? |  |
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
 | 3 | **What did not hold up** | рубрика «Что не подтвердилось» | A separate series, **What did not hold up**, examines forecasts and beliefs that did not survive contact with the data, including … ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
@@ -73,3 +73,10 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 30 | **the unbuilt metre** | непостроенный метр | Why the **unbuilt metre** is greener than any material, how design makes a small space roomy (Sarah Susanka’s … ([essay-small-house](https://morgunkonstantin.github.io/ecology-v2/en/essay-small-house.html)) | Clear that a square metre of floor is meant? |  |
 | 31 | **undefinable words** | неопределяемые слова | **Undefinable words** ([essay-greenwashing](https://morgunkonstantin.github.io/ecology-v2/en/essay-greenwashing.html)) | Or “words without a definition”? |  |
 | 32 | **what did not hold up** | что не подтвердилось | A separate series, **What did not hold up**, examines forecasts and beliefs that did not survive contact with the data, including … ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the name of a series? |  |
+
+## Added: climate in four diagrams
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 33 | **one arrow too many** | одна лишняя стрелка | … thought: for millennia carbon went round in a circle, balancing itself, and people added **one arrow** to this circle, a flow of ancient carbon from under the ground into the air, with no … ([essay-carbon-cycle](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-cycle.html)) | Clear and natural as a title? |  |
+| 34 | **the atom (= nuclear power)** | атом | … fossil fuel emits tens of times more than everything else, while sun, wind, water and **the atom crowd** close to zero. ([essay-clean-electricity](https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-electricity.html)) | Old-fashioned? “Nuclear” in running text? |  |
