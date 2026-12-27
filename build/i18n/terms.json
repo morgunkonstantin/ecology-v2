@@ -2607,6 +2607,158 @@
    "ru": "Ширли Хейс, Эдит Лайонс",
    "question": "Pravilna transkripcija?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "brezov dedek",
+   "term": "brezov dedek",
+   "ru": "подберёзовик (Leccinum scabrum)",
+   "question": "Tačan narodni naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "turčin",
+   "term": "turčin",
+   "ru": "подосиновик (Leccinum)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "slinavk",
+   "term": "slinavka",
+   "ru": "маслёнок (Suillus)",
+   "question": "Ili „vrganj slinavac“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "zeke",
+   "term": "zeke",
+   "ru": "сыроежки (Russula)",
+   "question": "Ili „golubače“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "[Hh]ife",
+   "term": "hife",
+   "ru": "гифы",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "šumskoj stelji",
+   "term": "šumska stelja",
+   "ru": "лесная подстилка",
+   "question": "Ili „šumska prostirka“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "Džastin Karst",
+   "term": "Džastin Karst",
+   "ru": "Жюстин Карст",
+   "question": "Pravilna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "razoravanja celine",
+   "term": "razoravanje celine",
+   "ru": "освоение целины",
+   "question": "Razumljivo, ili „ledine“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "[Kk]amenoj stepi",
+   "term": "Kamena stepa",
+   "ru": "Каменная степь",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "skokunci",
+   "term": "skokunci",
+   "ru": "ногохвостки (Collembola)",
+   "question": "Ustaljen naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "zelenišno đubrivo",
+   "term": "zelenišno đubrivo",
+   "ru": "сидераты",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "pokorica",
+   "term": "pokorica",
+   "ru": "почвенная корка",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "kapacitet adsorpcije",
+   "term": "kapacitet adsorpcije",
+   "ru": "ёмкость поглощения",
+   "question": "Stručni izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "[Tt]era preta",
+   "term": "tera preta",
+   "ru": "терра прета",
+   "question": "Transkripcija ili terra preta?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "[Kk]ompostabiln",
+   "term": "kompostabilno",
+   "ru": "компостируемое",
+   "question": "Ili „pogodno za kompostiranje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "tuš-ručica",
+   "term": "tuš-ručica",
+   "ru": "лейка душа",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "[Pp]linski grejač",
+   "term": "protočni plinski grejač",
+   "ru": "газовая колонка",
+   "question": "Ili „gasni bojler“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "perlatori",
+   "term": "perlatori",
+   "ru": "аэраторы",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mikoriza, zemljište, vraćanje materije, topla voda",
+   "find": "mešni ventil",
+   "term": "termostatski mešni ventil",
+   "ru": "термосмеситель",
+   "question": "Potvrditi.",
+   "answer": ""
   }
  ],
  "en": [
@@ -3416,6 +3568,54 @@
    "term": "short money / long money",
    "ru": "короткие / длинные деньги",
    "question": "Does the contrast read naturally?",
+   "answer": ""
+  },
+  {
+   "group": "Added: mycorrhiza, soil, the return of matter, hot water",
+   "find": "penny bun",
+   "term": "penny bun",
+   "ru": "белый гриб",
+   "question": "Or “cep / porcini”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: mycorrhiza, soil, the return of matter, hot water",
+   "find": "casts",
+   "term": "casts",
+   "ru": "копролиты",
+   "question": "Usual term for worm casts?",
+   "answer": ""
+  },
+  {
+   "group": "Added: mycorrhiza, soil, the return of matter, hot water",
+   "find": "least finished",
+   "term": "the least finished part",
+   "ru": "самая недостроенная часть",
+   "question": "Does the headline read naturally?",
+   "answer": ""
+  },
+  {
+   "group": "Added: mycorrhiza, soil, the return of matter, hot water",
+   "find": "district hot water",
+   "term": "district hot water",
+   "ru": "центральное горячее водоснабжение",
+   "question": "Clear to British readers?",
+   "answer": ""
+  },
+  {
+   "group": "Added: mycorrhiza, soil, the return of matter, hot water",
+   "find": "summer shutdown",
+   "term": "the summer shutdown",
+   "ru": "летнее отключение воды",
+   "question": "Clear without more context?",
+   "answer": ""
+  },
+  {
+   "group": "Added: mycorrhiza, soil, the return of matter, hot water",
+   "find": "low-flow shower head",
+   "term": "low-flow shower head",
+   "ru": "экономичная лейка",
+   "question": "Usual term?",
    "answer": ""
   }
  ]

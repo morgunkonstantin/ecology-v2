@@ -110,7 +110,11 @@
    "essay-rooftop-solar.html": "Solar panels on the roof",
    "essay-construction-waste.html": "Building without rubbish",
    "essay-apartment-compost.html": "Compost in a flat",
-   "essay-heritage-buildings.html": "The greenest building"
+   "essay-heritage-buildings.html": "The greenest building",
+   "essay-mycorrhiza.html": "How a forest works",
+   "essay-living-soil.html": "Soil is alive",
+   "essay-compost-return.html": "The arrow back",
+   "essay-hot-water.html": "Hot water"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -209,6 +213,7 @@
      "essay-earth-shelter.html",
      "essay-vernacular.html",
      "essay-rooftop-solar.html",
+     "essay-hot-water.html",
      "essay-construction-waste.html",
      "essay-heritage-buildings.html"
     ]
@@ -242,11 +247,14 @@
     "pages": [
      "essay-trees-air.html",
      "essay-trees-carbon.html",
+     "essay-mycorrhiza.html",
      "essay-forest-activism.html",
      "essay-planetary-health.html",
      "essay-heat-health.html",
      "essay-forest-medicine.html",
      "essay-sponge-city.html",
+     "essay-living-soil.html",
+     "essay-compost-return.html",
      "essay-apartment-compost.html"
     ]
    },
@@ -387,7 +395,11 @@
    "essay-rooftop-solar.html": "Solarni paneli na krovu",
    "essay-construction-waste.html": "Gradnja bez otpada",
    "essay-apartment-compost.html": "Kompost u stanu",
-   "essay-heritage-buildings.html": "Najzelenija kuća"
+   "essay-heritage-buildings.html": "Najzelenija kuća",
+   "essay-mycorrhiza.html": "Kako je uređena šuma",
+   "essay-living-soil.html": "Zemljište je živo",
+   "essay-compost-return.html": "Strelica unazad",
+   "essay-hot-water.html": "Topla voda"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -486,6 +498,7 @@
      "essay-earth-shelter.html",
      "essay-vernacular.html",
      "essay-rooftop-solar.html",
+     "essay-hot-water.html",
      "essay-construction-waste.html",
      "essay-heritage-buildings.html"
     ]
@@ -519,11 +532,14 @@
     "pages": [
      "essay-trees-air.html",
      "essay-trees-carbon.html",
+     "essay-mycorrhiza.html",
      "essay-forest-activism.html",
      "essay-planetary-health.html",
      "essay-heat-health.html",
      "essay-forest-medicine.html",
      "essay-sponge-city.html",
+     "essay-living-soil.html",
+     "essay-compost-return.html",
      "essay-apartment-compost.html"
     ]
    },

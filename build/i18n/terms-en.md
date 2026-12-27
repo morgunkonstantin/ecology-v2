@@ -93,7 +93,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 38 | **conviviality (as a glossary heading)** | конвивиальность | … houses that knew their climate · Designing for the climate · Passive cooling · **Conviviality** Related to Embodied energy · Degrowth · Conviviality · Radical monopoly ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Is the bare noun clear enough as a heading? |  |
+| 38 | **conviviality (as a glossary heading)** | конвивиальность | Themes The thermophilic phase · Methane in landfill · Terra preta · **Conviviality** ([essay-compost-return](https://morgunkonstantin.github.io/ecology-v2/en/essay-compost-return.html)) | Is the bare noun clear enough as a heading? |  |
 | 39 | **distributed mind** | децентрализованный разум | **Distributed mind**: texts 0 ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Or “extended mind”? The text is about Bateson, not Clark. |  |
 | 40 | **a concrete remainder** | конкретный остаток | **A concrete remainder** ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Does “remainder” work for what survives all objections? |  |
 | 41 | **a tax on the conscientious** | налог на совестливых | In this configuration moralising works as a **tax on the conscientious**. ([essay-slow-travel](https://morgunkonstantin.github.io/ecology-v2/en/essay-slow-travel.html)) | Natural? |  |
@@ -217,3 +217,14 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 99 | **cutting list** | карта раскроя | Draw up exact **cutting lists** before ordering. ([essay-construction-waste](https://morgunkonstantin.github.io/ecology-v2/en/essay-construction-waste.html)) | Usual term? |  |
 | 100 | **village churchyards** | погосты | In the Russian North, at Kizhi and other **village churchyards**, carpenters of the seventeenth and eighteenth centuries built churches whose log frames … ([essay-heritage-buildings](https://morgunkonstantin.github.io/ecology-v2/en/essay-heritage-buildings.html)) | Or keep “pogost”? |  |
 | 101 | **short money / long money** | короткие / длинные деньги | Part IV **Short money** versus long money ([essay-heritage-buildings](https://morgunkonstantin.github.io/ecology-v2/en/essay-heritage-buildings.html)) | Does the contrast read naturally? |  |
+
+## Added: mycorrhiza, soil, the return of matter, hot water
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 102 | **penny bun** | белый гриб | Fungi: **penny bun**, birch bolete, orange birch bolete, slippery jacks, chanterelles, fly agarics, … ([essay-mycorrhiza](https://morgunkonstantin.github.io/ecology-v2/en/essay-mycorrhiza.html)) | Or “cep / porcini”? |  |
+| 103 | **casts** | копролиты | mix the layers, make channels for water and air, turn litter into **casts**, crumbs of fertile earth ([essay-living-soil](https://morgunkonstantin.github.io/ecology-v2/en/essay-living-soil.html)) | Usual term for worm casts? |  |
+| 104 | **the least finished part** | самая недостроенная часть | In the essay“The arrow back” we wrote that the return of matter is the **least finished** part of any cycle. ([essay-apartment-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-apartment-compost.html)) | Does the headline read naturally? |  |
+| 105 | **district hot water** | центральное горячее водоснабжение | … the sun and a heat pump work in the Russian climate, what someone living in a flat with **district hot water** can do, and which simple habits save the most. ([essay-hot-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-hot-water.html)) | Clear to British readers? |  |
+| 106 | **the summer shutdown** | летнее отключение воды | The **summer shutdown**. ([essay-hot-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-hot-water.html)) | Clear without more context? |  |
+| 107 | **low-flow shower head** | экономичная лейка | Instantaneous gas heaters are sometimes temperamental with **low-flow shower heads** and with sun-warmed water: at a weak flow the burner cannot turn its flame down and goes … ([essay-hot-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-hot-water.html)) | Usual term? |  |
