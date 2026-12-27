@@ -10,7 +10,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
 | 3 | **What did not hold up** | рубрика «Что не подтвердилось» | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
-| 5 | **an honest look** | честный взгляд | … Where we are now A worked example Heating What a tonne weighs Big levers Your footprint **An honest look** Summary ([essay-carbon-budget](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html)) | Natural, or better “the weak points”, “caveats”? |  |
+| 5 | **an honest look** | честный взгляд | … ways Worms Bokashi The freezer What can go in If something is wrong Where to put it **An honest look** Summary ([essay-apartment-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-apartment-compost.html)) | Natural, or better “the weak points”, “caveats”? |  |
 
 ## Ecology
 
@@ -62,7 +62,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 27 | **changes the order of things** | число, которое всё меняет местами | … materials and types of house · The embodied energy of a house: a number that **changes the order of things** · Clay and earth as a building material · Earthbag: a house of bags filled with earth … ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | Natural in a title? |  |
+| 27 | **changes the order of things** | число, которое всё меняет местами | Read also: The embodied energy of a house: a number that **changes the order of things** · Reused materials: the energy has already been spent · The greenest building is the one … ([essay-construction-waste](https://morgunkonstantin.github.io/ecology-v2/en/essay-construction-waste.html)) | Natural in a title? |  |
 | 28 | **carbon spike** | углеродный всплеск | The **carbon spike** of demolition, the process emissions of cement, and the order of questions that is worth … ([number-embodied](https://morgunkonstantin.github.io/ecology-v2/en/number-embodied.html)) | Clear for a large one-off release from demolition? |  |
 | 29 | **a transition without a transition** | переход без перехода | What happens in a **transition without a transition** ([revision-organic](https://morgunkonstantin.github.io/ecology-v2/en/revision-organic.html)) | Does the wordplay work? |  |
 
@@ -206,3 +206,14 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 93 | **water squares** | водные площади | Rotterdam now has“**water squares**”: by day they are sports grounds and playgrounds, and in a downpour they fill with water … ([essay-sponge-city](https://morgunkonstantin.github.io/ecology-v2/en/essay-sponge-city.html)) | Clear? |  |
 | 94 | **a living pump** | живой насос | Trees: a **living pump** for carbon ([essay-trees-carbon](https://morgunkonstantin.github.io/ecology-v2/en/essay-trees-carbon.html)) | Does the headline read naturally? |  |
 | 95 | **the oil business** | нефтянка | Thirty years in the **oil business**: he has worked his way up from driller in Western Siberia to chief engineer. ([lab-benyus-engineer](https://morgunkonstantin.github.io/ecology-v2/en/lab-benyus-engineer.html)) | Right register for an engineer talking? |  |
+
+## Added: rooftop solar, construction waste, compost in a flat, old buildings
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 96 | **default electricity supplier** | гарантирующий поставщик | … connection has to be arranged with the network company and a contract signed with the **default electricity supplier**, and the meter must be able to record energy in both directions. ([essay-rooftop-solar](https://morgunkonstantin.github.io/ecology-v2/en/essay-rooftop-solar.html)) | Clear, or “supplier of last resort”? |  |
+| 97 | **vermicompost** | биогумус | … can and cannot go in, common problems and their solutions, where to put the finished **vermicompost**. ([essay-apartment-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-apartment-compost.html)) | Or “worm castings”? |  |
+| 98 | **plate scrapings** | остатки с тарелок | The methods can be combined: bokashi for volume and **plate scrapings**, worms for finished fertiliser ([essay-apartment-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-apartment-compost.html)) | Natural? |  |
+| 99 | **cutting list** | карта раскроя | Draw up exact **cutting lists** before ordering. ([essay-construction-waste](https://morgunkonstantin.github.io/ecology-v2/en/essay-construction-waste.html)) | Usual term? |  |
+| 100 | **village churchyards** | погосты | In the Russian North, at Kizhi and other **village churchyards**, carpenters of the seventeenth and eighteenth centuries built churches whose log frames … ([essay-heritage-buildings](https://morgunkonstantin.github.io/ecology-v2/en/essay-heritage-buildings.html)) | Or keep “pogost”? |  |
+| 101 | **short money / long money** | короткие / длинные деньги | Part IV **Short money** versus long money ([essay-heritage-buildings](https://morgunkonstantin.github.io/ecology-v2/en/essay-heritage-buildings.html)) | Does the contrast read naturally? |  |

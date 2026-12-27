@@ -2455,6 +2455,158 @@
    "ru": "археи",
    "question": "Potvrditi.",
    "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "[Mm]režni sistem",
+   "term": "mrežni sistem",
+   "ru": "сетевая солнечная система",
+   "question": "Ili „on-grid sistem“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "[Ss]tring invertor",
+   "term": "string invertor",
+   "ru": "стринговый инвертор",
+   "question": "Kako se kaže u struci?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "garantovanim snabdevačem",
+   "term": "garantovani snabdevač",
+   "ru": "гарантирующий поставщик",
+   "question": "Tačan pravni izraz u Srbiji?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "mikrogeneracij",
+   "term": "mikrogeneracija",
+   "ru": "микрогенерация",
+   "question": "Ili „kupac-proizvođač“ (prozjumer)?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "snegobran",
+   "term": "snegobran",
+   "ru": "снегозадержатель",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "salonit",
+   "term": "azbestcementne ploče (salonit)",
+   "ru": "шифер",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "krojne liste",
+   "term": "krojna lista",
+   "ru": "карта раскроя",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "procednih voda",
+   "term": "procedne vode",
+   "ru": "фильтрат свалок",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "otkupne stanice",
+   "term": "otkupna stanica",
+   "ru": "пункт приёма металлолома",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "[Vv]ermikomposter",
+   "term": "vermikomposter",
+   "ru": "вермикомпостер",
+   "question": "Ili „glistara“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "glistenjak",
+   "term": "glistenjak",
+   "ru": "биогумус",
+   "question": "Ustaljeno, ili „humus od glista“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "[Bb]okaši",
+   "term": "bokaši",
+   "ru": "бокаши",
+   "question": "Transkripcija i promena po padežima (bokašiju)?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "stelj[aeu]",
+   "term": "stelja",
+   "ru": "подстилка для червей",
+   "question": "Ili „prostirka“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "[Aa]daptive reuse",
+   "term": "adaptive reuse / prilagođena ponovna upotreba",
+   "ru": "адаптивное переиспользование",
+   "question": "Kako kažu arhitekte: „prenamena“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "usecima",
+   "term": "useci (brvnara)",
+   "ru": "врубки",
+   "question": "Tačan tesarski izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "konzervatorsk",
+   "term": "konzervatorska ograničenja",
+   "ru": "охранные ограничения",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "Karl Elefante",
+   "term": "Karl Elefante",
+   "ru": "Карл Элефанте",
+   "question": "Pravilna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "Colferajn",
+   "term": "Colferajn",
+   "ru": "Цольферайн",
+   "question": "Pravilna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: solarni paneli, građevinski otpad, kompost u stanu, stara zgrada",
+   "find": "Širli Hejz",
+   "term": "Širli Hejz, Idit Lajons",
+   "ru": "Ширли Хейс, Эдит Лайонс",
+   "question": "Pravilna transkripcija?",
+   "answer": ""
   }
  ],
  "en": [
@@ -3216,6 +3368,54 @@
    "term": "the oil business",
    "ru": "нефтянка",
    "question": "Right register for an engineer talking?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rooftop solar, construction waste, compost in a flat, old buildings",
+   "find": "default electricity supplier",
+   "term": "default electricity supplier",
+   "ru": "гарантирующий поставщик",
+   "question": "Clear, or “supplier of last resort”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rooftop solar, construction waste, compost in a flat, old buildings",
+   "find": "vermicompost",
+   "term": "vermicompost",
+   "ru": "биогумус",
+   "question": "Or “worm castings”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rooftop solar, construction waste, compost in a flat, old buildings",
+   "find": "plate scrapings",
+   "term": "plate scrapings",
+   "ru": "остатки с тарелок",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rooftop solar, construction waste, compost in a flat, old buildings",
+   "find": "cutting lists",
+   "term": "cutting list",
+   "ru": "карта раскроя",
+   "question": "Usual term?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rooftop solar, construction waste, compost in a flat, old buildings",
+   "find": "village churchyards",
+   "term": "village churchyards",
+   "ru": "погосты",
+   "question": "Or keep “pogost”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: rooftop solar, construction waste, compost in a flat, old buildings",
+   "find": "[Ss]hort money",
+   "term": "short money / long money",
+   "ru": "короткие / длинные деньги",
+   "question": "Does the contrast read naturally?",
    "answer": ""
   }
  ]

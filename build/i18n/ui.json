@@ -106,7 +106,11 @@
    "essay-sponge-city.html": "The city that drinks the rain",
    "essay-trees-carbon.html": "Trees: a living pump",
    "essay-earth-shelter.html": "Earth-sheltered house",
-   "lab-benyus-engineer.html": "Benyus and the oil engineer"
+   "lab-benyus-engineer.html": "Benyus and the oil engineer",
+   "essay-rooftop-solar.html": "Solar panels on the roof",
+   "essay-construction-waste.html": "Building without rubbish",
+   "essay-apartment-compost.html": "Compost in a flat",
+   "essay-heritage-buildings.html": "The greenest building"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -203,7 +207,10 @@
      "essay-passive-cooling.html",
      "essay-hempcrete.html",
      "essay-earth-shelter.html",
-     "essay-vernacular.html"
+     "essay-vernacular.html",
+     "essay-rooftop-solar.html",
+     "essay-construction-waste.html",
+     "essay-heritage-buildings.html"
     ]
    },
    {
@@ -239,7 +246,8 @@
      "essay-planetary-health.html",
      "essay-heat-health.html",
      "essay-forest-medicine.html",
-     "essay-sponge-city.html"
+     "essay-sponge-city.html",
+     "essay-apartment-compost.html"
     ]
    },
    {
@@ -375,7 +383,11 @@
    "essay-sponge-city.html": "Grad koji pije kišu",
    "essay-trees-carbon.html": "Drveće: živa pumpa",
    "essay-earth-shelter.html": "Ukopana kuća",
-   "lab-benyus-engineer.html": "Benjus i naftni inženjer"
+   "lab-benyus-engineer.html": "Benjus i naftni inženjer",
+   "essay-rooftop-solar.html": "Solarni paneli na krovu",
+   "essay-construction-waste.html": "Gradnja bez otpada",
+   "essay-apartment-compost.html": "Kompost u stanu",
+   "essay-heritage-buildings.html": "Najzelenija kuća"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -472,7 +484,10 @@
      "essay-passive-cooling.html",
      "essay-hempcrete.html",
      "essay-earth-shelter.html",
-     "essay-vernacular.html"
+     "essay-vernacular.html",
+     "essay-rooftop-solar.html",
+     "essay-construction-waste.html",
+     "essay-heritage-buildings.html"
     ]
    },
    {
@@ -508,7 +523,8 @@
      "essay-planetary-health.html",
      "essay-heat-health.html",
      "essay-forest-medicine.html",
-     "essay-sponge-city.html"
+     "essay-sponge-city.html",
+     "essay-apartment-compost.html"
     ]
    },
    {

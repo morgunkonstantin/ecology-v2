@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Sun, 27 Dec 2026 15:20:07 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 15:34:07 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -152,7 +152,7 @@
     <title>Возобновляемая энергия дома</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-renewable-energy.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-renewable-energy.html</guid>
-    <description>Какие домашние технологии возобновляемой энергии имеют смысл в российском климате: тепловые насосы, солнце, дрова, ветер и микро-ГЭС, микрогенерация до 15 кВт, автономные системы и правильный порядок шагов.</description>
+    <description>Какие домашние технологии возобновляемой энергии имеют смысл в российском климате: тепловые насосы, солнце, дрова, ветер и микро-ГЭС, микрогенерация, автономные системы и правильный порядок шагов.</description>
     <category>Эссе</category>
     <pubDate>Mon, 02 Nov 2026 09:00:00 +0000</pubDate>
   </item>
