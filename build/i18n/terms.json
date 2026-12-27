@@ -1255,6 +1255,118 @@
    "ru": "«Освобождение от школ»",
    "question": "Je li to naslov srpskog izdanja Iličeve knjige?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "[Uu]nakrsno lepljen",
+   "term": "unakrsno lepljeno drvo (CLT)",
+   "ru": "перекрёстно-клеёная древесина",
+   "question": "Unakrsno lepljeno ili unakrsno lamelirano drvo?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "[Ll]epljeno lamelirano drvo",
+   "term": "lepljeno lamelirano drvo",
+   "ru": "клеёный брус",
+   "question": "Ustaljen naziv u građevini?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "[Šš]um[ao]m? kojom se gazduje",
+   "term": "šuma kojom se gazduje",
+   "ru": "управляемый лес",
+   "question": "Gazdovana, uređena ili šuma kojom se gazduje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "prašuma",
+   "term": "krčenje prašuma",
+   "ru": "сведение первичных лесов",
+   "question": "Prašume ili primarne šume?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "[Cc]irkadijaln",
+   "term": "cirkadijalni ritmovi",
+   "ru": "циркадные ритмы",
+   "question": "Cirkadijalni ili cirkadni?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "suprahijazmatsko jedro",
+   "term": "suprahijazmatsko jedro",
+   "ru": "супрахиазматическое ядро",
+   "question": "Suprahijazmatsko ili suprahijazmatično?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "Hjuberman",
+   "term": "Endru Hjuberman",
+   "ru": "Эндрю Хуберман",
+   "question": "Hjuberman ili Huberman?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "priručnost",
+   "term": "priručnost",
+   "ru": "подручность",
+   "question": "Ustaljen prevod Hajdegerovog pojma Zuhandenheit?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "raskrivanj",
+   "term": "raskrivanje / skrivenost",
+   "ru": "раскрытие / сокрытость",
+   "question": "Raskrivanje ili otkrivanje? Neskrivenost ili ne-skrivenost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "aletheie",
+   "term": "aletheia, aletheie",
+   "ru": "алетейя",
+   "question": "Aletheia ili aleteja, i kako se menja po padežima?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "načinu bivstvovanja",
+   "term": "način bivstvovanja",
+   "ru": "способ бытия",
+   "question": "Bivstvovanje, bitak ili način bivanja?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "zamenik[a]? ministra",
+   "term": "zamenik ministra",
+   "ru": "замминистра",
+   "question": "Zamenik ministra ili državni sekretar? Reč je o ruskom ministarstvu.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "sektor potrebe",
+   "term": "sektor potrebe",
+   "ru": "сектор потребности",
+   "question": "Zvuči li prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: drvo, jutarnja svetlost, Ravort, aletheia",
+   "find": "instrument-tabl",
+   "term": "instrument-tabla",
+   "ru": "приборная панель",
+   "question": "Instrument-tabla ili kontrolna tabla?",
+   "answer": ""
   }
  ],
  "en": [
@@ -1664,6 +1776,38 @@
    "term": "the right to leave",
    "ru": "право на выход",
    "question": "Or “right to exit”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: wood, morning light, Raworth, aletheia",
+   "find": "un-concealed",
+   "term": "the un-concealed",
+   "ru": "не-сокрытое",
+   "question": "“Un-concealed” or “unconcealed”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: wood, morning light, Raworth, aletheia",
+   "find": "self-aletheia",
+   "term": "self-aletheia",
+   "ru": "самоалетейя",
+   "question": "Acceptable coinage?",
+   "answer": ""
+  },
+  {
+   "group": "Added: wood, morning light, Raworth, aletheia",
+   "find": "carbon deficit",
+   "term": "work at a carbon deficit",
+   "ru": "работать в минус по углероду",
+   "question": "Or simply “be carbon-negative”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: wood, morning light, Raworth, aletheia",
+   "find": "sector of need",
+   "term": "sector of need",
+   "ru": "сектор потребности",
+   "question": "Natural? “Area of need”?",
    "answer": ""
   }
  ]

@@ -117,3 +117,12 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 49 | **third leg of the therapeutic stool** | третья нога терапевтического треугольника | It is the **third leg** of the therapeutic stool, which was missing for a long time. ([essay-eco-anxiety](https://morgunkonstantin.github.io/ecology-v2/en/essay-eco-anxiety.html)) | Natural? |  |
 | 50 | **a tool that can be put down** | инструмент, который можно отложить | First: a convivial tool **can be put down** without destroying your life. ([lab-illich-social](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html)) | “Put down”, “set aside”? |  |
 | 51 | **the right to leave** | право на выход | If users produce the value, they should have the **right to leave** the tool with that value. ([lab-illich-social](https://morgunkonstantin.github.io/ecology-v2/en/lab-illich-social.html)) | Or “right to exit”? |  |
+
+## Added: wood, morning light, Raworth, aletheia
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 52 | **the un-concealed** | не-сокрытое | An ancient Greek word that literally means“the **un-concealed**”. ([lab-heidegger-plastic](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html)) | “Un-concealed” or “unconcealed”? |  |
+| 53 | **self-aletheia** | самоалетейя | The aletheia of plastic is always a **self-aletheia**. ([lab-heidegger-plastic](https://morgunkonstantin.github.io/ecology-v2/en/lab-heidegger-plastic.html)) | Acceptable coinage? |  |
+| 54 | **work at a carbon deficit** | работать в минус по углероду | Here wood has a trump card that neither concrete nor steel has: it can work at a **carbon deficit**. ([essay-wood-clt](https://morgunkonstantin.github.io/ecology-v2/en/essay-wood-clt.html)) | Or simply “be carbon-negative”? |  |
+| 55 | **sector of need** | сектор потребности | Raworth works in a language where the basic unit is the“**sector of need**”. ([lab-raworth-chinovnik](https://morgunkonstantin.github.io/ecology-v2/en/lab-raworth-chinovnik.html)) | Natural? “Area of need”? |  |

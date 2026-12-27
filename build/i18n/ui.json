@@ -70,7 +70,11 @@
    "essay-clay-earth.html": "Clay and earth",
    "essay-eco-anxiety.html": "What happens to us",
    "lab-degrowth-ecomodern.html": "A dispute about decoupling",
-   "lab-illich-social.html": "Illich and the developer"
+   "lab-illich-social.html": "Illich and the developer",
+   "essay-wood-clt.html": "Wood and CLT",
+   "essay-morning-light.html": "Morning light",
+   "lab-raworth-chinovnik.html": "Raworth and the official",
+   "lab-heidegger-plastic.html": "The aletheia of plastic"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -118,7 +122,8 @@
      "essay-commons.html",
      "essay-greenwashing.html",
      "essay-right-to-repair.html",
-     "lab-degrowth-ecomodern.html"
+     "lab-degrowth-ecomodern.html",
+     "lab-raworth-chinovnik.html"
     ]
    },
    {
@@ -139,14 +144,16 @@
    },
    {
     "title": "House and home",
-    "sub": "What a building costs the planet, and how much house a person needs.",
+    "sub": "What a building costs the planet, how much house a person needs, and how to let the morning in.",
     "pages": [
      "essay-building-technologies.html",
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
      "essay-yurt.html",
-     "essay-clay-earth.html"
+     "essay-clay-earth.html",
+     "essay-wood-clt.html",
+     "essay-morning-light.html"
     ]
    },
    {
@@ -172,19 +179,24 @@
    },
    {
     "title": "How this site thinks",
-    "sub": "Its vocabulary, its rules, and three experiments in applying them.",
+    "sub": "Its vocabulary, its rules, and four experiments in applying them.",
     "pages": [
      "glossary.html",
      "method.html",
      "lab-hyperobject-room.html",
      "lab-illich-benyus.html",
-     "lab-illich-social.html"
+     "lab-illich-social.html",
+     "lab-heidegger-plastic.html"
     ]
    }
   ],
   "idea": "Idea",
   "photo": "Photo viewer",
-  "cases": "Cases"
+  "cases": "Cases",
+  "css": {
+   "Наблюдение": "Observation",
+   "Гипотеза": "Hypothesis"
+  }
  },
  "sr": {
   "site": "EkoSvest",
@@ -257,7 +269,11 @@
    "essay-clay-earth.html": "Glina i zemlja",
    "essay-eco-anxiety.html": "Šta se događa s nama",
    "lab-degrowth-ecomodern.html": "Spor o razdvajanju",
-   "lab-illich-social.html": "Ilič i programer"
+   "lab-illich-social.html": "Ilič i programer",
+   "essay-wood-clt.html": "Drvo i CLT",
+   "essay-morning-light.html": "Jutarnja svetlost",
+   "lab-raworth-chinovnik.html": "Ravort i činovnik",
+   "lab-heidegger-plastic.html": "Aletheia plastike"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -305,7 +321,8 @@
      "essay-commons.html",
      "essay-greenwashing.html",
      "essay-right-to-repair.html",
-     "lab-degrowth-ecomodern.html"
+     "lab-degrowth-ecomodern.html",
+     "lab-raworth-chinovnik.html"
     ]
    },
    {
@@ -326,14 +343,16 @@
    },
    {
     "title": "Kuća i dom",
-    "sub": "Koliko zgrada košta planetu i koliko je kuće čoveku potrebno.",
+    "sub": "Koliko zgrada košta planetu, koliko je kuće čoveku potrebno i kako pustiti jutro unutra.",
     "pages": [
      "essay-building-technologies.html",
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
      "essay-yurt.html",
-     "essay-clay-earth.html"
+     "essay-clay-earth.html",
+     "essay-wood-clt.html",
+     "essay-morning-light.html"
     ]
    },
    {
@@ -359,18 +378,23 @@
    },
    {
     "title": "Kako ovaj sajt misli",
-    "sub": "Njegov rečnik, njegova pravila i tri ogleda njihove primene.",
+    "sub": "Njegov rečnik, njegova pravila i četiri ogleda njihove primene.",
     "pages": [
      "glossary.html",
      "method.html",
      "lab-hyperobject-room.html",
      "lab-illich-benyus.html",
-     "lab-illich-social.html"
+     "lab-illich-social.html",
+     "lab-heidegger-plastic.html"
     ]
    }
   ],
   "idea": "Ideja",
   "photo": "Pregled fotografije",
-  "cases": "Slučajevi"
+  "cases": "Slučajevi",
+  "css": {
+   "Наблюдение": "Zapažanje",
+   "Гипотеза": "Hipoteza"
+  }
  }
 }

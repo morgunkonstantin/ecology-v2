@@ -229,7 +229,10 @@ def related(lang, page):
 def styles_of(lang, src):
     css = "\n".join(re.findall(r"(?s)<style.*?</style>", src[:src.index("</head>")]))
     # подпись врезки задана прямо в стилях: content:'Идея'
-    return css.replace("content:'Идея'", "content:'%s'" % UI[lang]["idea"])
+    css = css.replace("content:'Идея'", "content:'%s'" % UI[lang]["idea"])
+    for ru, tr in UI[lang]["css"].items():
+        css = css.replace("content: '%s'" % ru, "content: '%s'" % tr)
+    return css
 
 
 def build_page(lang, page):
