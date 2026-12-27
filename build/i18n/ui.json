@@ -82,7 +82,11 @@
    "essay-truth-and-climate.html": "Truth and ecology",
    "essay-a-frame.html": "A-frame house",
    "essay-passive-design.html": "Passive design",
-   "lab-jacket-biography.html": "Biography of a jacket"
+   "lab-jacket-biography.html": "Biography of a jacket",
+   "lab-morton-raworth.html": "Morton versus Raworth",
+   "essay-carbon-budget.html": "A personal carbon budget",
+   "essay-cob.html": "Cob",
+   "essay-straw-bale.html": "Straw bales"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -168,7 +172,9 @@
      "essay-earthbag.html",
      "essay-modular-prefab.html",
      "essay-a-frame.html",
-     "essay-passive-design.html"
+     "essay-passive-design.html",
+     "essay-cob.html",
+     "essay-straw-bale.html"
     ]
    },
    {
@@ -183,18 +189,19 @@
    },
    {
     "title": "The plate and the road",
-    "sub": "What we eat and how we travel: the two levers a person holds every day.",
+    "sub": "What we eat, how we travel and how much one person can emit.",
     "pages": [
      "essay-diet-carbon.html",
      "essay-virtual-water.html",
      "essay-bread.html",
      "essay-flight-carbon.html",
-     "essay-slow-travel.html"
+     "essay-slow-travel.html",
+     "essay-carbon-budget.html"
     ]
    },
    {
     "title": "How this site thinks",
-    "sub": "Its vocabulary, its rules, and five experiments in applying them.",
+    "sub": "Its vocabulary, its rules, and six experiments in applying them.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -202,7 +209,8 @@
      "lab-illich-benyus.html",
      "lab-illich-social.html",
      "lab-heidegger-plastic.html",
-     "lab-heidegger-builder.html"
+     "lab-heidegger-builder.html",
+     "lab-morton-raworth.html"
     ]
    }
   ],
@@ -297,7 +305,11 @@
    "essay-truth-and-climate.html": "Istina i ekologija",
    "essay-a-frame.html": "A-frame kuća",
    "essay-passive-design.html": "Pasivni dizajn",
-   "lab-jacket-biography.html": "Biografija jakne"
+   "lab-jacket-biography.html": "Biografija jakne",
+   "lab-morton-raworth.html": "Morton protiv Ravort",
+   "essay-carbon-budget.html": "Lični ugljenični budžet",
+   "essay-cob.html": "Kob",
+   "essay-straw-bale.html": "Bale slame"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -383,7 +395,9 @@
      "essay-earthbag.html",
      "essay-modular-prefab.html",
      "essay-a-frame.html",
-     "essay-passive-design.html"
+     "essay-passive-design.html",
+     "essay-cob.html",
+     "essay-straw-bale.html"
     ]
    },
    {
@@ -398,18 +412,19 @@
    },
    {
     "title": "Tanjir i put",
-    "sub": "Šta jedemo i kako putujemo: dve poluge koje su nam svakog dana u rukama.",
+    "sub": "Šta jedemo, kako putujemo i koliko jedan čovek može da emituje.",
     "pages": [
      "essay-diet-carbon.html",
      "essay-virtual-water.html",
      "essay-bread.html",
      "essay-flight-carbon.html",
-     "essay-slow-travel.html"
+     "essay-slow-travel.html",
+     "essay-carbon-budget.html"
     ]
    },
    {
     "title": "Kako ovaj sajt misli",
-    "sub": "Njegov rečnik, njegova pravila i pet ogleda njihove primene.",
+    "sub": "Njegov rečnik, njegova pravila i šest ogleda njihove primene.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -417,7 +432,8 @@
      "lab-illich-benyus.html",
      "lab-illich-social.html",
      "lab-heidegger-plastic.html",
-     "lab-heidegger-builder.html"
+     "lab-heidegger-builder.html",
+     "lab-morton-raworth.html"
     ]
    }
   ],

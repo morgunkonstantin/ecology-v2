@@ -1591,6 +1591,134 @@
    "ru": "трассировка цепочки поставок",
    "question": "Praćenje ili sledljivost?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "četiri prozora",
+   "term": "četiri prozora",
+   "ru": "четыре окна (four lenses)",
+   "question": "Prozori, sočiva ili perspektive?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "gradsk[a-z]+ portret",
+   "term": "gradski portret",
+   "ru": "городской портрет",
+   "question": "Prirodno za „city portrait“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "[Nn]elokalnost",
+   "term": "nelokalnost",
+   "ru": "нелокальность",
+   "question": "Ustaljen filozofski termin?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "integritet biosfere",
+   "term": "integritet biosfere",
+   "ru": "целостность биосферы",
+   "question": "Integritet ili celovitost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "nove supstance",
+   "term": "nove supstance",
+   "ru": "новые вещества (novel entities)",
+   "question": "Ustaljen prevod u okviru planetarnih granica?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "međusektorski bilansi",
+   "term": "međusektorski bilansi",
+   "ru": "межотраслевые балансы",
+   "question": "Ili „input-output tabele“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "ugljeničn[a-z]+ budžet",
+   "term": "ugljenični budžet",
+   "ru": "углеродный бюджет",
+   "question": "Budžet ili bilans?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "ugljenični ofset",
+   "term": "ugljenični ofset",
+   "ru": "углеродный офсет",
+   "question": "Ofset, nadoknada ili kompenzacija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "toplana-elektrana",
+   "term": "toplana-elektrana",
+   "ru": "ТЭЦ",
+   "question": "Toplana-elektrana ili „termoelektrana-toplana“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "toplotna podstanica",
+   "term": "toplotna podstanica",
+   "ru": "тепловой пункт",
+   "question": "Ispravan naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "dihtovati",
+   "term": "dihtovati",
+   "ru": "уплотнить",
+   "question": "Previše razgovorno? „Zaptiti“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "[Ll]aka glina",
+   "term": "laka glina",
+   "ru": "лёгкий саман",
+   "question": "Prirodno za Leichtlehm / light clay?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "[Pp]rag ulaska",
+   "term": "prag ulaska",
+   "ru": "порог входа",
+   "question": "Prirodno, ili „ulazni prag“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "„nebraski“",
+   "term": "„nebraski“ noseći način",
+   "ru": "«небраскинская» схема",
+   "question": "Kako glasi pridev od Nebraska?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "ispuna skeleta",
+   "term": "ispuna skeleta",
+   "ru": "заполнение каркаса",
+   "question": "Ustaljen izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: Morton i Ravort, ugljenični budžet, kob, slama",
+   "find": "[Bb]ale slame",
+   "term": "bale slame",
+   "ru": "соломенные блоки",
+   "question": "Bale ili blokovi slame?",
+   "answer": ""
   }
  ],
  "en": [
@@ -2104,6 +2232,38 @@
    "term": "heat recovery",
    "ru": "рекуперация",
    "question": "Keep, or “heat-recovery ventilation”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: Morton and Raworth, carbon budget, cob, straw",
+   "find": "note in the margin",
+   "term": "A note in the margin",
+   "ru": "комментарий на полях",
+   "question": "Natural as a recurring label?",
+   "answer": ""
+  },
+  {
+   "group": "Added: Morton and Raworth, carbon budget, cob, straw",
+   "find": "light clay",
+   "term": "light clay",
+   "ru": "лёгкий саман",
+   "question": "“Light clay” or “light straw clay”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: Morton and Raworth, carbon budget, cob, straw",
+   "find": "filled frame",
+   "term": "filled frame",
+   "ru": "заполнение каркаса",
+   "question": "Or the trade term “infill”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: Morton and Raworth, carbon budget, cob, straw",
+   "find": "heating substation",
+   "term": "heating substation",
+   "ru": "тепловой пункт",
+   "question": "Clear to a reader without district heating?",
    "answer": ""
   }
  ]

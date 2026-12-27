@@ -10,7 +10,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
 | 3 | **What did not hold up** | рубрика «Что не подтвердилось» | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
-| 5 | **an honest look** | честный взгляд | What it is Scale By age What to say Hope Acting together At school When help is needed **An honest look** Summary ([essay-kids-eco-anxiety](https://morgunkonstantin.github.io/ecology-v2/en/essay-kids-eco-anxiety.html)) | Natural, or better “the weak points”, “caveats”? |  |
+| 5 | **an honest look** | честный взгляд | … Where we are now A worked example Heating What a tonne weighs Big levers Your footprint **An honest look** Summary ([essay-carbon-budget](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html)) | Natural, or better “the weak points”, “caveats”? |  |
 
 ## Ecology
 
@@ -145,3 +145,12 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 62 | **ridged hut** | двускатный шалаш | the ancient form of the **ridged hut** · the boom in holiday A-frames in the 1950s and 60s · the symbol of the“cabin in the … ([essay-a-frame](https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html)) | Natural for the ancient roof-to-the-ground shelter? |  |
 | 63 | **machinists** | швеи | The fabric is cut to patterns, and **machinists** assemble the jacket on a production line. ([lab-jacket-biography](https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html)) | British usage; acceptable for all readers, or “garment workers”? |  |
 | 64 | **heat recovery** | рекуперация | … insulated envelope, airtightness, windows as solar collectors, ventilation with **heat recovery**, under which the need for heating falls to about ten watts per square metre on the … ([essay-building-technologies](https://morgunkonstantin.github.io/ecology-v2/en/essay-building-technologies.html)) | Keep, or “heat-recovery ventilation”? |  |
+
+## Added: Morton and Raworth, carbon budget, cob, straw
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 65 | **A note in the margin** | комментарий на полях | A **note in the margin**. ([lab-morton-raworth](https://morgunkonstantin.github.io/ecology-v2/en/lab-morton-raworth.html)) | Natural as a recurring label? |  |
+| 66 | **light clay** | лёгкий саман | How heavy cob differs from **light clay** (mass versus insulation), why the cob houses of Devon live for five centuries, and the … ([essay-cob](https://morgunkonstantin.github.io/ecology-v2/en/essay-cob.html)) | “Light clay” or “light straw clay”? |  |
+| 67 | **filled frame** | заполнение каркаса | The load-bearing“Nebraska” method and the **filled frame**, a history since the 1890s, and the main enemy: water. ([essay-straw-bale](https://morgunkonstantin.github.io/ecology-v2/en/essay-straw-bale.html)) | Or the trade term “infill”? |  |
+| 68 | **heating substation** | тепловой пункт | The most effective things are done together: an automatic **heating substation** with weather control, insulation of the façade and roof during major repairs, a shared … ([essay-carbon-budget](https://morgunkonstantin.github.io/ecology-v2/en/essay-carbon-budget.html)) | Clear to a reader without district heating? |  |
