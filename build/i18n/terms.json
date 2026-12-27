@@ -1991,6 +1991,158 @@
    "ru": "карбонизация извести",
    "question": "Karbonizacija ili „karbonatizacija“?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "[Ss]amoautorsk",
+   "term": "samoautorski um",
+   "ru": "самоавторский ум (self-authoring mind)",
+   "question": "Postoji li ustaljen prevod Kiganovog termina?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "[Ss]amotransformišuć",
+   "term": "samotransformišući um",
+   "ru": "самотрансформирующийся ум",
+   "question": "Isto pitanje: ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "krug brige",
+   "term": "krug brige",
+   "ru": "круг заботы",
+   "question": "Prirodno, ili „krug staranja“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "Ciljevi unutrašnjeg razvoja",
+   "term": "Ciljevi unutrašnjeg razvoja",
+   "ru": "Цели внутреннего развития (IDG)",
+   "question": "Koristi li se u Srbiji neki drugi naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "Duhovno zaobilaženje",
+   "term": "duhovno zaobilaženje",
+   "ru": "духовный обход (spiritual bypassing)",
+   "question": "Ustaljen prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "strahopoštovanj",
+   "term": "strahopoštovanje",
+   "ru": "благоговение (awe)",
+   "question": "Ne zvuči li previše religiozno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "reznic",
+   "term": "reznica",
+   "ru": "черенок",
+   "question": "Reznica: jasno i neupućenima?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "stratifikacij",
+   "term": "stratifikacija",
+   "ru": "стратификация",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "plastenik",
+   "term": "plastenik",
+   "ru": "теплица",
+   "question": "Ovde je „plastenik“, a u „Kući-stakleniku“ „staklenik“: u redu?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "zakidanje",
+   "term": "zakidanje mladica",
+   "ru": "прищипка",
+   "question": "Ili „pinciranje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "[Pp]ajavac",
+   "term": "pajavac",
+   "ru": "клён ясенелистный",
+   "question": "Pajavac, negundovac ili jasenoliki javor?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "Mleč",
+   "term": "mleč (javor)",
+   "ru": "клён остролистный",
+   "question": "Je li pojašnjenje „javor“ potrebno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "od busena",
+   "term": "kuće od busena",
+   "ru": "дерновые дома",
+   "question": "Prirodno, ili „travnate kuće“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "vetrolov",
+   "term": "vetrolovi",
+   "ru": "ветроловы, бадгиры",
+   "question": "Ustaljen prevod za windcatcher?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "vernakularu",
+   "term": "vernakular",
+   "ru": "вернакуляр",
+   "question": "Prihvatljivo kao imenica?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "oplotna iscrpljenost",
+   "term": "toplotna iscrpljenost",
+   "ru": "тепловое истощение",
+   "question": "Medicinski ispravan naziv?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "hitnu pomoć: u Srbiji 194",
+   "term": "194 / 112",
+   "ru": "103 или 112",
+   "question": "Potvrditi brojeve hitne pomoći u Srbiji.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "tačke za rashlađivanje",
+   "term": "tačke za rashlađivanje",
+   "ru": "пункты охлаждения",
+   "question": "Kako ih zovu u srpskim gradovima?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: evolucija svesti, šumski aktivizam, vernakularna arhitektura, vrućina",
+   "find": "oplotno ostrvo",
+   "term": "toplotno ostrvo",
+   "ru": "остров тепла",
+   "question": "Potvrditi.",
+   "answer": ""
   }
  ],
  "en": [
@@ -2616,6 +2768,54 @@
    "term": "lime turns to stone",
    "ru": "известь каменеет",
    "question": "Natural for carbonation of lime?",
+   "answer": ""
+  },
+  {
+   "group": "Added: evolution of consciousness, forest activism, vernacular architecture, heat",
+   "find": "circle of care",
+   "term": "the circle of care",
+   "ru": "круг заботы",
+   "question": "Natural, or “circle of concern”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: evolution of consciousness, forest activism, vernacular architecture, heat",
+   "find": "grow cleverer faster than we grow up",
+   "term": "we grow cleverer faster than we grow up",
+   "ru": "мы умнеем быстрее, чем взрослеем",
+   "question": "Does the play on “grow” work?",
+   "answer": ""
+  },
+  {
+   "group": "Added: evolution of consciousness, forest activism, vernacular architecture, heat",
+   "find": "our own people",
+   "term": "“our own people”",
+   "ru": "«свои»",
+   "question": "Is the in-group sense clear?",
+   "answer": ""
+  },
+  {
+   "group": "Added: evolution of consciousness, forest activism, vernacular architecture, heat",
+   "find": "tree passport",
+   "term": "tree passport",
+   "ru": "паспорт дерева",
+   "question": "Natural for a school project?",
+   "answer": ""
+  },
+  {
+   "group": "Added: evolution of consciousness, forest activism, vernacular architecture, heat",
+   "find": "cooling centres",
+   "term": "cooling centres",
+   "ru": "пункты охлаждения",
+   "question": "“Cooling centres” or “cool spaces” for a British reader?",
+   "answer": ""
+  },
+  {
+   "group": "Added: evolution of consciousness, forest activism, vernacular architecture, heat",
+   "find": "box elder",
+   "term": "box elder",
+   "ru": "клён ясенелистный",
+   "question": "Or “ash-leaved maple”?",
    "answer": ""
   }
  ]

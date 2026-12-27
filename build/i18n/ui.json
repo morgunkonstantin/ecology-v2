@@ -94,7 +94,11 @@
    "essay-esg.html": "ESG: instrument or signboard",
    "essay-trees-air.html": "A tree made of air",
    "essay-passive-heating.html": "Passive heating",
-   "essay-hempcrete.html": "Hempcrete"
+   "essay-hempcrete.html": "Hempcrete",
+   "essay-consciousness-evolution.html": "The evolution of consciousness",
+   "essay-forest-activism.html": "Forest activism",
+   "essay-vernacular.html": "Vernacular architecture",
+   "essay-heat-health.html": "Heat and health"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -126,10 +130,10 @@
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
-     "essay-planetary-health.html",
      "essay-eco-anxiety.html",
      "essay-kids-eco-anxiety.html",
-     "essay-truth-and-climate.html"
+     "essay-truth-and-climate.html",
+     "essay-consciousness-evolution.html"
     ]
    },
    {
@@ -164,8 +168,7 @@
      "thing-tomato.html",
      "thing-battery.html",
      "thing-server.html",
-     "lab-jacket-biography.html",
-     "essay-trees-air.html"
+     "lab-jacket-biography.html"
     ]
    },
    {
@@ -188,7 +191,8 @@
      "essay-straw-bale.html",
      "essay-design-climate.html",
      "essay-passive-heating.html",
-     "essay-hempcrete.html"
+     "essay-hempcrete.html",
+     "essay-vernacular.html"
     ]
    },
    {
@@ -212,6 +216,16 @@
      "essay-slow-travel.html",
      "essay-carbon-budget.html",
      "essay-seasonal-food.html"
+    ]
+   },
+   {
+    "title": "Living things and us",
+    "sub": "What a tree is made of, how to grow one, and how our health depends on the world around us.",
+    "pages": [
+     "essay-trees-air.html",
+     "essay-forest-activism.html",
+     "essay-planetary-health.html",
+     "essay-heat-health.html"
     ]
    },
    {
@@ -333,7 +347,11 @@
    "essay-esg.html": "ESG: instrument ili izlog",
    "essay-trees-air.html": "Drvo od vazduha",
    "essay-passive-heating.html": "Pasivno grejanje",
-   "essay-hempcrete.html": "Konopljin beton"
+   "essay-hempcrete.html": "Konopljin beton",
+   "essay-consciousness-evolution.html": "Evolucija svesti",
+   "essay-forest-activism.html": "Šumski aktivizam",
+   "essay-vernacular.html": "Vernakularna arhitektura",
+   "essay-heat-health.html": "Vrućina i zdravlje"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -365,10 +383,10 @@
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
-     "essay-planetary-health.html",
      "essay-eco-anxiety.html",
      "essay-kids-eco-anxiety.html",
-     "essay-truth-and-climate.html"
+     "essay-truth-and-climate.html",
+     "essay-consciousness-evolution.html"
     ]
    },
    {
@@ -403,8 +421,7 @@
      "thing-tomato.html",
      "thing-battery.html",
      "thing-server.html",
-     "lab-jacket-biography.html",
-     "essay-trees-air.html"
+     "lab-jacket-biography.html"
     ]
    },
    {
@@ -427,7 +444,8 @@
      "essay-straw-bale.html",
      "essay-design-climate.html",
      "essay-passive-heating.html",
-     "essay-hempcrete.html"
+     "essay-hempcrete.html",
+     "essay-vernacular.html"
     ]
    },
    {
@@ -451,6 +469,16 @@
      "essay-slow-travel.html",
      "essay-carbon-budget.html",
      "essay-seasonal-food.html"
+    ]
+   },
+   {
+    "title": "Živi svet i mi",
+    "sub": "Od čega je drvo, kako ga odgajiti i koliko naše zdravlje zavisi od sveta oko nas.",
+    "pages": [
+     "essay-trees-air.html",
+     "essay-forest-activism.html",
+     "essay-planetary-health.html",
+     "essay-heat-health.html"
     ]
    },
    {
