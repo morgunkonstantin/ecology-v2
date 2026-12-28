@@ -432,6 +432,12 @@ def minutes(f):
     return max(3, round(len(re.sub(r"<[^>]+>", " ", body).split()) / 150))
 
 
+def minute_word(n):
+    if n % 10 == 1 and n % 100 != 11:
+        return "минута"
+    return "минуты" if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else "минут"
+
+
 def kind_of(f):
     m = META.get(f, {})
     if m.get("rubric"):
@@ -485,8 +491,8 @@ def build():
         out.append('    <h2>%s</h2>\n' % p["title"])
         out.append('    <div class="pt-prem">%s</div>\n' % p["premise"])
         out.append('    <p class="pt-intro">%s</p>\n' % p["intro"])
-        out.append('    <div class="pt-time">%d материалов · примерно %d минут</div>\n'
-                   % (len(p["steps"]), total))
+        out.append('    <div class="pt-time">%d материалов · примерно %d %s</div>\n'
+                   % (len(p["steps"]), total, minute_word(total)))
         for n, (f, why) in enumerate(p["steps"], 1):
             if not os.path.exists(f):
                 print("  нет файла:", f)

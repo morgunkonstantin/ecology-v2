@@ -1,0 +1,594 @@
+{
+ "en": {
+  "calc.html": [
+   [
+    "Сыр — неожиданно тяжёлая строка: 21 кг CO₂ на килограмм, втрое больше курицы.",
+    "Cheese is an unexpectedly heavy line: 21 kg CO₂ per kilogram, more than three times as much as chicken."
+   ],
+   [
+    "'ru-RU'",
+    "'en-GB'"
+   ],
+   [
+    "'Отопление'",
+    "'Heating'"
+   ],
+   [
+    "'Электричество'",
+    "'Electricity'"
+   ],
+   [
+    "'Машина'",
+    "'Car'"
+   ],
+   [
+    "'Транспорт'",
+    "'Transit'"
+   ],
+   [
+    "'Перелёты'",
+    "'Flights'"
+   ],
+   [
+    "'Еда'",
+    "'Food'"
+   ],
+   [
+    "'Вещи, услуги'",
+    "'Things, services'"
+   ],
+   [
+    "'',' т',1",
+    "'',' t',1"
+   ],
+   [
+    "'цель 2050'",
+    "'2050 target'"
+   ],
+   [
+    "вы · '+fmt(tot,1)+' т<",
+    "you · '+fmt(tot,1)+' t<"
+   ],
+   [
+    "утепление дома и окон, регулировка батарей, тепловой насос вместо котла —",
+    "insulating the house and windows, adjusting radiators, a heat pump instead of a boiler:"
+   ],
+   [
+    ">пассивное отопление<",
+    ">passive heating<"
+   ],
+   [
+    ">тепло, которое уходит в форточку<",
+    ">heat that goes out of the window<"
+   ],
+   [
+    "экономичная техника и свет, отказ от лишнего — а в своём доме",
+    "efficient appliances and lighting, dropping what is not needed, and in your own house"
+   ],
+   [
+    ">панели на крыше<",
+    ">panels on the roof<"
+   ],
+   [
+    "часть поездок — на общественном транспорте или велосипеде, попутчики; жизнь без своей машины в среднем снимает ≈ 2 т",
+    "some trips by public transport or bicycle, sharing rides; living without a car of your own saves ≈ 2 t on average"
+   ],
+   [
+    "это уже одна из самых чистых статей — её трогать не нужно",
+    "this is already one of the cleanest items; leave it as it is"
+   ],
+   [
+    "один дальний перелёт меньше — ≈ 1,7 т; поезд вместо самолёта, реже и дольше —",
+    "one long flight fewer means ≈ 1.7 t; the train instead of the plane, less often and for longer:"
+   ],
+   [
+    ">самолёт в комнате<",
+    ">the plane in the room<"
+   ],
+   [
+    "меньше говядины, баранины и сыра; бобовые вместо мяса пару раз в неделю —",
+    "less beef, lamb and cheese; pulses instead of meat a couple of times a week:"
+   ],
+   [
+    ">посчитать корзину<",
+    ">calculate your basket<"
+   ],
+   [
+    ">след тарелки<",
+    ">the footprint of a plate<"
+   ],
+   [
+    "реже покупать новое, чинить, брать подержанное —",
+    "buy new things less often, repair, get second-hand:"
+   ],
+   [
+    ">право на ремонт<",
+    ">the right to repair<"
+   ],
+   [
+    "fmt(r[1],1)+' т): '",
+    "fmt(r[1],1)+' t): '"
+   ],
+   [
+    "Ваши три самые большие статьи",
+    "Your three largest items"
+   ],
+   [
+    "И третий шаг из эссе: сделать что-то за пределами квартиры — утепление на собрании собственников, велодорожки, энергосбережение на работе. Он обычно даёт больше первых двух вместе.",
+    "And the third step from the essay: do something beyond your own flat, such as raising insulation at the owners’ meeting, cycle lanes, energy saving at work. It usually gives more than the first two together."
+   ],
+   [
+    "'Говядина'",
+    "'Beef'"
+   ],
+   [
+    "'Баранина'",
+    "'Lamb'"
+   ],
+   [
+    "'Свинина'",
+    "'Pork'"
+   ],
+   [
+    "'Курица'",
+    "'Chicken'"
+   ],
+   [
+    "'Рыба с фермы'",
+    "'Farmed fish'"
+   ],
+   [
+    "'Сыр'",
+    "'Cheese'"
+   ],
+   [
+    "'Молоко, л'",
+    "'Milk, l'"
+   ],
+   [
+    "'Яйца'",
+    "'Eggs'"
+   ],
+   [
+    "'Рис'",
+    "'Rice'"
+   ],
+   [
+    "'Хлеб'",
+    "'Bread'"
+   ],
+   [
+    "'Бобовые'",
+    "'Pulses'"
+   ],
+   [
+    "'Овощи'",
+    "'Vegetables'"
+   ],
+   [
+    "'Орехи'",
+    "'Nuts'"
+   ],
+   [
+    " кг CO₂",
+    " kg CO₂"
+   ],
+   [
+    " л воды",
+    " l of water"
+   ],
+   [
+    "' на кг<",
+    "' per kg<"
+   ],
+   [
+    "и ≈ <strong>'+fmt(wa)+' м³</strong> воды в год на человека — это '+fmt(wa*1000/365)+' литров в день",
+    "and ≈ <strong>'+fmt(wa)+' m³</strong> of water a year per person, or '+fmt(wa*1000/365)+' litres a day"
+   ],
+   [
+    "углерод, т · ",
+    "carbon, t · "
+   ],
+   [
+    ">вода, м³<",
+    ">water, m³<"
+   ],
+   [
+    "Если половину говядины заменить бобовыми, след станет меньше на <strong>",
+    "If half the beef is replaced with pulses, the footprint shrinks by <strong>"
+   ],
+   [
+    " т CO₂</strong> и <strong>",
+    " t CO₂</strong> and <strong>"
+   ],
+   [
+    " м³</strong> воды в год на человека.",
+    " m³</strong> of water a year per person."
+   ],
+   [
+    "«Местное» мало что меняет: транспорт — малая доля следа еды. Важнее, <em>что</em> лежит в корзине, чем <em>откуда</em> оно приехало.",
+    "“Local” changes little: transport is a small share of food’s footprint. <em>What</em> is in the basket matters more than <em>where</em> it came from."
+   ],
+   [
+    "Что это значит",
+    "What this means"
+   ],
+   [
+    "'Это '+fmt(100*yr/Math.max(use,1))+'% годового потребления дома; июнь даёт в 10–12 раз больше декабря.'",
+    "'This is '+fmt(100*yr/Math.max(use,1))+'% of the house’s annual consumption; June gives 10–12 times more than December.'"
+   ],
+   [
+    "'Станция стоит'",
+    "'Installation costs'"
+   ],
+   [
+    "'Тратите сразу'",
+    "'Used at once'"
+   ],
+   [
+    "'Отдаёте в сеть'",
+    "'Sold to the grid'"
+   ],
+   [
+    "'Экономия в первый год'",
+    "'Savings in the first year'"
+   ],
+   [
+    "'Окупаемость'",
+    "'Payback'"
+   ],
+   [
+    "(pay%10===1&&pay%100!==11?'год':(pay%10>=2&&pay%10<=4&&(pay%100<10||pay%100>=20)?'года':'лет'))",
+    "(pay===1?'year':'years')"
+   ],
+   [
+    "'больше 30 лет'",
+    "'more than 30 years'"
+   ],
+   [
+    "'Меньше выбросов'",
+    "'Emissions avoided'"
+   ],
+   [
+    "' т CO₂ в год'",
+    "' t CO₂ a year'"
+   ],
+   [
+    "' кВт·ч'",
+    "' kWh'"
+   ],
+   [
+    "При дешёвом сетевом тарифе станция окупается долго. Быстрее всего — там, где электричество дорогое или его нет: дача без сети, частые отключения, дизель-генератор.",
+    "With a cheap grid tariff the installation takes long to pay for itself. It is quickest where electricity is expensive or absent: an off-grid cottage, frequent outages, a diesel generator."
+   ],
+   [
+    "Каждый процент, потраченный сразу, стоит в '+fmt(tar/Math.max(sell,0.1),0)+(function(n){return n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?' раза':' раз'})(Math.round(tar/Math.max(sell,0.1)))+' дороже проданного: таймеры на стирку, посуду и бойлер днём, тепловой насос, электромобиль поднимают долю.",
+    "Every per cent used at once is worth '+fmt(tar/Math.max(sell,0.1),0)+' times as much as one sold: daytime timers for washing, dishes and the water heater, a heat pump or an electric car raise the share."
+   ],
+   [
+    "Зимой в средней полосе выработка почти исчезает — без сети или аккумулятора и генератора дом на одних панелях не проживёт.",
+    "In winter in central Russia output almost disappears; without the grid, or a battery and a generator, a house cannot live on panels alone."
+   ],
+   [
+    "На что смотреть",
+    "What to look at"
+   ]
+  ],
+  "places.html": [
+   [
+    "Материалы о месте ↓",
+    "Texts about this place ↓"
+   ]
+  ],
+  "paths.html": [
+   [
+    "· прочитано '+n+' из '+c.length",
+    "· read: '+n+' of '+c.length"
+   ],
+   [
+    "'+n+' из '+c.length",
+    "'+n+' of '+c.length"
+   ],
+   [
+    "' · прочитано ✓'",
+    "' · read ✓'"
+   ]
+  ]
+ },
+ "sr": {
+  "calc.html": [
+   [
+    "Сыр — неожиданно тяжёлая строка: 21 кг CO₂ на килограмм, втрое больше курицы.",
+    "Sir je neočekivano teška stavka: 21 kg CO₂ po kilogramu, više nego trostruko od piletine."
+   ],
+   [
+    "'ru-RU'",
+    "'sr-Latn-RS'"
+   ],
+   [
+    "'Отопление'",
+    "'Grejanje'"
+   ],
+   [
+    "'Электричество'",
+    "'Struja'"
+   ],
+   [
+    "'Машина'",
+    "'Automobil'"
+   ],
+   [
+    "'Транспорт'",
+    "'Javni prevoz'"
+   ],
+   [
+    "'Перелёты'",
+    "'Letovi'"
+   ],
+   [
+    "'Еда'",
+    "'Hrana'"
+   ],
+   [
+    "'Вещи, услуги'",
+    "'Stvari, usluge'"
+   ],
+   [
+    "'',' т',1",
+    "'',' t',1"
+   ],
+   [
+    "'цель 2050'",
+    "'cilj 2050'"
+   ],
+   [
+    "вы · '+fmt(tot,1)+' т<",
+    "vi · '+fmt(tot,1)+' t<"
+   ],
+   [
+    "утепление дома и окон, регулировка батарей, тепловой насос вместо котла —",
+    "izolacija kuće i prozora, podešavanje radijatora, toplotna pumpa umesto kotla:"
+   ],
+   [
+    ">пассивное отопление<",
+    ">pasivno grejanje<"
+   ],
+   [
+    ">тепло, которое уходит в форточку<",
+    ">toplota koja odlazi kroz prozor<"
+   ],
+   [
+    "экономичная техника и свет, отказ от лишнего — а в своём доме",
+    "štedljivi uređaji i osvetljenje, odricanje od suvišnog, a u sopstvenoj kući"
+   ],
+   [
+    ">панели на крыше<",
+    ">paneli na krovu<"
+   ],
+   [
+    "часть поездок — на общественном транспорте или велосипеде, попутчики; жизнь без своей машины в среднем снимает ≈ 2 т",
+    "deo vožnji javnim prevozom ili biciklom, deljenje vožnje; život bez sopstvenog automobila u proseku skida ≈ 2 t"
+   ],
+   [
+    "это уже одна из самых чистых статей — её трогать не нужно",
+    "to je već jedna od najčistijih stavki, ne treba je dirati"
+   ],
+   [
+    "один дальний перелёт меньше — ≈ 1,7 т; поезд вместо самолёта, реже и дольше —",
+    "jedan dalek let manje znači ≈ 1,7 t; voz umesto aviona, ređe i duže:"
+   ],
+   [
+    ">самолёт в комнате<",
+    ">avion u sobi<"
+   ],
+   [
+    "меньше говядины, баранины и сыра; бобовые вместо мяса пару раз в неделю —",
+    "manje govedine, jagnjetine i sira; mahunarke umesto mesa nekoliko puta nedeljno:"
+   ],
+   [
+    ">посчитать корзину<",
+    ">izračunajte korpu<"
+   ],
+   [
+    ">след тарелки<",
+    ">otisak tanjira<"
+   ],
+   [
+    "реже покупать новое, чинить, брать подержанное —",
+    "ređe kupovati novo, popravljati, uzimati polovno:"
+   ],
+   [
+    ">право на ремонт<",
+    ">pravo na popravku<"
+   ],
+   [
+    "fmt(r[1],1)+' т): '",
+    "fmt(r[1],1)+' t): '"
+   ],
+   [
+    "Ваши три самые большие статьи",
+    "Vaše tri najveće stavke"
+   ],
+   [
+    "И третий шаг из эссе: сделать что-то за пределами квартиры — утепление на собрании собственников, велодорожки, энергосбережение на работе. Он обычно даёт больше первых двух вместе.",
+    "I treći korak iz eseja: uraditi nešto izvan svog stana, na primer izolaciju zgrade na skupštini stanara, biciklističke staze, uštedu energije na poslu. On obično daje više nego prva dva zajedno."
+   ],
+   [
+    "'Говядина'",
+    "'Govedina'"
+   ],
+   [
+    "'Баранина'",
+    "'Jagnjetina'"
+   ],
+   [
+    "'Свинина'",
+    "'Svinjetina'"
+   ],
+   [
+    "'Курица'",
+    "'Piletina'"
+   ],
+   [
+    "'Рыба с фермы'",
+    "'Riba iz ribnjaka'"
+   ],
+   [
+    "'Сыр'",
+    "'Sir'"
+   ],
+   [
+    "'Молоко, л'",
+    "'Mleko, l'"
+   ],
+   [
+    "'Яйца'",
+    "'Jaja'"
+   ],
+   [
+    "'Рис'",
+    "'Pirinač'"
+   ],
+   [
+    "'Хлеб'",
+    "'Hleb'"
+   ],
+   [
+    "'Бобовые'",
+    "'Mahunarke'"
+   ],
+   [
+    "'Овощи'",
+    "'Povrće'"
+   ],
+   [
+    "'Орехи'",
+    "'Orašasti plodovi'"
+   ],
+   [
+    " кг CO₂",
+    " kg CO₂"
+   ],
+   [
+    " л воды",
+    " l vode"
+   ],
+   [
+    "' на кг<",
+    "' po kg<"
+   ],
+   [
+    "и ≈ <strong>'+fmt(wa)+' м³</strong> воды в год на человека — это '+fmt(wa*1000/365)+' литров в день",
+    "i ≈ <strong>'+fmt(wa)+' m³</strong> vode godišnje po osobi, dakle '+fmt(wa*1000/365)+' l dnevno"
+   ],
+   [
+    "углерод, т · ",
+    "ugljenik, t · "
+   ],
+   [
+    ">вода, м³<",
+    ">voda, m³<"
+   ],
+   [
+    "Если половину говядины заменить бобовыми, след станет меньше на <strong>",
+    "Ako se polovina govedine zameni mahunarkama, otisak se smanjuje za <strong>"
+   ],
+   [
+    " т CO₂</strong> и <strong>",
+    " t CO₂</strong> i <strong>"
+   ],
+   [
+    " м³</strong> воды в год на человека.",
+    " m³</strong> vode godišnje po osobi."
+   ],
+   [
+    "«Местное» мало что меняет: транспорт — малая доля следа еды. Важнее, <em>что</em> лежит в корзине, чем <em>откуда</em> оно приехало.",
+    "„Lokalno“ malo šta menja: prevoz je mali deo otiska hrane. Važnije je <em>šta</em> je u korpi nego <em>odakle</em> je stiglo."
+   ],
+   [
+    "Что это значит",
+    "Šta to znači"
+   ],
+   [
+    "'Это '+fmt(100*yr/Math.max(use,1))+'% годового потребления дома; июнь даёт в 10–12 раз больше декабря.'",
+    "'To je '+fmt(100*yr/Math.max(use,1))+'% godišnje potrošnje kuće; jun daje 10–12 puta više od decembra.'"
+   ],
+   [
+    "'Станция стоит'",
+    "'Cena elektrane'"
+   ],
+   [
+    "'Тратите сразу'",
+    "'Trošite odmah'"
+   ],
+   [
+    "'Отдаёте в сеть'",
+    "'Predajete mreži'"
+   ],
+   [
+    "'Экономия в первый год'",
+    "'Ušteda u prvoj godini'"
+   ],
+   [
+    "'Окупаемость'",
+    "'Isplati se za'"
+   ],
+   [
+    "(pay%10===1&&pay%100!==11?'год':(pay%10>=2&&pay%10<=4&&(pay%100<10||pay%100>=20)?'года':'лет'))",
+    "(pay%10===1&&pay%100!==11?'godinu':(pay%10>=2&&pay%10<=4&&(pay%100<10||pay%100>=20)?'godine':'godina'))"
+   ],
+   [
+    "'больше 30 лет'",
+    "'više od 30 godina'"
+   ],
+   [
+    "'Меньше выбросов'",
+    "'Manje emisija'"
+   ],
+   [
+    "' т CO₂ в год'",
+    "' t CO₂ godišnje'"
+   ],
+   [
+    "' кВт·ч'",
+    "' kWh'"
+   ],
+   [
+    "При дешёвом сетевом тарифе станция окупается долго. Быстрее всего — там, где электричество дорогое или его нет: дача без сети, частые отключения, дизель-генератор.",
+    "Uz jeftinu tarifu elektrana se dugo isplaćuje. Najbrže se isplati tamo gde je struja skupa ili je nema: vikendica bez mreže, česta isključenja, dizel-agregat."
+   ],
+   [
+    "Каждый процент, потраченный сразу, стоит в '+fmt(tar/Math.max(sell,0.1),0)+(function(n){return n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?' раза':' раз'})(Math.round(tar/Math.max(sell,0.1)))+' дороже проданного: таймеры на стирку, посуду и бойлер днём, тепловой насос, электромобиль поднимают долю.",
+    "Svaki procenat potrošen odmah vredi '+fmt(tar/Math.max(sell,0.1),0)+' puta više od prodatog: tajmeri za pranje veša, sudova i bojler danju, toplotna pumpa i električni automobil povećavaju taj deo."
+   ],
+   [
+    "Зимой в средней полосе выработка почти исчезает — без сети или аккумулятора и генератора дом на одних панелях не проживёт.",
+    "Zimi u srednjoj Rusiji proizvodnja skoro nestaje: bez mreže, ili baterije i agregata, kuća ne može da živi samo od panela."
+   ],
+   [
+    "На что смотреть",
+    "Na šta obratiti pažnju"
+   ]
+  ],
+  "places.html": [
+   [
+    "Материалы о месте ↓",
+    "Tekstovi o ovom mestu ↓"
+   ]
+  ],
+  "paths.html": [
+   [
+    "· прочитано '+n+' из '+c.length",
+    "· pročitano '+n+' od '+c.length"
+   ],
+   [
+    "'+n+' из '+c.length",
+    "'+n+' od '+c.length"
+   ],
+   [
+    "' · прочитано ✓'",
+    "' · pročitano ✓'"
+   ]
+  ]
+ }
+}

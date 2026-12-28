@@ -4255,6 +4255,174 @@
    "ru": "Ребята, нас опередили",
    "question": "Prirodno?",
    "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Čitalačke staze",
+   "term": "Čitalačke staze",
+   "ru": "Тропы чтения",
+   "question": "Prirodno kao naslov? Ili „Staze za čitanje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Registar imena",
+   "term": "Registar imena",
+   "ru": "Указатель имён",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "ruska linija",
+   "term": "ruska linija",
+   "ru": "русская линия (традиция мысли)",
+   "question": "Prirodno? Ili „ruska nit“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Kuća po meri klime",
+   "term": "Kuća po meri klime",
+   "ru": "Дом по климату",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "postav",
+   "term": "postav (Gestell)",
+   "ru": "постав (Хайдеггер)",
+   "question": "Ustaljen srpski prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "etike zemlje",
+   "term": "etika zemlje",
+   "ru": "земельная этика (land ethic)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "pristup sposobnosti",
+   "term": "pristup sposobnosti",
+   "ru": "подход возможностей (capability approach)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Almanah peščane oblasti",
+   "term": "„Almanah peščane oblasti“",
+   "ru": "«Альманах песчаного края» (Леопольд)",
+   "question": "Postoji li srpsko izdanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Mišljenje u sistemima",
+   "term": "„Mišljenje u sistemima“",
+   "ru": "«Азбука системного мышления» (Медоуз)",
+   "question": "Postoji li srpsko izdanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Nikolas Džordžesku-Regen",
+   "term": "Nikolas Džordžesku-Regen",
+   "ru": "Николас Джорджеску-Рёген",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Donela Medouz",
+   "term": "Donela Medouz",
+   "ru": "Донелла Медоуз",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Dženin Benjus",
+   "term": "Dženin Benjus",
+   "ru": "Дженин Бенюс",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Džulijan Sajmon",
+   "term": "Džulijan Sajmon",
+   "ru": "Джулиан Саймон",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Male Koreli",
+   "term": "Male Koreli",
+   "ru": "Малые Корелы",
+   "question": "Ili „Malije Koreli“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Kamena step",
+   "term": "Kamena step",
+   "ru": "Каменная степь",
+   "question": "Prevesti ili „Kamenaja step“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Crne zemlje",
+   "term": "Crne zemlje",
+   "ru": "Чёрные земли (Калмыкия)",
+   "question": "Prevesti ili ostaviti?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Oljhon",
+   "term": "Oljhon",
+   "ru": "Ольхон",
+   "question": "Ili „Olhon“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Oljokma",
+   "term": "Oljokma",
+   "ru": "Олёкма",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "jezerca",
+   "term": "jezerca",
+   "ru": "пруды (степные)",
+   "question": "Ili „ribnjaci“, „bare“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "gasna toplana-elektrana",
+   "term": "gasna toplana-elektrana",
+   "ru": "газовая ТЭЦ",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "na skupštini stanara",
+   "term": "skupština stanara",
+   "ru": "собрание собственников",
+   "question": "Potvrditi.",
+   "answer": ""
   }
  ],
  "en": [
@@ -5432,6 +5600,46 @@
    "term": "opening-up of the world",
    "ru": "размыкание мира",
    "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "Reading trails",
+   "term": "Reading trails",
+   "ru": "Тропы чтения",
+   "question": "Natural, or “Reading paths”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "the Russian line",
+   "term": "the Russian line",
+   "ru": "русская линия (традиция мысли)",
+   "question": "Clear? Or “the Russian thread”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "industrial barren",
+   "term": "industrial barren",
+   "ru": "техногенная пустошь",
+   "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "The Black Lands",
+   "term": "The Black Lands",
+   "ru": "Чёрные земли (Калмыкия)",
+   "question": "Or keep “Chyornye Zemli”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "Transbaikalia",
+   "term": "Transbaikalia",
+   "ru": "Забайкалье",
+   "question": "Confirm.",
    "answer": ""
   }
  ]

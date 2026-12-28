@@ -6,7 +6,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 1 | **EcoConsciousness** | ЭкоСознание | — the **EcoConsciousness** editors, the Symptom series · Psychology section ([essay-climate-anxiety-symptom](https://morgunkonstantin.github.io/ecology-v2/en/essay-climate-anxiety-symptom.html)) | Does the name read well, or does it sound like a wellness brand? |  |
+| 1 | **EcoConsciousness** | ЭкоСознание | Three calculations based on the figures in the **EcoConsciousness** essays: the carbon footprint of a way of life, the carbon and water in a food basket, … ([calc](https://morgunkonstantin.github.io/ecology-v2/en/calc.html)) | Does the name read well, or does it sound like a wellness brand? |  |
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
 | 3 | **What did not hold up** | рубрика «Что не подтвердилось» | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
@@ -313,3 +313,13 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 145 | **cosmological picture of the world** | космологическая картина мира | Nine milestones in the **cosmological picture of the world**, from the mythological cosmos with its firmament through heliocentrism, the infinite … ([essay-kosmologicheskaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-kosmologicheskaya-kartina-mira.html)) | Or “cosmological worldview”? |  |
 | 146 | **ripples** | рябь плотности | amplitude of the primordial density **ripples**: a number around 2 × 10⁻⁹, the square of the relative deviations, which are themselves … ([essay-standard-cosmology](https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html)) | Clear for density fluctuations? |  |
 | 147 | **opening-up of the world** | размыкание мира | In chronological order, as a continuous **opening-up of the world** in which every milestone moves humans away from the centre: from the middle of the … ([essay-kosmologicheskaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-kosmologicheskaya-kartina-mira.html)) | Natural? |  |
+
+## Added: index of names, reading trails, map of places and calculators
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 148 | **Reading trails** | Тропы чтения | **Reading trails** ([paths](https://morgunkonstantin.github.io/ecology-v2/en/paths.html)) | Natural, or “Reading paths”? |  |
+| 149 | **the Russian line** | русская линия (традиция мысли) | … and dependence, place as a textbook, how to count, where we were wrong, if you disagree, **the Russian line**, carbon from leaf to sky, a house to fit the climate, when you are anxious, the economy … ([paths](https://morgunkonstantin.github.io/ecology-v2/en/paths.html)) | Clear? Or “the Russian thread”? |  |
+| 150 | **industrial barren** | техногенная пустошь | An **industrial barren** as the most studied site of its kind in the world. ([place-kola](https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html)) | Confirm. |  |
+| 151 | **The Black Lands** | Чёрные земли (Калмыкия) | **The Black Lands**, Kalmykia ([places](https://morgunkonstantin.github.io/ecology-v2/en/places.html)) | Or keep “Chyornye Zemli”? |  |
+| 152 | **Transbaikalia** | Забайкалье | Siberia, Yakutia, **Transbaikalia**, the Urals and the Russian Far East have gone through such episodes almost every summer … ([essay-clean-air](https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-air.html)) | Confirm. |  |

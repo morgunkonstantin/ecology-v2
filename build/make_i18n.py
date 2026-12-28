@@ -26,6 +26,7 @@ import i18n_core as core  # noqa: E402
 from patch_pages import CSS_V, FONTS, JS_V  # noqa: E402
 
 META = json.load(open("build/pages.json", encoding="utf-8"))
+SCRIPTS = json.load(open("build/i18n/scripts.json", encoding="utf-8"))
 UI = json.load(open("build/i18n/ui.json", encoding="utf-8"))
 RU_LABEL = "Язык сайта"
 
@@ -235,6 +236,27 @@ def styles_of(lang, src):
     return css
 
 
+def translate_scripts(lang, page, tr, body, styles):
+    """Подписи внутри скриптов страницы: замены из build/i18n/scripts.json, данные карты мест — из перевода."""
+    m = re.search(r"window\.PLACES=(\{.*?\});", body, re.S)
+    if m:
+        bare = {re.sub(r"</?\d+>", "", k): re.sub(r"</?\d+>", "", v) for k, v in tr.items()}
+        data = json.loads(m.group(1))
+        for p in data.values():
+            for key in "nrtk":
+                p[key] = bare[p[key]]
+        body = (body[:m.start(1)] + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + body[m.end(1):])
+    for ru, new in SCRIPTS[lang].get(page, []):
+        if ru not in body and ru not in styles:
+            print("  ! %s/%s: в скрипте нет «%s»" % (lang, page, ru[:60]))
+        body, styles = body.replace(ru, new), styles.replace(ru, new)
+    if page in SCRIPTS[lang]:
+        for block in re.findall(r"(?s)<script(?![^>]*ld\+json).*?</script>", body):
+            for x in re.findall(r"[^'\"<>]*[А-Яа-яЁё][^'\"<>]*", re.sub(r"/\*.*?\*/", "", block, flags=re.S)):
+                print("  ! %s/%s: в скрипте остался русский текст: %s" % (lang, page, x[:80]))
+    return body, styles
+
+
 def build_page(lang, page):
     src = open(page, encoding="utf-8").read()
     tr, ui, info = load(lang, page), UI[lang], META[page]
@@ -250,7 +272,10 @@ def build_page(lang, page):
     for ru, new in ui["small"].items():
         src = src.replace('role="img" aria-label="%s"' % ru, 'role="img" aria-label="%s"' % new)
         src = src.replace('content:"%s"' % ru, 'content:"%s"' % new)
-    body = relink(core.walk(core.main_part(src), lambda x: tr[x]), lang, page)
+    body = core.walk(core.main_part(src), lambda x: tr[x])
+    styles = styles_of(lang, src)
+    body, styles = translate_scripts(lang, page, tr, body, styles)
+    body = relink(body, lang, page)
     if lang == "en":  # десятичный знак в подписях диаграмм
         # Десятичные запятые в видимом тексте (не в разметке и стилях); 1,000 — тысячи, их не трогаем
         body = ''.join(
@@ -262,7 +287,7 @@ def build_page(lang, page):
              '<span class="bc-current">%s</span></nav>' % (ui["crumbs"], ui["home"], e(title)))
     tail = related(lang, page) if info["kind"] == "article" or page == "revisions.html" else ""
     out = (head(lang, page, title, tr[info["description"]],
-                tr.get(info.get("og_image_alt"), ui["site_title"]), styles_of(lang, src))
+                tr.get(info.get("og_image_alt"), ui["site_title"]), styles)
            + top + '<main id="content" tabindex="-1">\n' + crumb + body + tail + "\n</main>" + foot)
     write("%s/%s" % (lang, page), out)
     return True

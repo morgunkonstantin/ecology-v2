@@ -31,7 +31,11 @@
    "revisions": "Series",
    "glossary": "About the site",
    "method": "About the site",
-   "lab-": "Laboratory"
+   "lab-": "Laboratory",
+   "paths": "Routes",
+   "thinkers": "Reference",
+   "places": "Map",
+   "calc": "Calculators"
   },
   "short": {
    "essay-aral-zone.html": "The Aral and the Zone",
@@ -342,6 +346,16 @@
      "lab-bateson-gpt.html",
      "lab-benyus-engineer.html"
     ]
+   },
+   {
+    "title": "Find your way",
+    "sub": "Routes through the texts, the people behind them, the places they describe, and numbers for your own life.",
+    "pages": [
+     "paths.html",
+     "thinkers.html",
+     "places.html",
+     "calc.html"
+    ]
    }
   ],
   "idea": "Idea",
@@ -391,7 +405,11 @@
    "revisions": "Serija",
    "glossary": "O sajtu",
    "method": "O sajtu",
-   "lab-": "Laboratorija"
+   "lab-": "Laboratorija",
+   "paths": "Rute",
+   "thinkers": "Priručnik",
+   "places": "Mapa",
+   "calc": "Kalkulatori"
   },
   "short": {
    "essay-aral-zone.html": "Aral i Zona",
@@ -701,6 +719,16 @@
      "lab-15min-city.html",
      "lab-bateson-gpt.html",
      "lab-benyus-engineer.html"
+    ]
+   },
+   {
+    "title": "Kako se snaći",
+    "sub": "Rute kroz tekstove, ljudi koji stoje iza njih, mesta o kojima govore i brojevi za vaš život.",
+    "pages": [
+     "paths.html",
+     "thinkers.html",
+     "places.html",
+     "calc.html"
     ]
    }
   ],

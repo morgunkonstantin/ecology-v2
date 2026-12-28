@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../calc.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculators — EcoConsciousness</title>
+  <meta name="description" content="Three calculations based on the figures in the EcoConsciousness essays: the carbon footprint of a way of life, the carbon and water in a food basket, and the output and payback of rooftop solar panels in Russian cities.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/calc.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/calc.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/calc.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/calc.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/calc.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Calculators">
+  <meta property="og:description" content="Three calculations based on the figures in the EcoConsciousness essays: the carbon footprint of a way of life, the carbon and water in a food basket, and the output and payback of rooftop solar panels in Russian cities.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/calc.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EcoConsciousness — ecology as a way of seeing">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:11rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.hero-mark{display:flex;align-items:center;gap:1.2rem;margin-bottom:3rem;}
+.hero-mark svg{width:56px;height:56px;}
+.hero-mark-text{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--ink);}
+.hero-mark-text span{color:var(--moss);font-style:italic;}
+.hero-tag{display:inline-flex;align-items:center;gap:0.6rem;font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--moss);margin-bottom:2rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,5.5vw,4.6rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:2.5rem;max-width:900px;}
+.hero h1 em{font-style:italic;color:var(--moss);}
+.hero-lead{font-family:'Cormorant Garamond',serif;font-size:1.3rem;line-height:1.7;color:var(--ink-light);max-width:720px;font-style:italic;}
+.section{padding:5rem 4rem;max-width:1100px;margin:0 auto;border-top:1px solid rgba(74,124,89,0.15);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,0.15);max-width:200px;}
+.section-label-tag{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--moss);}
+.section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:2rem;}
+.section h2 em{font-style:italic;color:var(--moss);}
+.section p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.85;color:var(--ink);margin-bottom:1.3rem;}
+.section p:last-child{margin-bottom:0;}
+.two-columns{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(74,124,89,0.18);margin:2.5rem 0;}
+.column{background:var(--paper);padding:2.5rem 2rem;}
+.column-label{font-family:'Cormorant Garamond',serif;font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;margin-bottom:1.5rem;}
+.column.do .column-label{color:var(--moss);}
+.column.dont .column-label{color:var(--clay);}
+.column ul{list-style:none;}
+.column li{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.55;color:var(--ink);padding:0.7rem 0;border-bottom:1px solid rgba(74,124,89,0.1);}
+.column li:last-child{border-bottom:none;}
+.column.do li::before{content:'· ';color:var(--moss);}
+.column.dont li::before{content:'× ';color:var(--clay);}
+.dark-section{background:var(--ink);padding:5rem 4rem;}
+.dark-section-inner{max-width:800px;margin:0 auto;}
+.dark-section h2{color:var(--cream);font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;margin-bottom:2rem;}
+.dark-section h2 em{font-style:italic;color:var(--fern);}
+.dark-section p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.85;color:rgba(211,230,208,0.78);margin-bottom:1.3rem;}
+.dark-section p:last-child{margin-bottom:0;}
+.principles-list{display:flex;flex-direction:column;margin-top:2rem;}
+.principle-row{display:grid;grid-template-columns:100px 1fr;gap:2rem;align-items:baseline;padding:2rem 0;border-bottom:1px solid rgba(74,124,89,0.12);}
+.principle-row:last-child{border-bottom:none;}
+.principle-no{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:rgba(74,124,89,0.3);line-height:1;}
+.principle-content h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:var(--ink);margin-bottom:0.6rem;}
+.principle-content h3 em{font-style:italic;color:var(--moss);}
+.principle-content p{font-family:'Jost',sans-serif;font-size:0.95rem;line-height:1.85;color:var(--ink-light);font-weight:300;margin:0;}
+.map-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,0.12);margin-top:2rem;}
+.map-cell{background:var(--paper);padding:1.6rem 1.4rem;text-decoration:none;transition:background 0.25s;}
+.map-cell:hover{background:var(--warm);}
+.map-cell-label{font-family:'Cormorant Garamond',serif;font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--clay);margin-bottom:0.7rem;}
+.map-cell-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:0.5rem;font-weight:400;}
+.map-cell-name em{font-style:italic;color:var(--moss);}
+.map-cell-desc{font-family:'Jost',sans-serif;font-size:0.82rem;line-height:1.7;color:var(--ink-light);font-weight:300;}
+.audience-list{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(74,124,89,0.12);margin-top:2rem;}
+.audience-card{background:var(--paper);padding:1.8rem 1.6rem;}
+.audience-mark{font-family:'Cormorant Garamond',serif;font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--moss);margin-bottom:0.7rem;}
+.audience-card p{font-family:'Cormorant Garamond',serif;font-size:1rem;line-height:1.6;color:var(--ink);font-style:italic;margin:0;}
+.signature-section{padding:5rem 4rem;max-width:1100px;margin:0 auto;border-top:1px solid rgba(74,124,89,0.15);text-align:center;}
+.signature-mark{display:inline-block;margin-bottom:1.5rem;}
+.signature-mark svg{width:48px;height:48px;}
+.signature-text{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-style:italic;color:var(--moss);line-height:1.5;}
+.signature-meta{font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--sage);margin-top:1.5rem;}
+@media(max-width:800px){
+  .hero,.section,.signature-section{padding-left:1.5rem;padding-right:1.5rem;}
+  .dark-section{margin:0 -1.5rem;padding-left:1.5rem;padding-right:1.5rem;}
+.two-columns,.map-grid,.audience-list{grid-template-columns:1fr;}
+.principle-row{grid-template-columns:1fr;gap:0.5rem;}
+}
+</style>
+<style>
+.cl-hero{padding:9rem 4rem 2rem;max-width:1000px;margin:0 auto;}
+.cl-tag{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.4rem;}
+.cl-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,5vw,3.8rem);font-weight:300;line-height:1.05;margin-bottom:1.4rem;}
+.cl-hero h1 em{font-style:italic;color:var(--moss);}
+.cl-lead{font-size:.98rem;line-height:1.9;color:var(--ink-light);max-width:640px;}
+.cl-jump{display:flex;flex-wrap:wrap;gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);margin-top:2.2rem;}
+.cl-jump a{flex:1 1 220px;background:var(--paper);padding:1rem 1.2rem;text-decoration:none;color:inherit;}
+.cl-jump a:hover{background:var(--warm);}
+.cl-jump .j-l{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay-text);margin-bottom:.35rem;}
+.cl-jump .j-n{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);}
+.cl-sec{max-width:1100px;margin:0 auto;padding:4.5rem 4rem;border-top:1px solid rgba(74,124,89,.2);}
+.cl-sec h2{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:300;line-height:1.1;margin-bottom:.6rem;}
+.cl-sec h2 em{font-style:italic;color:var(--moss);}
+.cl-intro{font-size:.9rem;line-height:1.85;color:var(--ink-light);max-width:640px;margin-bottom:2.2rem;}
+.cl-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem;align-items:start;}
+.cl-form fieldset{border:none;margin:0 0 1.6rem;padding:0;}
+.cl-form legend{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay-text);margin-bottom:.7rem;}
+.cl-row{display:grid;grid-template-columns:1fr 9.5rem;gap:.8rem;align-items:center;margin-bottom:.55rem;}
+.cl-row label{font-size:.86rem;line-height:1.4;color:var(--ink);}
+.cl-row label small{display:block;font-size:.72rem;color:var(--ink-light);}
+.cl-form input,.cl-form select{width:100%;font:inherit;font-size:.88rem;padding:.45rem .6rem;border:1px solid rgba(74,124,89,.35);background:#fff;color:var(--ink);border-radius:0;}
+.cl-form input:focus,.cl-form select:focus{outline:2px solid var(--moss);outline-offset:1px;}
+.cl-form select{grid-column:1/-1;}
+.cl-row.wide{grid-template-columns:1fr;}
+.cl-out{position:sticky;top:6rem;background:var(--warm);padding:2rem;border:1px solid rgba(74,124,89,.15);}
+.cl-big{font-family:'Cormorant Garamond',serif;font-size:3.2rem;font-weight:300;line-height:1;color:var(--ink);}
+.cl-big small{font-size:1.1rem;color:var(--ink-light);}
+.cl-sub{font-size:.78rem;color:var(--ink-light);margin:.4rem 0 1.4rem;}
+.cl-bars{margin:1rem 0 1.4rem;}
+.cl-bar{display:grid;grid-template-columns:7.5rem 1fr 3.6rem;gap:.6rem;align-items:center;font-size:.8rem;margin-bottom:.4rem;}
+.cl-bar i{display:block;height:10px;background:var(--moss);min-width:2px;transition:width .25s;}
+.cl-bar i.w{background:#5b8fa8;}
+.cl-bar b{font-weight:400;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums;}
+.cl-scale{position:relative;height:46px;margin:1.6rem 0 2.4rem;border-bottom:1px solid rgba(74,124,89,.4);}
+.cl-scale .t{position:absolute;bottom:-1px;width:1px;height:12px;background:var(--ink-light);}
+.cl-scale .t.lo span{top:28px;}
+.cl-scale .t span{position:absolute;top:14px;left:50%;transform:translateX(-50%);font-size:.66rem;white-space:nowrap;color:var(--ink-light);}
+.cl-scale .me{position:absolute;bottom:-6px;width:12px;height:12px;border-radius:50%;background:var(--moss);transform:translateX(-50%);transition:left .25s;}
+.cl-scale .me span{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);font-size:.7rem;white-space:nowrap;color:var(--moss);font-weight:500;}
+.cl-tips{margin-top:2.4rem;font-size:.84rem;line-height:1.7;color:var(--ink-light);}
+.cl-tips b{display:block;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--clay-text);margin-bottom:.4rem;}
+.cl-tips li{margin:0 0 .45rem 1rem;}
+.cl-note{font-size:.74rem;line-height:1.7;color:var(--ink-light);margin-top:1.6rem;max-width:760px;}
+.cl-months{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;align-items:end;height:90px;margin:1rem 0 .3rem;}
+.cl-months i{display:block;background:#d9a441;min-height:2px;transition:height .25s;}
+.cl-mlab{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;font-size:.6rem;color:var(--ink-light);text-align:center;}
+.cl-kv{display:grid;grid-template-columns:1fr auto;gap:.35rem 1rem;font-size:.84rem;margin-top:1rem;}
+.cl-kv span:nth-child(even){text-align:right;font-variant-numeric:tabular-nums;color:var(--ink);}
+.cl-kv span:nth-child(odd){color:var(--ink-light);}
+@media(max-width:860px){.cl-hero{padding:7rem 1.5rem 1.5rem;}.cl-sec{padding:3.5rem 1.5rem;}
+  .cl-grid{grid-template-columns:1fr;gap:2rem;}.cl-out{position:static;}.cl-row{grid-template-columns:1fr 7.5rem;}}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Calculators","headline":"Calculators","description":"Three calculations based on the figures in the EcoConsciousness essays: the carbon footprint of a way of life, the carbon and water in a food basket, and the output and payback of rooftop solar panels in Russian cities.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/calc.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://morgunkonstantin.github.io/ecology-v2/en/calc.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../calc.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="calc.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/calc.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">Calculators</span></nav>
+<section class="cl-hero">
+  <div class="cl-tag">Calculate</div>
+  <h1>Calcu<em>lators</em></h1>
+  <p class="cl-lead">Three calculations based on figures already discussed in the essays on this site. They show orders of magnitude and structure: which two or three items are your largest, and what affects them most. Everything is calculated in your browser; the data you enter are not sent anywhere.</p>
+  <nav class="cl-jump" aria-label="Calculators">
+    <a href="#carbon"><div class="j-l">01 · Way of life</div><div class="j-n">Carbon footprint for a year</div></a>
+    <a href="#food"><div class="j-l">02 · Kitchen</div><div class="j-n">Carbon and water in the basket</div></a>
+    <a href="#solar"><div class="j-l">03 · Home</div><div class="j-n">Solar panels on the roof</div></a>
+  </nav>
+</section>
+
+<section class="cl-sec" id="carbon">
+  <h2>Carbon footprint <em>for a year</em></h2>
+  <p class="cl-intro">The items of a personal footprint are the same as in the worked example from the essay <a href="essay-carbon-budget.html">A tonne and a half</a>. The form starts out filled in for that same notional city dweller: a flat with district heating, the metro, one seaside holiday, ordinary food. Change whatever is different for you.</p>
+  <div class="cl-grid">
+    <form class="cl-form" id="fCarbon" onsubmit="return false">
+      <fieldset><legend>Housing</legend>
+        <div class="cl-row"><label for="c_area">Floor area per person, m²<small>a 50 m² flat for two means 25</small></label><input id="c_area" type="number" min="5" max="300" step="1" value="25"></div>
+        <div class="cl-row wide"><select id="c_heat" aria-label="Heating">
+          <option value="0.048" selected>District heating (gas-fired CHP plant)</option>
+          <option value="0.045">Gas boiler in your own house</option>
+          <option value="0.08">Electric heating</option>
+          <option value="0.027">Heat pump</option>
+          <option value="0.10">Coal</option>
+          <option value="0.01">Firewood, pellets</option>
+        </select></div>
+        <div class="cl-row"><label for="c_el">Electricity per person, kWh a month<small>the bill for the flat divided by the number of residents</small></label><input id="c_el" type="number" min="0" max="3000" step="5" value="85"></div>
+      </fieldset>
+      <fieldset><legend>Travel</legend>
+        <div class="cl-row"><label for="c_car">By car, km a year</label><input id="c_car" type="number" min="0" max="100000" step="500" value="0"></div>
+        <div class="cl-row wide"><select id="c_cartype" aria-label="Type of car">
+          <option value="0.22" selected>Petrol (8–9 l per 100 km)</option>
+          <option value="0.20">Diesel</option>
+          <option value="0.13">Hybrid</option>
+          <option value="0.07">Electric</option>
+        </select></div>
+        <div class="cl-row"><label for="c_pass">How many people are usually in the car</label><input id="c_pass" type="number" min="1" max="7" step="1" value="1"></div>
+        <div class="cl-row"><label for="c_pt">Metro, bus, suburban train, km a week</label><input id="c_pt" type="number" min="0" max="2000" step="5" value="50"></div>
+      </fieldset>
+      <fieldset><legend>Flights a year, there and back</legend>
+        <div class="cl-row"><label for="c_f1">Short<small>up to 1,500 km, e.g. Moscow to Sochi</small></label><input id="c_f1" type="number" min="0" max="50" step="1" value="1"></div>
+        <div class="cl-row"><label for="c_f2">Medium<small>2,000–4,000 km, e.g. Moscow to Novosibirsk</small></label><input id="c_f2" type="number" min="0" max="50" step="1" value="0"></div>
+        <div class="cl-row"><label for="c_f3">Long<small>intercontinental</small></label><input id="c_f3" type="number" min="0" max="50" step="1" value="0"></div>
+      </fieldset>
+      <fieldset><legend>Food</legend>
+        <div class="cl-row wide"><select id="c_food" aria-label="Diet">
+          <option value="2.5">Meat almost every day, often beef</option>
+          <option value="2.0" selected>Ordinary mixed food</option>
+          <option value="1.6">Meat a couple of times a week</option>
+          <option value="1.5">Vegetarian</option>
+          <option value="1.1">Vegan</option>
+        </select></div>
+      </fieldset>
+      <fieldset><legend>Things and services</legend>
+        <div class="cl-row wide"><select id="c_stuff" aria-label="Things and services">
+          <option value="1.2">I buy little, repair, get second-hand</option>
+          <option value="1.8" selected>Like most people</option>
+          <option value="2.6">I often renew clothes and gadgets</option>
+        </select></div>
+      </fieldset>
+    </form>
+    <div class="cl-out" aria-live="polite">
+      <div class="cl-big"><span id="cTotal">—</span> <small>t CO₂-eq a year</small></div>
+      <div class="cl-sub">an order of magnitude, not an exact figure: calculators differ by a factor of one and a half to two</div>
+      <div class="cl-bars" id="cBars"></div>
+      <div class="cl-scale" id="cScale"></div>
+      <div class="cl-tips" id="cTips"></div>
+    </div>
+  </div>
+  <p class="cl-note">How it is calculated. Heating: about 200 kWh of heat per m² a year; for a gas-fired CHP plant this is ≈ 48 kg CO₂ per m², as in the example from the essay. Electricity: 0.4 kg per kWh (a grid with a large share of gas and coal). A petrol car: 0.22 kg per km (≈ 4,500 km per tonne); public transport: 0.04 kg per passenger-km. A short return flight ≈ 0.4 t, a medium one ≈ 0.5 t, a long one ≈ 1.7 t, allowing for the effect of altitude. Food and things: average values for different ways of life from IGES and the Hot or Cool Institute (1.5-Degree Lifestyles) and Ivanova et al., 2020. The targets per person, 2.5 t by 2030, 1.4 t by 2040 and 0.7 t by 2050, are from the same essay. Compare the result with yourself a year ago, not with others: a footprint depends heavily on where a person lives.</p>
+</section>
+
+<section class="cl-sec" id="food">
+  <h2>Carbon and water <em>in the basket</em></h2>
+  <p class="cl-intro">How much of each food do you buy for your household in an ordinary week? The calculation takes kilograms of CO₂ per kilogram of food from the essay <a href="essay-diet-carbon.html">The carbon footprint of a plate</a> and litres of water from <a href="essay-virtual-water.html">Virtual water</a>. You see at once that the same line drives both footprints.</p>
+  <div class="cl-grid">
+    <form class="cl-form" id="fFood" onsubmit="return false">
+      <fieldset><legend>Kilograms a week</legend><div id="foodRows"></div></fieldset>
+      <div class="cl-row"><label for="f_people">How many people in the household</label><input id="f_people" type="number" min="1" max="12" step="1" value="2"></div>
+    </form>
+    <div class="cl-out" aria-live="polite">
+      <div class="cl-big"><span id="fCO2">—</span> <small>t CO₂-eq a year per person</small></div>
+      <div class="cl-sub" id="fWaterLine">—</div>
+      <div class="cl-bars" id="fBars"></div>
+      <div class="cl-tips" id="fTips"></div>
+    </div>
+  </div>
+  <p class="cl-note">How it is calculated. Carbon: Poore &amp; Nemecek, Science, 2018 (the whole chain from field to shop); for milk, 3.2 kg per litre from the same study. Water: Water Footprint Network (rain and irrigation water, including water for feed); 10,400 l/kg for lamb and 4,000 l/kg for pulses from the same database; the database does not assess farmed fish, so its water footprint is not counted here. The basket does not cover all food: oils, sugar, drinks, ready meals and food eaten out are not included.</p>
+</section>
+
+<section class="cl-sec" id="solar">
+  <h2>Solar panels <em>on the roof</em></h2>
+  <p class="cl-intro">How much a grid-connected solar installation will produce in your city, and when it will pay for itself. The list has Russian cities; output figures are from the essay <a href="essay-rooftop-solar.html">Solar panels on the roof</a>. Prices and tariffs change faster than essays do, so enter your own: take quotes from two or three installers and the tariff from your bill.</p>
+  <div class="cl-grid">
+    <form class="cl-form" id="fSolar" onsubmit="return false">
+      <fieldset><legend>Where and how much</legend>
+        <div class="cl-row wide"><select id="s_city" aria-label="City">
+          <option value="3.8">Chita: 3.8 kWh a day per 1 kW</option>
+          <option value="3.7">Astrakhan: 3.7</option>
+          <option value="3.5">Krasnodar, Sochi: 3.5</option>
+          <option value="3.4">Vladivostok: 3.4</option>
+          <option value="3.3">Irkutsk: 3.3</option>
+          <option value="3.0">Novosibirsk: 3.0</option>
+          <option value="2.6" selected>Moscow: 2.6</option>
+          <option value="2.4">Saint Petersburg: 2.4</option>
+        </select></div>
+        <div class="cl-row"><label for="s_kw">Panel capacity, kW<small>1 kW takes about 5 m² of roof</small></label><input id="s_kw" type="number" min="0.5" max="15" step="0.5" value="5"></div>
+        <div class="cl-row"><label for="s_use">The house uses, kWh a month</label><input id="s_use" type="number" min="50" max="5000" step="10" value="400"></div>
+        <div class="cl-row"><label for="s_self">Share of output you use at once, %<small>usually 30–40% without a battery</small></label><input id="s_self" type="number" min="10" max="100" step="5" value="35"></div>
+      </fieldset>
+      <fieldset><legend>Money: enter your own figures</legend>
+        <div class="cl-row"><label for="s_price">Price of a turnkey installation, ₽ per 1 kW</label><input id="s_price" type="number" min="10000" max="500000" step="5000" value="70000"></div>
+        <div class="cl-row"><label for="s_tariff">Your tariff, ₽ per kWh</label><input id="s_tariff" type="number" min="0.5" max="60" step="0.1" value="6.5"></div>
+        <div class="cl-row"><label for="s_sell">Price of surplus sold to the grid, ₽ per kWh<small>no higher than the average wholesale price</small></label><input id="s_sell" type="number" min="0" max="20" step="0.1" value="2"></div>
+      </fieldset>
+    </form>
+    <div class="cl-out" aria-live="polite">
+      <div class="cl-big"><span id="sYield">—</span> <small>kWh a year</small></div>
+      <div class="cl-sub" id="sShare">—</div>
+      <div class="cl-months" id="sMonths" aria-hidden="true"></div>
+      <div class="cl-mlab" aria-hidden="true"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div>
+      <div class="cl-kv" id="sKV"></div>
+      <div class="cl-tips" id="sTips"></div>
+    </div>
+  </div>
+  <p class="cl-note">How it is calculated. Annual output is the daily output of 1 kW in the chosen city × capacity × 365 (the editors’ estimate from PVGIS and NASA POWER for south-facing panels at the optimal tilt; real values differ by 10–15%). Output is spread over the months following the Moscow profile from the same essay. Panels lose about 0.5% of their capacity a year; the inverter is replaced every 10–15 years, and here its replacement is set for year 12 at 15% of the installation’s price. Payback is simple, without inflation or tariff growth. Emissions: 0.4 kg CO₂ per kWh of grid electricity.</p>
+</section>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+function num(id){var v=parseFloat(String($(id).value).replace(',','.'));return isFinite(v)?v:0}
+function fmt(x,d){return x.toLocaleString('en-GB',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+function bars(el,rows,max,cls,unit,d){el.innerHTML=rows.map(function(r){return '<div class="cl-bar"><span>'+r[0]+'</span><i class="'+(cls||'')+'" style="width:'+(max?Math.max(1,100*r[1]/max):0)+'%"></i><b>'+fmt(r[1],d)+(unit||'')+'</b></div>'}).join('')}
+
+/* 1. Углеродный след */
+function carbon(){
+  var heat=num('c_area')*parseFloat($('c_heat').value);
+  var el=num('c_el')*12*0.4/1000;
+  var car=num('c_car')*parseFloat($('c_cartype').value)/Math.max(1,num('c_pass'))/1000;
+  var pt=num('c_pt')*52*0.04/1000;
+  var fl=num('c_f1')*0.4+num('c_f2')*0.5+num('c_f3')*1.7;
+  var food=parseFloat($('c_food').value), stuff=parseFloat($('c_stuff').value);
+  var rows=[['Heating',heat],['Electricity',el],['Car',car],['Transit',pt],['Flights',fl],['Food',food],['Things, services',stuff]];
+  var tot=rows.reduce(function(a,r){return a+r[1]},0);
+  $('cTotal').textContent=fmt(tot,1);
+  bars($('cBars'),rows,Math.max.apply(null,rows.map(function(r){return r[1]})),'',' t',1);
+  var M=Math.max(8,Math.ceil(tot+1)),pos=function(v){return (100*Math.min(v,M)/M)+'%'};
+  $('cScale').innerHTML=[[0.7,'2050 target',''],[1.4,'2040',' lo'],[2.5,'2030','']].map(function(t){return '<div class="t'+t[2]+'" style="left:'+pos(t[0])+'"><span>'+t[1]+'</span></div>'}).join('')+'<div class="me" style="left:'+pos(tot)+'"><span>you · '+fmt(tot,1)+' t</span></div>';
+  var tips=[],srt=rows.slice().sort(function(a,b){return b[1]-a[1]});
+  var adv={'Heating':'insulating the house and windows, adjusting radiators, a heat pump instead of a boiler: <a href="essay-passive-heating.html">passive heating</a>, <a href="essay-carbon-budget.html#heat">heat that goes out of the window</a>',
+    'Electricity':'efficient appliances and lighting, dropping what is not needed, and in your own house <a href="calc.html#solar">panels on the roof</a>',
+    'Car':'some trips by public transport or bicycle, sharing rides; living without a car of your own saves ≈ 2 t on average',
+    'Transit':'this is already one of the cleanest items; leave it as it is',
+    'Flights':'one long flight fewer means ≈ 1.7 t; the train instead of the plane, less often and for longer: <a href="essay-flight-carbon.html">the plane in the room</a>',
+    'Food':'less beef, lamb and cheese; pulses instead of meat a couple of times a week: <a href="#food">calculate your basket</a>, <a href="essay-diet-carbon.html">the footprint of a plate</a>',
+    'Things, services':'buy new things less often, repair, get second-hand: <a href="essay-right-to-repair.html">the right to repair</a>'};
+  srt.slice(0,3).forEach(function(r){if(r[1]>0.15)tips.push('<li><strong>'+r[0]+'</strong> ('+fmt(r[1],1)+' t): '+adv[r[0]]+'</li>')});
+  $('cTips').innerHTML='<b>Your three largest items</b><ul>'+tips.join('')+'</ul><p>And the third step from the essay: do something beyond your own flat, such as raising insulation at the owners’ meeting, cycle lanes, energy saving at work. It usually gives more than the first two together.</p>';
+}
+
+/* 2. Корзина: углерод и вода */
+var FOOD=[['Beef',60,15400,0.3],['Lamb',24,10400,0],['Pork',7,6000,0.4],['Chicken',6,4300,0.8],['Farmed fish',5,null,0.3],['Cheese',21,5000,0.3],['Milk, l',3.2,1000,3],['Eggs',4.5,3300,0.5],['Rice',4,2500,0.5],['Bread',1.4,1600,1.5],['Pulses',2,4000,0.2],['Vegetables',0.5,300,4],['Nuts',0.4,9000,0.1]];
+$('foodRows').innerHTML=FOOD.map(function(f,i){return '<div class="cl-row"><label for="fd'+i+'">'+f[0]+'<small>'+fmt(f[1],1)+' kg CO₂'+(f[2]?' · '+fmt(f[2])+' l of water':'')+' per kg</small></label><input id="fd'+i+'" type="number" min="0" max="50" step="0.1" value="'+f[3]+'"></div>'}).join('');
+function food(){
+  var ppl=Math.max(1,num('f_people')),rows=[],co=0,wa=0;
+  FOOD.forEach(function(f,i){var kg=num('fd'+i)*52/ppl;var c=kg*f[1]/1000,w=f[2]?kg*f[2]/1000:0;co+=c;wa+=w;rows.push([f[0],c,w])});
+  $('fCO2').textContent=fmt(co,2);
+  $('fWaterLine').innerHTML='and ≈ <strong>'+fmt(wa)+' m³</strong> of water a year per person, or '+fmt(wa*1000/365)+' litres a day';
+  var srt=rows.filter(function(r){return r[1]>0||r[2]>0}).sort(function(a,b){return b[1]-a[1]});
+  var mc=Math.max.apply(null,srt.map(function(r){return r[1]}).concat([0.001])),mw=Math.max.apply(null,srt.map(function(r){return r[2]}).concat([0.001]));
+  $('fBars').innerHTML='<div class="cl-bar"><span></span><span style="font-size:.66rem;color:var(--ink-light)">carbon, t · <span style="color:#436a7c">water, m³</span></span><span></span></div>'+srt.map(function(r){return '<div class="cl-bar"><span>'+r[0]+'</span><span><i style="width:'+Math.max(1,100*r[1]/mc)+'%"></i><i class="w" style="width:'+(r[2]?Math.max(1,100*r[2]/mw):0)+'%;margin-top:3px"></i></span><b>'+fmt(r[1],2)+'<br><span style="color:#436a7c">'+(r[2]?fmt(r[2]):'—')+'</span></b></div>'}).join('');
+  var beef=num('fd0')*52/ppl, t=[];
+  if(beef>0){var save=beef/2*(60-2)/1000,ws=beef/2*(15400-4000)/1000;t.push('<li>If half the beef is replaced with pulses, the footprint shrinks by <strong>'+fmt(save,2)+' t CO₂</strong> and <strong>'+fmt(ws)+' m³</strong> of water a year per person.</li>')}
+  var cheese=num('fd5')*52/ppl;if(cheese>3)t.push('<li>Cheese is an unexpectedly heavy line: 21 kg CO₂ per kilogram, more than three times as much as chicken.</li>');
+  t.push('<li>“Local” changes little: transport is a small share of food’s footprint. <em>What</em> is in the basket matters more than <em>where</em> it came from.</li>');
+  $('fTips').innerHTML='<b>What this means</b><ul>'+t.join('')+'</ul>';
+}
+
+/* 3. Солнечные панели */
+var MOS=[20,45,85,115,140,140,140,115,80,45,18,12];
+function solar(){
+  var d=parseFloat($('s_city').value),kw=num('s_kw'),yr=d*365*kw,k=yr/(950*kw||1);
+  var mon=MOS.map(function(m){return m*kw*k}),mx=Math.max.apply(null,mon);
+  $('sMonths').innerHTML=mon.map(function(m){return '<i style="height:'+(100*m/mx)+'%" title="&#x27;+fmt(m)+&#x27; kWh"></i>'}).join('');
+  $('sYield').textContent=fmt(yr);
+  var use=num('s_use')*12,self=Math.min(yr*num('s_self')/100,use),exp=yr-self;
+  $('sShare').textContent='This is '+fmt(100*yr/Math.max(use,1))+'% of the house’s annual consumption; June gives 10–12 times more than December.';
+  var cost=num('s_price')*kw,tar=num('s_tariff'),sell=num('s_sell');
+  var save1=self*tar+exp*sell, cum=-cost, pay=null, sum25=0;
+  for(var y=1;y<=30;y++){var deg=Math.pow(0.995,y-1);var s=save1*deg;cum+=s;if(y===12)cum-=0.15*cost;if(y<=25)sum25+=s;if(pay===null&&cum>=0)pay=y}
+  var co2=yr*0.4/1000;
+  $('sKV').innerHTML=['Installation costs',fmt(cost)+' ₽','Used at once',fmt(self)+' kWh','Sold to the grid',fmt(exp)+' kWh','Savings in the first year',fmt(save1)+' ₽','Payback',pay?('≈ '+pay+' '+(pay===1?'year':'years')):'more than 30 years','Emissions avoided',fmt(co2,1)+' t CO₂ a year'].map(function(x){return '<span>'+x+'</span>'}).join('');
+  var t=[];
+  if(!pay||pay>15)t.push('<li>With a cheap grid tariff the installation takes long to pay for itself. It is quickest where electricity is expensive or absent: an off-grid cottage, frequent outages, a diesel generator.</li>');
+  if(num('s_self')<50)t.push('<li>Every per cent used at once is worth '+fmt(tar/Math.max(sell,0.1),0)+' times as much as one sold: daytime timers for washing, dishes and the water heater, a heat pump or an electric car raise the share.</li>');
+  t.push('<li>In winter in central Russia output almost disappears; without the grid, or a battery and a generator, a house cannot live on panels alone.</li>');
+  $('sTips').innerHTML='<b>What to look at</b><ul>'+t.join('')+'</ul>';
+}
+
+function bind(form,fn){$(form).addEventListener('input',fn);$(form).addEventListener('change',fn);fn()}
+bind('fCarbon',carbon);bind('fFood',food);bind('fSolar',solar);
+})();
+</script>
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Texts</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">The Aral and the Zone</a><a href="place-curonian.html" class="gf-nav-link">The Curonian Spit</a><a href="place-kola.html" class="gf-nav-link">Monchegorsk and Nikel</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadsky</a><a href="essay-nauchnaya-kartina-mira.html" class="gf-nav-link">How the scientific picture of the world changed</a><a href="essay-kosmologicheskaya-kartina-mira.html" class="gf-nav-link">How the cosmological picture of the world changed</a><a href="essay-ten-discoveries.html" class="gf-nav-link">Ten discoveries that widened the world</a><a href="essay-standard-cosmology.html" class="gf-nav-link">The standard cosmological model</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin in Siberia</a><a href="essay-biomimicry.html" class="gf-nav-link">Biomimicry</a><a href="term-shifting-baseline.html" class="gf-nav-link">Shifting baseline</a><a href="essay-place-based.html" class="gf-nav-link">Gary Snyder’s six questions</a><a href="essay-crisis-of-education.html" class="gf-nav-link">A crisis of education</a><a href="essay-knowledge-web.html" class="gf-nav-link">The web of knowledge</a><a href="term-hyperobject.html" class="gf-nav-link">Hyperobject</a><a href="term-conviviality.html" class="gf-nav-link">Conviviality</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgia</a><a href="essay-eco-anxiety.html" class="gf-nav-link">What happens to us</a><a href="essay-climate-anxiety-symptom.html" class="gf-nav-link">Climate anxiety: illness or good sense?</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Eco-anxiety in children</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Truth and ecology</a><a href="essay-consciousness-evolution.html" class="gf-nav-link">The evolution of consciousness</a><a href="essay-psychology-history.html" class="gf-nav-link">The history of psychology</a><a href="essay-psychology-basics.html" class="gf-nav-link">Foundations of psychology</a><a href="essay-sociology-basics.html" class="gf-nav-link">Foundations of sociology</a><a href="essay-network-states.html" class="gf-nav-link">Network states</a><a href="essay-doughnut.html" class="gf-nav-link">Doughnut economics</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Where the dirt went</a><a href="essay-critical-minerals.html" class="gf-nav-link">Lithium and cobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Carbon markets</a><a href="term-commons.html" class="gf-nav-link">The commons</a><a href="essay-community-power.html" class="gf-nav-link">Nobody saves the planet alone</a><a href="essay-demarchy.html" class="gf-nav-link">Demarchy: decisions by lot</a><a href="essay-commons.html" class="gf-nav-link">Between state and market</a><a href="essay-community-survives.html" class="gf-nav-link">What a community needs</a><a href="essay-moneyless-year.html" class="gf-nav-link">A year without money</a><a href="essay-greenwashing.html" class="gf-nav-link">Greenwashing</a><a href="essay-right-to-repair.html" class="gf-nav-link">The right to repair</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">A dispute about decoupling</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Raworth and the official</a><a href="essay-carbon-offsets.html" class="gf-nav-link">An honest offset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument or signboard</a><a href="revisions.html" class="gf-nav-link">What did not hold up</a><a href="revision-limits.html" class="gf-nav-link">The Limits to Growth</a><a href="revision-ehrlich.html" class="gf-nav-link">Paul Ehrlich’s Population Bomb</a><a href="revision-nuclear.html" class="gf-nav-link">The anti-nuclear movement</a><a href="revision-organic.html" class="gf-nav-link">Can organic farming feed the world?</a><a href="number-15.html" class="gf-nav-link">One and a half degrees</a><a href="number-third.html" class="gf-nav-link">A third of all food</a><a href="essay-tech-history.html" class="gf-nav-link">Technology, our second nature</a><a href="thing-tomato.html" class="gf-nav-link">Biography of a winter tomato</a><a href="thing-battery.html" class="gf-nav-link">Biography of an AA battery</a><a href="thing-server.html" class="gf-nav-link">Biography of a server rack</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biography of a jacket</a><a href="essay-building-technologies.html" class="gf-nav-link">What to build from and how</a><a href="essay-van-boat.html" class="gf-nav-link">Van and boat</a><a href="essay-alternative-building.html" class="gf-nav-link">Six ways to build a house differently</a><a href="essay-stone.html" class="gf-nav-link">Natural stone</a><a href="number-embodied.html" class="gf-nav-link">The embodied energy of a house</a><a href="essay-small-house.html" class="gf-nav-link">The small house</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">A tiny house on wheels</a><a href="essay-yurt.html" class="gf-nav-link">The yurt</a><a href="essay-clay-earth.html" class="gf-nav-link">Clay and earth</a><a href="essay-wood-clt.html" class="gf-nav-link">Wood and CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Morning light</a><a href="essay-rammed-earth.html" class="gf-nav-link">Rammed earth</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modular house</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame house</a><a href="essay-passive-design.html" class="gf-nav-link">Passive design</a><a href="essay-cob.html" class="gf-nav-link">Cob</a><a href="essay-straw-bale.html" class="gf-nav-link">Straw bales</a><a href="essay-design-climate.html" class="gf-nav-link">Designing for the climate</a><a href="essay-passive-heating.html" class="gf-nav-link">Passive heating</a><a href="essay-greenhouse-home.html" class="gf-nav-link">Greenhouse house</a><a href="essay-passive-cooling.html" class="gf-nav-link">Passive cooling</a><a href="essay-hempcrete.html" class="gf-nav-link">Hempcrete</a><a href="essay-earth-shelter.html" class="gf-nav-link">Earth-sheltered house</a><a href="essay-earthship.html" class="gf-nav-link">Earthship</a><a href="essay-vernacular.html" class="gf-nav-link">Vernacular architecture</a><a href="essay-eco-technologies.html" class="gf-nav-link">Eco-technologies</a><a href="essay-renewable-energy.html" class="gf-nav-link">Home renewable energy</a><a href="essay-rooftop-solar.html" class="gf-nav-link">Solar panels on the roof</a><a href="essay-hot-water.html" class="gf-nav-link">Hot water</a><a href="essay-rainwater.html" class="gf-nav-link">Rainwater</a><a href="essay-water-saving.html" class="gf-nav-link">Saving water</a><a href="essay-water-wise-garden.html" class="gf-nav-link">A garden without extra water</a><a href="essay-construction-waste.html" class="gf-nav-link">Building without rubbish</a><a href="essay-reclaimed.html" class="gf-nav-link">Reused materials</a><a href="essay-heritage-buildings.html" class="gf-nav-link">The greenest building</a><a href="essay-keeling-curve.html" class="gf-nav-link">The Keeling Curve</a><a href="essay-carbon-cycle.html" class="gf-nav-link">The carbon cycle</a><a href="essay-emissions-map.html" class="gf-nav-link">The map of emissions</a><a href="essay-clean-electricity.html" class="gf-nav-link">Clean electricity</a><a href="essay-diet-carbon.html" class="gf-nav-link">The footprint of a plate</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtual water</a><a href="essay-bread.html" class="gf-nav-link">Bread</a><a href="essay-flight-carbon.html" class="gf-nav-link">The plane in the room</a><a href="essay-slow-life.html" class="gf-nav-link">Slower does not mean lazier</a><a href="essay-slow-travel.html" class="gf-nav-link">Thirty days in one place</a><a href="essay-leave-no-trace.html" class="gf-nav-link">A holiday without a trace</a><a href="essay-carbon-budget.html" class="gf-nav-link">A personal carbon budget</a><a href="essay-seasonal-food.html" class="gf-nav-link">Food of season and place</a><a href="essay-trees-air.html" class="gf-nav-link">A tree made of air</a><a href="essay-trees-carbon.html" class="gf-nav-link">Trees: a living pump</a><a href="essay-mycorrhiza.html" class="gf-nav-link">How a forest works</a><a href="essay-forest-activism.html" class="gf-nav-link">Forest activism</a><a href="essay-outdoor-school.html" class="gf-nav-link">A school under the open sky</a><a href="essay-eco-trail.html" class="gf-nav-link">An ecological trail by the school</a><a href="essay-planetary-health.html" class="gf-nav-link">Human health and the planet</a><a href="essay-heat-health.html" class="gf-nav-link">Heat and health</a><a href="essay-clean-air.html" class="gf-nav-link">The air we breathe</a><a href="essay-forest-medicine.html" class="gf-nav-link">The forest as medicine</a><a href="essay-sponge-city.html" class="gf-nav-link">The city that drinks the rain</a><a href="essay-living-soil.html" class="gf-nav-link">Soil is alive</a><a href="essay-compost-return.html" class="gf-nav-link">The arrow back</a><a href="essay-apartment-compost.html" class="gf-nav-link">Compost in a flat</a><a href="essay-dacha-compost.html" class="gf-nav-link">Compost at the country house</a><a href="glossary.html" class="gf-nav-link">Glossary</a><a href="method.html" class="gf-nav-link">How these texts are made</a><a href="lab-hyperobject-room.html" class="gf-nav-link">A hyperobject in one room</a><a href="lab-illich-benyus.html" class="gf-nav-link">Illich and Benyus</a><a href="lab-illich-social.html" class="gf-nav-link">Illich and the developer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">The aletheia of plastic</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Heidegger and the mall builder</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton versus Raworth</a><a href="lab-15min-city.html" class="gf-nav-link">A day in a 15-minute city</a><a href="lab-bateson-gpt.html" class="gf-nav-link">Bateson versus ChatGPT</a><a href="lab-benyus-engineer.html" class="gf-nav-link">Benyus and the oil engineer</a><a href="paths.html" class="gf-nav-link">Reading trails</a><a href="thinkers.html" class="gf-nav-link">Index of names</a><a href="places.html" class="gf-nav-link">Map of places</a><a href="calc.html" class="gf-nav-link">Calculators</a></div></div>
+      <div><div class="gf-col-title">Navigation</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Home</a>
+        <a href="about.html" class="gf-nav-link">About</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EcoConsciousness</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

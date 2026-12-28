@@ -50,8 +50,8 @@ PLACES = [
      "местами и почву. Что восстанавливается и что нет — главный вопрос этого места.",
      ["place-kola.html", "essay-critical-minerals.html"]),
     ("kizhi", "Кижи", "Карелия", 62.07, 35.22, "keep",
-     "Деревянные церкви XVII–XVIII веков, срубленные без единого гвоздя. Мастеров, способных повторить "
-     "такие соединения, в России осталось меньше десяти.",
+     "Деревянные церкви XVII–XVIII веков, срубы которых держатся без гвоздей, на одних врубках. "
+     "Мастеров, способных повторить такую работу, сегодня немного.",
      ["essay-heritage-buildings.html", "essay-vernacular.html"]),
     ("korely", "Малые Корелы", "Архангельская область", 64.46, 40.95, "keep",
      "Деревянная архитектура Русского Севера исчезает от пожаров и заброшенности: дом без жителей "
@@ -218,7 +218,7 @@ def build():
         anchor, dx = ("end", -10) if x > W - 150 else ("start", 10)
         pts.append('<g class="pl-pt" data-id="%s" data-k="%s" tabindex="0" role="button" aria-label="%s, %s">'
                    '<circle cx="%.1f" cy="%.1f" r="6.5" fill="%s"/><text x="%.1f" y="%.1f" text-anchor="%s">%s</text></g>'
-                   % (pid, kind, escape(name), escape(region), x, y, col, x + dx, y + 4, anchor, escape(name)))
+                   % (pid, kind, escape(name), escape(region), x, y, col, x + dx, y + (18 if pid == "chernobyl" else 4), anchor, escape(name)))  # подпись ниже: рядом точка Москвы
         links = "".join('<li><a href="%s">%s</a></li>' % (f, escape(title(f))) for f in files if os.path.exists(f))
         cards.append('<article class="pl-card" id="pl-%s" data-k="%s"><div class="k" style="color:%s"><i style="background:%s"></i>%s</div>'
                      '<h2>%s</h2><div class="rg">%s</div><p>%s</p><ul>%s</ul></article>'
