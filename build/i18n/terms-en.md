@@ -305,3 +305,11 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 142 | **“three dots” discovery** | открытие-многоточие | The discovery of pulsars is an example of a“**three dots**” discovery. ([essay-ten-discoveries](https://morgunkonstantin.github.io/ecology-v2/en/essay-ten-discoveries.html)) | Natural? Or “open-ended”? |  |
 | 143 | **a time of transition** | переходный период | … the article Connections Reductionism Institutions The brain Abundance The Knowledge Web **A time of transition** 25 years later Ecology An honest look Summary ([essay-knowledge-web](https://morgunkonstantin.github.io/ecology-v2/en/essay-knowledge-web.html)) | Natural? |  |
 | 144 | **associations of domination** | союзы господства (Herrschaftsverbände) | … organisations, from an enterprise and an army to a church, a university and a state, **associations of domination** (German Herrschaftsverbände, in the English edition“imperatively coordinated … ([essay-sociology-basics](https://morgunkonstantin.github.io/ecology-v2/en/essay-sociology-basics.html)) | The usual rendering? |  |
+
+## Added: the standard cosmological model and the cosmological picture of the world
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 145 | **cosmological picture of the world** | космологическая картина мира | Nine milestones in the **cosmological picture of the world**, from the mythological cosmos with its firmament through heliocentrism, the infinite … ([essay-kosmologicheskaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-kosmologicheskaya-kartina-mira.html)) | Or “cosmological worldview”? |  |
+| 146 | **ripples** | рябь плотности | amplitude of the primordial density **ripples**: a number around 2 × 10⁻⁹, the square of the relative deviations, which are themselves … ([essay-standard-cosmology](https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html)) | Clear for density fluctuations? |  |
+| 147 | **opening-up of the world** | размыкание мира | In chronological order, as a continuous **opening-up of the world** in which every milestone moves humans away from the centre: from the middle of the … ([essay-kosmologicheskaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-kosmologicheskaya-kartina-mira.html)) | Natural? |  |

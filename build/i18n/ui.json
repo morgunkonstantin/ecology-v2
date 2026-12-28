@@ -146,7 +146,9 @@
    "essay-knowledge-web.html": "The web of knowledge",
    "essay-psychology-basics.html": "Foundations of psychology",
    "essay-sociology-basics.html": "Foundations of sociology",
-   "essay-ten-discoveries.html": "Ten discoveries that widened the world"
+   "essay-ten-discoveries.html": "Ten discoveries that widened the world",
+   "essay-kosmologicheskaya-kartina-mira.html": "How the cosmological picture of the world changed",
+   "essay-standard-cosmology.html": "The standard cosmological model"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -173,7 +175,9 @@
     "pages": [
      "essay-vernadsky.html",
      "essay-nauchnaya-kartina-mira.html",
+     "essay-kosmologicheskaya-kartina-mira.html",
      "essay-ten-discoveries.html",
+     "essay-standard-cosmology.html",
      "essay-kropotkin.html",
      "essay-biomimicry.html",
      "term-shifting-baseline.html",
@@ -502,7 +506,9 @@
    "essay-knowledge-web.html": "Mreža znanja",
    "essay-psychology-basics.html": "Osnovi psihologije",
    "essay-sociology-basics.html": "Osnovi sociologije",
-   "essay-ten-discoveries.html": "Deset otkrića koja su raširila svet"
+   "essay-ten-discoveries.html": "Deset otkrića koja su raširila svet",
+   "essay-kosmologicheskaya-kartina-mira.html": "Kako se menjala kosmološka slika sveta",
+   "essay-standard-cosmology.html": "Standardni kosmološki model"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -529,7 +535,9 @@
     "pages": [
      "essay-vernadsky.html",
      "essay-nauchnaya-kartina-mira.html",
+     "essay-kosmologicheskaya-kartina-mira.html",
      "essay-ten-discoveries.html",
+     "essay-standard-cosmology.html",
      "essay-kropotkin.html",
      "essay-biomimicry.html",
      "term-shifting-baseline.html",
