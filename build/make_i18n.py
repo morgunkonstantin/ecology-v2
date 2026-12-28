@@ -246,6 +246,10 @@ def build_page(lang, page):
     title = tr[info["title"]]
     # подпись окна галереи задана внутри скрипта страницы
     src = src.replace('"aria-label","Просмотр фотографии"', '"aria-label","%s"' % ui["photo"])
+    # короткие подписи, которые не попадают в куски: aria-label значков без текста и content в стилях
+    for ru, new in ui["small"].items():
+        src = src.replace('role="img" aria-label="%s"' % ru, 'role="img" aria-label="%s"' % new)
+        src = src.replace('content:"%s"' % ru, 'content:"%s"' % new)
     body = relink(core.walk(core.main_part(src), lambda x: tr[x]), lang, page)
     if lang == "en":  # десятичный знак в подписях диаграмм
         # Десятичные запятые в видимом тексте (не в разметке и стилях); 1,000 — тысячи, их не трогаем

@@ -142,7 +142,11 @@
    "essay-demarchy.html": "Demarchy: decisions by lot",
    "essay-nauchnaya-kartina-mira.html": "How the scientific picture of the world changed",
    "essay-tech-history.html": "Technology, our second nature",
-   "essay-psychology-history.html": "The history of psychology"
+   "essay-psychology-history.html": "The history of psychology",
+   "essay-knowledge-web.html": "The web of knowledge",
+   "essay-psychology-basics.html": "Foundations of psychology",
+   "essay-sociology-basics.html": "Foundations of sociology",
+   "essay-ten-discoveries.html": "Ten discoveries that widened the world"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -169,11 +173,13 @@
     "pages": [
      "essay-vernadsky.html",
      "essay-nauchnaya-kartina-mira.html",
+     "essay-ten-discoveries.html",
      "essay-kropotkin.html",
      "essay-biomimicry.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
      "essay-crisis-of-education.html",
+     "essay-knowledge-web.html",
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
@@ -183,6 +189,8 @@
      "essay-truth-and-climate.html",
      "essay-consciousness-evolution.html",
      "essay-psychology-history.html",
+     "essay-psychology-basics.html",
+     "essay-sociology-basics.html",
      "essay-network-states.html"
     ]
    },
@@ -338,6 +346,13 @@
   "css": {
    "Наблюдение": "Observation",
    "Гипотеза": "Hypothesis"
+  },
+  "small": {
+   "да": "yes",
+   "нет": "no",
+   "отчасти": "partly",
+   "Откуда: ": "From: ",
+   "Вопрос к себе: ": "Question to yourself: "
   }
  },
  "sr": {
@@ -483,7 +498,11 @@
    "essay-demarchy.html": "Demarhija: odluke žrebom",
    "essay-nauchnaya-kartina-mira.html": "Kako se menjala naučna slika sveta",
    "essay-tech-history.html": "Tehnologija, naša druga priroda",
-   "essay-psychology-history.html": "Istorija psihologije"
+   "essay-psychology-history.html": "Istorija psihologije",
+   "essay-knowledge-web.html": "Mreža znanja",
+   "essay-psychology-basics.html": "Osnovi psihologije",
+   "essay-sociology-basics.html": "Osnovi sociologije",
+   "essay-ten-discoveries.html": "Deset otkrića koja su raširila svet"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -510,11 +529,13 @@
     "pages": [
      "essay-vernadsky.html",
      "essay-nauchnaya-kartina-mira.html",
+     "essay-ten-discoveries.html",
      "essay-kropotkin.html",
      "essay-biomimicry.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
      "essay-crisis-of-education.html",
+     "essay-knowledge-web.html",
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
@@ -524,6 +545,8 @@
      "essay-truth-and-climate.html",
      "essay-consciousness-evolution.html",
      "essay-psychology-history.html",
+     "essay-psychology-basics.html",
+     "essay-sociology-basics.html",
      "essay-network-states.html"
     ]
    },
@@ -679,6 +702,13 @@
   "css": {
    "Наблюдение": "Zapažanje",
    "Гипотеза": "Hipoteza"
+  },
+  "small": {
+   "да": "da",
+   "нет": "ne",
+   "отчасти": "delimično",
+   "Откуда: ": "Odakle: ",
+   "Вопрос к себе: ": "Pitanje za sebe: "
   }
  }
 }

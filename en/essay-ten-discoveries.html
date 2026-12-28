@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-ten-discoveries.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ten astronomical discoveries — EcoConsciousness</title>
+  <meta name="description" content="Ten astronomical discoveries that changed the picture of the world, from the moons of Jupiter and parallax to pulsars, exoplanets and accelerating expansion: who, how and why, with corrections to popular retellings.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-ten-discoveries.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-ten-discoveries.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-ten-discoveries.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-ten-discoveries.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-ten-discoveries.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Ten astronomical discoveries">
+  <meta property="og:description" content="Ten astronomical discoveries that changed the picture of the world, from the moons of Jupiter and parallax to pulsars, exoplanets and accelerating expansion: who, how and why, with corrections to popular retellings.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/essay-ten-discoveries.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/ten-discoveries-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="On the left, under a tree, an astronomer in old-fashioned clothes looks through a telescope beside an armillary sphere, a lantern, books and a star chart; on the right, a present-day researcher with a tablet looks at a sky with Jupiter, its moons and galaxies; beyond a valley with a river stand an observatory, a radio telescope and solar panels.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+.methods-table{margin:2rem 0;border:1px solid rgba(74,124,89,.15);overflow-x:auto;}
+.methods-row{display:grid;grid-template-columns:180px repeat(4,1fr);gap:0;border-bottom:1px solid rgba(74,124,89,.1);min-width:760px;}
+.methods-row:last-child{border-bottom:none;}
+.methods-row.header{background:var(--ink);}
+.methods-row.header > div{color:var(--sage);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:.9rem 1rem;}
+.methods-row > div{background:var(--paper);padding:.95rem 1rem;font-size:.85rem;color:var(--ink-light);line-height:1.5;border-right:1px solid rgba(74,124,89,.08);}
+.content-section.alt .methods-row > div{background:var(--cream);}
+.methods-row > div:last-child{border-right:none;}
+.methods-row > .method-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.methods-row.header > .method-name{color:var(--sage);font-style:normal;}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.season-card{background:var(--paper);padding:1.8rem 1.5rem;transition:background .25s;display:flex;flex-direction:column;}
+.content-section.alt .season-card{background:var(--cream);}
+.season-card:hover{background:var(--warm);}
+.season-icon{font-size:1.9rem;margin-bottom:.7rem;line-height:1;}
+.season-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink);margin-bottom:.2rem;}
+.season-name em{font-style:italic;color:var(--moss);}
+.season-months{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem;}
+.season-actions{font-size:.83rem;line-height:1.7;color:var(--ink-light);margin-bottom:.8rem;}
+.season-watch{font-size:.78rem;line-height:1.6;color:var(--ink-light);padding-top:.7rem;border-top:1px dashed rgba(74,124,89,.18);margin-top:auto;}
+.season-watch strong{color:var(--rust);font-weight:400;}
+.timeline{margin:2rem 0;position:relative;border-left:1px solid rgba(74,124,89,.2);padding-left:2rem;}
+.timeline-item{margin-bottom:2rem;position:relative;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:.3rem;width:9px;height:9px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 3px var(--paper);}
+.content-section.alt .timeline-item::before{box-shadow:0 0 0 3px var(--cream);}
+.timeline-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.4rem;}
+.timeline-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);margin-bottom:.5rem;line-height:1.3;}
+.timeline-name em{font-style:italic;color:var(--moss);}
+.timeline-desc{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+.timeline-desc em{font-style:italic;color:var(--moss);}
+.case-block{background:var(--ink);padding:4rem 3.5rem;margin:2rem 0;}
+.case-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;}
+.case-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--cream);line-height:1.25;margin-bottom:1.3rem;}
+.case-block h3 em{font-style:italic;color:var(--fern);}
+.case-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;color:rgba(211,230,208,.75);margin-bottom:1rem;}
+.case-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);}
+.case-stat{background:rgba(255,255,255,.04);padding:1.4rem 1.2rem;text-align:center;}
+.case-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--fern);font-weight:300;line-height:1;margin-bottom:.4rem;}
+.case-stat-lbl{font-size:.72rem;color:rgba(211,230,208,.65);line-height:1.5;}
+.case-link{display:inline-flex;align-items:center;gap:.6rem;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fern);text-decoration:none;border-bottom:1px solid rgba(110,168,126,.4);padding-bottom:.3rem;margin-top:1rem;}
+.case-link:hover{border-color:var(--fern);}
+@media(max-width:800px){ .case-inner{grid-template-columns:1fr;gap:2rem;} .case-block{padding:2.5rem 1.5rem;} .seasons-grid{grid-template-columns:1fr 1fr;} .methods-row{grid-template-columns:140px repeat(4,1fr);min-width:660px;} }
+@media(max-width:540px){ .seasons-grid{grid-template-columns:1fr;} .case-stats{grid-template-columns:1fr 1fr;} }
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.cycle-card{background:var(--paper);padding:1.8rem 1.6rem;text-align:center;transition:background .25s;}
+.content-section.alt .cycle-card{background:var(--cream);}
+.cycle-card:hover{background:var(--warm);}
+.cycle-step{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.cycle-icon{font-size:2rem;margin-bottom:.8rem;line-height:1;}
+.cycle-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.5rem;}
+.cycle-name em{font-style:italic;color:var(--moss);}
+.cycle-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.can-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0;}
+.can-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:400;margin-bottom:1rem;}
+.can-col.yes h4{color:var(--moss);}
+.can-col.no h4{color:var(--rust);}
+.can-list{list-style:none;display:flex;flex-direction:column;gap:0;}
+.can-item{font-size:.85rem;line-height:1.6;color:var(--ink-light);padding:.45rem 0;border-bottom:1px dashed rgba(74,124,89,.12);}
+.can-item:last-child{border-bottom:none;}
+.can-item::before{margin-right:.5rem;}
+.can-col.yes .can-item::before{content:'✓';color:var(--fern);}
+.can-col.no .can-item::before{content:'✗';color:var(--rust);}
+.soil-block{background:var(--ink);padding:4rem 3.5rem;margin:3rem 0;}
+.soil-inner{max-width:720px;margin:0 auto;}
+.soil-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;font-style:italic;color:var(--cream);line-height:1.3;margin-bottom:1.5rem;}
+.soil-block h3 em{color:var(--fern);}
+.soil-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(211,230,208,.75);margin-bottom:1.2rem;}
+.soil-block p:last-child{margin-bottom:0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.stat-card{background:var(--paper);padding:1.6rem 1.2rem;text-align:center;}
+.content-section.alt .stat-card{background:var(--cream);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.q-list{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;}
+.q-item{padding:1.2rem 0;border-bottom:1px solid rgba(74,124,89,.1);}
+.q-item:last-child{border-bottom:none;}
+.q-question{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem;font-weight:400;}
+.q-question em{font-style:italic;color:var(--moss);}
+.q-answer{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:800px){ .cycle-grid{grid-template-columns:1fr 1fr;} .can-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .soil-block{padding:2.5rem 1.5rem;} }
+@media(max-width:540px){ .cycle-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+.section-num{font-family:'Cormorant Garamond',serif;font-size:0.85rem;letter-spacing:0.3em;color:var(--moss);margin-bottom:1rem;font-style:italic;}
+.disc-meta{font-family:'Jost',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:var(--ink-light);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(74,124,89,0.15);font-weight:300;line-height:1.7;}
+.content-section p{font-size:1rem;line-height:1.85;color:var(--ink);margin-top:1.2rem;}
+.content-section p strong{color:var(--moss);font-weight:500;}
+.content-section p em{font-style:italic;color:var(--ink-light);}
+.content-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:0.5rem;}
+.content-section h2 em{color:var(--moss);font-style:italic;display:block;}
+</style>
+<style>
+/* ── Источники: единый блок для всех эссе и лабораторий ── */
+.sources{margin:5rem 0 0;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.2);}
+.src-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;margin-bottom:1.6rem;}
+.src-title small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--clay-text);font-weight:400;margin-bottom:.6rem;}
+.src-list{list-style:none;counter-reset:src;padding:0;margin:0;}
+.src-list li{position:relative;padding-left:2.4rem;margin-bottom:1.1rem;font-size:.86rem;
+  line-height:1.7;color:var(--ink-light);}
+.src-list li::before{counter-increment:src;content:counter(src,decimal-leading-zero);
+  position:absolute;left:0;top:.15rem;font-family:'Jost',sans-serif;font-size:.66rem;
+  letter-spacing:.1em;color:var(--sage-text);}
+.src-a{color:var(--ink);}
+/* ── Ссылка на термин глоссария ── */
+a.term{color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text);}
+a.term:hover{border-bottom-style:solid;color:var(--moss);}
+/* ── Вопросы-врезка ── */
+.quiz{background:var(--warm);padding:2.2rem 2.4rem;margin:2.5rem 0;border-left:3px solid var(--moss);}
+.quiz ol{margin:0;padding-left:1.4rem;}
+.quiz li{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.6;
+  color:var(--ink);margin-bottom:.9rem;}
+.quiz li:last-child{margin-bottom:0;}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Ten astronomical discoveries","headline":"Ten astronomical discoveries","description":"Ten astronomical discoveries that changed the picture of the world, from the moons of Jupiter and parallax to pulsars, exoplanets and accelerating expansion: who, how and why, with corrections to popular retellings.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/essay-ten-discoveries.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/ten-discoveries-og.jpg","author":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-ten-discoveries.html","inLanguage":"ru"},"datePublished":"2026-12-01","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Ten astronomical discoveries","item":"https://morgunkonstantin.github.io/ecology-v2/en/essay-ten-discoveries.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../essay-ten-discoveries.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="essay-ten-discoveries.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/essay-ten-discoveries.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">Ten astronomical discoveries</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:15%;">
+  <img src="../assets/img/ten-discoveries-hero-2000.webp"
+       srcset="../assets/img/ten-discoveries-hero-1200.webp 1200w, ../assets/img/ten-discoveries-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="667" fetchpriority="high" decoding="async"
+       alt="On the left, under a tree, an astronomer in old-fashioned clothes looks through a telescope beside an armillary sphere, a lantern, books and a star chart; on the right, a present-day researcher with a tablet looks at a sky with Jupiter, its moons and galaxies; beyond a valley with a river stand an observatory, a radio telescope and solar panels.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Long overview essay · Science</div>
+    <h1>Ten discoveries<br><em>that widened</em><br>the world</h1>
+    <p class="hero-lead">Astronomy is an observational science. Theories explain, but what moves it forward is discoveries: things that people suddenly saw in the sky and did not expect. In four centuries the telescope turned a world with a motionless Earth at its centre into an expanding universe with billions of galaxies and with planets around other stars. In this overview there are ten discoveries after which the picture of the world had to be rewritten and not merely added to. And there is a discussion of what makes a discovery great at all. The map below is the table of contents: click on a card to go to its chapter.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">What is inside</div><div class="meta-value">Five signs of a great discovery · Galileo · Uranus · parallax · the interstellar medium · other galaxies · expansion · the cosmic microwave background · pulsars · exoplanets · acceleration · what did not make the ten</div></div>
+    <div><div class="meta-label">Main question</div><div class="meta-value">How an observation turns into a new picture of the world, and why behind a discovery there is almost always not luck but systematic work</div></div>
+    <div><div class="meta-label">For ecology</div><div class="meta-value">Instruments show the invisible: from the stars of the Milky Way, which more than a third of humanity no longer sees, to the ozone hole</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#context" class="active">What a discovery is</a> <a href="#map">Map</a> <a href="#d-galileo">17th–19th centuries</a> <a href="#d-galaxies">20th century</a> <a href="#notincluded">Left out</a> <a href="#worldview">Borders of the world</a> <a href="#ecology">Ecology</a> <a href="#honest">An honest look</a> <a href="#outro">Summary</a>
+</div>
+
+<section class="content-section" id="context">
+  <div style="max-width:820px;">
+    <div class="section-num">In place of an introduction</div>
+    <div class="disc-meta">by what signs a discovery becomes great</div>
+    <h2>What <em>discoveries</em> are like</h2>
+    <p>Before choosing ten, it is worth agreeing on what to count as an important discovery. Below are five signs. None of them is obligatory, but in the truly big discoveries they usually occur together.</p>
+    <p><strong>1. Unexpectedness.</strong> A real discovery is something that was not expected and not looked for. This is not the only way: at the end of the twentieth century science learned to make discoveries “to order” as well. Theorists predict the Higgs boson, engineers spend decades building the Large Hadron Collider, experimenters find the boson in 2012. Einstein predicted gravitational waves back in 1916, physicists finally became convinced of their reality by the end of the 1950s, they had been searched for since the 1960s, and in September 2015 the LIGO detectors registered a signal for the first time. These are great results but not surprises. Yet surprises go on even inside the “ordered” fields: in 2020 LIGO and Virgo reported a merger of black holes that produced a hole with a mass of about 150 suns, and theories of stellar evolution had considered such masses almost impossible.</p>
+    <p><strong>2. Contradicting common sense.</strong> Einstein is credited with the phrase that common sense is a collection of prejudices acquired before the age of eighteen. Every age has its own picture of the world that seems obvious, and the most important discoveries contradict it. Something turns out to be not simply new but outrageous from the point of view of the former physics.</p>
+    <p><strong>3. Being clear in words.</strong> This sign is a disputable one. Science is becoming ever more complex and fragmented, and often even a Nobel discovery in physics is hard to explain in ten minutes. But in astronomy most of the great discoveries can be retold in a single phrase: “Jupiter has moons”, “the nebulae are other galaxies”, “the universe is expanding”. It is these that interest us here.</p>
+    <p><strong>4. Not a full stop but three dots.</strong> There are discoveries that close a question: several hypotheses were under discussion, a result came in, one of them is right, the page is turned. And there are those that open a new chapter and a whole new field: after them come questions, instruments, observing programmes. The second kind move science more strongly.</p>
+    <p><strong>5. A change in the picture of the world.</strong> The main sign, made up of all the others: after the discovery the world has to be not supplemented with a detail but rewritten.</p>
+    <p>Several subjects have been deliberately left outside this overview. Dark matter and black holes: there is a great deal of direct observational evidence for them, and for black holes there are even images of their shadows, but the nature of dark matter is unknown, and in both cases there is no “moment of discovery”, only decades of accumulating data. Discoveries on the border with particle physics: cosmic rays, solar neutrinos. Technical breakthroughs such as spectral analysis, although without them half of these ten would not exist. Some of them are in the chapter <a href="#notincluded">“What did not make the ten”</a>. The history of cosmology is examined in detail in the essays <a href="../essay-standard-cosmology.html" hreflang="ru">“The standard cosmological model”</a> and <a href="../essay-kosmologicheskaya-kartina-mira.html" hreflang="ru">“How the cosmological picture of the world has changed”</a>, so the cosmological discoveries are described more briefly here.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="map">
+  <div style="max-width:920px;">
+    <div class="section-num">1610–1998</div>
+    <div class="disc-meta">click on a card to go to its chapter</div>
+    <h2>Map: <em>ten discoveries</em></h2>
+    <div class="ar-panel">
+      <div class="ar-sub">Ten astronomical discoveries that changed the picture of the world</div>
+      <div class="soc-legend"><span><i style="background:#8a6a3e"></i>the Solar System</span><span><i style="background:#b8924a"></i>the stars and the Galaxy</span><span><i style="background:#4a7c59"></i>the universe of galaxies</span><span><i style="background:#6e8fa8"></i>new objects</span></div>
+      <div class="ar-grid ar-g4 hist-nav">
+        <a class="ar-card" href="#d-galileo" style="--c:#8a6a3e"><div class="ar-card-n">1610</div><div class="ar-card-h">Galileo’s sky</div><div class="ar-card-d">the moons of Jupiter, spots on the Sun, mountains on the Moon, the phases of Venus, the stars of the Milky Way</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#d-uranus" style="--c:#8a6a3e"><div class="ar-card-n">1781</div><div class="ar-card-h">Uranus</div><div class="ar-card-d">the first planet discovered with a telescope</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#d-parallax" style="--c:#b8924a"><div class="ar-card-n">1838</div><div class="ar-card-h">Distances to the stars</div><div class="ar-card-d">parallax: Bessel, Struve, Henderson</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#d-ism" style="--c:#b8924a"><div class="ar-card-n">1904</div><div class="ar-card-h">The interstellar medium</div><div class="ar-card-d">gas and dust between the stars</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#d-galaxies" style="--c:#4a7c59"><div class="ar-card-n">1925</div><div class="ar-card-h">Other galaxies</div><div class="ar-card-d">Cepheids in the Andromeda nebula</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#d-expansion" style="--c:#4a7c59"><div class="ar-card-n">1929</div><div class="ar-card-h">The expansion of the universe</div><div class="ar-card-d">the Hubble–Lemaître law</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#d-cmb" style="--c:#4a7c59"><div class="ar-card-n">1965</div><div class="ar-card-h">The cosmic microwave background</div><div class="ar-card-d">the echo of a hot universe</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#d-pulsars" style="--c:#6e8fa8"><div class="ar-card-n">1967</div><div class="ar-card-h">Pulsars</div><div class="ar-card-d">neutron stars that “tick”</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#d-exoplanets" style="--c:#6e8fa8"><div class="ar-card-n">1992–1995</div><div class="ar-card-h">Exoplanets</div><div class="ar-card-d">planets around other stars</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#d-acceleration" style="--c:#4a7c59"><div class="ar-card-n">1998</div><div class="ar-card-h">Accelerating expansion</div><div class="ar-card-d">supernovae and dark energy</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#notincluded" style="--c:#5b6b5e"><div class="ar-card-n">+10</div><div class="ar-card-h">What did not make the ten</div><div class="ar-card-d">Neptune, spectra, quasars, black holes…</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#worldview" style="--c:#5b6b5e"><div class="ar-card-n">×10¹⁴</div><div class="ar-card-h">How the world widened</div><div class="ar-card-d">from Saturn to the edge of the observable universe</div><span class="hist-go">read →</span></a>
+      </div>
+      <div class="ar-cap">The order is chronological · the colour shows the scale to which the discovery widened the picture of the world</div>
+    </div>
+    <div class="ar-panel">
+      <div class="ar-sub">Five signs of a great discovery in each of the ten</div>
+      <div class="ar-scroll"><table class="ar-table crit">
+        <tr><th>Discovery</th><th>Unexpected</th><th>Against common sense</th><th>Clear in words</th><th>Opens a field</th><th>Changes the picture of the world</th></tr>
+        <tr><td>Galileo’s sky</td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td></tr>
+        <tr><td>Uranus</td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td></tr>
+        <tr><td>Stellar parallax</td><td><i class="dot o" role="img" aria-label="no"></i></td><td><i class="dot o" role="img" aria-label="no"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td></tr>
+        <tr><td>The interstellar medium</td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td></tr>
+        <tr><td>Other galaxies</td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td></tr>
+        <tr><td>Expansion</td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td></tr>
+        <tr><td>The cosmic microwave background</td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td></tr>
+        <tr><td>Pulsars</td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td></tr>
+        <tr><td>Exoplanets</td><td><i class="dot o" role="img" aria-label="no"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td></tr>
+        <tr><td>Acceleration</td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot h" role="img" aria-label="partly"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td><td><i class="dot f" role="img" aria-label="yes"></i></td></tr>
+      </table></div>
+      <div class="ar-cap"><i class="dot f" role="img" aria-label="yes"></i> yes · <i class="dot h" role="img" aria-label="partly"></i> partly · <i class="dot o" role="img" aria-label="no"></i> no · these are the editors’ assessments and can be disputed · parallax and exoplanets had long been expected: what makes them great is not suddenness but what they opened up</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="d-galileo">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 1 · 1609–1613 · Padua, Florence</div>
+    <div class="disc-meta">a sky that proved imperfect</div>
+    <h2>Galileo’s sky: <em>five discoveries in three years</em></h2>
+    <p>At the beginning of the seventeenth century the spyglass appeared in the Netherlands, and almost at once several people in different countries of Europe pointed it at the sky. How does a telescope differ from a spyglass? At first only in where you look. Modern instruments differ technically too: a spyglass gives an upright image, while an astronomical telescope usually turns it upside down. To turn the picture back, extra lenses or prisms are needed, and each reflection and refraction takes away some of the light. For an observer on the ground it matters more that a bird should fly up and not down; for an astronomer every photon matters more. There are almost no objects in the sky that are too bright, only the Sun and sometimes the Moon; of everything else there is never enough.</p>
+    <p>Galileo Galilei did not invent the telescope. The Englishman Thomas Harriot drew the Moon through a telescope as early as the summer of 1609, before him, and the first to describe sunspots in print was the Frisian astronomer Johannes Fabricius. But Galileo perfected his instruments himself, observed systematically, asked the right questions and drew the right conclusions from what he saw. He turned observations into facts of science, and published the first of them in March 1610 in the little book “The Starry Messenger”.</p>
+    <h3 class="ar-h3">The moons of Jupiter</h3>
+    <p>In January 1610 Galileo saw beside Jupiter first three and then four little stars that changed their position from night to night. Within a few nights it was becoming clear that they were not standing still but circling around the planet. Today they are called the Galilean moons: Io, Europa, Ganymede and Callisto. Io and Europa are roughly the size of our Moon, Ganymede and Callisto are larger than it, and Ganymede is larger even than the planet Mercury. They can be seen in any small telescope and even in good binoculars.</p>
+    <p>Why is this so important? In 1610 the dispute between the system of Ptolemy and the system of Copernicus was still going on. But the dispute was not simply about what goes round what; it was about whether the Earth is the centre of everything. The moons of Jupiter showed a system in which heavenly bodies revolve around another heavenly body and not around the Earth. At the same time they removed one of the objections to Copernicus: how can the Earth rush around the Sun and not lose the Moon? Jupiter, after all, does not lose its moons. By all five signs this is an ideal discovery: unexpected, contrary to the common sense of the age, explainable in one phrase, opening up the search for the moons of other planets and changing the picture of the world.</p>
+    <h3 class="ar-h3">Spots on the Sun</h3>
+    <p>One might think that all sorts of things have spots. But in the picture of the world inherited from Aristotle, the world was divided into the sublunary and the superlunary. The sublunary was perishable, changeable, imperfect. The superlunary was perfect: ideal spheres move in ideal circles and do not change. Spots on the Sun were a defect on a superlunary object, and a changing one at that: they appeared, moved across the disc (which is how it became clear that the Sun rotates) and vanished. The sky proved to be changeable.</p>
+    <p>This is perhaps the only astronomical discovery to have become a proverb in many languages: “there are spots even on the Sun”, that is, even the ideal has its flaws. Galileo, incidentally, looked at the Sun in the right way, by projecting the image onto a sheet of paper. You must not look at the Sun through a telescope or binoculars without a special solar filter: it damages the retina instantly and irreversibly, and dark glasses do not help.</p>
+    <h3 class="ar-h3">The mountains and craters of the Moon</h3>
+    <p>The discovery of mountains in America or Australia surprised nobody. Mountains on the Moon did: the Moon, like all superlunary bodies, was supposed to be an ideal sphere. No filters are needed here, and no several nights of observation: it is enough to point binoculars at the border of light and shadow on the Moon, where the low sun casts long shadows from the mountains. To this day it is one of the most beautiful sights for a beginning observer. Galileo even estimated the height of the lunar mountains from the length of their shadows.</p>
+    <p>The blow to the picture of the world was so strong that the Florentine Lodovico delle Colombe proposed a saving hypothesis: the Moon is covered with an absolutely transparent crystalline substance that fills the hollows and makes its surface ideally smooth. We see mountains, but the sphere remains a sphere. The idea is mad but telling: this is what a desperate attempt to keep the former picture of the world looks like when the facts contradict it.</p>
+    <h3 class="ar-h3">The phases of Venus</h3>
+    <p>Venus and Mercury never move far from the Sun in the sky, and the brightness of Venus changes greatly. Through his telescope Galileo saw that Venus has a full set of phases, like the Moon, from a narrow crescent to an almost full disc, and that its apparent size changes: the narrow crescent is huge, the almost full disc small. All this fits into one simple picture: Venus revolves around the Sun, and we see it now from its night side close up, now from its day side far away.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">What the phases of Venus proved and what they did not</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>System of the world</th><th>How Venus moves</th><th>Which phases are visible</th><th>Agreement with Galileo</th></tr>
+        <tr><td>Ptolemy</td><td>around the Earth, always between the Earth and the Sun</td><td>only crescents, never a full disc</td><td style="color:#c5364a">refuted</td></tr>
+        <tr><td>Copernicus</td><td>around the Sun, as the Earth does</td><td>all phases; the crescent large, the full disc small</td><td style="color:#4a7c59">agrees</td></tr>
+        <tr><td>Tycho Brahe</td><td>around the Sun, while the Sun goes around a motionless Earth</td><td>all phases, as with Copernicus</td><td style="color:#4a7c59">also agrees</td></tr>
+      </table></div>
+      <div class="ar-cap">The phases of Venus proved that Venus revolves around the Sun, and refuted Ptolemy · but they did not settle the dispute between Copernicus and Tycho Brahe: direct proofs of the Earth’s motion, the aberration of light (1729) and the parallax of stars (1838), appeared much later</div>
+    </div>
+    <h3 class="ar-h3">The stars of the Milky Way</h3>
+    <p>Finally, Galileo saw that the pale band of the Milky Way, visible far from city lights, consists of a huge number of faint stars that the eye cannot distinguish. This may seem the most modest of the five discoveries, but perhaps it is the deepest. For thousands of years people had tried to explain what the eye can see. In the seventeenth century the telescope appeared, and soon the microscope too, and both showed the same thing: the world is far richer than what is accessible to our senses. Before, instruments had only refined measurements: a good ruler is more exact, a good clock more reliable. Now they began to show what cannot in principle be seen without them. From that moment on, to understand the world one has to build ever new instruments.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="d-uranus">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 2 · 13 March 1781 · Bath, England</div>
+    <div class="disc-meta">the Solar System becomes twice as large</div>
+    <h2>Uranus: <em>a new planet</em></h2>
+    <p>By the end of the eighteenth century the arrangement of the Solar System seemed clear: the Sun, six planets from Mercury to Saturn, known since antiquity, and moons around some of them. Nobody seriously expected that there might be more planets. On 13 March 1781 <strong>William Herschel</strong>, a musician from Hanover who had become in England perhaps the best astronomer of his time, noticed in the constellation of Gemini an object that looked in his telescope not like a point, as a star does, but like a small disc, and that was slowly moving. At first Herschel decided that he had found a comet. Calculations of the orbit, made among others by the St Petersburg academician Anders Lexell, showed that it was a planet whose almost circular orbit is twice as far from the Sun as Saturn’s.</p>
+    <p>Uranus is the first planet discovered with a telescope and the first of which the ancients did not know. Strictly speaking, on a very dark night it can be made out with the naked eye too, at the limit of visibility. Even before Herschel it had been recorded more than once as a star, among others by England’s first Astronomer Royal, John Flamsteed, in 1690. But nobody understood that it was a planet. The discovery doubled the borders of the Solar System and showed that new bodies could be sought beyond them. After 65 years, from irregularities in the motion of Uranus, Urbain Le Verrier and John Adams calculated where one more planet should be, and in 1846 Johann Galle found Neptune “at the tip of a pen”. Then came Pluto (1930) and thousands of objects of the Kuiper belt.</p>
+    <p>The discovery of Uranus is sometimes called accidental: Herschel, they say, looked at the sky and saw a planet. That is unfair. Herschel was not only the best observer but also the best builder of telescopes of his time; he ground his mirrors himself, and his instruments surpassed those of the observatories. He did not glance at the sky from time to time but methodically carried out complete surveys of it, noting everything he saw. He found Uranus during the second such survey. Everything that his telescope could show, Herschel saw, Uranus included. This is a general rule that we shall meet more than once in this story: big discoveries are rarely made by chance; they are the result of systematic work by people who stay “on the attack” for a long time.</p>
+    <p>For the picture of the world something else matters too. We have always understood the world by putting objects on a map: as a well-known legend has it, empty places on old maps were marked “here be dragons”, that is, here is the unknown. In fact such an inscription is a great rarity, known from globes of the early sixteenth century, but the image is apt. Every discovery that pushes back the border of what has been studied is a step against the dragons. Uranus was the first such big step taken with a telescope in hand.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="d-parallax">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 3 · 1832–1840 · Cape Town, Dorpat, Königsberg</div>
+    <div class="disc-meta">the stars receive a third dimension</div>
+    <h2>Distances to the stars: <em>parallax</em></h2>
+    <p>People had long asked what the stars are, and the idea that they are distant suns was voiced back in antiquity and in the Renaissance. It is logical: if you move the Sun farther and farther away, it will turn into a bright point. But a logical argument without measurements is only hot air. To prove that the stars are suns, one had to find out how far away they are.</p>
+    <p>The method had been clear since the time of Copernicus. If the Earth revolves around the Sun, then in different months we look at the stars from different points of its orbit, 300 million kilometres apart. Near stars must then shift against the background of distant ones, like a finger against a wall if you look at it now with the left eye, now with the right. The stereoscopic rangefinder, with which artillerymen measure distances of up to several kilometres, works on the same principle. Half the angle of a star’s shift over half a year is called its annual parallax. The smaller it is, the farther away the star.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">How annual parallax works</div>
+      <div class="ar-scroll"><svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of annual parallax: from two opposite points of the Earth’s orbit a near star is projected onto different places in the background of distant stars" style="width:100%;height:auto;display:block;font-family:Jost,sans-serif;">
+<rect x="20" y="8" width="680" height="34" fill="#1c2b1e" opacity=".9"/>
+<circle cx="243.7" cy="17.3" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="77.8" cy="25.8" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="414.6" cy="34.0" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="54.7" cy="23.5" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="188.8" cy="26.1" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="575.7" cy="16.7" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="446.2" cy="26.8" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="410.9" cy="22.7" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="60.7" cy="32.9" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="306.6" cy="25.9" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="399.8" cy="29.0" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="413.9" cy="28.1" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="94.3" cy="29.7" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="438.5" cy="24.9" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="543.0" cy="24.2" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="268.6" cy="19.5" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="491.3" cy="19.4" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="376.6" cy="33.3" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="220.0" cy="35.6" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="367.9" cy="17.6" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="130.3" cy="24.8" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="664.9" cy="15.7" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="254.5" cy="21.7" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="412.7" cy="24.0" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="653.5" cy="24.4" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="70.0" cy="29.4" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="217.8" cy="22.5" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="44.9" cy="24.2" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="433.2" cy="24.9" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="537.0" cy="16.8" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="292.6" cy="34.2" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="83.2" cy="23.9" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="613.0" cy="32.0" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="496.2" cy="35.7" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="662.1" cy="17.3" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="129.9" cy="28.5" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="350.1" cy="27.0" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="216.1" cy="17.2" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="432.5" cy="21.0" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="485.7" cy="25.3" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="331.4" cy="33.2" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="292.7" cy="22.7" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="448.6" cy="15.4" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="679.9" cy="23.7" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="254.4" cy="15.2" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="404.1" cy="25.8" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="435.1" cy="15.5" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="435.3" cy="17.3" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="660.6" cy="27.3" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="111.1" cy="32.7" r="1.6" fill="#faf6ef" opacity=".8"/>
+<circle cx="347.1" cy="20.9" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="97.4" cy="21.5" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="345.9" cy="29.2" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="165.4" cy="34.9" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="126.8" cy="25.9" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="530.4" cy="20.6" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="489.5" cy="19.7" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="629.5" cy="21.8" r="1" fill="#faf6ef" opacity=".8"/>
+<circle cx="381.5" cy="31.1" r="1.3" fill="#faf6ef" opacity=".8"/>
+<circle cx="450.1" cy="27.5" r="1" fill="#faf6ef" opacity=".8"/>
+<text x="700" y="58" font-size="11" text-anchor="end" fill="#5b6b5e">distant stars: a motionless background</text>
+<ellipse cx="360" cy="240" rx="110" ry="32" fill="none" stroke="#6e8fa8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="360" cy="240" r="13" fill="#b8924a"/><text x="360" y="270" font-size="11" text-anchor="middle" fill="#1c2b1e">Sun</text>
+<line x1="250" y1="240" x2="431.9" y2="25" stroke="#4a7c59" stroke-width="1.4"/>
+<circle cx="250" cy="240" r="7" fill="#4a7c59"/>
+<text x="236" y="244" font-size="11" text-anchor="end" fill="#4a7c59">Earth in September</text>
+<circle cx="431.9" cy="25" r="5" fill="none" stroke="#4a7c59" stroke-width="2"/>
+<line x1="470" y1="240" x2="288.1" y2="25" stroke="#c5364a" stroke-width="1.4"/>
+<circle cx="470" cy="240" r="7" fill="#c5364a"/>
+<text x="484" y="244" font-size="11" fill="#c5364a">Earth in March</text>
+<circle cx="288.1" cy="25" r="5" fill="none" stroke="#c5364a" stroke-width="2"/>
+<circle cx="360" cy="110" r="6" fill="#1c2b1e"/><text x="372" y="114" font-size="12" fill="#1c2b1e">near star</text>
+<text x="360" y="138" font-size="12" text-anchor="middle" fill="#1c2b1e">p</text>
+<path d="M 351 129 A 22 22 0 0 0 369 129" fill="none" stroke="#1c2b1e"/>
+<text x="20" y="290" font-size="11" fill="#5b6b5e">the scale is greatly distorted: in reality the angle p is less than one arcsecond</text>
+</svg></div>
+      <div class="ar-cap">In half a year the Earth moves to the opposite side of its orbit, and a near star shifts against the background of distant ones · the distance is found from the angle p and the known size of the orbit</div>
+    </div>
+    <p>The greatest observer of the age before the telescope, Tycho Brahe, tried to measure this effect at the end of the sixteenth century and could not. From this he honestly concluded that the Earth was probably motionless: there is no parallax. In fact there is a parallax; it is simply negligibly small. Even for the nearest stars it is less than one arcsecond, several thousand times smaller than one degree, which is hard enough to draw with a school protractor. A parallax of 0.3″ is the angle at which a coin two centimetres across is seen from a distance of almost 14 kilometres. Neither Tycho, nor Galileo, nor Herschel could measure such a thing. It became possible only by the 1830s, and for several astronomers at once.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The first three measurements of distances to stars</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Astronomer</th><th>Star and strategy</th><th>Result</th><th>Today</th></tr>
+        <tr><td>Thomas Henderson, Cape Town</td><td>α Centauri, a bright star of the southern sky: bright ones are nearer on average. He was lucky: it is the star system nearest to us</td><td>≈ 1″ (observations of 1832–1833, published in 1839)</td><td>0.75″ · 4.4 light years</td></tr>
+        <tr><td>Vasily (Friedrich Georg Wilhelm) Struve, Dorpat</td><td>Vega, also bright and also fortunately near</td><td>0.125″ (1837); later he changed the estimate, and not for the better</td><td>0.13″ · 25 light years</td></tr>
+        <tr><td>Friedrich Bessel, Königsberg</td><td>61 Cygni, not bright, but with the fastest proper motion across the sky known at the time: so it must be near</td><td>0.31″ (1838)</td><td>0.29″ · 11.4 light years</td></tr>
+      </table></div>
+      <div class="ar-cap">Whom to consider first is a matter of tradition: in Russia it is usually Struve, who worked in Dorpat (now Tartu) and founded the Pulkovo Observatory; in most countries Bessel, whose result was the first reliable one to be published; in South Africa and Scotland, Henderson</div>
+    </div>
+    <p>Bessel’s strategy deserves a word of its own. He reasoned like a passenger on a train: the distant forest outside the window drifts away slowly, while the posts by the track rush past so fast that the inscription on a kilometre post cannot be read. The nearer an object, the faster it shifts. The star 61 Cygni was shifting noticeably across the sky from year to year (noticeably by astronomical standards; to the eye it is imperceptible), and so was probably near. There was no element of luck here, and the result proved accurate straight away.</p>
+    <p>The main thing is not priority but the outcome: at the end of the 1830s people learned to measure distances to the stars and were able to start building a three-dimensional map of the Sun’s surroundings. The distances to the nearest stars proved to be more than ten thousand times greater than the distance to Uranus. The stars really did turn out to be suns, and the border of the studied world moved back by this colossal factor. Today the Gaia satellite has measured the parallaxes of almost one and a half billion stars, reaching an accuracy of millionths of an arcsecond.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="d-ism">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 4 · 1904 · Potsdam</div>
+    <div class="disc-meta">space is not empty</div>
+    <h2>The interstellar medium: <em>the fog we live in</em></h2>
+    <p>Space seems empty: you cannot breathe in it, and neither an aeroplane nor a balloon will fly there. But “empty” is a relative notion. In physics a vacuum is when a molecule manages to fly from one wall of a vessel to the other without colliding with anything. It does not mean that there are no other molecules at all.</p>
+    <p>Imagine a hall twenty metres by twenty with four chairs in it. From the point of view of furniture it is empty: you can run from wall to wall without bumping into anything. Now set out chairs at the same density, one for each square of ten metres by ten, on a football pitch. Nearly a hundred of them will fit there, and it will become difficult to run across the pitch without touching a single one. The density is the same but the scale is different, and the space is no longer empty. It is the same with the interstellar medium: on average about one atom per cubic centimetre, a better vacuum than laboratories know how to make. But over distances of thousands of light years that is enough to weaken and redden the light of the stars noticeably.</p>
+    <p>Photographs of the Milky Way look patchy, with dark gaps. It seems that the stars are distributed unevenly. In fact they are distributed far more evenly: the gaps are clouds of dust covering the light of the stars behind them. In galaxies that we see edge-on, the dust is clearly visible as a dark band along the middle of the disc. But to detect the gas, the main part of the interstellar medium by mass, was much harder: it hardly absorbs visible light and does not shine by itself if there are no hot stars nearby.</p>
+    <p>This was done in 1904 by the German astronomer <strong>Johannes Hartmann</strong>, perhaps the least-known name in these ten. He was studying the spectrum of the double star δ Orionis (Mintaka). The star revolves around its companion, so that now it approaches us, now it recedes, and by the Doppler effect its spectral lines shift now to the blue side, now to the red. All the lines born in the star’s atmosphere shift together. But the line of ionised calcium stood still. So it was being created by gas that takes no part in the star’s motion, a cloud between us and the star. The Earth’s atmosphere was checked too and ruled out.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">How Hartmann found interstellar gas</div>
+      <div class="ar-scroll"><svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of Hartmann’s discovery: the lines of the star shift because of its orbital motion, while the line of interstellar calcium stays in place" style="width:100%;height:auto;display:block;font-family:Jost,sans-serif;">
+<defs><linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#5b4b9a"/><stop offset=".2" stop-color="#3f6fb5"/><stop offset=".4" stop-color="#4a9a6a"/><stop offset=".6" stop-color="#d8c24a"/><stop offset=".8" stop-color="#d98a3a"/><stop offset="1" stop-color="#b84a3a"/></linearGradient></defs>
+<text x="110" y="22" font-size="12" fill="#1c2b1e">night 1: the star is moving towards us</text>
+<rect x="110" y="30" width="580" height="46" fill="url(#rb)"/>
+<rect x="150" y="30" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="215" y="30" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="300" y="30" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="390" y="30" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="470" y="30" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="560" y="30" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="620" y="30" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="255" y="30" width="4" height="46" fill="#faf6ef"/>
+<rect x="256" y="30" width="2" height="46" fill="#1c2b1e"/>
+<text x="110" y="112" font-size="12" fill="#1c2b1e">night 2: the star is moving away from us</text>
+<rect x="110" y="120" width="580" height="46" fill="url(#rb)"/>
+<rect x="164" y="120" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="229" y="120" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="314" y="120" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="404" y="120" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="484" y="120" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="574" y="120" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="634" y="120" width="4" height="46" fill="#1c2b1e" opacity=".85"/>
+<rect x="255" y="120" width="4" height="46" fill="#faf6ef"/>
+<rect x="256" y="120" width="2" height="46" fill="#1c2b1e"/>
+<line x1="257" y1="166" x2="257" y2="190" stroke="#c5364a" stroke-width="1.5"/>
+<text x="257" y="205" font-size="12" text-anchor="middle" fill="#c5364a">the calcium line stands still:</text><text x="257" y="221" font-size="12" text-anchor="middle" fill="#c5364a">it comes from gas between us and the star</text>
+<text x="600" y="205" font-size="12" text-anchor="middle" fill="#1c2b1e">the star’s lines</text><text x="600" y="221" font-size="12" text-anchor="middle" fill="#1c2b1e">shift</text>
+<text x="690" y="96" font-size="10" text-anchor="end" fill="#5b6b5e">← to blue · to red →</text>
+</svg></div>
+      <div class="ar-cap">Diagram · dark lines are the absorption of light at certain wavelengths · the star’s lines “swing” together with its orbital motion; the “stationary” calcium line belongs to an interstellar cloud</div>
+    </div>
+    <p>Why is this so important? Because without allowing for the interstellar medium all maps of the Galaxy were wrong. From the end of the eighteenth century, beginning with Herschel, astronomers determined its shape by counting stars in different directions: where there are more stars, the Galaxy stretches farther. Time after time it came out that the Sun was close to the centre. It is like a mushroom picker lost in fog, who thinks they are in the very depths of the forest because they can see equally little way in every direction, although the edge may be a hundred paces off. The fog of interstellar dust hid the distant stars from us equally in all directions. Only when Robert Trumpler, in 1930, reliably proved and measured the interstellar absorption of light from star clusters did the real picture become clear: the Sun is on the outskirts of the disc of the Galaxy, about 26 thousand light years from its centre. Today the interstellar medium is a large field of astrophysics in its own right: from its clouds stars and planets are born, among them, once upon a time, our Solar System.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="d-galaxies">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 5 · 1923–1925 · Mount Wilson</div>
+    <div class="disc-meta">a universe of billions of galaxies</div>
+    <h2>Other galaxies: <em>the nebulae proved to be worlds</em></h2>
+    <p>Surprisingly, astronomers reliably established that there are others beyond our Galaxy only about a hundred years ago. In the telescopes of the nineteenth century misty patches could be seen, many of them spiral in shape. Some scientists considered them distant star systems like the Milky Way, “island universes”, as Kant had already called them. Others took them for clouds of gas inside our Galaxy, stars being born with discs rotating around them, for example. The distance to the nebulae could not be measured, and the dispute remained a dispute.</p>
+    <p>On 26 April 1920 the famous “Great Debate” between Harlow Shapley and Heber Curtis took place in Washington. Curtis argued that the spiral nebulae are galaxies. Shapley argued that the Milky Way is the whole universe and the nebulae are part of it. The irony is that Shapley was right on another important question, that the Sun is far from the centre of the Galaxy, and Curtis was wrong where Shapley was right. Truth is not born in disputes of this kind: a measurement was needed.</p>
+    <p>It was made by <strong>Edwin Hubble</strong>. The key was provided by the work of <strong>Henrietta Leavitt</strong> of the Harvard Observatory. Studying thousands of variable stars in the Magellanic Clouds, she found in 1908–1912 that in Cepheids, pulsating giant stars, the period of the change in brightness is connected with the true luminosity. This gives a simple method: over several weeks of observation you build a light curve, find the period, learn the luminosity from it, compare it with the apparent brightness, and get the distance. In the autumn of 1923 Hubble found a Cepheid in the Andromeda nebula on images from the 2.5-metre telescope of the Mount Wilson Observatory, then the largest in the world. Then came dozens more Cepheids in several nebulae. On 1 January 1925 his result was read out at a meeting of the American Astronomical Society: the Andromeda nebula lies far beyond the Milky Way.</p>
+    <p>Hubble was not the first to think up this method, nor the first to see variable stars in Andromeda. But he carried out his observations methodically and for many stars, and his result could not be disputed. It is the same story as with Herschel: the discovery is like not the chance goal of a defender who has run up to join the attack but the goals of a forward who spends years at the opponents’ goalmouth. His estimate of the distance to Andromeda, about 900 thousand light years, was almost three times too low: Cepheids, as it turned out in 1952, are of two types. Today the distance is known more exactly, about 2.5 million light years. But the conclusion only became stronger for it.</p>
+    <p>The world had again grown unimaginably in scale. In the famous “Hubble Deep Field” image of 1995, for which the telescope looked for ten days at a tiny, seemingly empty patch of sky the size of a tennis ball at a distance of a hundred metres, almost every speck is a galaxy, many of them billions of light years away. By modern estimates there are hundreds of billions of galaxies in the observable universe, and perhaps about two trillion if the smallest and faintest are counted.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="d-expansion">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 6 · 1927–1929 · Leuven, Mount Wilson</div>
+    <div class="disc-meta">the universe changes</div>
+    <h2>The expansion of the universe: <em>the world receives a history</em></h2>
+    <p>Hardly had the universe filled with galaxies when it also began to move. From 1912 Vesto Slipher at the Lowell Observatory measured the velocities of spiral nebulae by the Doppler effect and found that most of them are receding from us, and very fast. In 1929 Hubble compared the velocities with the distances and published a graph that can be called one of the most important scientific drawings of the twentieth century. Along the horizontal are the distances to galaxies in parsecs (a parsec is about 3.26 light years), along the vertical the velocities of recession. The points are widely scattered, and it took courage to draw a straight line through them. But the conclusion proved right: the farther a galaxy, the faster it recedes.</p>
+    <p>Two years before Hubble the same relation was derived from the same published data by the Belgian astrophysicist and priest Georges Lemaître, as a consequence of the general theory of relativity. Earlier still, in 1922, the Petrograd mathematician Alexander Friedmann showed that Einstein’s equations allow an expanding universe. That is why since 2018 the International Astronomical Union has recommended calling the law of expansion the Hubble–Lemaître law. This story is told in detail in the essay <a href="../essay-standard-cosmology.html#s-friedmann" hreflang="ru">“The standard cosmological model”</a>.</p>
+    <p>Velocity is not hard to measure, from the shift of spectral lines. Distance is the hard part. Cepheids can be seen only in the nearest galaxies, and for distant ones Hubble thought up a new device: he supposed that the brightest stars in all galaxies are roughly the same. This is a sensible idea, like supposing that the tallest people in different countries are roughly the same height: at a basketball world cup there are no three-metre players from any country. The cautious Hubble took not even the brightest but the third-brightest star. Later it turned out that the “brightest stars” of distant galaxies are really clouds of glowing gas. The error was systematic: the points on the graph shifted, but the straight line remained straight. Today the rate of expansion is measured to an accuracy of about one per cent, and, oddly enough, different methods then disagree with one another (this is the “Hubble tension”).</p>
+    <p>Does Hubble’s law mean that we are at the centre of the universe, since everything is running away from us? No. If you were carried to any other galaxy, the picture would be the same: all are receding, the distant ones faster. That is how a homogeneous universe behaves when it stretches as a whole. And if you mentally run the expansion backwards, you come to the conclusion that all the matter we observe was once compressed into a small volume at enormous density and temperature. The beginning of the expansion from a hot dense state is what is called the Big Bang. It is not one particular theory but a general framework within which different theories can be built, and its basic assertion rests today not only on Hubble’s graph but on a multitude of independent results.</p>
+    <p>For the picture of the world this was a colossal leap. By the end of the 1920s educated people had already accepted Darwin’s biological evolution. Now it turned out that what evolves is not only life on one planet but the whole universe. The world had acquired a history.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="d-cmb">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 7 · 1964–1965 · Holmdel, New Jersey</div>
+    <div class="disc-meta">a message from the hot universe</div>
+    <h2>The cosmic microwave background: <em>a noise that proved to be an echo</em></h2>
+    <p>If the universe was hot and dense, how hot was it? In the 1940s George Gamow and his students Ralph Alpher and Robert Herman reasoned like this: hot dense matter is like the interior of stars, where thermonuclear reactions take place. So light elements could have been synthesised in the first minutes of the life of the universe. This explained a riddle: in the interstellar gas of our Galaxy about 70–74% of the mass is hydrogen, about a quarter is helium, and only a couple of per cent is everything else. By number of atoms hydrogen makes up more than nine tenths, since a helium atom is four times heavier. Stars could not have produced so much helium in the whole time the Galaxy has existed, while a hot young universe could, if thermonuclear reactions went on in it for roughly the first quarter of an hour. Hence the title of Steven Weinberg’s famous book, “The First Three Minutes”.</p>
+    <p>Having chosen the temperature at which the right amount of helium comes out, one can calculate how far the universe should have cooled by our time. In 1948 Alpher and Herman found that today all space should be filled with radiation at a temperature of about 5 kelvins, roughly −268 °C. Astonishingly, nobody rushed to look for it.</p>
+    <p>It was found by accident. In 1964 Arno Penzias and Robert Wilson of Bell Labs were adjusting a large horn antenna; in photographs it looks like a dovecote devised by Salvador Dalí, and pigeons really did live in it: they had to be evicted, and what they had left behind cleaned off. But the extra noise, with a temperature of about 3.5 K, did not go away. It came from everywhere, day and night. Colleagues from Princeton, who were just then preparing a search for the residual radiation of a hot universe, explained what it was. In 1978 Penzias and Wilson received the Nobel Prize in Physics, together with Pyotr Kapitsa.</p>
+    <p>In 1965 the cosmic microwave background became the decisive proof of a hot beginning: the rival theory of a stationary universe did not predict it. But then it turned out to be an ideal instrument as well. It is light emitted when the universe was about 380 thousand years old; on its way to us it has passed through the whole of its history. A map of the tiny fluctuations of its temperature across the sky, of hundred-thousandths, makes it possible to measure the age, composition and geometry of the universe. The background can even be “seen”: a noticeable part of the flicker on the screen of an old analogue television tuned to an empty channel is this radiation, although not a large part (most of it comes from other noise).</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="d-pulsars">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 8 · 28 November 1967 · Cambridge, England</div>
+    <div class="disc-meta">stars of nuclear matter</div>
+    <h2>Pulsars: <em>a signal that was taken for aliens</em></h2>
+    <p>A neutron star is what remains of the core of a massive star when its thermonuclear fuel runs out. The core collapses, the outer layers are thrown off in a supernova explosion, and at the centre there remains a ball with a mass of about one and a half suns and a radius of only about 12 kilometres. Squeeze it a little more and a black hole would come of it, but the neutron star stops in time. A teaspoon of its matter would weigh about a billion tonnes. The idea of such stars was put forward in 1934 by Walter Baade and Fritz Zwicky, but to see an object the size of a city at a distance of thousands of light years seemed impossible.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">A neutron star in figures</div>
+      <div class="ar-grid ar-g4">
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">~12 km</div><div class="ar-card-h">Radius</div><div class="ar-card-d">smaller than Moscow within its ring road, with a mass of about 1.4 suns</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">10¹⁴ g/cm³</div><div class="ar-card-h">Density</div><div class="ar-card-d">like that of an atomic nucleus and more: a teaspoon is about a billion tonnes</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">716 rev/s</div><div class="ar-card-h">Rotation</div><div class="ar-card-d">the fastest known pulsar makes more than 700 revolutions per second</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">10¹⁵ G</div><div class="ar-card-h">Magnetic field</div><div class="ar-card-d">in magnetars, quadrillions of times stronger than the Earth’s</div></div>
+      </div>
+      <div class="ar-cap">Typical values · what there is at the very centre of a neutron star, neutrons, hyperons or free quarks, is still an open question</div>
+    </div>
+    <p>The first object of this kind to be “seen” was the X-ray source Scorpius X-1, found in 1962 by a rocket experiment of Riccardo Giacconi’s group. In 1967 Iosif Shklovsky proposed the right explanation: it is a neutron star onto which gas is flowing from a neighbouring star. But it was not possible to prove it then. The decisive discovery came from another side.</p>
+    <p>A graduate student at the University of Cambridge, <strong>Jocelyn Bell</strong>, was processing the records of a new radio telescope built to study the scintillation of quasars. Every twenty-four hours the recorder put out about thirty metres of paper tape. In August 1967 Bell noticed a strange bit of “scruff” among the interference and, instead of writing it off as noise, insisted that it be studied. On 28 November a faster recording showed that the source was sending radio pulses with a strict period of 1.337 seconds. Interest in flying saucers was at its height, these were the first years of the space age, and the group seriously considered an artificial origin of the signal; as a joke the source was named LGM-1, “little green men”. The test they thought up was a witty one: if the signal comes from a planet revolving around a star, its period should change slightly because of the Doppler effect as the planet moves along its orbit. There was no such change. And soon Bell found a second source of the same kind in another part of the sky; aliens would hardly be signalling in unison from different places.</p>
+    <p>An explanation was quickly found: a pulsar is a rapidly rotating magnetised neutron star that, like a lighthouse, sweeps a beam of radio waves across the Earth on every turn. In 1968 a pulsar was found at the centre of the Crab Nebula, the remnant of a supernova whose explosion Chinese astronomers observed in 1054. The connection between supernovae and neutron stars became obvious.</p>
+    <p>The discovery of pulsars is an example of a “three dots” discovery. Neutron stars became a laboratory for physics that cannot be reproduced on Earth: superdense matter, superstrong magnetic fields, extreme gravity. The Hulse–Taylor binary pulsar, discovered in 1974, gave the first (indirect) proof that gravitational waves exist, and the Nobel Prize was awarded for it in 1993. In 2017 the LIGO and Virgo detectors registered the merger of two neutron stars, and telescopes all over the world saw the flash of a kilonova; it turned out that a considerable part of the gold and other heavy elements in the universe is born in just such mergers. For the discovery of pulsars the Nobel Prize of 1974 went to the head of the group, Antony Hewish, and to Martin Ryle; Jocelyn Bell was not on the list. This decision is still cited as an example of injustice to junior staff and to women in science. In 2018 Bell received the Breakthrough Prize of three million dollars and gave all of it to scholarships for students from groups under-represented in physics.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="d-exoplanets">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 9 · 1992–1995 · Arecibo, Geneva</div>
+    <div class="disc-meta">the Solar System is not the only one</div>
+    <h2>Exoplanets: <em>worlds around other stars</em></h2>
+    <p>That other suns may have planets had long been supposed, by Giordano Bruno among others. The problem was a technical one: a star is huge and bright, a planet small and dim, and pressed close to its star in the sky as well. To see it is like noticing a firefly beside a searchlight from several kilometres away. That is why almost all exoplanets (the name for planets that revolve around other stars) have been discovered not directly but by what they do to their star.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">How exoplanets are found</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Transits<small>a planet passes across the disc of a star and slightly dims its light</small></div><div class="ar-row-b"><div class="ar-fill" style="width:100.0%;background:#4a7c59"></div></div><div class="ar-row-v">~74 %</div></div>
+        <div class="ar-row"><div class="ar-row-l">Radial velocities<small>a star sways under the pull of a planet</small></div><div class="ar-row-b"><div class="ar-fill" style="width:25.7%;background:#4a7c59"></div></div><div class="ar-row-v">~19 %</div></div>
+        <div class="ar-row"><div class="ar-row-l">Microlensing<small>a planet amplifies the light of a distant star, like a lens</small></div><div class="ar-row-b"><div class="ar-fill" style="width:5.4%;background:#4a7c59"></div></div><div class="ar-row-v">~4 %</div></div>
+        <div class="ar-row"><div class="ar-row-l">Direct images<small>the planet is seen as a separate point</small></div><div class="ar-row-b"><div class="ar-fill" style="width:2.0%;background:#4a7c59"></div></div><div class="ar-row-v">~1.5 %</div></div>
+        <div class="ar-row"><div class="ar-row-l">Other methods<small>pulsar timing, astrometry and others</small></div><div class="ar-row-b"><div class="ar-fill" style="width:2.0%;background:#4a7c59"></div></div><div class="ar-row-v">~1.5 %</div></div>
+      </div>
+      <div class="ar-cap">Shares of the methods among confirmed exoplanets, from the NASA archive, rounded · more than six thousand exoplanets in all are known at the end of 2026 · transits became the main method thanks to the Kepler (2009–2018) and TESS (since 2018) satellites</div>
+    </div>
+    <p>Direct images are a rarity, and almost always they show young gas giants. The classic example is the system of the star HR 8799 in the constellation of Pegasus: in 2008–2010 four planets at once were made out in images of it, each several times more massive than Jupiter. To see them, the star’s light had to be covered with a coronagraph and carefully removed in processing. These planets are visible because they are still young, the system being only a few tens of millions of years old, and are heated to over a thousand degrees, so that they shine brightly in the infrared. It is not yet possible to photograph a planet like the Earth in this way.</p>
+    <p>Which exoplanet was the first is a good question without a simple answer.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Who was first: four candidates</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Year</th><th>Who and what</th><th>What it turned out to be</th></tr>
+        <tr><td>1988</td><td>Bruce Campbell, Gordon Walker, Stephenson Yang: a possible planet around the star γ Cephei</td><td>the result was at the limit of accuracy, and the authors themselves came to doubt it; confirmed only in 2003</td></tr>
+        <tr><td>1989</td><td>David Latham and colleagues: a companion of the star HD 114762</td><td>long considered a brown dwarf or a giant planet; Gaia data showed that it is far more massive, not a planet</td></tr>
+        <tr><td>1992</td><td>Aleksander Wolszczan and Dale Frail: planets around the pulsar PSR B1257+12, discovered from delays in its radio pulses</td><td>the first reliably confirmed exoplanets; two with a mass of several Earths, the third of about two Moons</td></tr>
+        <tr><td>1995</td><td>Michel Mayor and Didier Queloz: 51 Pegasi b, the first planet around an ordinary star like the Sun</td><td>a “hot Jupiter”; the Nobel Prize in Physics for 2019</td></tr>
+      </table></div>
+      <div class="ar-cap">The planetary system around a pulsar remains almost unique: the planets probably formed anew from the remains of matter after the supernova explosion</div>
+    </div>
+    <p>The discovery of 51 Pegasi b overturned notions of planetary systems. It is a gas giant with a mass of at least half of Jupiter’s that revolves around its star in only a little over four days, eight times closer to it than Mercury is to the Sun. There is nothing like it in the Solar System, and theories of planet formation did not allow for it: giants ought to form far from the star, where it is cold and a lot of ice and gas can be gathered. It had to be admitted that planets migrate and that our Solar System is only one of the variants, and perhaps not the most typical. Hot Jupiters are the easiest to find by almost any method, so it is not surprising that it was a planet of this kind that was found first around a Sun-like star.</p>
+    <p>This is one more “three dots” discovery: in thirty years the study of exoplanets has become one of the fastest-growing fields of astrophysics. It is helped both by the youth of the science and by the fact that new instruments appear almost every year. The James Webb telescope is already measuring the composition of the atmospheres of some exoplanets. The main question, whether there is somewhere a planet like the Earth, with water and perhaps with life, is still unanswered.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="d-acceleration">
+  <div style="max-width:880px;">
+    <div class="section-num">Discovery 10 · 1998 · Berkeley, Canberra</div>
+    <div class="disc-meta">the expansion is not slowing but speeding up</div>
+    <h2>Accelerating expansion: <em>the universe picks up speed</em></h2>
+    <p>After 1929 the main question was: how exactly is the universe expanding? Over large distances it is ruled by gravity, and gravity, one would think, ought to slow the expansion. Throw a stone up and it will fly upwards ever more slowly. Even a shell fired at orbital velocity will lose speed as it rises. For several decades the standard picture was a universe that is slowing down, and the only question was whether the expansion would ever stop. Theorists knew of the variant with acceleration, for which it is enough to put Einstein’s cosmological constant back into the equations, but it was unpopular. In popular science books it was hardly discussed until the end of the 1990s.</p>
+    <p>The task again came down to measuring distances, now to very distant galaxies. Supernovae of a special type, Ia, proved suitable. They are thermonuclear explosions of white dwarfs. A white dwarf is what our Sun too will turn into in some seven or eight billion years. By itself it is almost eternal and does not explode. But if a white dwarf in a binary system gains mass, by drawing matter from a neighbouring star or by merging with another white dwarf, and approaches a limit of about 1.4 solar masses, thermonuclear reactions flare up in its interior. An ordinary star knows how to regulate them: if the reactions speed up, it expands, cools, and everything settles down. That is why the Sun cannot explode. But the matter of a white dwarf does not behave like that, and the burning takes hold of the whole of it; there is an explosion that for several weeks is comparable in brightness with an entire galaxy.</p>
+    <p>Since white dwarfs explode at almost the same mass, such outbursts resemble one another. In 1993 Mark Phillips showed how small differences in their brightness can be corrected from the rate at which they fade, and type Ia supernovae became “standard candles”, visible billions of light years away. Two rival groups, Saul Perlmutter’s and that of Brian Schmidt with Adam Riess, observed them with large ground-based telescopes and, for the most distant ones, with the Hubble Space Telescope as well. In 1998 both came to the same conclusion: distant supernovae are dimmer than they should be in a universe that is slowing down. So for roughly the first eight billion years the expansion really did slow, and for the last six it has been speeding up.</p>
+    <p>At first not everyone believed the result: it rested on a single method. But within a few years it was independently confirmed by the cosmic microwave background and the distribution of galaxies, and in 2011 Perlmutter, Schmidt and Riess received the Nobel Prize. The cause of the acceleration was named dark energy. What it is remains unknown to this day, and the future of the universe depends on the answer. In 2024–2025 the DESI survey even obtained hints that dark energy is weakening with time. There is more in the chapter <a href="../essay-standard-cosmology.html#s-acceleration" hreflang="ru">“Acceleration”</a> of the essay on the standard cosmological model.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="notincluded">
+  <div style="max-width:880px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">any ten is unfair</div>
+    <h2>What did not make <em>the ten</em></h2>
+    <p>Any list of ten items is bound to be unfair. Here are discoveries that could easily have found a place in it, and the reasons why they did not.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Ten more candidates</div>
+      <div class="ar-grid ar-g2">
+        <div class="ar-card" style="--c:#8a6a3e"><div class="ar-card-n">1846</div><div class="ar-card-h">Neptune “at the tip of a pen”</div><div class="ar-card-d">a planet found from the calculations of Le Verrier and Adams. A triumph of Newtonian mechanics, a full stop rather than three dots</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-n">1859–1868</div><div class="ar-card-h">Spectral analysis</div><div class="ar-card-d">Kirchhoff and Bunsen learned to tell chemical composition from a spectrum; in 1868 helium, until then unknown on Earth, was found on the Sun. A method rather than a discovery</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">1912</div><div class="ar-card-h">Cosmic rays</div><div class="ar-card-d">Victor Hess in a balloon detected radiation coming from space. The border between astronomy and particle physics</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">1933–1970s</div><div class="ar-card-h">Dark matter</div><div class="ar-card-d">from Zwicky to Vera Rubin; there is plenty of evidence, but what it is remains unknown: the discovery is not finished</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">1963</div><div class="ar-card-h">Quasars</div><div class="ar-card-d">Maarten Schmidt realised that 3C 273 is two billion light years away: the cores of galaxies with supermassive black holes. The border of the world moved back once again</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">1968–2002</div><div class="ar-card-h">Solar neutrinos</div><div class="ar-card-d">Raymond Davis’s experiment caught three times fewer neutrinos than expected. The answer: neutrinos turn into one another and have mass</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">1967–1997</div><div class="ar-card-h">Gamma-ray bursts</div><div class="ar-card-d">found by satellites that were watching for nuclear tests; for thirty years it was unclear whether they are near or far. They proved to be the most powerful explosions in the universe</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">1971–2019</div><div class="ar-card-h">Black holes</div><div class="ar-card-d">from Cygnus X-1 to the motion of stars around the centre of the Galaxy and the image of the “shadow” in the galaxy M87. An accumulation of evidence and not a single moment</div></div>
+        <div class="ar-card" style="--c:#8a6a3e"><div class="ar-card-n">1992</div><div class="ar-card-h">The Kuiper belt</div><div class="ar-card-d">the first object beyond Pluto; 14 years later Pluto was no longer considered a planet</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">2015</div><div class="ar-card-h">Gravitational waves</div><div class="ar-card-d">a great but expected discovery; on the other hand it opened a new “window” on the universe, and surprises are already coming through it</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="worldview">
+  <div style="max-width:880px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">how the picture of the world was changing</div>
+    <h2>How the <em>borders of the world</em> widened</h2>
+    <p>If we put the ten discoveries together, a single line can be seen. At first the world is the Earth at the centre with everything else revolving around it. Galileo and his contemporaries show that we live in a system where everything revolves around the Sun and that the sky is imperfect and changeable. Herschel pushes back the border of the Solar System; then Neptune, Pluto and the Kuiper belt are added. Measurements of parallax bring us out to the stars, and that is a different scale altogether. The discovery of the interstellar medium makes it possible to understand the shape of the Galaxy and our place on its outskirts. Hubble turns the Galaxy into one of billions. His graph makes the universe a changing one, with a history and a beginning. Quasars push the border still farther; the microwave background shows the universe’s “baby photograph”. Exoplanets make the Solar System one of many. The acceleration shows that we do not understand what most of the world consists of.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The border of the known world over four centuries</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">1610 · Galileo<small>to Saturn: the border of the known world</small></div><div class="ar-row-b"><div class="ar-fill" style="width:7.4%;background:#8a6a3e"></div></div><div class="ar-row-v" style="font-size:1rem">~10 AU</div></div>
+        <div class="ar-row"><div class="ar-row-l">1781 · Herschel<small>Uranus: the border of the Solar System is twice as far</small></div><div class="ar-row-b"><div class="ar-fill" style="width:9.2%;background:#8a6a3e"></div></div><div class="ar-row-v" style="font-size:1rem">19 AU</div></div>
+        <div class="ar-row"><div class="ar-row-l">1838 · Bessel<small>the first star measured, 61 Cygni</small></div><div class="ar-row-b"><div class="ar-fill" style="width:37.9%;background:#b8924a"></div></div><div class="ar-row-v" style="font-size:1rem">11 ly</div></div>
+        <div class="ar-row"><div class="ar-row-l">1918–1930 · Shapley, Trumpler<small>the size of our Galaxy and the Sun’s place in it</small></div><div class="ar-row-b"><div class="ar-fill" style="width:62.5%;background:#6e8fa8"></div></div><div class="ar-row-v" style="font-size:1rem">100,000</div></div>
+        <div class="ar-row"><div class="ar-row-l">1925 · Hubble<small>the Andromeda nebula is another galaxy</small></div><div class="ar-row-b"><div class="ar-fill" style="width:71.2%;background:#4a7c59"></div></div><div class="ar-row-v" style="font-size:1rem">2.5 mn</div></div>
+        <div class="ar-row"><div class="ar-row-l">1963 · Schmidt<small>the quasar 3C 273, the most distant object of its time</small></div><div class="ar-row-b"><div class="ar-fill" style="width:89.9%;background:#4a7c59"></div></div><div class="ar-row-v" style="font-size:1rem">2.4 bn</div></div>
+        <div class="ar-row"><div class="ar-row-l">today<small>the radius of the observable universe</small></div><div class="ar-row-b"><div class="ar-fill" style="width:97.9%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1rem">46.5 bn</div></div>
+      </div>
+      <div class="ar-cap">The scale is logarithmic: each step to the right by an equal distance is growth by the same factor · the first two rows are in astronomical units (the distance from the Earth to the Sun), the rest in light years · in 400 years the border has grown roughly 3·10¹⁴ times</div>
+    </div>
+    <p>It is important that each of these discoveries did not simply destroy the former picture of the world but created a new one, and at the same time posed new questions. Almost all of them contradicted the common sense of their age. And behind almost every one stand not a lucky chance and a flash of insight but years of systematic work: Herschel’s complete surveys of the sky, Leavitt’s thousands of variable stars, the kilometres of Bell’s recorder tape, decades of calibrating supernovae.</p>
+  </div>
+</section>
+
+<section class="content-section" id="ecology">
+  <div style="max-width:880px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">what ecology has to do with it</div>
+    <h2>What these discoveries mean <em>for the way we look at the Earth</em></h2>
+    <p><strong>The invisible becomes visible only with an instrument.</strong> Hardly one of the ten discoveries was made “by eye”. The moons of Jupiter took a spyglass, parallax a heliometer and many years of observations, interstellar gas a spectrograph, pulsars a radio telescope and a patient reading of recorder tapes, acceleration hundreds of supernovae and careful calibration. It is the same with the problems of the planet. The growth of CO₂ in the atmosphere was seen only when Charles Keeling began to measure it continuously on Mauna Loa (<a href="essay-keeling-curve.html">“The Keeling Curve”</a>). The ozone hole over Antarctica was noticed in 1985 by the British scientists Joe Farman, Brian Gardiner and Jonathan Shanklin from many years of ground measurements; nobody had planned this discovery, just as Bell had not planned pulsars. The popular story that a NASA satellite “threw out” values that were too low as errors is greatly simplified: suspicious data were flagged for checking and did not vanish. But the lesson is a general one: long uniform series of observations and attention to what does not fit expectations are the main source of unexpected discoveries.</p>
+    <p><strong>The sky we are losing.</strong> Galileo saw that the Milky Way consists of stars. Today more than a third of humanity does not see the Milky Way at all, hidden by the glow of cities; in Europe about 60% of people are in this position, in North America almost 80% (Falchi and co-authors, 2016). According to volunteers’ observations for 2011–2022, the sky over populated places is growing brighter by about 10% a year (Kyba and co-authors, 2023): a child born where 250 stars were visible will see about a hundred by the age of 18. Light pollution is an environmental problem as well: it confuses migrating birds and sea turtles, kills night insects and disrupts people’s daily rhythms. And it is a classic example of a <a href="term-shifting-baseline.html">shifting baseline</a>: each generation considers normal the sky it found in childhood.</p>
+    <p><strong>Copernican humility.</strong> Each of the discoveries moved the human being away from the centre: the Earth is not the centre of the Solar System, the Sun is not the centre of the Galaxy, the Galaxy is one of hundreds of billions, ordinary matter is only about 5% of what the universe contains. But this line has a reverse side too. Among the more than six thousand known exoplanets there is not yet one of which it can be said with confidence that it is like the Earth and fit for life. The more we learn about other worlds, the clearer it is how rare the conditions are in which we live, and how few spare options we have. Vernadsky’s thought of the biosphere as a special shell of the planet (<a href="essay-vernadsky.html">“Vernadsky”</a>) only gains weight in a cosmic perspective.</p>
+    <p><strong>How science arrives at truth.</strong> The story of each discovery is a story of doubt: Campbell himself came to doubt his planet, Perlmutter and Riess spent years looking for mistakes in their own data, Bell at first took the signal for interference. Knowledge that can be relied on is put together from independent confirmations. The same principle works in climatology; there is more in the essay <a href="essay-truth-and-climate.html">“Truth is the main question of ecology”</a>.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="honest">
+  <div style="max-width:880px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">what should not be simplified</div>
+    <h2>An honest <em>look</em></h2>
+    <p><strong>The ten are subjective.</strong> The criteria at the beginning of the article are an attempt to make the choice transparent, not objective. Another author will easily put quasars or dark matter in place of the interstellar medium, and Neptune in place of Uranus. This is not a fault of the list but its nature: what is “main” depends on what exactly we want to understand.</p>
+    <p><strong>Almost every discovery has a disputed priority.</strong> Thomas Harriot and Johannes Fabricius saw spots on the Sun at the same time as Galileo; Harriot drew the Moon through a telescope before Galileo. Bessel, Henderson and Struve measured parallax almost simultaneously. The first exoplanet may date from 1988, 1992 or 1995, depending on what counts as a discovery. The expansion of the universe was derived theoretically by Friedmann and Lemaître, Lemaître was the first to support it with observations, and Hubble got the fame. The convenient formula “discovered by so-and-so in such-and-such a year” almost always hides several names.</p>
+    <p><strong>The myth of the lone genius.</strong> Galileo, Herschel and Hubble look like lone heroes, but behind them stand master opticians, Herschel’s sister Caroline, who herself discovered eight comets, and the “computers” of the Harvard Observatory, among them Henrietta Leavitt, without whose “period–luminosity” relation Hubble could not have measured the distance to the Andromeda nebula. The Nobel Prize of 1974 for pulsars went to Antony Hewish and Martin Ryle, while Jocelyn Bell, who had been the first to notice the signal, was not among the laureates. She herself took it calmly, but for the history of science the case has become a textbook one.</p>
+    <p><strong>Unexpected does not mean more important.</strong> The criterion of “unexpectedness” is convenient for a list, but gravitational waves, the Higgs boson or the maps of the cosmic microwave background from the Planck satellite, the predicted discoveries of big science, are no less important. They simply confirm the picture of the world instead of breaking it. Science needs both types of result.</p>
+    <p><strong>Corrections to popular retellings.</strong> We checked the material against primary sources and made more precise what is usually simplified in spoken accounts. The moons of Jupiter are not “the size of the Moon”: Io and Europa really are close to it, but Ganymede and Callisto are larger, and Ganymede is larger than Mercury. The phases of Venus refuted Ptolemy’s system but not Tycho Brahe’s. Uranus is at the limit of visibility to the naked eye, and it had been recorded as a star repeatedly since 1690. Hubble proved that the nebulae lie <em>beyond</em> our Galaxy. Alpher and Herman predicted a temperature of the background of about 5 K. The mass of 51 Pegasi b is about half of Jupiter’s and not more. The acceleration of the expansion was discovered mainly from ground-based observations; Hubble helped with the most distant supernovae. More than six thousand exoplanets are known today, not four.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="outro">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <h2>Summary: <em>four centuries of a widening world</em></h2>
+    <p>In four hundred years the border of the known world has moved from the orbit of Saturn to the horizon of the observable universe, roughly three hundred trillion times farther. Each step was made not by a flash of insight but by an instrument, patience and a readiness to believe data that contradict common sense. And almost every step posed more questions than it closed: what dark energy is, what dark matter consists of, whether there is life anywhere else.</p>
+    <p>For the ecological view the main thing in this story is scale and rarity. We know six thousand other planets and as yet no second Earth. And on our own planet we are losing even the Milky Way, which Galileo first made out four hundred years ago.</p>
+    <p style="margin-top:2rem;">Read also: <a href="../essay-standard-cosmology.html" hreflang="ru">The standard cosmological model</a> · <a href="../essay-kosmologicheskaya-kartina-mira.html" hreflang="ru">How the cosmological picture of the world has changed</a> · <a href="essay-nauchnaya-kartina-mira.html">How the scientific picture of the world has changed</a> · <a href="essay-knowledge-web.html">The web of knowledge</a> · <a href="essay-vernadsky.html">Vernadsky: thought as a geological force</a> · <a href="term-shifting-baseline.html">Shifting baseline syndrome</a></p>
+    <div class="sources">
+      <div class="src-title"><small>Sources</small>What the text is based on</div>
+      <ol class="src-list" id="src">
+        <li>A public lecture on the history of astronomical discoveries (2020): the idea of the “ten” and the criteria of a discovery’s importance; the facts were checked against the sources below.</li>
+        <li><span class="src-a">Galilei G.</span> Sidereus Nuncius (1610); Istoria e dimostrazioni intorno alle macchie solari (1613); Van Helden A. Galileo and the telescope // Galileo's Sidereus Nuncius, transl. (1989); Chapman A. Thomas Harriot: the first telescopic astronomer. Journal of the British Astronomical Association, 118 (2008).</li>
+        <li><span class="src-a">Herschel W.</span> (1781). Account of a comet. Philosophical Transactions of the Royal Society, 71, 492; Lexell A. J. (1783). Recherches sur la nouvelle planète. Acta Academiae Scientiarum Imperialis Petropolitanae.</li>
+        <li><span class="src-a">Bessel F. W.</span> (1838). Bestimmung der Entfernung des 61sten Sterns des Schwans. Astronomische Nachrichten, 16, 65; Henderson T. (1839). MNRAS, 4, 168; Struve F. G. W. Additamentum in Mensuras micrometricas (1840); Hirshfeld A. Parallax: The Race to Measure the Cosmos (2001).</li>
+        <li><span class="src-a">Hartmann J.</span> (1904). Investigations on the spectrum and orbit of δ Orionis. Astrophysical Journal, 19, 268; Trumpler R. (1930). Lick Observatory Bulletin, 14, 154.</li>
+        <li><span class="src-a">Leavitt H., Pickering E.</span> (1912). Harvard College Observatory Circular, 173; Shapley H., Curtis H. (1921). The scale of the Universe. Bulletin of the National Research Council, 2, 171; Hubble E. (1926). Astrophysical Journal, 64, 321.</li>
+        <li><span class="src-a">Lemaître G.</span> (1927). Annales de la Société Scientifique de Bruxelles, A47, 49; Hubble E. (1929). PNAS, 15, 168; IAU Resolution B4 (2018).</li>
+        <li><span class="src-a">Alpher R., Herman R.</span> (1948). Nature, 162, 774; Penzias A., Wilson R. (1965). Astrophysical Journal, 142, 419; Dicke R. et al. (1965). Astrophysical Journal, 142, 414.</li>
+        <li><span class="src-a">Giacconi R. et al.</span> (1962). Physical Review Letters, 9, 439; Shklovsky I. S. (1967). Astrophysical Journal, 148, L1; Hewish A., Bell S. J. et al. (1968). Observation of a rapidly pulsating radio source. Nature, 217, 709; Bell Burnell J. (1977). Little green men, white dwarfs or pulsars? Annals of the New York Academy of Sciences, 302, 685.</li>
+        <li><span class="src-a">Campbell B., Walker G., Yang S.</span> (1988). Astrophysical Journal, 331, 902; Latham D. et al. (1989). Nature, 339, 38; Wolszczan A., Frail D. (1992). Nature, 355, 145; Mayor M., Queloz D. (1995). Nature, 378, 355; Marois C. et al. (2008). Science, 322, 1348; (2010). Nature, 468, 1080; NASA Exoplanet Archive (2026).</li>
+        <li><span class="src-a">Phillips M.</span> (1993). Astrophysical Journal, 413, L105; Riess A. et al. (1998). Astronomical Journal, 116, 1009; Perlmutter S. et al. (1999). Astrophysical Journal, 517, 565; materials of the Nobel Committee for Physics for 1974, 1978, 2011 and 2019.</li>
+        <li><span class="src-a">Schmidt M.</span> (1963). 3C 273: a star-like object with large red-shift. Nature, 197, 1040; Le Verrier U. (1846). Comptes rendus, 23, 428; Jewitt D., Luu J. (1993). Nature, 362, 730.</li>
+        <li><span class="src-a">Falchi F. et al.</span> (2016). The new world atlas of artificial night sky brightness. Science Advances, 2, e1600377; Kyba C. et al. (2023). Citizen scientists report global rapid reductions in the visibility of stars from 2011 to 2022. Science, 379, 265.</li>
+        <li><span class="src-a">Farman J., Gardiner B., Shanklin J.</span> (1985). Large losses of total ozone in Antarctica reveal seasonal ClOx/NOx interaction. Nature, 315, 207.</li>
+      </ol>
+    </div>
+    <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
+      — the EcoConsciousness editors, Science section
+    </div>
+  </div>
+</section>
+
+<style>
+.hist-nav a.ar-card{text-decoration:none;color:inherit;display:block;position:relative;transition:background .2s,transform .2s;}
+.hist-nav a.ar-card:hover{background:var(--warm);transform:translateY(-2px);}
+.hist-nav a.ar-card:focus-visible{outline:2px solid var(--moss);outline-offset:2px;}
+.hist-go{display:block;margin-top:.6rem;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);}
+.hist-back{margin-top:1.6rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;}
+.hist-back a{color:var(--moss);text-decoration:none;}
+.hist-back a:hover{text-decoration:underline;}
+section[id^="d-"],#notincluded,#worldview,#ecology,#honest,#outro,#context{scroll-margin-top:5rem;}
+#map{scroll-margin-top:4rem;}
+.ar-grid>*{min-width:0;}
+.soc-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin:0 0 1.2rem;font-size:.74rem;color:var(--ink-light);}
+.soc-legend i{display:inline-block;width:12px;height:12px;margin-right:.4rem;vertical-align:-1px;}
+#map .ar-card-n{font-size:1.35rem;}
+.ar-table.crit td{text-align:center;}
+.ar-table.crit td:first-child{text-align:left;}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;border:1.5px solid var(--moss);vertical-align:-1px;box-sizing:border-box;}
+.dot.f{background:var(--moss);}
+.dot.h{background:linear-gradient(90deg,var(--moss) 50%,transparent 50%);}
+.disc-svg{display:block;width:100%;height:auto;}
+@media(max-width:700px){.hist-nav.ar-grid{grid-template-columns:1fr 1fr;}.hist-nav .ar-card-d{display:none;}.hist-nav .ar-card-n{font-size:1.05rem;}.hist-nav .ar-card-h{font-size:.95rem;}.hist-nav .hist-go{margin-top:.35rem;}.ar-table.crit{min-width:560px;}}
+</style>
+
+<style>
+.ar-panel{background:var(--warm);border:1px solid rgba(74,124,89,.18);padding:1.6rem 1.4rem 1.1rem;margin:1.8rem 0;}
+.ar-sub{font-family:'Jost',sans-serif;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1rem;text-align:center;}
+.ar-cap{font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.08em;color:var(--sage-text,#6b8a70);text-align:center;margin-top:.9rem;line-height:1.6;}
+.ar-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.ar-list{list-style:none;padding:0;margin:1.2rem 0;}
+.ar-list li{padding:.7rem 0 .7rem 1.1rem;border-left:2px solid var(--fern);margin-bottom:.6rem;line-height:1.75;}
+.ar-rows{display:flex;flex-direction:column;gap:.65rem;}
+.ar-row{display:grid;grid-template-columns:200px 1fr 84px;align-items:center;gap:.9rem;}
+.ar-row-l{font-size:.85rem;color:var(--ink);line-height:1.35;}
+.ar-row-l small{display:block;color:var(--ink-light);font-size:.72rem;}
+.ar-row-b{background:rgba(74,124,89,.08);height:24px;border-radius:2px;overflow:hidden;}
+.ar-fill{height:100%;}
+.ar-row-v{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);text-align:right;}
+.ar-grid{display:grid;gap:.6rem;}
+.ar-g2{grid-template-columns:repeat(2,1fr);}.ar-g3{grid-template-columns:repeat(3,1fr);}.ar-g4{grid-template-columns:repeat(4,1fr);}
+.ar-card{background:var(--paper);border:1px solid rgba(74,124,89,.22);border-top:4px solid var(--c,#6ea87e);padding:.85rem .95rem;}
+.ar-card-n{font-family:'Cormorant Garamond',serif;font-size:1.7rem;line-height:1;color:var(--c,#4a7c59);}
+.ar-card-h{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin:.25rem 0 .3rem;line-height:1.25;}
+.ar-card-d{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card ul{margin:.2rem 0 0;padding-left:1.05rem;font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card li{margin-bottom:.25rem;}
+.ar-dark{background:#4a7c59;border-color:#4a7c59;}
+.ar-dark .ar-card-n{color:#d3e6d0;}.ar-dark .ar-card-h{color:#faf6ef;}.ar-dark .ar-card-d,.ar-dark ul{color:rgba(250,246,239,.85);}
+.ar-warn{background:#f3e5dc;border-color:rgba(122,79,46,.3);--c:#7a4f2e;}
+.ar-table{width:100%;border-collapse:collapse;font-size:.8rem;line-height:1.45;min-width:620px;}
+.ar-table th{font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);text-align:left;padding:.5rem .6rem;border-bottom:1px solid rgba(74,124,89,.3);font-weight:500;}
+.ar-table td{padding:.55rem .6rem;border-bottom:1px solid rgba(74,124,89,.12);color:var(--ink-light);vertical-align:top;}
+.ar-table td:first-child{color:var(--ink);font-weight:500;}
+.ar-table th,.ar-table td{overflow-wrap:normal;word-break:normal;}
+.ar-stack{display:flex;height:46px;border-radius:3px;overflow:hidden;font-family:'Jost',sans-serif;font-size:.74rem;color:#faf6ef;}
+.ar-stack>div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 .25rem;}
+.ar-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin-top:.7rem;font-size:.74rem;color:var(--ink-light);}
+.ar-legend span{display:inline-flex;align-items:center;gap:.4rem;}
+.ar-legend i{display:inline-block;width:12px;height:12px;}
+.ar-check{margin:0;padding-left:1.4rem;}
+.ar-check li{margin-bottom:.6rem;line-height:1.6;font-size:.9rem;color:var(--ink-light);}
+.ar-check b{color:var(--ink);font-weight:500;}
+.ar-months{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;}
+.ar-m{background:var(--paper);border:1px solid rgba(74,124,89,.2);border-top:4px solid var(--c,#6ea87e);padding:.6rem .65rem;font-size:.72rem;line-height:1.45;color:var(--ink-light);}
+.ar-m b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:500;color:var(--ink);margin-bottom:.15rem;}
+.ar-h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem;color:var(--ink);}
+@media(max-width:860px){ .ar-g4{grid-template-columns:repeat(2,1fr);} .ar-g3{grid-template-columns:repeat(2,1fr);} .ar-months{grid-template-columns:repeat(3,1fr);} }
+@media(max-width:700px){
+  .ar-scroll svg{min-width:620px;}
+  .ar-row{grid-template-columns:1fr 76px;}
+  .ar-row-l{grid-column:1 / -1;}
+  .ar-g2,.ar-g3,.ar-g4{grid-template-columns:1fr;}
+  .ar-months{grid-template-columns:repeat(2,1fr);}
+  .ar-stack{font-size:.62rem;}
+}
+</style>
+
+<section class="related"><div class="related-inner"><div class="related-label">Read on</div><div class="related-grid"><a href="essay-kropotkin.html" class="related-card"><img class="card-thumb" src="../assets/img/kropotkin-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">Kropotkin in Siberia: what he looked for and did not find</div></a><a href="essay-biomimicry.html" class="related-card"><img class="card-thumb" src="../assets/img/biomimicry-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">Biomimicry: how nature solves problems that we have only posed</div></a><a href="term-shifting-baseline.html" class="related-card"><img class="card-thumb" src="../assets/img/shifting-baseline-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Concept</div><div class="related-card-title">Shifting baseline</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Texts</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">The Aral and the Zone</a><a href="place-curonian.html" class="gf-nav-link">The Curonian Spit</a><a href="place-kola.html" class="gf-nav-link">Monchegorsk and Nikel</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadsky</a><a href="essay-nauchnaya-kartina-mira.html" class="gf-nav-link">How the scientific picture of the world changed</a><a href="essay-ten-discoveries.html" class="gf-nav-link">Ten discoveries that widened the world</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin in Siberia</a><a href="essay-biomimicry.html" class="gf-nav-link">Biomimicry</a><a href="term-shifting-baseline.html" class="gf-nav-link">Shifting baseline</a><a href="essay-place-based.html" class="gf-nav-link">Gary Snyder’s six questions</a><a href="essay-crisis-of-education.html" class="gf-nav-link">A crisis of education</a><a href="essay-knowledge-web.html" class="gf-nav-link">The web of knowledge</a><a href="term-hyperobject.html" class="gf-nav-link">Hyperobject</a><a href="term-conviviality.html" class="gf-nav-link">Conviviality</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgia</a><a href="essay-eco-anxiety.html" class="gf-nav-link">What happens to us</a><a href="essay-climate-anxiety-symptom.html" class="gf-nav-link">Climate anxiety: illness or good sense?</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Eco-anxiety in children</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Truth and ecology</a><a href="essay-consciousness-evolution.html" class="gf-nav-link">The evolution of consciousness</a><a href="essay-psychology-history.html" class="gf-nav-link">The history of psychology</a><a href="essay-psychology-basics.html" class="gf-nav-link">Foundations of psychology</a><a href="essay-sociology-basics.html" class="gf-nav-link">Foundations of sociology</a><a href="essay-network-states.html" class="gf-nav-link">Network states</a><a href="essay-doughnut.html" class="gf-nav-link">Doughnut economics</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Where the dirt went</a><a href="essay-critical-minerals.html" class="gf-nav-link">Lithium and cobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Carbon markets</a><a href="term-commons.html" class="gf-nav-link">The commons</a><a href="essay-community-power.html" class="gf-nav-link">Nobody saves the planet alone</a><a href="essay-demarchy.html" class="gf-nav-link">Demarchy: decisions by lot</a><a href="essay-commons.html" class="gf-nav-link">Between state and market</a><a href="essay-community-survives.html" class="gf-nav-link">What a community needs</a><a href="essay-moneyless-year.html" class="gf-nav-link">A year without money</a><a href="essay-greenwashing.html" class="gf-nav-link">Greenwashing</a><a href="essay-right-to-repair.html" class="gf-nav-link">The right to repair</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">A dispute about decoupling</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Raworth and the official</a><a href="essay-carbon-offsets.html" class="gf-nav-link">An honest offset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument or signboard</a><a href="revisions.html" class="gf-nav-link">What did not hold up</a><a href="revision-limits.html" class="gf-nav-link">The Limits to Growth</a><a href="revision-ehrlich.html" class="gf-nav-link">Paul Ehrlich’s Population Bomb</a><a href="revision-nuclear.html" class="gf-nav-link">The anti-nuclear movement</a><a href="revision-organic.html" class="gf-nav-link">Can organic farming feed the world?</a><a href="number-15.html" class="gf-nav-link">One and a half degrees</a><a href="number-third.html" class="gf-nav-link">A third of all food</a><a href="essay-tech-history.html" class="gf-nav-link">Technology, our second nature</a><a href="thing-tomato.html" class="gf-nav-link">Biography of a winter tomato</a><a href="thing-battery.html" class="gf-nav-link">Biography of an AA battery</a><a href="thing-server.html" class="gf-nav-link">Biography of a server rack</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biography of a jacket</a><a href="essay-building-technologies.html" class="gf-nav-link">What to build from and how</a><a href="essay-van-boat.html" class="gf-nav-link">Van and boat</a><a href="essay-alternative-building.html" class="gf-nav-link">Six ways to build a house differently</a><a href="essay-stone.html" class="gf-nav-link">Natural stone</a><a href="number-embodied.html" class="gf-nav-link">The embodied energy of a house</a><a href="essay-small-house.html" class="gf-nav-link">The small house</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">A tiny house on wheels</a><a href="essay-yurt.html" class="gf-nav-link">The yurt</a><a href="essay-clay-earth.html" class="gf-nav-link">Clay and earth</a><a href="essay-wood-clt.html" class="gf-nav-link">Wood and CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Morning light</a><a href="essay-rammed-earth.html" class="gf-nav-link">Rammed earth</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modular house</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame house</a><a href="essay-passive-design.html" class="gf-nav-link">Passive design</a><a href="essay-cob.html" class="gf-nav-link">Cob</a><a href="essay-straw-bale.html" class="gf-nav-link">Straw bales</a><a href="essay-design-climate.html" class="gf-nav-link">Designing for the climate</a><a href="essay-passive-heating.html" class="gf-nav-link">Passive heating</a><a href="essay-greenhouse-home.html" class="gf-nav-link">Greenhouse house</a><a href="essay-passive-cooling.html" class="gf-nav-link">Passive cooling</a><a href="essay-hempcrete.html" class="gf-nav-link">Hempcrete</a><a href="essay-earth-shelter.html" class="gf-nav-link">Earth-sheltered house</a><a href="essay-earthship.html" class="gf-nav-link">Earthship</a><a href="essay-vernacular.html" class="gf-nav-link">Vernacular architecture</a><a href="essay-eco-technologies.html" class="gf-nav-link">Eco-technologies</a><a href="essay-renewable-energy.html" class="gf-nav-link">Home renewable energy</a><a href="essay-rooftop-solar.html" class="gf-nav-link">Solar panels on the roof</a><a href="essay-hot-water.html" class="gf-nav-link">Hot water</a><a href="essay-rainwater.html" class="gf-nav-link">Rainwater</a><a href="essay-water-saving.html" class="gf-nav-link">Saving water</a><a href="essay-water-wise-garden.html" class="gf-nav-link">A garden without extra water</a><a href="essay-construction-waste.html" class="gf-nav-link">Building without rubbish</a><a href="essay-reclaimed.html" class="gf-nav-link">Reused materials</a><a href="essay-heritage-buildings.html" class="gf-nav-link">The greenest building</a><a href="essay-keeling-curve.html" class="gf-nav-link">The Keeling Curve</a><a href="essay-carbon-cycle.html" class="gf-nav-link">The carbon cycle</a><a href="essay-emissions-map.html" class="gf-nav-link">The map of emissions</a><a href="essay-clean-electricity.html" class="gf-nav-link">Clean electricity</a><a href="essay-diet-carbon.html" class="gf-nav-link">The footprint of a plate</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtual water</a><a href="essay-bread.html" class="gf-nav-link">Bread</a><a href="essay-flight-carbon.html" class="gf-nav-link">The plane in the room</a><a href="essay-slow-life.html" class="gf-nav-link">Slower does not mean lazier</a><a href="essay-slow-travel.html" class="gf-nav-link">Thirty days in one place</a><a href="essay-leave-no-trace.html" class="gf-nav-link">A holiday without a trace</a><a href="essay-carbon-budget.html" class="gf-nav-link">A personal carbon budget</a><a href="essay-seasonal-food.html" class="gf-nav-link">Food of season and place</a><a href="essay-trees-air.html" class="gf-nav-link">A tree made of air</a><a href="essay-trees-carbon.html" class="gf-nav-link">Trees: a living pump</a><a href="essay-mycorrhiza.html" class="gf-nav-link">How a forest works</a><a href="essay-forest-activism.html" class="gf-nav-link">Forest activism</a><a href="essay-outdoor-school.html" class="gf-nav-link">A school under the open sky</a><a href="essay-eco-trail.html" class="gf-nav-link">An ecological trail by the school</a><a href="essay-planetary-health.html" class="gf-nav-link">Human health and the planet</a><a href="essay-heat-health.html" class="gf-nav-link">Heat and health</a><a href="essay-clean-air.html" class="gf-nav-link">The air we breathe</a><a href="essay-forest-medicine.html" class="gf-nav-link">The forest as medicine</a><a href="essay-sponge-city.html" class="gf-nav-link">The city that drinks the rain</a><a href="essay-living-soil.html" class="gf-nav-link">Soil is alive</a><a href="essay-compost-return.html" class="gf-nav-link">The arrow back</a><a href="essay-apartment-compost.html" class="gf-nav-link">Compost in a flat</a><a href="essay-dacha-compost.html" class="gf-nav-link">Compost at the country house</a><a href="glossary.html" class="gf-nav-link">Glossary</a><a href="method.html" class="gf-nav-link">How these texts are made</a><a href="lab-hyperobject-room.html" class="gf-nav-link">A hyperobject in one room</a><a href="lab-illich-benyus.html" class="gf-nav-link">Illich and Benyus</a><a href="lab-illich-social.html" class="gf-nav-link">Illich and the developer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">The aletheia of plastic</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Heidegger and the mall builder</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton versus Raworth</a><a href="lab-15min-city.html" class="gf-nav-link">A day in a 15-minute city</a><a href="lab-bateson-gpt.html" class="gf-nav-link">Bateson versus ChatGPT</a><a href="lab-benyus-engineer.html" class="gf-nav-link">Benyus and the oil engineer</a></div></div>
+      <div><div class="gf-col-title">Navigation</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Home</a>
+        <a href="about.html" class="gf-nav-link">About</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EcoConsciousness</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>
