@@ -323,3 +323,11 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 150 | **industrial barren** | техногенная пустошь | An **industrial barren** as the most studied site of its kind in the world. ([place-kola](https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html)) | Confirm. |  |
 | 151 | **The Black Lands** | Чёрные земли (Калмыкия) | **The Black Lands**, Kalmykia ([places](https://morgunkonstantin.github.io/ecology-v2/en/places.html)) | Or keep “Chyornye Zemli”? |  |
 | 152 | **Transbaikalia** | Забайкалье | Siberia, Yakutia, **Transbaikalia**, the Urals and the Russian Far East have gone through such episodes almost every summer … ([essay-clean-air](https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-air.html)) | Confirm. |  |
+
+## Added: the idea maps
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 153 | **outside the camps** | вне лагерей (в споре об энергии) | **Outside the camps** ([map-energy](https://morgunkonstantin.github.io/ecology-v2/en/map-energy.html)) | Natural as a filter label, or “unaligned”? |  |
+| 154 | **bet** | ставка (фильтр карты энергии) | **Bet** ([map-energy](https://morgunkonstantin.github.io/ecology-v2/en/map-energy.html)) | Clear as a filter label? |  |
+| 155 | **one-line thesis** | тезис в строку | **A one-line thesis is a paraphrase**. ([map-ecology](https://morgunkonstantin.github.io/ecology-v2/en/map-ecology.html)) | Natural? |  |

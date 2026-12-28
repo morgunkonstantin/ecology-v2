@@ -4423,6 +4423,182 @@
    "ru": "собрание собственников",
    "question": "Potvrditi.",
    "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "zamršenom obalom",
+   "term": "zamršena obala",
+   "ru": "«спутанный берег» (Дарвин)",
+   "question": "Ima li ustaljen prevod Darvinovog „tangled bank“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "biotičke zajednice",
+   "term": "biotička zajednica",
+   "ru": "биотическое сообщество (Леопольд)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "„zalihu“",
+   "term": "zaliha",
+   "ru": "«состоящее в наличии», Bestand (Хайдеггер)",
+   "question": "Zaliha, stanje na raspolaganju ili nešto treće?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Heuristika straha",
+   "term": "heuristika straha",
+   "ru": "эвристика страха (Йонас)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "ostati s nevoljom",
+   "term": "ostati s nevoljom",
+   "ru": "«остаться со сложностью» (Харауэй)",
+   "question": "Kako se prevodi „staying with the trouble“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "parlament stvari",
+   "term": "parlament stvari",
+   "ru": "«парламент вещей» (Латур)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "faustovska pogodba|faustovske pogodbe",
+   "term": "faustovska pogodba",
+   "ru": "«фаустова сделка» (Вайнберг)",
+   "question": "Pogodba ili nagodba?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "vrhunac nafte",
+   "term": "vrhunac nafte",
+   "ru": "пик нефти",
+   "question": "Vrhunac, pik ili peak oil?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "statusna dobra",
+   "term": "statusna dobra",
+   "ru": "позиционные блага (Хирш)",
+   "question": "Statusna ili poziciona dobra?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Dekroasans",
+   "term": "dekroasans",
+   "ru": "декруассанс (Латуш)",
+   "question": "Transkribovati ili ostaviti décroissance / odrast?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Istorija je istorija klasnih borbi",
+   "term": "klasna borba",
+   "ru": "классовая борьба",
+   "question": "Potvrditi formulaciju.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "izvan tabora",
+   "term": "izvan tabora",
+   "ru": "вне лагерей (в споре об энергии)",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "svet života",
+   "term": "svet života",
+   "ru": "жизненный мир (Хабермас)",
+   "question": "Svet života ili životni svet?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "strukturacija",
+   "term": "strukturacija",
+   "ru": "структурация (Гидденс)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Fluidna modernost",
+   "term": "fluidna modernost",
+   "ru": "текучая современность (Бауман)",
+   "question": "Fluidna ili tečna modernost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Jađnjavalkja",
+   "term": "Jađnjavalkja",
+   "ru": "Яджнявалкья",
+   "question": "Ispravna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Huejneng",
+   "term": "Huejneng",
+   "ru": "Хуэйнэн",
+   "question": "Ispravna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Džuang Ce",
+   "term": "Džuang Ce",
+   "ru": "Чжуан-цзы",
+   "question": "Džuang Ce ili Čuang Ce?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Čamičan",
+   "term": "Đakomo Čamičan",
+   "ru": "Джакомо Чамичан",
+   "question": "Ispravna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "protežna stvar",
+   "term": "protežna stvar",
+   "ru": "вещь протяжённая (Декарт)",
+   "question": "Protežna ili rasprostrta stvar?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "vela neznanja",
+   "term": "veo neznanja",
+   "ru": "«занавес неведения» (Ролз)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "biće-ka-smrti",
+   "term": "biće-ka-smrti",
+   "ru": "бытие-к-смерти (Хайдеггер)",
+   "question": "Potvrditi.",
+   "answer": ""
   }
  ],
  "en": [
@@ -5640,6 +5816,30 @@
    "term": "Transbaikalia",
    "ru": "Забайкалье",
    "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: the idea maps",
+   "find": "Outside the camps",
+   "term": "outside the camps",
+   "ru": "вне лагерей (в споре об энергии)",
+   "question": "Natural as a filter label, or “unaligned”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: the idea maps",
+   "find": "^Bet$",
+   "term": "bet",
+   "ru": "ставка (фильтр карты энергии)",
+   "question": "Clear as a filter label?",
+   "answer": ""
+  },
+  {
+   "group": "Added: the idea maps",
+   "find": "A one-line thesis is a paraphrase",
+   "term": "one-line thesis",
+   "ru": "тезис в строку",
+   "question": "Natural?",
    "answer": ""
   }
  ]

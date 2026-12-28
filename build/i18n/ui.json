@@ -35,7 +35,8 @@
    "paths": "Routes",
    "thinkers": "Reference",
    "places": "Map",
-   "calc": "Calculators"
+   "calc": "Calculators",
+   "map-": "Interactive map"
   },
   "short": {
    "essay-aral-zone.html": "The Aral and the Zone",
@@ -349,12 +350,17 @@
    },
    {
     "title": "Find your way",
-    "sub": "Routes through the texts, the people behind them, the places they describe, and numbers for your own life.",
+    "sub": "Routes through the texts, the people behind them, the places they describe, maps of long disputes, and numbers for your own life.",
     "pages": [
      "paths.html",
      "thinkers.html",
      "places.html",
-     "calc.html"
+     "calc.html",
+     "map-ecology.html",
+     "map-philosophy.html",
+     "map-social.html",
+     "map-growth.html",
+     "map-energy.html"
     ]
    }
   ],
@@ -409,7 +415,8 @@
    "paths": "Rute",
    "thinkers": "Priručnik",
    "places": "Mapa",
-   "calc": "Kalkulatori"
+   "calc": "Kalkulatori",
+   "map-": "Interaktivna mapa"
   },
   "short": {
    "essay-aral-zone.html": "Aral i Zona",
@@ -723,12 +730,17 @@
    },
    {
     "title": "Kako se snaći",
-    "sub": "Rute kroz tekstove, ljudi koji stoje iza njih, mesta o kojima govore i brojevi za vaš život.",
+    "sub": "Rute kroz tekstove, ljudi koji stoje iza njih, mesta o kojima govore, mape dugih sporova i brojevi za vaš život.",
     "pages": [
      "paths.html",
      "thinkers.html",
      "places.html",
-     "calc.html"
+     "calc.html",
+     "map-ecology.html",
+     "map-philosophy.html",
+     "map-social.html",
+     "map-growth.html",
+     "map-energy.html"
     ]
    }
   ],

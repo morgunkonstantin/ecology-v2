@@ -246,12 +246,25 @@ def translate_scripts(lang, page, tr, body, styles):
             for key in "nrtk":
                 p[key] = bare[p[key]]
         body = (body[:m.start(1)] + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + body[m.end(1):])
+    m = re.search(r"window\.ARGMAP_READ=(\{.*?\});", body, re.S)
+    if m:  # «Читать на сайте»: заголовки берутся из переводов самих материалов
+        data = json.loads(m.group(1))
+        for links in data.values():
+            for x in links:
+                x[1] = load(lang, x[0])[META[x[0]]["title"]]
+        body = body[:m.start(1)] + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + body[m.end(1):]
+    if "assets/argmap.js" in body:  # подписи интерфейса карты
+        ui = json.dumps(SCRIPTS[lang]["argmap"], ensure_ascii=False)
+        body = body.replace('<script src="assets/argmap.js">',
+                            "<script>window.ARGMAP_UI=%s;</script>\n<script src=\"assets/argmap.js\">" % ui, 1)
     for ru, new in SCRIPTS[lang].get(page, []):
         if ru not in body and ru not in styles:
             print("  ! %s/%s: в скрипте нет «%s»" % (lang, page, ru[:60]))
         body, styles = body.replace(ru, new), styles.replace(ru, new)
     if page in SCRIPTS[lang]:
         for block in re.findall(r"(?s)<script(?![^>]*ld\+json).*?</script>", body):
+            if "window.ARGMAP_UI" in block:  # ключи там русские
+                continue
             for x in re.findall(r"[^'\"<>]*[А-Яа-яЁё][^'\"<>]*", re.sub(r"/\*.*?\*/", "", block, flags=re.S)):
                 print("  ! %s/%s: в скрипте остался русский текст: %s" % (lang, page, x[:80]))
     return body, styles
@@ -274,6 +287,9 @@ def build_page(lang, page):
         src = src.replace('content:"%s"' % ru, 'content:"%s"' % new)
     body = core.walk(core.main_part(src), lambda x: tr[x])
     styles = styles_of(lang, src)
+    # свои листы стилей страницы (у карт — assets/argmap.css)
+    for css in re.findall(r'<link rel="stylesheet" href="(assets/(?!base\.|site\.)[^"]+)">', src):
+        styles += '\n  <link rel="stylesheet" href="../%s">' % css
     body, styles = translate_scripts(lang, page, tr, body, styles)
     body = relink(body, lang, page)
     if lang == "en":  # десятичный знак в подписях диаграмм
