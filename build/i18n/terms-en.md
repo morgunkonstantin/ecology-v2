@@ -18,7 +18,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 |---|---|---|---|---|---|
 | 6 | **zapovednik** | заповедник | As a rule you cannot simply walk into a **zapovednik**, a strict nature reserve: most of its territory is closed to tourists, and visits are … ([essay-leave-no-trace](https://morgunkonstantin.github.io/ecology-v2/en/essay-leave-no-trace.html)) | Kept as a Russian word with an explanation. Is that comfortable to read? |  |
 | 7 | **industrial barren** | индустриальная пустошь | An **industrial barren** as the most studied site of its kind in the world. ([place-kola](https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html)) | Used in the scientific literature; is it clear to a general reader? |  |
-| 8 | **living matter** | живое вещество (Вернадский) | The biosphere as a product of life, **living matter** as a measurable quantity, Gaia compared with Vernadsky, and why the noosphere remains … ([essay-vernadsky](https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html)) | Standard in English translations of Vernadsky? |  |
+| 8 | **living matter** | живое вещество (Вернадский) | Vladimir Vernadsky understood this before others: in“The Biosphere” (1926) he showed that **living matter** is not a passenger on the planet but a geological force that transforms its crust, ocean … ([essay-nauchnaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-nauchnaya-kartina-mira.html)) | Standard in English translations of Vernadsky? |  |
 | 9 | **answer for the biosphere** | отвечать за биосферу | Gary Snyder, bioregionalism and place-based education: why you cannot **answer for the biosphere** without knowing where your tap water comes from. ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | “Answer for” or “take responsibility for”? |  |
 
 ## Community and economy
@@ -141,7 +141,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 61 | **demarchy** | демархия | … not to fall apart · Nobody saves the planet alone · The commons as an institution · **Demarchy**: what if decisions were made by lot? · GDP measures speed. ([essay-network-states](https://morgunkonstantin.github.io/ecology-v2/en/essay-network-states.html)) | Clear without a gloss, or better “sortition”? |  |
+| 61 | **demarchy** | демархия | **Demarchy** means appointing decision-makers not by election but by lot. ([essay-demarchy](https://morgunkonstantin.github.io/ecology-v2/en/essay-demarchy.html)) | Clear without a gloss, or better “sortition”? |  |
 | 62 | **ridged hut** | двускатный шалаш | the ancient form of the **ridged hut** · the boom in holiday A-frames in the 1950s and 60s · the symbol of the“cabin in the … ([essay-a-frame](https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html)) | Natural for the ancient roof-to-the-ground shelter? |  |
 | 63 | **machinists** | швеи | The fabric is cut to patterns, and **machinists** assemble the jacket on a production line. ([lab-jacket-biography](https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html)) | British usage; acceptable for all readers, or “garment workers”? |  |
 | 64 | **heat recovery** | рекуперация | The earthship uses modern technologies: solar panels, **heat recovery**, water harvesting. ([essay-alternative-building](https://morgunkonstantin.github.io/ecology-v2/en/essay-alternative-building.html)) | Keep, or “heat-recovery ventilation”? |  |
@@ -287,3 +287,12 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 134 | **Roma wagons** | цыганские кибитки | Life in a van is not new either, from **Roma wagons** to post-war camper vans, but it became a conscious mass movement (van life) in the 2010s. ([essay-van-boat](https://morgunkonstantin.github.io/ecology-v2/en/essay-van-boat.html)) | Confirm. |  |
 | 135 | **shared workday** | толока | A yearly **shared workday** in the park. ([essay-community-power](https://morgunkonstantin.github.io/ecology-v2/en/essay-community-power.html)) | Or “work bee”? |  |
 | 136 | **Ringing Cedars movement** | движение «Звенящие кедры» | The settlements of the **Ringing Cedars** movement. ([essay-community-power](https://morgunkonstantin.github.io/ecology-v2/en/essay-community-power.html)) | Confirm. |  |
+
+## Added: demarchy, scientific picture of the world, history of technology, history of psychology
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 137 | **scientific picture of the world** | научная картина мира | Nine historical milestones in the **scientific picture of the world**: from the closed cosmos of antiquity through Newton’s mechanics, relativity and the … ([essay-nauchnaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-nauchnaya-kartina-mira.html)) | Or “scientific worldview”? |  |
+| 138 | **chamber of long time** | палата долгого времени | Lot instead of elections · Stratified sample · Deliberation · A **chamber of long time** · Representation of future generations ([essay-demarchy](https://morgunkonstantin.github.io/ecology-v2/en/essay-demarchy.html)) | Natural? |  |
+| 139 | **fossil time** | ископаемое время | Besides coal, the most important component of the industrial revolution was **fossil time**. ([essay-tech-history](https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html)) | Natural? |  |
+| 140 | **second nature** | вторая природа | On the site Illich and the social network developer · Technology is our **second nature**. ([glossary](https://morgunkonstantin.github.io/ecology-v2/en/glossary.html)) | The play on the idiom works? |  |

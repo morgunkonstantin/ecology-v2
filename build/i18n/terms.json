@@ -3623,6 +3623,230 @@
    "ru": "Росс Джексон",
    "question": "Potvrditi.",
    "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Demarhija",
+   "term": "demarhija",
+   "ru": "демархия (demarchy)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "građanska skupština",
+   "term": "građanska skupština",
+   "ru": "гражданская ассамблея (citizens’ assembly)",
+   "question": "Ili „građanski sabor“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "većanje",
+   "term": "većanje",
+   "ru": "обсуждение, делиберация",
+   "question": "Ili „deliberacija“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "dom dugog vremena",
+   "term": "dom dugog vremena",
+   "ru": "палата долгого времени",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Džonu Bernhajmu",
+   "term": "Džon Bernhajm",
+   "ru": "Джон Бёрнхейм (Burnheim)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Elen Landemor",
+   "term": "Elen Landemor",
+   "ru": "Элен Ландемор (Landemore)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Bernar Manen",
+   "term": "Bernar Manen",
+   "ru": "Бернар Манен (Manin)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "zvezda nekretnica",
+   "term": "zvezde nekretnice",
+   "ru": "неподвижные звёзды",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "sublunarni",
+   "term": "sublunarni svet",
+   "ru": "подлунный мир",
+   "question": "Ili „podmesečev“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "emergentnosti",
+   "term": "emergentnost",
+   "ru": "эмерджентность",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "disipativnih struktura",
+   "term": "disipativne strukture",
+   "ru": "диссипативные структуры",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "parantropa",
+   "term": "parantrop",
+   "ru": "парантроп",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Njajangi",
+   "term": "Njajanga",
+   "ru": "Ньяянга (Nyayanga)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Ričard Rangam",
+   "term": "Ričard Rangam",
+   "ru": "Ричард Рэнгем (Wrangham)",
+   "question": "Transkripcija? Postoji li srpsko izdanje knjige „Catching Fire“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Žak Elil",
+   "term": "Žak Elil",
+   "ru": "Жак Эллюль (Ellul)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "fosilno vreme",
+   "term": "fosilno vreme",
+   "ru": "ископаемое время",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "povratni efekat",
+   "term": "povratni efekat",
+   "ru": "эффект отскока (rebound)",
+   "question": "Ili „efekat odskoka“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "primerene tehnologije",
+   "term": "primerena tehnologija",
+   "ru": "подходящая технология (appropriate technology)",
+   "question": "Ili „odgovarajuća“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Istina je upravo suprotna",
+   "term": "citat Dževonsa",
+   "ru": "цитата Джевонса",
+   "question": "Prevod redakcije. Postoji li objavljen?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "ključna je mašina",
+   "term": "citat Mamforda o satu",
+   "ru": "цитата Мамфорда о часах",
+   "question": "Prevod redakcije. Proveriti srpsko izdanje.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "zone narednog razvoja",
+   "term": "zona narednog razvoja",
+   "ru": "зона ближайшего развития",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Beres Frederik Skiner",
+   "term": "Beres Frederik Skiner",
+   "ru": "Беррес Скиннер (Burrhus)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Nad-ja",
+   "term": "Nad-ja",
+   "ru": "Сверх-Я",
+   "question": "Ili „Superego“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "potkrepljenje",
+   "term": "potkrepljenje",
+   "ru": "подкрепление",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "nezatvoreni geštalt",
+   "term": "nezatvoreni geštalt",
+   "ru": "незакрытый гештальт",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Kriza ponovljivosti",
+   "term": "kriza ponovljivosti",
+   "ru": "кризис воспроизводимости",
+   "question": "Ili „kriza replikacije“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "teoriju izgleda",
+   "term": "teorija izgleda",
+   "ru": "теория перспектив (prospect theory)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "podsticanja",
+   "term": "podsticanje (nudge)",
+   "ru": "подталкивание",
+   "question": "Postoji li bolji izraz?",
+   "answer": ""
   }
  ],
  "en": [
@@ -4712,6 +4936,38 @@
    "term": "Ringing Cedars movement",
    "ru": "движение «Звенящие кедры»",
    "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: demarchy, scientific picture of the world, history of technology, history of psychology",
+   "find": "scientific picture of the world",
+   "term": "scientific picture of the world",
+   "ru": "научная картина мира",
+   "question": "Or “scientific worldview”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: demarchy, scientific picture of the world, history of technology, history of psychology",
+   "find": "chamber of long time",
+   "term": "chamber of long time",
+   "ru": "палата долгого времени",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: demarchy, scientific picture of the world, history of technology, history of psychology",
+   "find": "fossil time",
+   "term": "fossil time",
+   "ru": "ископаемое время",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: demarchy, scientific picture of the world, history of technology, history of psychology",
+   "find": "second nature",
+   "term": "second nature",
+   "ru": "вторая природа",
+   "question": "The play on the idiom works?",
    "answer": ""
   }
  ]
