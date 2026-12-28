@@ -6,7 +6,7 @@
   <atom:link href="https://morgunkonstantin.github.io/ecology-v2/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Экология как способ смотреть на реальность</description>
   <language>ru</language>
-  <lastBuildDate>Sun, 27 Dec 2026 14:05:46 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:04:37 +0000</lastBuildDate>
   <image>
     <url>https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png</url>
     <title>ЭкоСознание</title>
@@ -152,7 +152,7 @@
     <title>Возобновляемая энергия дома</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-renewable-energy.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-renewable-energy.html</guid>
-    <description>Какие домашние технологии возобновляемой энергии имеют смысл в российском климате: тепловые насосы, солнце, дрова, ветер и микро-ГЭС, микрогенерация до 15 кВт, автономные системы и правильный порядок шагов.</description>
+    <description>Какие домашние технологии возобновляемой энергии имеют смысл в российском климате: тепловые насосы, солнце, дрова, ветер и микро-ГЭС, микрогенерация, автономные системы и правильный порядок шагов.</description>
     <category>Эссе</category>
     <pubDate>Mon, 02 Nov 2026 09:00:00 +0000</pubDate>
   </item>
@@ -304,7 +304,7 @@
     <title>Никто не спасает планету в одиночку</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-community-power.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-community-power.html</guid>
-    <description>Почему индивидуальная ответственность оказалась удобной идеей — и что происходит там, где люди объединяются. Текст, потерянный между июльской версией сайта и репозиторием, возвращён.</description>
+    <description>Почему индивидуальная ответственность оказалась удобной идеей — и что происходит там, где люди объединяются: восемь принципов Элинор Остром, городские сады, кафе ремонта и экодеревни.</description>
     <category>Эссе</category>
     <pubDate>Sun, 26 Jul 2026 09:00:00 +0000</pubDate>
   </item>
@@ -990,7 +990,7 @@
     <title>Природный камень: стена, которая переживёт строителей</title>
     <link>https://morgunkonstantin.github.io/ecology-v2/essay-stone.html</link>
     <guid isPermaLink="true">https://morgunkonstantin.github.io/ecology-v2/essay-stone.html</guid>
-    <description>Природный камень — самый долговечный материал: не производят, а добывают, каменная стена даёт максимальную тепловую массу и стоит веками. Сухая кладка против кладки на растворе, камень как тепловой аккумулятор, почему весь его след — в транспорте, бесконечная возвратность, и честные ограничения: вес, привозной транспорт, слабая изоляция.</description>
+    <description>Природный камень — самый долговечный материал: не производят, а добывают, каменная стена даёт очень большую тепловую массу и стоит веками. Сухая кладка против кладки на растворе, камень как тепловой аккумулятор, почему весь его след — в транспорте, бесконечная возвратность, и честные ограничения: вес, привозной транспорт, слабая изоляция.</description>
     <category>Эссе</category>
     <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
   </item>

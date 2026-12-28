@@ -94,7 +94,51 @@
    "essay-esg.html": "ESG: instrument or signboard",
    "essay-trees-air.html": "A tree made of air",
    "essay-passive-heating.html": "Passive heating",
-   "essay-hempcrete.html": "Hempcrete"
+   "essay-hempcrete.html": "Hempcrete",
+   "essay-consciousness-evolution.html": "The evolution of consciousness",
+   "essay-forest-activism.html": "Forest activism",
+   "essay-vernacular.html": "Vernacular architecture",
+   "essay-heat-health.html": "Heat and health",
+   "essay-network-states.html": "Network states",
+   "essay-passive-cooling.html": "Passive cooling",
+   "essay-forest-medicine.html": "The forest as medicine",
+   "lab-bateson-gpt.html": "Bateson versus ChatGPT",
+   "essay-sponge-city.html": "The city that drinks the rain",
+   "essay-trees-carbon.html": "Trees: a living pump",
+   "essay-earth-shelter.html": "Earth-sheltered house",
+   "lab-benyus-engineer.html": "Benyus and the oil engineer",
+   "essay-rooftop-solar.html": "Solar panels on the roof",
+   "essay-construction-waste.html": "Building without rubbish",
+   "essay-apartment-compost.html": "Compost in a flat",
+   "essay-heritage-buildings.html": "The greenest building",
+   "essay-mycorrhiza.html": "How a forest works",
+   "essay-living-soil.html": "Soil is alive",
+   "essay-compost-return.html": "The arrow back",
+   "essay-hot-water.html": "Hot water",
+   "essay-rainwater.html": "Rainwater",
+   "essay-water-wise-garden.html": "A garden without extra water",
+   "essay-water-saving.html": "Saving water",
+   "essay-renewable-energy.html": "Home renewable energy",
+   "essay-dacha-compost.html": "Compost at the country house",
+   "essay-clean-air.html": "The air we breathe",
+   "essay-earthship.html": "Earthship",
+   "essay-eco-technologies.html": "Eco-technologies",
+   "essay-leave-no-trace.html": "A holiday without a trace",
+   "essay-outdoor-school.html": "A school under the open sky",
+   "essay-reclaimed.html": "Reused materials",
+   "essay-rammed-earth.html": "Rammed earth",
+   "essay-eco-trail.html": "An ecological trail by the school",
+   "essay-biomimicry.html": "Biomimicry",
+   "essay-greenhouse-home.html": "Greenhouse house",
+   "essay-moneyless-year.html": "A year without money",
+   "essay-slow-life.html": "Slower does not mean lazier",
+   "essay-stone.html": "Natural stone",
+   "essay-alternative-building.html": "Six ways to build a house differently",
+   "essay-community-survives.html": "What a community needs",
+   "essay-climate-anxiety-symptom.html": "Climate anxiety: illness or good sense?",
+   "essay-van-boat.html": "Van and boat",
+   "essay-crisis-of-education.html": "A crisis of education",
+   "essay-community-power.html": "Nobody saves the planet alone"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -121,15 +165,19 @@
     "pages": [
      "essay-vernadsky.html",
      "essay-kropotkin.html",
+     "essay-biomimicry.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
+     "essay-crisis-of-education.html",
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
-     "essay-planetary-health.html",
      "essay-eco-anxiety.html",
+     "essay-climate-anxiety-symptom.html",
      "essay-kids-eco-anxiety.html",
-     "essay-truth-and-climate.html"
+     "essay-truth-and-climate.html",
+     "essay-consciousness-evolution.html",
+     "essay-network-states.html"
     ]
    },
    {
@@ -141,7 +189,10 @@
      "essay-critical-minerals.html",
      "essay-carbon-markets.html",
      "term-commons.html",
+     "essay-community-power.html",
      "essay-commons.html",
+     "essay-community-survives.html",
+     "essay-moneyless-year.html",
      "essay-greenwashing.html",
      "essay-right-to-repair.html",
      "lab-degrowth-ecomodern.html",
@@ -164,8 +215,7 @@
      "thing-tomato.html",
      "thing-battery.html",
      "thing-server.html",
-     "lab-jacket-biography.html",
-     "essay-trees-air.html"
+     "lab-jacket-biography.html"
     ]
    },
    {
@@ -173,6 +223,9 @@
     "sub": "What a building costs the planet, how much house a person needs, and how to let the morning in.",
     "pages": [
      "essay-building-technologies.html",
+     "essay-van-boat.html",
+     "essay-alternative-building.html",
+     "essay-stone.html",
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
@@ -180,6 +233,7 @@
      "essay-clay-earth.html",
      "essay-wood-clt.html",
      "essay-morning-light.html",
+     "essay-rammed-earth.html",
      "essay-earthbag.html",
      "essay-modular-prefab.html",
      "essay-a-frame.html",
@@ -188,7 +242,22 @@
      "essay-straw-bale.html",
      "essay-design-climate.html",
      "essay-passive-heating.html",
-     "essay-hempcrete.html"
+     "essay-greenhouse-home.html",
+     "essay-passive-cooling.html",
+     "essay-hempcrete.html",
+     "essay-earth-shelter.html",
+     "essay-earthship.html",
+     "essay-vernacular.html",
+     "essay-eco-technologies.html",
+     "essay-renewable-energy.html",
+     "essay-rooftop-solar.html",
+     "essay-hot-water.html",
+     "essay-rainwater.html",
+     "essay-water-saving.html",
+     "essay-water-wise-garden.html",
+     "essay-construction-waste.html",
+     "essay-reclaimed.html",
+     "essay-heritage-buildings.html"
     ]
    },
    {
@@ -209,14 +278,37 @@
      "essay-virtual-water.html",
      "essay-bread.html",
      "essay-flight-carbon.html",
+     "essay-slow-life.html",
      "essay-slow-travel.html",
+     "essay-leave-no-trace.html",
      "essay-carbon-budget.html",
      "essay-seasonal-food.html"
     ]
    },
    {
+    "title": "Living things and us",
+    "sub": "What a tree is made of, how to grow one, and how our health depends on the world around us.",
+    "pages": [
+     "essay-trees-air.html",
+     "essay-trees-carbon.html",
+     "essay-mycorrhiza.html",
+     "essay-forest-activism.html",
+     "essay-outdoor-school.html",
+     "essay-eco-trail.html",
+     "essay-planetary-health.html",
+     "essay-heat-health.html",
+     "essay-clean-air.html",
+     "essay-forest-medicine.html",
+     "essay-sponge-city.html",
+     "essay-living-soil.html",
+     "essay-compost-return.html",
+     "essay-apartment-compost.html",
+     "essay-dacha-compost.html"
+    ]
+   },
+   {
     "title": "How this site thinks",
-    "sub": "Its vocabulary, its rules, and seven experiments in applying them.",
+    "sub": "Its vocabulary, its rules, and nine experiments in applying them.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -226,7 +318,9 @@
      "lab-heidegger-plastic.html",
      "lab-heidegger-builder.html",
      "lab-morton-raworth.html",
-     "lab-15min-city.html"
+     "lab-15min-city.html",
+     "lab-bateson-gpt.html",
+     "lab-benyus-engineer.html"
     ]
    }
   ],
@@ -333,7 +427,51 @@
    "essay-esg.html": "ESG: instrument ili izlog",
    "essay-trees-air.html": "Drvo od vazduha",
    "essay-passive-heating.html": "Pasivno grejanje",
-   "essay-hempcrete.html": "Konopljin beton"
+   "essay-hempcrete.html": "Konopljin beton",
+   "essay-consciousness-evolution.html": "Evolucija svesti",
+   "essay-forest-activism.html": "Šumski aktivizam",
+   "essay-vernacular.html": "Vernakularna arhitektura",
+   "essay-heat-health.html": "Vrućina i zdravlje",
+   "essay-network-states.html": "Mrežne države",
+   "essay-passive-cooling.html": "Pasivno hlađenje",
+   "essay-forest-medicine.html": "Šuma kao lek",
+   "lab-bateson-gpt.html": "Bejtson protiv ChatGPT-ja",
+   "essay-sponge-city.html": "Grad koji pije kišu",
+   "essay-trees-carbon.html": "Drveće: živa pumpa",
+   "essay-earth-shelter.html": "Ukopana kuća",
+   "lab-benyus-engineer.html": "Benjus i naftni inženjer",
+   "essay-rooftop-solar.html": "Solarni paneli na krovu",
+   "essay-construction-waste.html": "Gradnja bez otpada",
+   "essay-apartment-compost.html": "Kompost u stanu",
+   "essay-heritage-buildings.html": "Najzelenija kuća",
+   "essay-mycorrhiza.html": "Kako je uređena šuma",
+   "essay-living-soil.html": "Zemljište je živo",
+   "essay-compost-return.html": "Strelica unazad",
+   "essay-hot-water.html": "Topla voda",
+   "essay-rainwater.html": "Kišnica",
+   "essay-water-wise-garden.html": "Vrt bez viška vode",
+   "essay-water-saving.html": "Ušteda vode",
+   "essay-renewable-energy.html": "Obnovljiva energija kuće",
+   "essay-dacha-compost.html": "Kompost na vikendici",
+   "essay-clean-air.html": "Vazduh koji dišemo",
+   "essay-earthship.html": "Earthship",
+   "essay-eco-technologies.html": "Ekotehnologije",
+   "essay-leave-no-trace.html": "Odmor bez traga",
+   "essay-outdoor-school.html": "Škola pod otvorenim nebom",
+   "essay-reclaimed.html": "Ponovo upotrebljeni materijali",
+   "essay-rammed-earth.html": "Nabijena zemlja",
+   "essay-eco-trail.html": "Ekološka staza kraj škole",
+   "essay-biomimicry.html": "Biomimikrija",
+   "essay-greenhouse-home.html": "Kuća-staklenik",
+   "essay-moneyless-year.html": "Godina bez novca",
+   "essay-slow-life.html": "Sporije ne znači lenje",
+   "essay-stone.html": "Prirodni kamen",
+   "essay-alternative-building.html": "Šest načina da se kuća izgradi drugačije",
+   "essay-community-survives.html": "Šta je zajednici potrebno",
+   "essay-climate-anxiety-symptom.html": "Klimatska anksioznost: bolest ili zdrav razum?",
+   "essay-van-boat.html": "Kombi i brod",
+   "essay-crisis-of-education.html": "Kriza obrazovanja",
+   "essay-community-power.html": "Niko ne spasava planetu sam"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -360,15 +498,19 @@
     "pages": [
      "essay-vernadsky.html",
      "essay-kropotkin.html",
+     "essay-biomimicry.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
+     "essay-crisis-of-education.html",
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
-     "essay-planetary-health.html",
      "essay-eco-anxiety.html",
+     "essay-climate-anxiety-symptom.html",
      "essay-kids-eco-anxiety.html",
-     "essay-truth-and-climate.html"
+     "essay-truth-and-climate.html",
+     "essay-consciousness-evolution.html",
+     "essay-network-states.html"
     ]
    },
    {
@@ -380,7 +522,10 @@
      "essay-critical-minerals.html",
      "essay-carbon-markets.html",
      "term-commons.html",
+     "essay-community-power.html",
      "essay-commons.html",
+     "essay-community-survives.html",
+     "essay-moneyless-year.html",
      "essay-greenwashing.html",
      "essay-right-to-repair.html",
      "lab-degrowth-ecomodern.html",
@@ -403,8 +548,7 @@
      "thing-tomato.html",
      "thing-battery.html",
      "thing-server.html",
-     "lab-jacket-biography.html",
-     "essay-trees-air.html"
+     "lab-jacket-biography.html"
     ]
    },
    {
@@ -412,6 +556,9 @@
     "sub": "Koliko zgrada košta planetu, koliko je kuće čoveku potrebno i kako pustiti jutro unutra.",
     "pages": [
      "essay-building-technologies.html",
+     "essay-van-boat.html",
+     "essay-alternative-building.html",
+     "essay-stone.html",
      "number-embodied.html",
      "essay-small-house.html",
      "essay-tiny-house-wheels.html",
@@ -419,6 +566,7 @@
      "essay-clay-earth.html",
      "essay-wood-clt.html",
      "essay-morning-light.html",
+     "essay-rammed-earth.html",
      "essay-earthbag.html",
      "essay-modular-prefab.html",
      "essay-a-frame.html",
@@ -427,7 +575,22 @@
      "essay-straw-bale.html",
      "essay-design-climate.html",
      "essay-passive-heating.html",
-     "essay-hempcrete.html"
+     "essay-greenhouse-home.html",
+     "essay-passive-cooling.html",
+     "essay-hempcrete.html",
+     "essay-earth-shelter.html",
+     "essay-earthship.html",
+     "essay-vernacular.html",
+     "essay-eco-technologies.html",
+     "essay-renewable-energy.html",
+     "essay-rooftop-solar.html",
+     "essay-hot-water.html",
+     "essay-rainwater.html",
+     "essay-water-saving.html",
+     "essay-water-wise-garden.html",
+     "essay-construction-waste.html",
+     "essay-reclaimed.html",
+     "essay-heritage-buildings.html"
     ]
    },
    {
@@ -448,14 +611,37 @@
      "essay-virtual-water.html",
      "essay-bread.html",
      "essay-flight-carbon.html",
+     "essay-slow-life.html",
      "essay-slow-travel.html",
+     "essay-leave-no-trace.html",
      "essay-carbon-budget.html",
      "essay-seasonal-food.html"
     ]
    },
    {
+    "title": "Živi svet i mi",
+    "sub": "Od čega je drvo, kako ga odgajiti i koliko naše zdravlje zavisi od sveta oko nas.",
+    "pages": [
+     "essay-trees-air.html",
+     "essay-trees-carbon.html",
+     "essay-mycorrhiza.html",
+     "essay-forest-activism.html",
+     "essay-outdoor-school.html",
+     "essay-eco-trail.html",
+     "essay-planetary-health.html",
+     "essay-heat-health.html",
+     "essay-clean-air.html",
+     "essay-forest-medicine.html",
+     "essay-sponge-city.html",
+     "essay-living-soil.html",
+     "essay-compost-return.html",
+     "essay-apartment-compost.html",
+     "essay-dacha-compost.html"
+    ]
+   },
+   {
     "title": "Kako ovaj sajt misli",
-    "sub": "Njegov rečnik, njegova pravila i sedam ogleda njihove primene.",
+    "sub": "Njegov rečnik, njegova pravila i devet ogleda njihove primene.",
     "pages": [
      "glossary.html",
      "method.html",
@@ -465,7 +651,9 @@
      "lab-heidegger-plastic.html",
      "lab-heidegger-builder.html",
      "lab-morton-raworth.html",
-     "lab-15min-city.html"
+     "lab-15min-city.html",
+     "lab-bateson-gpt.html",
+     "lab-benyus-engineer.html"
     ]
    }
   ],
