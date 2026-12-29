@@ -20,6 +20,18 @@ const clip = { type: 'Polygon', coordinates: [[[10, 35], [10, 82], [190, 82], [1
 proj.clipExtent([[0, 0], [W, H]]);
 const pathGen = d3.geoPath(proj).digits(0);
 const c110 = topo.feature(world110, world110.objects.countries).features;
+// Natural Earth относит Крым к России (де-факто); здесь он — часть Украины.
+const inCrimea = ring => ring.every(([x, y]) => x > 32 && x < 36.8 && y > 44 && y < 46.4);
+const polys = f => f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+const keep = polys(ru).filter(p => !inCrimea(p[0]));
+if (keep.length !== polys(ru).length - 1) throw new Error('контур Крыма (1:50m) не найден');
+ru.geometry = { type: 'MultiPolygon', coordinates: keep };
+const g110 = world110.objects.countries.geometries;
+const ru110 = g110.find(g => g.properties.name === 'Russia');
+const crimea = ru110.arcs.filter(a => inCrimea(topo.feature(world110, { type: 'Polygon', arcs: a }).geometry.coordinates[0]));
+if (crimea.length !== 1) throw new Error('контур Крыма (1:110m) не найден');
+const ua = c110.find(f => f.properties.name === 'Ukraine');
+ua.geometry = topo.merge(world110, [g110.find(g => g.properties.name === 'Ukraine'), { type: 'Polygon', arcs: crimea[0] }]);
 const others = { type: 'FeatureCollection', features: c110.filter(f => f.properties.name !== 'Russia') };
 const grat = d3.geoGraticule().extent([[20, 40], [190, 80]]).step([20, 10])();
 const out = {
