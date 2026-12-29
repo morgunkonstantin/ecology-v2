@@ -153,7 +153,9 @@ def walk(s, tr):
         if t.startswith("<") and (t.startswith("<!--") or tag_name(t) not in INLINE):
             flush()
             out.append(ATTR.sub(lambda m: m.group(1) + (
-                html.escape(html.unescape(tr(m.group(2))), quote=True) if CYR.search(m.group(2)) else m.group(2))
+                html.escape(html.unescape(tr(m.group(2))), quote=True)
+                if CYR.search(m.group(2)) and "'+" not in m.group(2)  # склейка строк в скрипте: см. scripts.json
+                else m.group(2))
                 + m.group(3), t))
         else:
             run.append(t)

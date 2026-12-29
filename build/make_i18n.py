@@ -30,6 +30,7 @@ from patch_pages import CSS_V, FONTS, JS_V  # noqa: E402
 META = json.load(open("build/pages.json", encoding="utf-8"))
 SCRIPTS = json.load(open("build/i18n/scripts.json", encoding="utf-8"))
 UI = json.load(open("build/i18n/ui.json", encoding="utf-8"))
+SOLAR = json.load(open("build/i18n/solar.json", encoding="utf-8"))
 RU_LABEL = "Язык сайта"
 
 
@@ -276,6 +277,35 @@ def translate_scripts(lang, page, tr, body, styles):
     return body, styles
 
 
+def localize_solar(lang, body):
+    """Солнечный калькулятор: города, деньги и сетевые выбросы читателя — из build/i18n/solar.json."""
+    d = SOLAR[lang]
+
+    def swap(rx, new):
+        nonlocal body
+        body, n = re.subn(rx, lambda m: new, body, flags=re.S)
+        if n != 1:
+            print("  ! %s/calc.html: солнечный калькулятор, замен %d: %s" % (lang, n, rx[:50]))
+    options = "".join('\n          <option value="%s|%s"%s>%s: %s%s</option>' % (
+        y, ",".join(map(str, months)), " selected" if name == d["selected"] else "", e(name),
+        str(y).replace(".", d["sep"]), d["day"] if n == 0 else "") for n, (name, y, months) in enumerate(d["cities"]))
+    swap(r'(?<=<select id="s_city")[^>]*>.*?</select>', re.search(r'<select id="s_city"([^>]*>)', body).group(1)
+         + options + "\n        </select>")
+    for key in ("price", "tariff", "sell"):
+        swap(r'<input id="s_%s"[^>]*>' % key,
+             '<input id="s_%s" type="number" min="%s" max="%s" step="%s" value="%s">' % (
+                 key, d[key][1], d[key][2], d[key][3], d[key][0]))
+    swap(r"var MOS=\[[^\]]*\];", "function MOSof(){return $('s_city').value.split('|')[1].split(',').map(Number)}")
+    swap(r"yr=d\*365\*kw,k=yr/\(950\*kw\|\|1\);",
+         "yr=d*365*kw,MOS=MOSof(),k=yr/((MOS.reduce(function(a,b){return a+b},0)*kw)||1);")
+    swap(r"co2=yr\*0\.4/1000", "co2=yr*%s/1000" % d["co2"])
+    if lang == "en":  # в английском знак валюты стоит перед числом
+        body, n = re.subn(r"(fmt\([^()]*\))\+' ₽'", r"'₽'+\1", body)
+        if n != 2:
+            print("  ! en/calc.html: знак валюты переставлен %d раз вместо 2" % n)
+    return body.replace("₽", d["currency"])
+
+
 def build_page(lang, page):
     src = open(page, encoding="utf-8").read()
     tr, ui, info = load(lang, page), UI[lang], META[page]
@@ -301,6 +331,8 @@ def build_page(lang, page):
     if i >= 0:
         i = body.index("</ol>", i) + 5
         body = (body[:i] + '\n<p class="src-all"><a href="bibliography.html">%s</a></p>' % e(ui["biblio"]["all"]) + body[i:])
+    if page == "calc.html":
+        body = localize_solar(lang, body)
     body = relink(body, lang, page)
     if lang == "en":  # десятичный знак в подписях диаграмм
         # Десятичные запятые в видимом тексте (не в разметке и стилях); 1,000 — тысячи, их не трогаем
