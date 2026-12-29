@@ -36,7 +36,8 @@
    "thinkers": "Reference",
    "places": "Map",
    "calc": "Calculators",
-   "map-": "Interactive map"
+   "map-": "Interactive map",
+   "bibliography": "Reference"
   },
   "short": {
    "essay-aral-zone.html": "The Aral and the Zone",
@@ -360,7 +361,8 @@
      "map-philosophy.html",
      "map-social.html",
      "map-growth.html",
-     "map-energy.html"
+     "map-energy.html",
+     "bibliography.html"
     ]
    }
   ],
@@ -377,6 +379,23 @@
    "отчасти": "partly",
    "Откуда: ": "From: ",
    "Вопрос к себе: ": "Question to yourself: "
+  },
+  "search": "Search",
+  "biblio": {
+   "title": "Bibliography",
+   "desc": "All the sources behind the texts in one alphabetical list, with a search box and links to the texts that cite them.",
+   "tag": "Sources",
+   "h1": "Biblio<em>graphy</em>",
+   "lead": "Everything the texts on this site rely on: %d books, papers, reports and databases from %d texts, in alphabetical order. Under each entry are the texts that cite it; a work used by several texts is listed once.",
+   "placeholder": "Author, title, year",
+   "label": "Search the bibliography",
+   "index": "Alphabetical index",
+   "where": "Cited in:",
+   "empty": "Nothing found.",
+   "found": "Found: ",
+   "of": " of ",
+   "total": "Sources in total: ",
+   "all": "All the sources of this site are in the bibliography"
   }
  },
  "sr": {
@@ -416,7 +435,8 @@
    "thinkers": "Priručnik",
    "places": "Mapa",
    "calc": "Kalkulatori",
-   "map-": "Interaktivna mapa"
+   "map-": "Interaktivna mapa",
+   "bibliography": "Priručnik"
   },
   "short": {
    "essay-aral-zone.html": "Aral i Zona",
@@ -740,7 +760,8 @@
      "map-philosophy.html",
      "map-social.html",
      "map-growth.html",
-     "map-energy.html"
+     "map-energy.html",
+     "bibliography.html"
     ]
    }
   ],
@@ -757,6 +778,23 @@
    "отчасти": "delimično",
    "Откуда: ": "Odakle: ",
    "Вопрос к себе: ": "Pitanje za sebe: "
+  },
+  "search": "Pretraga",
+  "biblio": {
+   "title": "Bibliografija",
+   "desc": "Svi izvori na koje se oslanjaju tekstovi, u jednom abecednom spisku, s pretragom i vezama ka tekstovima u kojima se navode.",
+   "tag": "Izvori",
+   "h1": "Biblio<em>grafija</em>",
+   "lead": "Sve na šta se oslanjaju tekstovi na sajtu: %d knjiga, članaka, izveštaja i baza podataka iz %d tekstova, po abecednom redu. Ispod svake stavke su tekstovi u kojima se navodi; rad koji koristi više tekstova naveden je jednom.",
+   "placeholder": "Autor, naslov, godina",
+   "label": "Pretraga bibliografije",
+   "index": "Abecedni indeks",
+   "where": "Navodi se u:",
+   "empty": "Ništa nije pronađeno.",
+   "found": "Pronađeno: ",
+   "of": " od ",
+   "total": "Ukupno izvora: ",
+   "all": "Svi izvori sajta nalaze se u bibliografiji"
   }
  }
 }

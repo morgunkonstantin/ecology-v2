@@ -3776,7 +3776,45 @@
    "Спор и критика": "Dispute and criticism",
    "Читать на сайте": "Read on this site",
    "Для этого тезиса на карте пока нет связей.": "This thesis has no links on the map yet."
-  }
+  },
+  "search.html": [
+   [
+    "'assets/search-index.json'",
+    "'../assets/search-index-en.json'"
+   ],
+   [
+    "d.length+' материалов в индексе'",
+    "'Texts in the index: '+d.length"
+   ],
+   [
+    "idx.length+' материалов в индексе'",
+    "'Texts in the index: '+idx.length"
+   ],
+   [
+    "'Индекс не загрузился'",
+    "'The index did not load'"
+   ],
+   [
+    "'найдено: '",
+    "'Found: '"
+   ],
+   [
+    "'ничего не найдено'",
+    "'Nothing found'"
+   ],
+   [
+    "  // е = ё, c = č = ć: запрос без диакритических знаков тоже находит\n",
+    ""
+   ],
+   [
+    "'е':'[её]','и':'[ий]',",
+    ""
+   ],
+   [
+    "[a-zеи]",
+    "[a-z]"
+   ]
+  ]
  },
  "sr": {
   "calc.html": [
@@ -7555,6 +7593,44 @@
    "Спор и критика": "Spor i kritika",
    "Читать на сайте": "Čitajte na sajtu",
    "Для этого тезиса на карте пока нет связей.": "Ova teza još nema veza na mapi."
-  }
+  },
+  "search.html": [
+   [
+    "'assets/search-index.json'",
+    "'../assets/search-index-sr.json'"
+   ],
+   [
+    "d.length+' материалов в индексе'",
+    "'Tekstova u indeksu: '+d.length"
+   ],
+   [
+    "idx.length+' материалов в индексе'",
+    "'Tekstova u indeksu: '+idx.length"
+   ],
+   [
+    "'Индекс не загрузился'",
+    "'Indeks nije učitan'"
+   ],
+   [
+    "'найдено: '",
+    "'Pronađeno: '"
+   ],
+   [
+    "'ничего не найдено'",
+    "'Ništa nije pronađeno'"
+   ],
+   [
+    "  // е = ё, c = č = ć: запрос без диакритических знаков тоже находит\n",
+    ""
+   ],
+   [
+    "'е':'[её]','и':'[ий]',",
+    ""
+   ],
+   [
+    "[a-zеи]",
+    "[a-z]"
+   ]
+  ]
  }
 }

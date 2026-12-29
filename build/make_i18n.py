@@ -17,12 +17,14 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, os.path.join(ROOT, "build"))
 import i18n_core as core  # noqa: E402
+import make_biblio as mb  # noqa: E402
 from patch_pages import CSS_V, FONTS, JS_V  # noqa: E402
 
 META = json.load(open("build/pages.json", encoding="utf-8"))
@@ -42,7 +44,7 @@ def dump(obj):
 def pages_of(lang):
     order = [p for g in UI[lang]["groups"] for p in g["pages"]]
     have = [os.path.basename(p)[:-5] + ".html" for p in glob.glob("build/i18n/%s/*.json" % lang)]
-    missing = sorted(set(have) - set(order) - {"about.html"})
+    missing = sorted(set(have) - set(order) - {"about.html", "search.html"})
     if missing:
         print("  ! %s: нет ни в одной группе ui.json: %s" % (lang, ", ".join(missing)))
     return [p for p in order if p in have] + missing
@@ -148,6 +150,7 @@ def chrome(lang, page, ru_src):
     <ul class="g-links">
       <li><a href="index.html#texts">{texts}</a></li>
       <li><a href="about.html">{about}</a></li>
+      <li><a href="search.html">{search}</a></li>
     </ul>
     {switch}
     {theme}
@@ -159,10 +162,12 @@ def chrome(lang, page, ru_src):
     <a href="index.html" class="g-ov-simple-link">{home}</a>
     <a href="index.html#texts" class="g-ov-simple-link">{texts}</a>
     <a href="about.html" class="g-ov-simple-link">{about}</a>
+    <a href="search.html" class="g-ov-simple-link">{search}</a>
   </div></div>
 </div>
 """.format(skip=ui["skip"], menu=ui["menu"], logo=logo, text=text, texts=ui["texts"], about=ui["about"],
-           switch=core.switcher(lang, page, ui["language"]), theme=theme, burger=ui["burger"], home=ui["home"])
+           switch=core.switcher(lang, page, ui["language"]), theme=theme, burger=ui["burger"], home=ui["home"],
+           search=ui["search"])
     foot = """
 <footer class="gf">
   <div class="gf-top">
@@ -175,6 +180,7 @@ def chrome(lang, page, ru_src):
       <div><div class="gf-col-title">{nav}</div><nav class="gf-nav-links">
         <a href="index.html" class="gf-nav-link">{home}</a>
         <a href="about.html" class="gf-nav-link">{about}</a>
+        <a href="search.html" class="gf-nav-link">{search}</a>
         <a href="../index.html" class="gf-nav-link" hreflang="ru">{full_ru}</a>
       </nav></div>
     </div>
@@ -185,7 +191,7 @@ def chrome(lang, page, ru_src):
 </body>
 </html>
 """.format(flogo=flogo, text=text, tagline=ui["tagline"], texts=ui["texts"], nav=ui["nav"], home=ui["home"],
-           about=ui["about"], full_ru=ui["full_ru"], site=ui["site"], js=JS_V,
+           about=ui["about"], search=ui["search"], full_ru=ui["full_ru"], site=ui["site"], js=JS_V,
            links="".join('<a href="%s" class="gf-nav-link">%s</a>' % (p, e(short(lang, p)))
                          for p in pages_of(lang)))
     return top, foot
@@ -291,6 +297,10 @@ def build_page(lang, page):
     for css in re.findall(r'<link rel="stylesheet" href="(assets/(?!base\.|site\.)[^"]+)">', src):
         styles += '\n  <link rel="stylesheet" href="../%s">' % css
     body, styles = translate_scripts(lang, page, tr, body, styles)
+    i = body.find('<ol class="src-list"')
+    if i >= 0:
+        i = body.index("</ol>", i) + 5
+        body = (body[:i] + '\n<p class="src-all"><a href="bibliography.html">%s</a></p>' % e(ui["biblio"]["all"]) + body[i:])
     body = relink(body, lang, page)
     if lang == "en":  # десятичный знак в подписях диаграмм
         # Десятичные запятые в видимом тексте (не в разметке и стилях); 1,000 — тысячи, их не трогаем
@@ -306,6 +316,81 @@ def build_page(lang, page):
                 tr.get(info.get("og_image_alt"), ui["site_title"]), styles)
            + top + '<main id="content" tabindex="-1">\n' + crumb + body + tail + "\n</main>" + foot)
     write("%s/%s" % (lang, page), out)
+    return True
+
+
+def plain(t):
+    """Буквы без знаков: Čapek → Capek (đ и ł не раскладываются, их меняем сами)."""
+    t = "".join(c for c in unicodedata.normalize("NFD", t) if not unicodedata.combining(c))
+    return t.replace("đ", "d").replace("Đ", "D").replace("ł", "l").replace("Ł", "L").replace("ø", "o").replace("Ø", "O")
+
+
+def alpha(lang, text):
+    """(буква указателя, ключ сортировки): в сербском č, ć, đ, š, ž — отдельные буквы."""
+    text = re.sub(r"^\W+", "", text)
+    own = "ČĆĐŠŽ" if lang == "sr" else ""
+    order = "ABCČĆDĐEFGHIJKLMNOPQRSŠTUVWXYZŽ"
+    letters = [c if c in own else plain(c) for c in unicodedata.normalize("NFC", text).upper()]
+    first = letters[0] if letters and letters[0] in order else "#"
+    return first, [(1, order.index(c)) if c in order else (0, ord(c[:1] or " ")) for c in letters]
+
+
+def biblio_stub(lang):
+    """Название и описание библиографии; ключ-описание меняется вместе с числом источников."""
+    info, b = META["bibliography.html"], UI[lang]["biblio"]
+    write("build/i18n/%s/bibliography.json" % lang,
+          json.dumps({info["title"]: b["title"], info["description"]: b["desc"]}, ensure_ascii=False, indent=1) + "\n")
+
+
+def build_biblio(lang):
+    """Библиография собирается из списков источников уже готовых страниц этого языка."""
+    b, entries = UI[lang]["biblio"], {}
+    for page in pages_of(lang):
+        if page == "bibliography.html":
+            continue
+        s = open("%s/%s" % (lang, page), encoding="utf-8").read()
+        for ol in re.findall(r'(?s)<ol class="src-list"[^>]*>(.*?)</ol>', s):
+            for li in re.findall(r"(?s)<li[^>]*>(.*?)</li>", ol):
+                author, rest = mb.split_author(li)
+                x = entries.setdefault(mb.dedupe_key(author, rest), {"author": author, "rest": rest, "pages": []})
+                if page not in x["pages"]:
+                    x["pages"].append(page)
+    groups = {}
+    for x in entries.values():
+        letter, key = alpha(lang, (x["author"] or "") + " " + mb.txt(x["rest"]))
+        groups.setdefault(letter, []).append((key, x))
+    order = sorted(groups, key=lambda c: (c == "#", alpha(lang, c)[1]))
+    total, texts = len(entries), len({p for x in entries.values() for p in x["pages"]})
+    out = ['\n<section class="bb-hero">\n  <div class="bb-tag">%s</div>\n  <h1>%s</h1>\n  <p class="bb-lead">%s</p>\n</section>\n'
+           % (b["tag"], b["h1"], b["lead"] % (total, texts)),
+           '<div class="bb-tools">\n  <input id="bbQ" type="search" placeholder="%s" aria-label="%s">\n'
+           '  <span class="bb-count" id="bbCount" aria-live="polite">%s</span>\n</div>\n'
+           % (b["placeholder"], b["label"], b["total"] + str(total)),
+           '<nav class="bb-abc" aria-label="%s">%s</nav>\n<div class="bb-body">\n'
+           % (b["index"], "".join('<a href="#bb-%s">%s</a>' % ("num" if c == "#" else c, c) for c in order))]
+    for c in order:
+        cid = "num" if c == "#" else c
+        out.append('  <section class="bb-group" aria-labelledby="bb-%s">\n    <h2 class="bb-letter" id="bb-%s">%s</h2>\n'
+                   '    <ul class="bb-list">\n' % (cid, cid, c))
+        for _, x in sorted(groups[c], key=lambda kx: kx[0]):
+            author = ('<span class="src-a">%s</span>%s' % (e(x["author"]), "" if re.match(r"[.,;:)]", x["rest"]) else " ")
+                      if x["author"] else "")
+            where = " ".join('<a href="%s#src">%s</a>' % (p, e(load(lang, p)[META[p]["title"]])) for p in x["pages"])
+            out.append('      <li class="bb-item">%s%s<span class="bb-where">%s %s</span></li>\n' % (author, x["rest"], b["where"], where))
+        out.append("    </ul>\n  </section>\n")
+    out.append('  <p class="bb-empty" id="bbEmpty">%s</p>\n</div>\n' % b["empty"])
+    js = mb.JS
+    for ru, new in (("'Найдено: '", b["found"]), ("' из '", b["of"]), ("'Всего источников: '", b["total"]),
+                    (".replace(/ё/g,'е')", None)):
+        assert ru in js, ru
+        js = js.replace(ru, "'%s'" % new if new else ".normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/đ/g,'d')")
+    top, foot = chrome(lang, "bibliography.html", open("bibliography.html", encoding="utf-8").read())
+    crumb = ('<nav class="breadcrumb" aria-label="%s"><a href="index.html">%s</a> <span class="bc-sep">→</span> '
+             '<span class="bc-current">%s</span></nav>' % (UI[lang]["crumbs"], UI[lang]["home"], b["title"]))
+    write("%s/bibliography.html" % lang,
+          head(lang, "bibliography.html", b["title"], b["desc"], UI[lang]["site_title"], mb.STYLE.strip())
+          + top + '<main id="content" tabindex="-1">\n' + crumb + "".join(out) + js + "</main>" + foot)
+    print("%s/bibliography.html: %d источников из %d материалов" % (lang, total, texts))
     return True
 
 
@@ -366,8 +451,10 @@ def switch_ru():
 if __name__ == "__main__":
     ok = True
     for lang in core.LANGS:
+        biblio_stub(lang)
         build_home(lang)
-        done = [build_page(lang, p) for p in pages_of(lang) + ["about.html"]]
+        done = [build_page(lang, p) for p in pages_of(lang) + ["about.html", "search.html"] if p != "bibliography.html"]
+        done.append(build_biblio(lang))
         ok = ok and all(done)
         print("%s/: %d страниц" % (lang, sum(done) + 1))
     print("переключатель языков на русских страницах: %d" % switch_ru())
