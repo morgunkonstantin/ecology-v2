@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-standard-cosmology.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The standard cosmological model — EcoConsciousness</title>
+  <meta name="description" content="A long overview of the modern cosmological model, ΛCDM: what the universe is made of, the six parameters, its history from the first second, how the model was put together, from Einstein, Friedmann and Lemaître to Planck, and where it disagrees with the data today: the Hubble tension, DESI, Webb.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-standard-cosmology.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-standard-cosmology.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The standard cosmological model">
+  <meta property="og:description" content="A long overview of the modern cosmological model, ΛCDM: what the universe is made of, the six parameters, its history from the first second, how the model was put together, from Einstein, Friedmann and Lemaître to Planck, and where it disagrees with the data today: the Hubble tension, DESI, Webb.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/standard-cosmology-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="From a bright flash on the left unfolds the expanding cone of the universe: a cloud of particles, then the threads of the cosmic web and spiral galaxies; on the right, under a tree on a slope above the Earth, a person with a backpack and a dog sit looking at the sky.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+.methods-table{margin:2rem 0;border:1px solid rgba(74,124,89,.15);overflow-x:auto;}
+.methods-row{display:grid;grid-template-columns:180px repeat(4,1fr);gap:0;border-bottom:1px solid rgba(74,124,89,.1);min-width:760px;}
+.methods-row:last-child{border-bottom:none;}
+.methods-row.header{background:var(--ink);}
+.methods-row.header > div{color:var(--sage);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:.9rem 1rem;}
+.methods-row > div{background:var(--paper);padding:.95rem 1rem;font-size:.85rem;color:var(--ink-light);line-height:1.5;border-right:1px solid rgba(74,124,89,.08);}
+.content-section.alt .methods-row > div{background:var(--cream);}
+.methods-row > div:last-child{border-right:none;}
+.methods-row > .method-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.methods-row.header > .method-name{color:var(--sage);font-style:normal;}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.season-card{background:var(--paper);padding:1.8rem 1.5rem;transition:background .25s;display:flex;flex-direction:column;}
+.content-section.alt .season-card{background:var(--cream);}
+.season-card:hover{background:var(--warm);}
+.season-icon{font-size:1.9rem;margin-bottom:.7rem;line-height:1;}
+.season-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink);margin-bottom:.2rem;}
+.season-name em{font-style:italic;color:var(--moss);}
+.season-months{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem;}
+.season-actions{font-size:.83rem;line-height:1.7;color:var(--ink-light);margin-bottom:.8rem;}
+.season-watch{font-size:.78rem;line-height:1.6;color:var(--ink-light);padding-top:.7rem;border-top:1px dashed rgba(74,124,89,.18);margin-top:auto;}
+.season-watch strong{color:var(--rust);font-weight:400;}
+.timeline{margin:2rem 0;position:relative;border-left:1px solid rgba(74,124,89,.2);padding-left:2rem;}
+.timeline-item{margin-bottom:2rem;position:relative;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:.3rem;width:9px;height:9px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 3px var(--paper);}
+.content-section.alt .timeline-item::before{box-shadow:0 0 0 3px var(--cream);}
+.timeline-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.4rem;}
+.timeline-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);margin-bottom:.5rem;line-height:1.3;}
+.timeline-name em{font-style:italic;color:var(--moss);}
+.timeline-desc{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+.timeline-desc em{font-style:italic;color:var(--moss);}
+.case-block{background:var(--ink);padding:4rem 3.5rem;margin:2rem 0;}
+.case-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;}
+.case-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--cream);line-height:1.25;margin-bottom:1.3rem;}
+.case-block h3 em{font-style:italic;color:var(--fern);}
+.case-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;color:rgba(211,230,208,.75);margin-bottom:1rem;}
+.case-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);}
+.case-stat{background:rgba(255,255,255,.04);padding:1.4rem 1.2rem;text-align:center;}
+.case-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--fern);font-weight:300;line-height:1;margin-bottom:.4rem;}
+.case-stat-lbl{font-size:.72rem;color:rgba(211,230,208,.65);line-height:1.5;}
+.case-link{display:inline-flex;align-items:center;gap:.6rem;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fern);text-decoration:none;border-bottom:1px solid rgba(110,168,126,.4);padding-bottom:.3rem;margin-top:1rem;}
+.case-link:hover{border-color:var(--fern);}
+@media(max-width:800px){ .case-inner{grid-template-columns:1fr;gap:2rem;} .case-block{padding:2.5rem 1.5rem;} .seasons-grid{grid-template-columns:1fr 1fr;} .methods-row{grid-template-columns:140px repeat(4,1fr);min-width:660px;} }
+@media(max-width:540px){ .seasons-grid{grid-template-columns:1fr;} .case-stats{grid-template-columns:1fr 1fr;} }
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.cycle-card{background:var(--paper);padding:1.8rem 1.6rem;text-align:center;transition:background .25s;}
+.content-section.alt .cycle-card{background:var(--cream);}
+.cycle-card:hover{background:var(--warm);}
+.cycle-step{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.cycle-icon{font-size:2rem;margin-bottom:.8rem;line-height:1;}
+.cycle-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.5rem;}
+.cycle-name em{font-style:italic;color:var(--moss);}
+.cycle-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.can-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0;}
+.can-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:400;margin-bottom:1rem;}
+.can-col.yes h4{color:var(--moss);}
+.can-col.no h4{color:var(--rust);}
+.can-list{list-style:none;display:flex;flex-direction:column;gap:0;}
+.can-item{font-size:.85rem;line-height:1.6;color:var(--ink-light);padding:.45rem 0;border-bottom:1px dashed rgba(74,124,89,.12);}
+.can-item:last-child{border-bottom:none;}
+.can-item::before{margin-right:.5rem;}
+.can-col.yes .can-item::before{content:'✓';color:var(--fern);}
+.can-col.no .can-item::before{content:'✗';color:var(--rust);}
+.soil-block{background:var(--ink);padding:4rem 3.5rem;margin:3rem 0;}
+.soil-inner{max-width:720px;margin:0 auto;}
+.soil-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;font-style:italic;color:var(--cream);line-height:1.3;margin-bottom:1.5rem;}
+.soil-block h3 em{color:var(--fern);}
+.soil-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(211,230,208,.75);margin-bottom:1.2rem;}
+.soil-block p:last-child{margin-bottom:0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.stat-card{background:var(--paper);padding:1.6rem 1.2rem;text-align:center;}
+.content-section.alt .stat-card{background:var(--cream);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.q-list{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;}
+.q-item{padding:1.2rem 0;border-bottom:1px solid rgba(74,124,89,.1);}
+.q-item:last-child{border-bottom:none;}
+.q-question{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem;font-weight:400;}
+.q-question em{font-style:italic;color:var(--moss);}
+.q-answer{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:800px){ .cycle-grid{grid-template-columns:1fr 1fr;} .can-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .soil-block{padding:2.5rem 1.5rem;} }
+@media(max-width:540px){ .cycle-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+.section-num{font-family:'Cormorant Garamond',serif;font-size:0.85rem;letter-spacing:0.3em;color:var(--moss);margin-bottom:1rem;font-style:italic;}
+.disc-meta{font-family:'Jost',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:var(--ink-light);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(74,124,89,0.15);font-weight:300;line-height:1.7;}
+.content-section p{font-size:1rem;line-height:1.85;color:var(--ink);margin-top:1.2rem;}
+.content-section p strong{color:var(--moss);font-weight:500;}
+.content-section p em{font-style:italic;color:var(--ink-light);}
+.content-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:0.5rem;}
+.content-section h2 em{color:var(--moss);font-style:italic;display:block;}
+</style>
+<style>
+/* ── Источники: единый блок для всех эссе и лабораторий ── */
+.sources{margin:5rem 0 0;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.2);}
+.src-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;margin-bottom:1.6rem;}
+.src-title small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--clay-text);font-weight:400;margin-bottom:.6rem;}
+.src-list{list-style:none;counter-reset:src;padding:0;margin:0;}
+.src-list li{position:relative;padding-left:2.4rem;margin-bottom:1.1rem;font-size:.86rem;
+  line-height:1.7;color:var(--ink-light);}
+.src-list li::before{counter-increment:src;content:counter(src,decimal-leading-zero);
+  position:absolute;left:0;top:.15rem;font-family:'Jost',sans-serif;font-size:.66rem;
+  letter-spacing:.1em;color:var(--sage-text);}
+.src-a{color:var(--ink);}
+/* ── Ссылка на термин глоссария ── */
+a.term{color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text);}
+a.term:hover{border-bottom-style:solid;color:var(--moss);}
+/* ── Вопросы-врезка ── */
+.quiz{background:var(--warm);padding:2.2rem 2.4rem;margin:2.5rem 0;border-left:3px solid var(--moss);}
+.quiz ol{margin:0;padding-left:1.4rem;}
+.quiz li{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.6;
+  color:var(--ink);margin-bottom:.9rem;}
+.quiz li:last-child{margin-bottom:0;}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"The standard cosmological model","headline":"The standard cosmological model","description":"A long overview of the modern cosmological model, ΛCDM: what the universe is made of, the six parameters, its history from the first second, how the model was put together, from Einstein, Friedmann and Lemaître to Planck, and where it disagrees with the data today: the Hubble tension, DESI, Webb.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/standard-cosmology-og.jpg","author":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-standard-cosmology.html","inLanguage":"ru"},"datePublished":"2026-12-01","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"The standard cosmological model","item":"https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="search.html">Search</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../essay-standard-cosmology.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="essay-standard-cosmology.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/essay-standard-cosmology.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+    <a href="search.html" class="g-ov-simple-link">Search</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">The standard cosmological model</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:85%;">
+  <img src="../assets/img/standard-cosmology-hero-2000.webp"
+       srcset="../assets/img/standard-cosmology-hero-1200.webp 1200w, ../assets/img/standard-cosmology-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="667" fetchpriority="high" decoding="async"
+       alt="From a bright flash on the left unfolds the expanding cone of the universe: a cloud of particles, then the threads of the cosmic web and spiral galaxies; on the right, under a tree on a slope above the Earth, a person with a backpack and a dog sit looking at the sky.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Long overview essay · Science</div>
+    <h1>The standard<br><em>cosmological</em><br>model</h1>
+    <p class="hero-lead">Physicists today have a model of the entire universe that fits into six numbers. It describes how galaxies grew out of a hot and almost uniform medium over 13.8 billion years, and it predicts the pattern of spots on the sky to within fractions of a percent. Yet only five percent of the world in it is what we are made of, and the other ninety-five are matter and energy whose nature nobody knows. This overview explains what the ΛCDM model says, what observations it rests on, how it was assembled over more than a hundred years, and where cracks are showing today. The map below is the table of contents: press a card to go to its chapter.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">What is inside</div><div class="meta-value">The make-up of the universe · six parameters · history from the first second · Einstein, Friedmann, Lemaître, Hubble · Gamow and the cosmic microwave background · dark matter · inflation · acceleration · Planck · the Hubble tension · DESI · Webb</div></div>
+    <div><div class="meta-label">Main question</div><div class="meta-value">How a model in which 95% is unknown can be so accurate, and where its reliability ends</div></div>
+    <div><div class="meta-label">For ecology</div><div class="meta-value">The hydrogen in our water is three times older than the Sun, and the best example of scientific consensus is agreement between independent lines of evidence</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#context" class="active">Context</a> <a href="#map">Map</a> <a href="#s-composition">The model today</a> <a href="#s-einstein">How it was built</a> <a href="#s-hubble">Cracks</a> <a href="#myths">Myths</a> <a href="#ecology">Ecology</a> <a href="#honest">An honest look</a> <a href="#outro">Conclusion</a>
+</div>
+
+<section class="content-section" id="context">
+  <div style="max-width:820px;">
+    <div class="section-num">Instead of an introduction</div>
+    <div class="disc-meta">the model in seven statements</div>
+    <h2>What the <em>“standard model”</em> of the universe is</h2>
+    <p>The word “cosmology” sounds philosophical, but today it is a branch of physics with tables of parameters, error bars and arguments over the third decimal place. Its main result is the <strong>standard cosmological model</strong>, known as ΛCDM (read “lambda C-D-M”). Λ is the Greek letter lambda, the symbol for the cosmological constant, that is, dark energy. CDM is Cold Dark Matter. The name itself honestly tells you that the two main ingredients of the model are unknowns.</p>
+    <p>Squeezed into a few phrases, the model comes out roughly like this:</p>
+    <ul class="ar-list">
+      <li><strong>The universe is expanding.</strong> The distances between far-off galaxies are growing, and not because the galaxies are flying through space but because space itself is stretching.</li>
+      <li><strong>The universe used to be hot and dense.</strong> About 13.8 billion years ago all the matter we observe was compressed into a hot, almost uniform plasma. That moment and the evolution that followed are called the Big Bang.</li>
+      <li><strong>On large scales the universe is uniform.</strong> Look at cubes hundreds of millions of light years across and they resemble one another. This is the cosmological principle: the world has no centre and no preferred direction.</li>
+      <li><strong>Space as a whole is flat.</strong> The angles of a huge triangle made of light rays add up to 180°, as far as we can measure.</li>
+      <li><strong>Ordinary matter makes up about 5%.</strong> Another 27% or so is dark matter, which attracts but does not shine. About 68% is dark energy, which makes the expansion speed up.</li>
+      <li><strong>Structure grew from tiny ripples.</strong> Galaxies and clusters arose from density variations of one part in a hundred thousand, which gravity amplified for billions of years.</li>
+      <li><strong>All this is described by six numbers.</strong> Knowing them, one can calculate the age of the universe, its make-up, the pattern of the cosmic microwave background and the distribution of galaxies.</li>
+    </ul>
+    <p>This site already has a text, <a href="essay-kosmologicheskaya-kartina-mira.html">“How the cosmological picture of the world has changed”</a>, about how people’s idea of their place in the world shifted from the mythological “three-storey house” through the spheres of Ptolemy, Copernicus and Newton’s infinite universe. This overview starts where that article turns modern: in 1915, when cosmology first acquired an equation. We will be interested less in the picture of the world than in how the model is built: where each part of it comes from, how it was tested and what still does not add up.</p>
+    <p>Before the twentieth century science, strictly speaking, had no cosmology as a physical theory. Newton’s universe was infinite, eternal and static, but nobody could write an equation for the whole of it: the gravity of infinitely many stars gave meaningless infinities. And “Olbers’ paradox”, the question of why the night sky is dark if there are infinitely many stars and every line of sight sooner or later ends on one, remained an unsolved puzzle. The solution would come only with the finite age of the universe: light from stars too far away has simply not had time to reach us.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="map">
+  <div style="max-width:920px;">
+    <div class="section-num">1915–2026</div>
+    <div class="disc-meta">press a card to go to its chapter</div>
+    <h2>Map <em>of the article</em></h2>
+    <div class="ar-panel">
+      <div class="ar-sub">The model, its history and its cracks</div>
+      <div class="soc-legend"><span><i style="background:#4a7c59"></i>the model today</span><span><i style="background:#6e8fa8"></i>how it was built</span><span><i style="background:#3d5240"></i>the dark side</span><span><i style="background:#c5364a"></i>open questions</span></div>
+      <div class="ar-grid ar-g4 hist-nav">
+        <a class="ar-card" href="#s-composition" style="--c:#4a7c59"><div class="ar-card-n">5 · 27 · 68</div><div class="ar-card-h">What the universe is made of</div><div class="ar-card-d">ordinary matter, dark matter, dark energy</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-params" style="--c:#4a7c59"><div class="ar-card-n">6 numbers</div><div class="ar-card-h">The model’s parameters</div><div class="ar-card-d">what you need to know to calculate the universe</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-timeline" style="--c:#4a7c59"><div class="ar-card-n">13.8 bn</div><div class="ar-card-h">History of the universe</div><div class="ar-card-d">from the first fraction of a second to today</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-expansion" style="--c:#4a7c59"><div class="ar-card-n">46.5 bn</div><div class="ar-card-h">What “expanding” means</div><div class="ar-card-d">stretching space, redshift, horizons</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-einstein" style="--c:#6e8fa8"><div class="ar-card-n">1915–1917</div><div class="ar-card-h">Einstein</div><div class="ar-card-d">gravity as geometry and the first model of the universe</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-friedmann" style="--c:#6e8fa8"><div class="ar-card-n">1922–1931</div><div class="ar-card-h">Friedmann, Lemaître, Hubble</div><div class="ar-card-d">a universe that expands</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-gamow" style="--c:#6e8fa8"><div class="ar-card-n">1946–1957</div><div class="ar-card-h">Gamow and the hot beginning</div><div class="ar-card-d">the making of the elements against the steady state</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-cmb" style="--c:#6e8fa8"><div class="ar-card-n">1964–1965</div><div class="ar-card-h">The cosmic microwave background</div><div class="ar-card-d">the echo of the hot universe in a radio antenna</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-darkmatter" style="--c:#3d5240"><div class="ar-card-n">1933–2006</div><div class="ar-card-h">Dark matter</div><div class="ar-card-d">from Zwicky and Rubin to the Bullet Cluster</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-structure" style="--c:#3d5240"><div class="ar-card-n">1970–2005</div><div class="ar-card-h">The cosmic web</div><div class="ar-card-d">Zeldovich, cold dark matter, simulations</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-inflation" style="--c:#6e8fa8"><div class="ar-card-n">1979–1983</div><div class="ar-card-h">Inflation</div><div class="ar-card-d">Starobinsky, Guth, Linde: where the ripples came from</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-acceleration" style="--c:#3d5240"><div class="ar-card-n">1998</div><div class="ar-card-h">Acceleration</div><div class="ar-card-d">supernovae and dark energy</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-precision" style="--c:#6e8fa8"><div class="ar-card-n">1989–2018</div><div class="ar-card-h">Precision cosmology</div><div class="ar-card-d">COBE, WMAP, Planck, galaxy surveys</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-hubble" style="--c:#c5364a"><div class="ar-card-n">67 or 73?</div><div class="ar-card-h">The Hubble tension</div><div class="ar-card-d">two ways of measuring the expansion disagree</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-desi" style="--c:#c5364a"><div class="ar-card-n">2024–2026</div><div class="ar-card-h">Is dark energy changing?</div><div class="ar-card-d">what the DESI survey saw</div><span class="hist-go">read →</span></a> <a class="ar-card" href="#s-jwst" style="--c:#c5364a"><div class="ar-card-n">z ≈ 14</div><div class="ar-card-h">Webb and small puzzles</div><div class="ar-card-d">early galaxies, lithium, neutrinos</div><span class="hist-go">read →</span></a>
+      </div>
+      <div class="ar-cap">The first four cards are what the model says now · then how it took shape, roughly in the order of discovery · the last three are where the model disagrees with the data today</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="s-composition">
+  <div style="max-width:880px;">
+    <div class="section-num">Part I · The model today</div>
+    <div class="disc-meta">the make-up of the universe</div>
+    <h2>What the <em>universe</em> is made of</h2>
+    <p>The best-known picture in modern cosmology is a pie chart in which ordinary matter gets a thin slice. According to the final data of the Planck satellite (2018), the energy of the universe today is divided like this: about <strong>68.5%</strong> is dark energy, about <strong>26.5%</strong> dark matter and about <strong>4.9%</strong> ordinary, “baryonic” matter: the protons, neutrons and electrons that make up stars, planets, water and us. Neutrinos and radiation together come to less than half a percent.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The make-up of the universe today and 13.8 billion years ago</div>
+      <div class="ar-h3" style="margin-top:.2rem;font-size:1.1rem;text-align:center;">Today</div>
+      <div class="ar-stack">
+        <div style="width:68.5%;background:#4a7c59">dark energy · 68.5%</div>
+        <div style="width:26.5%;background:#3d5240">dark matter · 26.5%</div>
+        <div style="width:5%;background:#b8924a">5 %</div>
+      </div>
+      <div class="ar-h3" style="margin-top:1.4rem;font-size:1.1rem;text-align:center;">380,000 years after the beginning</div>
+      <div class="ar-stack">
+        <div style="width:63%;background:#3d5240">dark matter · 63%</div>
+        <div style="width:15%;background:#c5364a">photons · 15%</div>
+        <div style="width:12%;background:#b8924a">atoms · 12%</div>
+        <div style="width:10%;background:#6e8fa8">neutrinos</div>
+      </div>
+      <div class="ar-legend"><span><i style="background:#4a7c59"></i>dark energy</span><span><i style="background:#3d5240"></i>dark matter</span><span><i style="background:#b8924a"></i>ordinary matter</span><span><i style="background:#c5364a"></i>radiation</span><span><i style="background:#6e8fa8"></i>neutrinos (10%)</span></div>
+      <div class="ar-cap">Today: Planck 2018 · in the epoch of the microwave background: NASA/WMAP estimate · dark energy was negligible then: its density does not change, while the density of matter and radiation falls with expansion</div>
+    </div>
+    <p>It is important to understand that these shares change with time. When space stretches to twice its size along each axis, volume grows eightfold, and the density of matter falls eightfold. Radiation loses even faster: besides thinning out, every photon is stretched and reddened, losing energy. The density of dark energy in the ΛCDM model, by contrast, is constant. That is why radiation and dark matter dominated the young universe, and dark energy “took over” comparatively recently, almost yesterday by cosmic standards.</p>
+    <p>How empty the universe is can be hard to imagine. The average density of everything in it, dark energy included, is about five proton masses per cubic metre. Ordinary matter accounts for an average of one hydrogen atom per four cubic metres or so. Even the best vacuum in laboratories on Earth is billions of times denser than the average universe.</p>
+    <p>And even ordinary matter is mostly invisible. Less than a tenth of it is in stars. The rest is thin hot gas around galaxies, in clusters and in the fine threads between them. For a long time about a third of the baryons the calculation required could not be found at all; this was known as the “missing baryon problem”. In 2020 the shortfall was made up from an unexpected direction: fast radio bursts from distant galaxies arrive at slightly different times at different frequencies after passing through intergalactic gas, and those delays made it possible to “weigh” the gas. The total matched the prediction.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-params">
+  <div style="max-width:880px;">
+    <div class="section-num">Part I · The model today</div>
+    <div class="disc-meta">six numbers</div>
+    <h2>The universe <em>in six parameters</em></h2>
+    <p>The word “model” means something quite specific here: a system of equations (general relativity plus the physics of particles and radiation) and a set of numbers that the equations do not predict and that have to be measured. In the minimal version of ΛCDM there are six. Everything else, from the age to the Hubble constant to the shares of dark energy and matter, is calculated from them.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The six parameters of the ΛCDM model</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Parameter</th><th>What it means</th><th>Planck 2018</th></tr>
+        <tr><td>Ω<sub>b</sub>h²</td><td>density of ordinary matter</td><td>0.0224 ± 0.0002</td></tr>
+        <tr><td>Ω<sub>c</sub>h²</td><td>density of cold dark matter</td><td>0,120 ± 0,001</td></tr>
+        <tr><td>θ<sub>*</sub></td><td>angular size of the “sound horizon” on the microwave sky, about 0.6° (the main spot on the map is about a degree)</td><td>0.010409 ± 0.000003 rad</td></tr>
+        <tr><td>τ</td><td>optical depth: what share of the background light was scattered by gas ionised by the first stars</td><td>0,054 ± 0,007</td></tr>
+        <tr><td>A<sub>s</sub></td><td>amplitude of the primordial density ripples: a number around 2 × 10⁻⁹, the square of the relative deviations, which are themselves of the order of 1/20,000</td><td>(2.10 ± 0.03) × 10⁻⁹</td></tr>
+        <tr><td>n<sub>s</sub></td><td>how the strength of the ripples depends on scale: 1 means equal on all scales; slightly below 1 is what inflation predicts</td><td>0,965 ± 0,004</td></tr>
+        <tr><td colspan="3" style="color:var(--moss);font-weight:500;padding-top:1rem;">What follows from them</td></tr>
+        <tr><td>Age</td><td>time from the hot beginning to today</td><td>13.79 ± 0.02 bn years</td></tr>
+        <tr><td>H₀</td><td>the Hubble constant, the rate of expansion today</td><td>67.4 ± 0.5 km/s/Mpc</td></tr>
+        <tr><td>Ω<sub>Λ</sub> / Ω<sub>m</sub></td><td>shares of dark energy and of all matter</td><td>0,685 / 0,315</td></tr>
+        <tr><td>Ω<sub>k</sub></td><td>curvature of space (0 is flat)</td><td>0,001 ± 0,002</td></tr>
+      </table></div>
+      <div class="ar-cap">h is the Hubble constant divided by 100 km/s/Mpc · values: Planck 2018 (with data on lensing and baryon acoustic oscillations) · ACT and SPT confirmed them in 2025 with similar accuracy; ACT’s n<sub>s</sub> is slightly higher, about 0.974</div>
+    </div>
+    <p>Why these six? Because they are the easiest to measure directly from the microwave background. The angular size of the spots on the universe’s “baby picture” is in effect a ruler of known length seen from a known distance. The height of the peaks in the spectrum of spots depends on the ratio of ordinary to dark matter. The overall contrast depends on the amplitude of the initial ripples. A model with six numbers is fitted to thousands of independent points in the spectrum of the background, and it hits them. That is the main argument in its favour: few parameters, many testable consequences.</p>
+    <p>It is worth noting what is not on the list. The neutrino mass in the minimal model is fixed at the lowest allowed value. Dark energy is taken to be strictly constant. Space is strictly flat. Each of these assumptions can be relaxed by adding a parameter, and that is exactly how cosmologists stress-test the model. So far almost all such extensions are either not needed by the data or give no more than hints; the last part deals with those.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-timeline">
+  <div style="max-width:880px;">
+    <div class="section-num">Part I · The model today</div>
+    <div class="disc-meta">the history of the universe according to the model</div>
+    <h2>13.8 billion years <em>on a single timeline</em></h2>
+    <p>The model lets us “run the film backwards”. If everything is flying apart today, it used to be closer, denser and hotter, and the laws of physics let us reconstruct what happened at each stage. How reliable the reconstruction is depends on the epoch: the closer to the beginning, the more extrapolation it contains.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Main epochs in the history of the universe</div>
+      <div class="ar-months">
+        <div class="ar-m" style="--c:#5b6b5e"><b>10⁻⁴³ s</b>Planck epoch. Needs a quantum theory of gravity, which does not exist</div>
+        <div class="ar-m" style="--c:#8a6a3e"><b>~10⁻³⁶–10⁻³² s</b>Inflation (a hypothesis): space swells by a factor of 10²⁶ or more</div>
+        <div class="ar-m" style="--c:#6e8fa8"><b>10⁻¹¹ s</b>Electroweak transition: particles gain mass through the Higgs field</div>
+        <div class="ar-m" style="--c:#6e8fa8"><b>10 μs</b>Quarks combine into protons and neutrons</div>
+        <div class="ar-m" style="--c:#6e8fa8"><b>1 s</b>Neutrinos stop interacting and have been flying freely ever since</div>
+        <div class="ar-m" style="--c:#b8924a"><b>3–20 min</b>Nucleosynthesis: ~75% hydrogen, ~25% helium by mass, traces of deuterium and lithium</div>
+        <div class="ar-m" style="--c:#4a7c59"><b>~50,000 yrs</b>Matter begins to dominate over radiation, clumps grow</div>
+        <div class="ar-m" style="--c:#c5364a"><b>380,000 yrs</b>Recombination: atoms appear, the universe turns transparent, the background light sets off</div>
+        <div class="ar-m" style="--c:#5b6b5e"><b>to ~100 m yrs</b>Dark ages: no luminous objects yet</div>
+        <div class="ar-m" style="--c:#4a7c59"><b>~100–200 m yrs</b>The first stars and galaxies, “cosmic dawn”</div>
+        <div class="ar-m" style="--c:#4a7c59"><b>~1 bn yrs</b>Starlight has ionised the intergalactic gas again</div>
+        <div class="ar-m" style="--c:#b8924a"><b>9.2 bn yrs</b>The Sun and the Earth (4.6 bn years ago); dark energy soon takes over</div>
+      </div>
+      <div class="ar-cap">Time is counted from the hot beginning · the early epochs before nucleosynthesis rest on particle physics only partly tested in accelerators; the Planck epoch and inflation lie beyond what has been tested</div>
+    </div>
+    <p>The best-tested part of the timeline starts at the first second. The physics at work here is known from accelerators and nuclear reactors, and there are direct “witnesses”. Nucleosynthesis in the first minutes left behind a definite ratio of light elements: about a quarter of the mass of ordinary matter is helium, and for every hundred thousand hydrogen atoms there are about two and a half of deuterium. These figures are measured in the oldest stars and in clouds of distant gas, and they match the calculation, with one well-known exception, lithium, which we come to at the end.</p>
+    <p>The second witness is the cosmic microwave background. As long as the universe was hotter than about 3,000 degrees, electrons could not stay in atoms, and light was constantly scattered by them, as in fog. Some 380,000 years after the beginning the fog lifted: neutral atoms formed and light flew free. We see it today, stretched about 1,100 times by the expansion, as microwaves with a temperature of 2.725 degrees above absolute zero.</p>
+    <p>Next come the “dark ages”: the gas cools, dark matter gathers into clumps, but nothing shines yet. Then the first stars and galaxies light up. Their ultraviolet gradually ionises the intergalactic hydrogen again; this epoch of reionisation ends at about the first billion years. Around nine billion years after the beginning the Sun and the Earth are born. And a little earlier, about six billion years ago, the expansion, until then slowed by the gravity of matter, began to speed up.</p>
+    <p>The start of the timeline remains the least reliable part. The “zero moment” at which density would be infinite is not a prediction of the model but a sign that the model stops working there: general relativity ignores quantum effects, and there is no experimentally tested theory of quantum gravity. So modern cosmology speaks honestly not of “the beginning of everything” but of a hot dense phase from which the observed universe developed. What came “before”, and whether anything did, it does not know.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-expansion">
+  <div style="max-width:880px;">
+    <div class="section-num">Part I · The model today</div>
+    <div class="disc-meta">what expansion really means</div>
+    <h2>What <em>“the universe is expanding”</em> means</h2>
+    <p>The expansion of the universe is the least intuitive point of the model, and the one most often described wrongly. It is not an explosion throwing fragments from a point into emptiness. There is no emptiness “outside”, and no centre. Expansion means that the scale of space itself is growing: the distance between any two far-off galaxies increases by the same factor in the same time.</p>
+    <p>The classic analogy is a raisin cake rising in the oven. Every raisin sees all the others moving away from it, the distant ones faster. No raisin is at the centre: the picture is the same from any of them. The law Edwin Hubble found in the data in 1929 follows at once: the speed of recession is proportional to distance.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Why recession speed is proportional to distance</div>
+      <div class="ar-scroll"><svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of expansion: over the same time the distances to all galaxies double, so the distant ones recede faster" style="width:100%;height:auto;display:block;font-family:Jost,sans-serif;">
+<text x="10" y="49" font-size="12" fill="#3d4a3f">moment 1</text><text x="10" y="146" font-size="12" fill="#3d4a3f">moment 2</text><text x="10" y="161" font-size="10" fill="#5b6b5e">everything twice as far</text>
+<circle cx="150" cy="45" r="9" fill="#c5364a"/>
+<circle cx="150" cy="150" r="9" fill="#c5364a"/>
+<line x1="150" y1="56" x2="150" y2="138" stroke="#c5364a" stroke-width="1.2" stroke-dasharray="4 4"/>
+<circle cx="215" cy="45" r="9" fill="#4a7c59"/>
+<circle cx="280" cy="150" r="9" fill="#4a7c59"/>
+<line x1="215" y1="56" x2="280" y2="138" stroke="#4a7c59" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="215" y="25" font-size="11" text-anchor="middle" fill="#1c2b1e">1</text>
+<text x="280" y="182" font-size="12" text-anchor="middle" fill="#1c2b1e">2</text>
+<text x="280" y="202" font-size="12" text-anchor="middle" fill="#4a7c59">+1</text>
+<circle cx="280" cy="45" r="9" fill="#6e8fa8"/>
+<circle cx="410" cy="150" r="9" fill="#6e8fa8"/>
+<line x1="280" y1="56" x2="410" y2="138" stroke="#6e8fa8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="280" y="25" font-size="11" text-anchor="middle" fill="#1c2b1e">2</text>
+<text x="410" y="182" font-size="12" text-anchor="middle" fill="#1c2b1e">4</text>
+<text x="410" y="202" font-size="12" text-anchor="middle" fill="#4a7c59">+2</text>
+<circle cx="345" cy="45" r="9" fill="#b8924a"/>
+<circle cx="540" cy="150" r="9" fill="#b8924a"/>
+<line x1="345" y1="56" x2="540" y2="138" stroke="#b8924a" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="345" y="25" font-size="11" text-anchor="middle" fill="#1c2b1e">3</text>
+<text x="540" y="182" font-size="12" text-anchor="middle" fill="#1c2b1e">6</text>
+<text x="540" y="202" font-size="12" text-anchor="middle" fill="#4a7c59">+3</text>
+<circle cx="410" cy="45" r="9" fill="#8a6a3e"/>
+<circle cx="670" cy="150" r="9" fill="#8a6a3e"/>
+<line x1="410" y1="56" x2="670" y2="138" stroke="#8a6a3e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="410" y="25" font-size="11" text-anchor="middle" fill="#1c2b1e">4</text>
+<text x="670" y="182" font-size="12" text-anchor="middle" fill="#1c2b1e">8</text>
+<text x="670" y="202" font-size="12" text-anchor="middle" fill="#4a7c59">+4</text>
+<text x="150" y="25" font-size="11" text-anchor="middle" fill="#c5364a">us</text>
+<text x="10" y="182" font-size="11" fill="#1c2b1e">distance</text><text x="10" y="202" font-size="11" fill="#4a7c59">increase</text>
+</svg></div>
+      <div class="ar-cap">All distances doubled over the same time · the galaxy at distance 1 moved away by 1, the one at distance 4 by 4 · an observer in any other galaxy would see the same</div>
+    </div>
+    <p>Several things that look like paradoxes follow from this arrangement.</p>
+    <p><strong>Redshift is not the Doppler effect.</strong> The light of a distant galaxy reddens not because the source is “running away”, like the siren of a receding vehicle, but because space itself stretched while the light was travelling, and stretched the wave with it. Cosmologists denote this by the letter z: the light of the microwave background has been stretched 1 + z ≈ 1,100 times, that of the most distant known galaxies about 15 times.</p>
+    <p><strong>Distant galaxies recede faster than light, and that is legal.</strong> Relativity forbids overtaking light in one’s own neighbourhood; it does not forbid the distance between far-off points from growing. The distance at which the speed of recession equals that of light, the “Hubble radius”, is now about 14.5 billion light years. Galaxies beyond it recede faster than light, and many of them we can still see: their light was emitted long ago, when they were closer.</p>
+    <p><strong>The observable universe is larger than 13.8 billion light years.</strong> While light travelled to us for 13.8 billion years, its source moved much further away. Today the most distant points whose light could have reached us lie some 46.5 billion light years off. The observable universe is a ball about 93 billion light years across. Beyond it there is probably more of the same universe, but in principle it cannot be seen.</p>
+    <p><strong>Not everything expands.</strong> Atoms, people, planets, the solar system and even the Milky Way do not grow: they are held together by electromagnetic forces or gravity, many times stronger than the effect of expansion on such scales. Expansion is noticeable only between groups and clusters of galaxies that are not bound to one another by gravity. Our Local Group, Andromeda included, is a bound system, and Andromeda is in fact approaching us.</p>
+    <p><strong>The universe may have no edge.</strong> Space that is uniform and flat is probably infinite, or at least much larger than its observable part. So the Big Bang happened not “at one point” but everywhere at once: every point of present-day space was once part of a hot dense medium.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-einstein">
+  <div style="max-width:880px;">
+    <div class="section-num">Part II · 1915–1917 · Berlin, Leiden</div>
+    <div class="disc-meta">the universe gets an equation</div>
+    <h2>Einstein: <em>gravity as geometry</em></h2>
+    <p>In November 1915 Albert Einstein completed the general theory of relativity. Its main idea is that gravity is not a force pulling bodies towards each other across emptiness but a curvature of spacetime created by mass and energy. Matter tells space how to curve, and space tells matter how to move. For the first time there was a theory in which the geometry of the whole world was not a motionless stage but a participant in events, subject to equations.</p>
+    <p>As early as 1917 Einstein applied the theory to the universe as a whole. He started from two assumptions that seemed obvious: on large scales the universe is uniform and does not change with time. The first proved right and became the cosmological principle. The second caused a problem: the equations did not allow a static world, because the gravity of matter tended to make it contract. To keep the universe still, Einstein added a new term to the equations with a constant Λ, the “cosmological term”, which acted as a repulsion at large distances. The result was a world that was finite, closed like the surface of a ball but three-dimensional, and motionless.</p>
+    <p>In the same year the Dutch astronomer Willem de Sitter found another solution, a universe with almost no matter, only Λ. In it the light of distant objects ought to redden. At the time this looked like a mathematical curiosity. Today we know that our world is moving towards just such a universe, ruled by Λ, in the distant future.</p>
+    <p>Einstein’s solution turned out to be unstable: the slightest deviation, and the world starts either to contract or to expand. Arthur Eddington showed this in 1930. When expansion was discovered, Einstein gave up Λ. The famous words about the cosmological constant being his “biggest blunder” have come down to us through George Gamow. Einstein himself never wrote them down, but other physicists recalled something similar, and some historians find the story plausible. The irony lies elsewhere: 80 years later Λ returned to the equations, this time not to stop the expansion but to explain why it is speeding up.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Three possible geometries of the universe</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#8a6a3e"><div class="ar-card-n">Ω &gt; 1</div><div class="ar-card-h">Closed</div><div class="ar-card-d">like the surface of a ball, but in three dimensions: finite volume without an edge, the angles of a triangle add up to more than 180°, parallel rays converge</div></div>
+        <div class="ar-card ar-dark" style="--c:#d3e6d0"><div class="ar-card-n">Ω = 1</div><div class="ar-card-h">Flat</div><div class="ar-card-d">the Euclidean geometry of the school textbook: angles add up to 180°, parallel rays stay parallel. This is what we measure</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">Ω &lt; 1</div><div class="ar-card-h">Open</div><div class="ar-card-d">like a saddle: the angles of a triangle add up to less than 180°, parallel rays diverge, the volume is infinite</div></div>
+      </div>
+      <div class="ar-cap">Ω is the density of the universe relative to the “critical” one · according to the microwave background and BAO, curvature is zero to within about 0.2% · which geometry it is depends on Einstein’s equations and the make-up of the universe</div>
+    </div>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-friedmann">
+  <div style="max-width:880px;">
+    <div class="section-num">Part II · 1922–1931 · Petrograd, Leuven, Mount Wilson</div>
+    <div class="disc-meta">the universe starts to move</div>
+    <h2>Friedmann, Lemaître, Hubble: <em>the world expands</em></h2>
+    <p>The first to take seriously the fact that Einstein’s equations want motion was the Petrograd mathematician and meteorologist <strong>Alexander Friedmann</strong>. In 1922 he published a paper, “On the Curvature of Space”, in the German journal Zeitschrift für Physik, showing that according to Einstein’s equations a uniform universe does not have to be static. Its radius can grow, shrink or pulsate, depending on how much matter it contains. In 1924 he added solutions for an infinite universe with negative curvature. Einstein first replied with a short note saying Friedmann had made an error in his calculations, but in 1923 he publicly admitted that the mistake was his own and that Friedmann’s solutions were correct. Friedmann died of typhoid fever in 1925, aged 37, and never learned that his mathematics describes the real world.</p>
+    <p>Independently of him, in 1927 the Belgian priest and astrophysicist <strong>Georges Lemaître</strong> arrived at an expanding universe, and unlike Friedmann he connected it with observations. He took the velocities of nebulae measured by Vesto Slipher (from 1912 onwards Slipher, at the Lowell Observatory, had found that the spectra of most spiral nebulae were shifted to the red) and Hubble’s estimates of distance. Lemaître deduced that the speed of recession should grow in proportion to distance and estimated the coefficient at about 625 km/s per megaparsec. The paper came out in French in a little-known Belgian journal and went almost unnoticed. When it was translated into English in 1931, Lemaître himself removed his estimate from the translation: by then Hubble’s work had appeared.</p>
+    <p>First it had to be understood that nebulae were separate galaxies at all. The key was the work of <strong>Henrietta Leavitt</strong> of the Harvard Observatory: in 1912 she found that in variable stars called Cepheids the period of pulsation is linked to luminosity. Measure the period and you know the true brightness of the star; compare that with its apparent brightness and you have the distance. In 1923–1924 <strong>Edwin Hubble</strong> found Cepheids in the Andromeda nebula and showed that it lies far beyond the Milky Way. With a single paper the universe was populated by billions of galaxies.</p>
+    <p>In 1929 Hubble compared distances and velocities for two dozen galaxies and got a straight line: the more distant the galaxy, the faster it recedes. He himself long remained cautious about the interpretation and did not claim that the universe was expanding. But for the theorists everything fell into place: the solutions of Friedmann and Lemaître had observational support. In 1931 Einstein visited the Mount Wilson Observatory and finally gave up the static universe. In 2018 the International Astronomical Union recommended calling the law of expansion the Hubble–Lemaître law, restoring the Belgian’s priority.</p>
+    <p>In that same year, 1931, Lemaître took the next step, which proved much harder: if the universe is expanding, then in the past it was compressed, and it had a beginning. He called this the “primeval atom”, a superdense state from which everything developed. To many physicists the idea looked suspiciously like the biblical creation, all the more so because its author was a priest. Lemaître himself insisted that it was a physical hypothesis and not theology, and later asked Pope Pius XII not to use cosmology as proof of faith.</p>
+    <p>The early measurements had a serious problem. Hubble’s coefficient of about 500 gave an “age” of the expansion of about two billion years, less than the age of the Earth from radioactive decay. This age crisis fed scepticism about the very idea of a beginning. It was resolved when it turned out that it was not the theorists who were wrong but the distance scale.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">How the estimate of the Hubble constant changed</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Lemaître, 1927<small>from other people’s data: Slipher’s velocities, Hubble’s distances · 1/H₀ ≈ 1.6 bn years</small></div><div class="ar-row-b"><div class="ar-fill" style="width:100.0%;background:#8a6a3e"></div></div><div class="ar-row-v">625</div></div>
+        <div class="ar-row"><div class="ar-row-l">Hubble, 1929<small>the first “Hubble law”, from 24 galaxies · 1/H₀ ≈ 2.0 bn years</small></div><div class="ar-row-b"><div class="ar-fill" style="width:80.0%;background:#8a6a3e"></div></div><div class="ar-row-v">500</div></div>
+        <div class="ar-row"><div class="ar-row-l">Baade, 1952<small>two populations of stars: the distance scale doubled · 1/H₀ ≈ 3.9 bn years</small></div><div class="ar-row-b"><div class="ar-fill" style="width:40.0%;background:#b8924a"></div></div><div class="ar-row-v">250</div></div>
+        <div class="ar-row"><div class="ar-row-l">Sandage, 1958<small>Hubble’s “brightest stars” turned out to be clouds of gas · 1/H₀ ≈ 13.0 bn years</small></div><div class="ar-row-b"><div class="ar-fill" style="width:12.0%;background:#b8924a"></div></div><div class="ar-row-v">75</div></div>
+        <div class="ar-row"><div class="ar-row-l">Sandage and Tammann, 1970s<small>one side of a long dispute · 1/H₀ ≈ 17.8 bn years</small></div><div class="ar-row-b"><div class="ar-fill" style="width:8.8%;background:#6e8fa8"></div></div><div class="ar-row-v">55</div></div>
+        <div class="ar-row"><div class="ar-row-l">de Vaucouleurs, 1970s<small>the other side of the same dispute · 1/H₀ ≈ 9.8 bn years</small></div><div class="ar-row-b"><div class="ar-fill" style="width:16.0%;background:#6e8fa8"></div></div><div class="ar-row-v">100</div></div>
+        <div class="ar-row"><div class="ar-row-l">Hubble Key Project, 2001<small>the space telescope settles the dispute of 50 against 100 · 1/H₀ ≈ 13.6 bn years</small></div><div class="ar-row-b"><div class="ar-fill" style="width:11.5%;background:#4a7c59"></div></div><div class="ar-row-v">72</div></div>
+        <div class="ar-row"><div class="ar-row-l">Planck, 2018<small>from the microwave background and the ΛCDM model · 1/H₀ ≈ 14.5 bn years</small></div><div class="ar-row-b"><div class="ar-fill" style="width:10.8%;background:#4a7c59"></div></div><div class="ar-row-v">67.4</div></div>
+        <div class="ar-row"><div class="ar-row-l">SH0ES, 2022<small>from Cepheids and supernovae · 1/H₀ ≈ 13.4 bn years</small></div><div class="ar-row-b"><div class="ar-fill" style="width:11.7%;background:#c5364a"></div></div><div class="ar-row-v">73</div></div>
+      </div>
+      <div class="ar-cap">H₀ in km/s per megaparsec · 1/H₀ is the “Hubble time”, a rough measure of the age of the expansion: for the ΛCDM model the real age is almost equal to it (13.8 bn years with 1/H₀ ≈ 14.5) · in a century the estimate shrank almost tenfold, and all along the errors were in the distances, not the velocities</div>
+    </div>
+    <p>In 1952 Walter Baade found that Cepheids come in two types with different luminosity, and all distances beyond our Galaxy doubled at a stroke. In 1958 Allan Sandage showed that the objects Hubble had taken for the brightest stars in distant galaxies were in fact clouds of glowing gas, and distances grew again. Then came twenty years of bitter dispute: Sandage’s group got about 50, that of Gérard de Vaucouleurs about 100. It was settled by the Hubble Space Telescope, named after the discoverer: in 2001 its Key Project gave 72 ± 8. The subject seemed closed. As we shall see in the last part, it has opened again.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-gamow">
+  <div style="max-width:880px;">
+    <div class="section-num">Part II · 1946–1957 · Washington, Cambridge</div>
+    <div class="disc-meta">a hot beginning against an eternal universe</div>
+    <h2>Gamow and <em>the hot universe</em></h2>
+    <p>Lemaître spoke of a dense beginning. <strong>George Gamow</strong>, a physicist from Odesa who had worked in Leningrad and stayed in the West in 1933, asked the next question: if the early universe was dense, what was its temperature? Gamow was a specialist in nuclear physics and reasoned like this: in a very hot and dense medium nuclear reactions must take place, as in stars. Perhaps all the chemical elements were born in the first minutes of the world’s existence?</p>
+    <p>In 1948 Gamow and his doctoral student <strong>Ralph Alpher</strong> published a paper on the origin of the elements. As a joke Gamow added his friend Hans Bethe to the authors, to make “Alpher, Bethe, Gamow”, like “alpha, beta, gamma”, and the paper came out on 1 April. Behind the joke lay serious physics, though the paper was wrong in the details. The direction proved right: later calculations, by Alpher, Follin and Herman in 1953, Hoyle and Tayler in 1964 and Peebles in 1966, showed that within a few minutes a hot universe turns about a quarter of its matter into helium. That is exactly the share of helium observed everywhere, in stars, nebulae and intergalactic gas, and stars could not have produced so much of it in all of history.</p>
+    <p>In the same year Alpher and <strong>Robert Herman</strong> drew a conclusion that would prove decisive: a hot beginning must have left behind radiation which, having cooled with the expansion, fills the whole universe today. They estimated its temperature at about 5 kelvin. The prediction was published but almost forgotten: radio astronomers were not looking for such a signal, and the authors themselves thought it could not be measured.</p>
+    <p>Gamow’s theory also had a failure: it could not explain elements heavier than lithium. There are no stable nuclei in nature with masses 5 and 8, and in a cooling universe the chain of synthesis breaks at them. Heavy elements, it turned out, are born in stars. This was shown in 1957 by Margaret and Geoffrey Burbidge, William Fowler and Fred Hoyle in a famous paper known, from their initials, as B²FH. Thus arose the division of labour we accept today: hydrogen, helium and traces of lithium come from the first minutes of the universe; carbon, oxygen, iron and all the rest come from stars and stellar explosions.</p>
+    <p>Gamow’s main opponent was that same <strong>Fred Hoyle</strong>. In 1948 he, and also Hermann Bondi and Thomas Gold, proposed the <strong>steady-state theory</strong>. It accepted expansion but denied a beginning: as the galaxies move apart, new matter is born continuously and very slowly in the space they leave behind, so that on average the universe always looks the same. It was a beautiful, logical and, importantly, testable theory. In 1949, in a BBC radio talk, Hoyle, arguing against the idea of a beginning, called it the “big bang”. This is often described as mockery, but the historian Helge Kragh thinks Hoyle was simply looking for a vivid image for his listeners. The name caught on only a couple of decades later.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">How the dispute between the two models was settled</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Test</th><th>Steady-state universe</th><th>Hot Big Bang</th><th>What observations showed</th></tr>
+        <tr><td>Number of radio sources with distance</td><td>the same in all epochs</td><td>it used to be different</td><td>more sources in the past (Cambridge, 1950s to 1961)</td></tr>
+        <tr><td>Quasars</td><td>should be both near and far</td><td>a feature of an early epoch</td><td>all are far away (from 1963): the universe evolves</td></tr>
+        <tr><td>Share of helium</td><td>only from stars: well below what is observed</td><td>about 25% from the first minutes</td><td>about 25% everywhere</td></tr>
+        <tr><td>Background radiation</td><td>not predicted</td><td>a few kelvin, black-body spectrum</td><td>2.7 K, a perfect spectrum (1965, 1990)</td></tr>
+      </table></div>
+      <div class="ar-cap">The steady-state theory lost not because it was unscientific but because it made testable predictions, and they did not come true</div>
+    </div>
+    <p>The dispute was not confined to scientific journals. In 1951 Pope Pius XII declared that modern science confirmed the creation of the world, and for many the Big Bang became associated with religion, while the steady-state universe went with a secular outlook. Lemaître was unhappy: he thought mixing physics and faith harmed both. In the USSR in the same years official philosophy, on the contrary, branded the idea of a beginning of the universe “idealist”. Science settled the dispute not with arguments about world views but with measurements.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-cmb">
+  <div style="max-width:880px;">
+    <div class="section-num">Part II · 1964–1965 · Holmdel, Princeton</div>
+    <div class="disc-meta">light that is 13.8 billion years old</div>
+    <h2>The cosmic microwave background: <em>echo of a hot beginning</em></h2>
+    <p>In 1964 the radio astronomers <strong>Arno Penzias</strong> and <strong>Robert Wilson</strong> of Bell Labs were tuning up a large horn antenna in New Jersey, built for satellite communications. The receiver stubbornly showed extra noise, equivalent to a warming of about 3.5 degrees above absolute zero, the same in every direction, day and night, at any time of year. They checked everything: the joints, the electronics; they even evicted a pair of pigeons from the horn and cleaned out what engineers delicately called “white dielectric material”. The noise remained.</p>
+    <p>A few dozen kilometres away, in Princeton, Robert Dicke’s group was at that moment building an instrument precisely to find the leftover radiation of the hot universe; the theory had been worked out afresh by the young James Peebles, who did not know of Alpher and Herman’s work. When Penzias phoned Dicke, the latter put down the receiver and told his colleagues: “Boys, we’ve been scooped.” In 1965 two papers appeared in the same issue of a journal: a brief report by Penzias and Wilson on “excess antenna temperature”, and the Princeton group’s explanation. The 1978 Nobel Prize went to Penzias and Wilson.</p>
+    <p>This story has a Soviet side. In 1964 <strong>Andrei Doroshkevich</strong> and <strong>Igor Novikov</strong> of Yakov Zeldovich’s group calculated that the radiation of a hot universe should dominate in the microwave range, and pointed out directly that the Bell Labs horn antenna was best suited to look for it. The paper went unnoticed in the West. And back in 1941 the Canadian astronomer Andrew McKellar, from the excitation of cyanogen molecules in interstellar gas, had obtained a temperature of about 2.3 K; at the time nobody understood what it meant.</p>
+    <p>The cosmic microwave background (CMB; in Russian it is called “relic radiation”) is the most important observation in cosmology. It is light emitted when the universe was 380,000 years old and its temperature was about 3,000 degrees. Expansion has stretched its waves 1,100 times, and today it has cooled to 2.725 kelvin. Every cubic centimetre around us holds about 400 of these photons. A small part of the “snow” on the screen of an old analogue television not tuned to a channel is them too.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">What is written in the background light</div>
+      <div class="ar-grid ar-g4">
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-n">2,725 K</div><div class="ar-card-h">A perfect spectrum</div><div class="ar-card-d">matches black-body radiation more closely than any laboratory sample: the universe was in thermal equilibrium</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-n">1 : 1000</div><div class="ar-card-h">Dipole</div><div class="ar-card-d">slightly warmer on one side of the sky, slightly cooler on the other: this is our motion relative to the background, about 370 km/s</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">1 : 100 000</div><div class="ar-card-h">Ripples</div><div class="ar-card-d">tiny spots warmer and cooler than average, the seeds of future galaxies and clusters</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">polarisation</div><div class="ar-card-h">Direction of oscillation</div><div class="ar-card-d">the light was slightly polarised at its last scattering; discovered in 2002, this gives one more independent test of the model</div></div>
+      </div>
+      <div class="ar-cap">The almost perfect uniformity is the main puzzle inflation was meant to solve · the ripples are the main raw material of precision cosmology: all six parameters of the model are measured from the pattern of spots</div>
+    </div>
+    <p>The most valuable thing in the background is its ripples. In the hot plasma of the early universe clumps of dark matter pulled matter in, while the pressure of light pushed it back out. Sound waves arose, literally sound, running through the plasma at about half the speed of light. At the moment the universe became transparent, these oscillations froze and were imprinted on the sky as spots of a characteristic size. Their existence was predicted back in the 1960s and 1970s by Andrei Sakharov, Rashid Sunyaev and Yakov Zeldovich, and by James Peebles and Jer Yu. The spectrum of these spots is a series of peaks, like the overtones of a musical instrument. The position and height of the peaks depend on the geometry of space and on how much ordinary and dark matter the universe contains. To measure them is to “hear” what the world is made of.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-darkmatter">
+  <div style="max-width:880px;">
+    <div class="section-num">Part II · 1933–2006 · Pasadena, Tartu, Washington</div>
+    <div class="disc-meta">mass that cannot be seen</div>
+    <h2>Dark matter: <em>the invisible scaffolding</em></h2>
+    <p>In 1933 the Swiss astronomer <strong>Fritz Zwicky</strong>, who worked at Caltech, measured the speeds of galaxies in the Coma cluster. They were moving so fast that the visible mass of the stars was not enough to hold the cluster together: it should have flown apart long ago. Zwicky suggested that the cluster contained a great deal of “dark matter” (dunkle Materie), which does not shine but attracts. Because of the distance scale of the time his estimate was much too high, and he himself was known as a difficult person; for forty years the conclusion was not taken seriously.</p>
+    <p>It was galaxies that brought it back into science. In the 1970s <strong>Vera Rubin</strong> and Kent Ford measured how fast stars and gas revolve at different distances from the centres of spiral galaxies. If mass is concentrated where the light is, speed should fall towards the edge, as with the outer planets of the solar system, which move more slowly than the inner ones. Instead the rotation curves stayed flat far beyond the visible disc. Albert Bosma’s radio observations of hydrogen showed the same. So every galaxy is surrounded by a massive invisible halo. In 1973–1974 Jeremiah Ostriker and Peebles in Princeton and, independently, Jaan Einasto and his colleagues in Tartu reached the same conclusion from theory and from the motion of satellites: without a heavy halo the discs of galaxies would be unstable, and their satellites would move differently.</p>
+    <p>Since then evidence for dark matter has come from completely different fields, and it is precisely their independence that makes the conclusion strong.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Six independent lines of evidence for dark matter</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">1970s</div><div class="ar-card-h">Rotation of galaxies</div><div class="ar-card-d">the edges of discs rotate too fast for the visible mass</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">1933 / 1970s</div><div class="ar-card-h">Clusters of galaxies</div><div class="ar-card-d">the speeds of galaxies and the hot X-ray gas require 5–6 times more mass than there is in ordinary matter</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">from the 1980s</div><div class="ar-card-h">Gravitational lenses</div><div class="ar-card-d">clusters bend the light of background galaxies more strongly than their visible mass allows</div></div>
+        <div class="ar-card ar-dark" style="--c:#d3e6d0"><div class="ar-card-n">2006</div><div class="ar-card-h">The Bullet Cluster</div><div class="ar-card-d">in the collision of two clusters the gas slowed down in the middle, while most of the mass, seen through lensing, passed straight through along with the galaxies</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">2000s</div><div class="ar-card-h">Peaks of the microwave background</div><div class="ar-card-d">the ratio of heights of the acoustic peaks requires matter that takes no part in the oscillations of the plasma</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">simulations</div><div class="ar-card-h">Growth of structure</div><div class="ar-card-d">from ripples of 1/100,000 ordinary matter alone would not have had time to assemble galaxies in 13.8 bn years</div></div>
+      </div>
+      <div class="ar-cap">Each piece of evidence taken alone can be explained in some other way · it is hard to explain all of them at once by one alternative without bringing in invisible mass</div>
+    </div>
+    <p>The Bullet Cluster (1E 0657-558), studied in 2006 by Douglas Clowe’s group, is especially vivid. Two clusters of galaxies flew through each other. The hot gas, which holds most of the ordinary matter, collided, slowed down and stayed in the middle; it is seen in X-rays. But gravitational lensing shows that most of the mass went on ahead, together with the galaxies. So the larger part of the mass is neither gas nor stars but something that hardly interacts with gas or with itself.</p>
+    <p>What it is, nobody knows. It is clearly not ordinary matter: the total amount of that is strictly fixed by nucleosynthesis and the microwave background. It is not neutrinos: in 1980 the ITEP institute in Moscow reported measuring a neutrino mass of about 30 eV, and Zeldovich’s school saw the neutrino as a candidate for dark matter. The measurement was not confirmed, and calculations showed that such “hot” dark matter, flying about at almost the speed of light, would wash out small structures, and galaxies would not have formed the way we see. What is needed is “cold”, that is, slow, dark matter: hence the CDM in the model’s name.</p>
+    <p>The main candidates are hypothetical particles. Heavy, weakly interacting particles (WIMPs) have been sought for decades in underground detectors, at accelerators and through the products of their annihilation in space; the largest experiments, such as LZ in the USA, have ruled out a considerable part of the “natural” options but found nothing. The search is on for axions, ultralight particles that could at the same time solve another puzzle of particle physics. Primordial black holes, sterile neutrinos and a “dark sector” with forces of its own are under discussion.</p>
+    <p>The alternative is to change not the contents of the universe but the laws of gravity. Modified Newtonian dynamics (MOND), proposed by Mordehai Milgrom in 1983, describes the rotation of individual galaxies surprisingly well with a single formula. But it struggles with clusters, with lensing and especially with the microwave background, where dark matter is needed long before galaxies appear. So most cosmologists consider dark matter to be a substance, as yet unknown.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-structure">
+  <div style="max-width:880px;">
+    <div class="section-num">Part II · 1970–2005 · Moscow, Princeton, Cambridge (Massachusetts)</div>
+    <div class="disc-meta">how a web grew out of ripples</div>
+    <h2>The cosmic web: <em>how galaxies grew</em></h2>
+    <p>If the early universe was almost uniform, where did galaxies, clusters and voids come from? The model’s answer: from tiny initial irregularities that gravity amplified for billions of years. Slightly denser regions drew in matter from their neighbours and became denser still; less dense ones emptied. This is the instability described by James Jeans as early as 1902, but in an expanding universe it proceeds slowly, and it had to be worked out how much time and what kind of “raw material” it needs.</p>
+    <p>The school of <strong>Yakov Zeldovich</strong> in Moscow made a decisive contribution here. In 1970 Zeldovich proposed a simple and surprisingly accurate approximation: clumps of matter first contract along one direction, forming thin flat “pancakes”, which then intersect in filaments and nodes. Numerical calculations later showed that this is indeed the general pattern of large-scale structure: walls and filaments of galaxies, clusters at the nodes where they meet, huge voids between them. In 1970–1972 Edward Harrison, Peebles with Jer Yu, and Zeldovich independently worked out what the initial ripples should be like: equally strong on all scales. This “Harrison–Zeldovich spectrum” matches almost exactly what was later measured, with a small deviation that the chapter on inflation deals with.</p>
+    <p>In 1986 Valérie de Lapparent, Margaret Geller and John Huchra published the first “slice of the universe”, a map of the positions of a thousand-odd galaxies in a narrow sector of the sky. The galaxies lay on the walls of huge bubbles, like foam. In 1989 Geller and Huchra described the “Great Wall”, hundreds of millions of light years long. Meanwhile Peebles and the group of George Blumenthal, Sandra Faber, Joel Primack and Martin Rees showed that cold dark matter naturally gives hierarchical growth: small clumps first, then mergers into large ones. Computer models with billions of particles, such as the Millennium simulation of 2005, grow from the initial ripples a web statistically indistinguishable from the one observed. In 2019 James Peebles, whose name comes up in almost every chapter of this story, received the Nobel Prize for theoretical discoveries in physical cosmology.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Scales of structure in the universe</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Disc of the Milky Way<small>our Galaxy</small></div><div class="ar-row-b"><div class="ar-fill" style="width:14.3%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">100,000</div></div>
+        <div class="ar-row"><div class="ar-row-l">Local Group<small>the Milky Way, Andromeda and ~80 dwarfs</small></div><div class="ar-row-b"><div class="ar-fill" style="width:42.9%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">10 m</div></div>
+        <div class="ar-row"><div class="ar-row-l">Virgo Cluster<small>the nearest large cluster</small></div><div class="ar-row-b"><div class="ar-fill" style="width:45.4%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">15 m</div></div>
+        <div class="ar-row"><div class="ar-row-l">BAO scale<small>a “frozen sound wave”, the cosmologists’ ruler</small></div><div class="ar-row-b"><div class="ar-fill" style="width:67.0%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">490 m</div></div>
+        <div class="ar-row"><div class="ar-row-l">Laniakea supercluster<small>the flow of galaxies to which we belong</small></div><div class="ar-row-b"><div class="ar-fill" style="width:67.4%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">520 m</div></div>
+        <div class="ar-row"><div class="ar-row-l">Observable universe<small>diameter</small></div><div class="ar-row-b"><div class="ar-fill" style="width:99.5%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">93 bn</div></div>
+      </div>
+      <div class="ar-cap">Distances in light years, logarithmic scale · on scales above a few hundred million light years the universe becomes uniform, and that is how the cosmological principle is tested</div>
+    </div>
+    <p>In 2005 two groups, using data from the Sloan Digital Sky Survey (SDSS) and the Australian 2dF survey, found the “frozen sound” of the early universe in the distribution of galaxies. The same sound waves in the plasma that were imprinted as spots on the microwave sky also left a preferred distance in the distribution of matter, about 490 million light years (150 megaparsecs). Galaxies occur slightly more often in pairs separated by exactly this distance. These are baryon acoustic oscillations (BAO). They were found where the model predicted them, and have since become a “standard ruler”: by measuring its apparent size in different epochs one can reconstruct the history of the expansion.</p>
+    <p>One more Soviet prediction has become a working tool. In 1969–1972 Rashid Sunyaev and Zeldovich showed that the hot gas of galaxy clusters slightly distorts the spectrum of the microwave background passing through it. The Sunyaev–Zeldovich effect makes it possible to find clusters at any distance; today catalogues of them have been drawn up from Planck, ACT and SPT data.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-inflation">
+  <div style="max-width:880px;">
+    <div class="section-num">Part II · 1979–1983 · Moscow, Stanford, Philadelphia</div>
+    <div class="disc-meta">where the uniformity came from, and where the ripples</div>
+    <h2>Inflation: <em>the first instant</em></h2>
+    <p>By the end of the 1970s the hot Big Bang model had accumulated questions it could not answer: not contradictions but strange coincidences.</p>
+    <p><strong>The horizon problem.</strong> The microwave background from opposite sides of the sky has the same temperature to within one part in a hundred thousand. But in the hot model these regions had never been in contact: by the time the background was emitted, light had managed to cover a distance corresponding to only about two degrees on today’s sky. How could the temperatures of regions that had never “communicated” even out?</p>
+    <p><strong>The flatness problem.</strong> For space to be flat today, its density in the first second had to match the critical density with incredible precision, to the sixteenth decimal place and beyond. Any deviation would have grown quickly. Why is the universe so finely tuned?</p>
+    <p><strong>The origin of the ripples.</strong> Where did the initial irregularities from which galaxies grew come from, and why is their spectrum almost the same on all scales?</p>
+    <p>The answer proposed in 1979–1983 is <strong>inflation</strong>: at the very start, long before nucleosynthesis, the universe went through a short phase of exponential expansion, growing by a factor of 10²⁶ or more in a minute fraction of a second. This stretched a tiny region that had had time to even out to a size far larger than the observable universe, which solves the horizon problem. It smoothed out any curvature, just as blowing up a balloon to the size of the Earth makes its surface locally flat, which solves the flatness problem. And quantum fluctuations, which are always there, were stretched to cosmic scales and became those very ripples.</p>
+    <p>Inflation has several authors. <strong>Alexei Starobinsky</strong> in Moscow built a model in 1979–1980 in which exponential expansion arises from quantum corrections to the equations of gravity; for many years Starobinsky’s model was one of the best fits to the data, although in combination with the 2025 measurements of ACT and DESI it came out about two standard errors from the best estimate. <strong>Alan Guth</strong> in the USA formulated the idea in 1979–1981 as a solution to the horizon and flatness problems and gave it its name; his version, however, could not end properly. In 1982 <strong>Andrei Linde</strong> in Moscow and, independently, Andreas Albrecht and Paul Steinhardt proposed “new inflation”, free of this flaw, and in 1983 Linde proposed “chaotic” inflation. In 1981 <strong>Viatcheslav Mukhanov</strong> and Gennady Chibisov calculated how quantum fluctuations give rise to irregularities, and predicted that their spectrum should be very slightly uneven: on large scales the ripples are a little stronger than on small ones.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Predictions of inflation and their tests</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Prediction</th><th>What was measured</th><th>Status</th></tr>
+        <tr><td>Space is flat</td><td>curvature 0.001 ± 0.002</td><td style="color:#4a7c59">confirmed</td></tr>
+        <tr><td>The ripple spectrum is slightly tilted: n<sub>s</sub> a little below 1</td><td>n<sub>s</sub> = 0.965 ± 0.004, more than eight standard errors away from 1</td><td style="color:#4a7c59">confirmed</td></tr>
+        <tr><td>The ripples are Gaussian: deviations are distributed like random noise</td><td>no non-Gaussianity found (Planck)</td><td style="color:#4a7c59">confirmed</td></tr>
+        <tr><td>Correlations on scales larger than the horizon</td><td>a particular pattern linking the temperature and polarisation of the background (WMAP, 2003)</td><td style="color:#4a7c59">confirmed</td></tr>
+        <tr><td>Primordial gravitational waves (B-modes of polarisation)</td><td>not found: share r &lt; 0.036 (BICEP/Keck, 2021)</td><td style="color:#b8924a">being sought; the simplest models have already been ruled out</td></tr>
+      </table></div>
+      <div class="ar-cap">Starobinsky’s model predicts r ≈ 0.004, still within the allowed range · the discovery of primordial gravitational waves would be the most direct evidence for inflation</div>
+    </div>
+    <p>One of the most instructive stories in cosmology is also connected with inflation. In March 2014 the team of the BICEP2 telescope at the South Pole announced that it had found traces of primordial gravitational waves, an “echo of inflation”, in the polarisation of the background. The news went round the world, and the authors were tipped for the Nobel Prize. A few months later it emerged that the signal was well explained by polarised emission from dust in our own Galaxy, which the team had underestimated; a joint analysis with Planck data confirmed this in 2015. The checking itself worked as it should, but the lesson about haste and press conferences ahead of peer review remains.</p>
+    <p>Inflation’s status today is twofold. Its predictions have been coming true so far, and it remains the working hypothesis of most cosmologists. But it is not one theory; it is a family of hundreds of models, and critics, including one of its authors, Steinhardt, point out that such a flexible construction is hard to refute. Many models of inflation lead to “eternal inflation” and a multiverse, which it may be impossible to test even in principle. So in the standard model inflation is more of a superstructure than a foundation: the six parameters of ΛCDM describe the initial ripples without needing to know where they came from.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-acceleration">
+  <div style="max-width:880px;">
+    <div class="section-num">Part II · 1998 · Berkeley, Canberra</div>
+    <div class="disc-meta">the universe speeds up</div>
+    <h2>Acceleration: <em>the return of lambda</em></h2>
+    <p>By the mid-1990s the figures in the model had stopped adding up again. Measurements of clusters gave a density of matter of about a third of the critical value. Inflation predicted flat space, that is, a total density of everything equal to the critical one. Where were the other two thirds? The oldest stars in globular clusters looked older than a universe made of matter alone would allow, given the measured Hubble constant. Some theorists were already proposing to bring back Einstein’s Λ, but it looked like fiddling the figures.</p>
+    <p>The answer came from type Ia supernovae, thermonuclear explosions of white dwarfs. They all flare up with similar, though not identical, brightness, and in 1993 Mark Phillips showed how the rate at which the flash fades can be used to correct for its true luminosity. Astronomers thus had “standardisable candles” visible across billions of light years. Two rival teams, the Supernova Cosmology Project of Saul Perlmutter in Berkeley and the High-Z Supernova Search Team of Brian Schmidt and Adam Riess, were trying to find out how much the expansion was slowing. In 1998 both came to the same conclusion: distant supernovae are dimmer than they should be in a decelerating universe. For the last few billion years the expansion has been not slowing but accelerating. In 2011 Perlmutter, Schmidt and Riess received the Nobel Prize.</p>
+    <p>The cause was named <strong>dark energy</strong>. In the simplest version it is just the cosmological constant Λ, energy inherent in space itself. Its density does not fall with expansion: the more space there is, the more of it there is in total. While the universe was dense, dark energy was an imperceptible addition. But matter thinned out and dark energy did not, and a few billion years ago it took over.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Why dark energy became dominant only recently</div>
+      <div class="ar-scroll"><svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Graph: the density of radiation falls fastest, that of matter more slowly, that of dark energy is constant; radiation gives way to matter after about 50,000 years, matter gives way to dark energy about 3.5 billion years ago" style="width:100%;height:auto;display:block;font-family:Jost,sans-serif;">
+<rect x="70.0" y="20" width="151.7" height="260" fill="#b8924a" opacity=".10"/>
+<rect x="221.7" y="20" width="353.3" height="260" fill="#6e8fa8" opacity=".10"/>
+<rect x="575.0" y="20" width="115.0" height="260" fill="#4a7c59" opacity=".12"/>
+<line x1="70" y1="280" x2="690" y2="280" stroke="#1c2b1e" stroke-width="1"/>
+<line x1="70" y1="20" x2="70" y2="280" stroke="#1c2b1e" stroke-width="1"/>
+<line x1="70.0" y1="280" x2="70.0" y2="285" stroke="#1c2b1e"/><text x="70.0" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/100 000</text>
+<line x1="173.3" y1="280" x2="173.3" y2="285" stroke="#1c2b1e"/><text x="173.3" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/10 000</text>
+<line x1="276.7" y1="280" x2="276.7" y2="285" stroke="#1c2b1e"/><text x="276.7" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/1000</text>
+<line x1="380.0" y1="280" x2="380.0" y2="285" stroke="#1c2b1e"/><text x="380.0" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/100</text>
+<line x1="483.3" y1="280" x2="483.3" y2="285" stroke="#1c2b1e"/><text x="483.3" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/10</text>
+<line x1="586.7" y1="280" x2="586.7" y2="285" stroke="#1c2b1e"/><text x="586.7" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">today</text>
+<line x1="690.0" y1="280" x2="690.0" y2="285" stroke="#1c2b1e"/><text x="690.0" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">×10</text>
+<text x="380" y="320" font-size="11" text-anchor="middle" fill="#3d4a3f">size of the universe relative to today (scale factor), logarithmic scale</text>
+<text x="18" y="150" font-size="11" fill="#3d4a3f" transform="rotate(-90 18 150)" text-anchor="middle">energy density, log scale</text>
+<polyline fill="none" stroke="#b8924a" stroke-width="3"  points="70.0,30.4 80.3,34.4 90.7,38.4 101.0,42.4 111.3,46.4 121.7,50.4 132.0,54.4 142.3,58.4 152.7,62.4 163.0,66.4 173.3,70.4 183.7,74.4 194.0,78.4 204.3,82.4 214.7,86.4 225.0,90.4 235.3,94.4 245.7,98.4 256.0,102.4 266.3,106.4 276.7,110.4 287.0,114.4 297.3,118.4 307.7,122.4 318.0,126.4 328.3,130.4 338.7,134.4 349.0,138.4 359.3,142.4 369.7,146.4 380.0,150.4 390.3,154.4 400.7,158.4 411.0,162.4 421.3,166.4 431.7,170.4 442.0,174.4 452.3,178.4 462.7,182.4 473.0,186.4 483.3,190.4 493.7,194.4 504.0,198.4 514.3,202.4 524.7,206.4 535.0,210.4 545.3,214.4 555.7,218.4 566.0,222.4 576.3,226.4 586.7,230.4 597.0,234.4 607.3,238.4 617.7,242.4 628.0,246.4 638.3,250.4 648.7,254.4 659.0,258.4 669.3,262.4 679.7,266.4 690.0,270.4"/>
+<polyline fill="none" stroke="#6e8fa8" stroke-width="3"  points="70.0,45.0 80.3,48.0 90.7,51.0 101.0,54.0 111.3,57.0 121.7,60.0 132.0,63.0 142.3,66.0 152.7,69.0 163.0,72.0 173.3,75.0 183.7,78.0 194.0,81.0 204.3,84.0 214.7,87.0 225.0,90.0 235.3,93.0 245.7,96.0 256.0,99.0 266.3,102.0 276.7,105.0 287.0,108.0 297.3,111.0 307.7,114.0 318.0,117.0 328.3,120.0 338.7,123.0 349.0,126.0 359.3,129.0 369.7,132.0 380.0,135.0 390.3,138.0 400.7,141.0 411.0,144.0 421.3,147.0 431.7,150.0 442.0,153.0 452.3,156.0 462.7,159.0 473.0,162.0 483.3,165.0 493.7,168.0 504.0,171.0 514.3,174.0 524.7,177.0 535.0,180.0 545.3,183.0 555.7,186.0 566.0,189.0 576.3,192.0 586.7,195.0 597.0,198.0 607.3,201.0 617.7,204.0 628.0,207.0 638.3,210.0 648.7,213.0 659.0,216.0 669.3,219.0 679.7,222.0 690.0,225.0"/>
+<polyline fill="none" stroke="#4a7c59" stroke-width="3"  points="70.0,191.6 80.3,191.6 90.7,191.6 101.0,191.6 111.3,191.6 121.7,191.6 132.0,191.6 142.3,191.6 152.7,191.6 163.0,191.6 173.3,191.6 183.7,191.6 194.0,191.6 204.3,191.6 214.7,191.6 225.0,191.6 235.3,191.6 245.7,191.6 256.0,191.6 266.3,191.6 276.7,191.6 287.0,191.6 297.3,191.6 307.7,191.6 318.0,191.6 328.3,191.6 338.7,191.6 349.0,191.6 359.3,191.6 369.7,191.6 380.0,191.6 390.3,191.6 400.7,191.6 411.0,191.6 421.3,191.6 431.7,191.6 442.0,191.6 452.3,191.6 462.7,191.6 473.0,191.6 483.3,191.6 493.7,191.6 504.0,191.6 514.3,191.6 524.7,191.6 535.0,191.6 545.3,191.6 555.7,191.6 566.0,191.6 576.3,191.6 586.7,191.6 597.0,191.6 607.3,191.6 617.7,191.6 628.0,191.6 638.3,191.6 648.7,191.6 659.0,191.6 669.3,191.6 679.7,191.6 690.0,191.6"/>
+<circle cx="221.7" cy="89.1" r="5" fill="#1c2b1e"/>
+<circle cx="575.0" cy="191.6" r="5" fill="#1c2b1e"/>
+<text x="230.7" y="83.1" font-size="11" fill="#1c2b1e">radiation = matter</text>
+<text x="230.7" y="97.1" font-size="11" fill="#1c2b1e">≈ 50,000 yrs</text>
+<text x="567.0" y="211.6" font-size="11" fill="#1c2b1e" text-anchor="end">matter = dark energy</text>
+<text x="567.0" y="225.6" font-size="11" fill="#1c2b1e" text-anchor="end">≈ 3.5 bn yrs ago</text>
+<text x="88.6" y="29.6" font-size="12" fill="#8a6a3e">radiation ∝ 1/a⁴</text>
+<text x="338.7" y="111.0" font-size="12" fill="#4d6f88">matter ∝ 1/a³</text>
+<text x="80.3" y="183.6" font-size="12" fill="#3d6b4b">dark energy = const</text>
+<text x="145.9" y="270" font-size="10" letter-spacing="1" text-anchor="middle" fill="#3d4a3f">RADIATION ERA</text>
+<text x="398.4" y="270" font-size="10" letter-spacing="1" text-anchor="middle" fill="#3d4a3f">MATTER ERA</text>
+<text x="632.5" y="34" font-size="10" letter-spacing="1" text-anchor="middle" fill="#3d4a3f">Λ ERA</text>
+</svg></div>
+      <div class="ar-cap">Calculated from Planck 2018 parameters · each component thins out in its own way: radiation fastest, matter more slowly, while the density of Λ is constant · so the universe has gone through three eras, and we now live in the third</div>
+    </div>
+    <p>The discovery at once “plugged” several holes. The missing two thirds of the density were found. The age of the universe became greater and stopped conflicting with the age of the stars. And when in the 2000s the microwave background and BAO independently gave the same 70% of dark energy, the “concordance model” took shape: three entirely different methods, supernovae, the microwave background and the distribution of galaxies, intersect at one point. This is ΛCDM in its present form.</p>
+    <p>At the same time dark energy is the great embarrassment of theoretical physics. Quantum field theory says that the vacuum must have energy, and a naive estimate puts its density about 10¹²⁰ times higher than measured. This is called the worst prediction in the history of physics. Why the observed Λ is so small, yet not zero, nobody knows. One possible explanation is anthropic: in 1987 Steven Weinberg argued that if Λ were noticeably larger, galaxies would not have had time to form and there would be nobody to ask. Many physicists are not satisfied with this answer, because it explains “why we are here” and not “why the world is made this way”.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-precision">
+  <div style="max-width:880px;">
+    <div class="section-num">Part II · 1989–2018 · space, Antarctica, Atacama</div>
+    <div class="disc-meta">when cosmology became precise</div>
+    <h2>The age of <em>precision cosmology</em></h2>
+    <p>Back in the 1980s the Hubble constant was known only “to within a factor of two”, and the make-up of the universe was mostly a matter of dispute. In thirty years everything changed: the main parameters of the universe are now known to about a percent. This was the work above all of satellites and ground-based telescopes observing the microwave background, and of huge galaxy surveys.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The experiments that made cosmology precise</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Years</th><th>Experiment</th><th>What it gave</th></tr>
+        <tr><td>1983–1984</td><td>Relikt-1 (USSR)</td><td>the first space experiment on the anisotropy of the microwave background; in 1992 Igor Strukov’s team reported detecting a quadrupole anisotropy</td></tr>
+        <tr><td>1989–1993</td><td>COBE (NASA)</td><td>spectrum of the background: a perfect black-body spectrum (1990); ripples of 1/100,000 (1992); the 2006 Nobel Prize for John Mather and George Smoot</td></tr>
+        <tr><td>1998–2000</td><td>BOOMERanG, MAXIMA</td><td>balloons over Antarctica and Texas: the first acoustic peak at an angle of about a degree means that space is flat</td></tr>
+        <tr><td>2001–2010</td><td>WMAP (NASA)</td><td>a map of the whole sky, six parameters to within a few percent, an age of 13.7 bn years</td></tr>
+        <tr><td>2000–present</td><td>SDSS</td><td>a three-dimensional map of millions of galaxies; discovery of BAO (2005)</td></tr>
+        <tr><td>2009–2013</td><td>Planck (ESA)</td><td>the background at the limit of accuracy set by nature itself on large scales; final parameters in 2018</td></tr>
+        <tr><td>2007–2022 / since 2007</td><td>ACT, SPT</td><td>fine detail of the background from the ground; catalogues of clusters; in 2025 independently confirmed Planck’s parameters</td></tr>
+        <tr><td>2013–2019</td><td>DES</td><td>weak lensing and supernovae: how structure grew</td></tr>
+        <tr><td>2021–present</td><td>DESI</td><td>the largest three-dimensional map, tens of millions of galaxies and quasars; the best BAO measurements</td></tr>
+        <tr><td>2023–present</td><td>Euclid (ESA), Rubin Observatory</td><td>the next generation of sky surveys: dark matter through lensing, the history of expansion</td></tr>
+      </table></div>
+      <div class="ar-cap">One line deserves attention: Planck’s accuracy on large scales is limited not by the instrument but by the fact that we have only one universe and one sky; this is called cosmic variance</div>
+    </div>
+    <p>The main result of this era is not any single number but <strong>agreement</strong>. The microwave background tells us about the universe at 380,000 years of age. BAO and supernovae cover the last ten billion years. Nucleosynthesis covers the first minutes. Lensing and clusters cover the growth of structure. The methods rest on different physics, have different systematic errors, and are carried out by different people with different instruments. And all of them are described by one model with the same six numbers. The density of ordinary matter, for example, is measured independently from deuterium made in the first minutes and from the peaks of the background 380,000 years later, and the results agree to within a couple of percent.</p>
+    <p>This matters for judging the “crises” discussed below. A model built from a dozen independent lines of evidence does not collapse because of one discrepancy. But discrepancies that do not go away as accuracy improves are exactly what moves science forward.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-hubble">
+  <div style="max-width:880px;">
+    <div class="section-num">Part III · Open questions · 2019–2026</div>
+    <div class="disc-meta">two ways to measure one number</div>
+    <h2>The Hubble tension: <em>67 or 73?</em></h2>
+    <p>The loudest problem in modern cosmology concerns the very number it all began with, the Hubble constant. It can be obtained in two fundamentally different ways.</p>
+    <p><strong>The route “from the past”.</strong> We take the microwave background, use it to measure the parameters of the ΛCDM model and calculate how fast the universe should be expanding today. Planck gave 67.4 ± 0.5 km/s per megaparsec. In 2025 the ground-based telescopes ACT and SPT independently confirmed this value, and combining them with Planck gives about 67.2 ± 0.4. A completely different combination, BAO from the DESI survey together with nucleosynthesis and without the microwave background, gives a similar result, about 68.5.</p>
+    <p><strong>The “distance ladder” route.</strong> We measure distances to nearby stars geometrically, by parallax, with the Gaia satellite. They are used to calibrate Cepheids, Cepheids to calibrate type Ia supernovae in the same galaxies, and supernovae to find the distances to far-off galaxies, where expansion is no longer confused with local motions. The SH0ES team led by Adam Riess obtained 73.0 ± 1.0. In 2026 the international H0DN collaboration brought many different distance indicators together into a single network and obtained 73.5 ± 0.8, about seven standard deviations away from the early universe.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The Hubble tension: measurements of recent years</div>
+      <div class="ar-scroll"><svg viewBox="0 0 720 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Measurements of the Hubble constant: about 67–68.5 from the early universe, about 73–73.5 kilometres per second per megaparsec from local distances" style="width:100%;height:auto;display:block;font-family:Jost,sans-serif;">
+<rect x="389.2" y="10" width="33.8" height="276" fill="#4a7c59" opacity=".08"/>
+<rect x="567.7" y="10" width="49.2" height="276" fill="#c5364a" opacity=".08"/>
+<text x="10" y="32" font-size="13" fill="#1c2b1e">Planck 2018</text><text x="10" y="47" font-size="11" fill="#5b6b5e">cosmic microwave background</text>
+<line x1="389.2" y1="34" x2="420.0" y2="34" stroke="#4a7c59" stroke-width="2.5"/>
+<line x1="389.2" y1="29" x2="389.2" y2="39" stroke="#4a7c59" stroke-width="2"/><line x1="420.0" y1="29" x2="420.0" y2="39" stroke="#4a7c59" stroke-width="2"/>
+<circle cx="404.6" cy="34" r="5.5" fill="#4a7c59"/>
+<text x="404.6" y="24" font-size="11" fill="#1c2b1e" text-anchor="middle">67.4 ± 0.5</text>
+<text x="10" y="78" font-size="13" fill="#1c2b1e">Planck + ACT + SPT, 2025</text><text x="10" y="93" font-size="11" fill="#5b6b5e">cosmic microwave background</text>
+<line x1="388.9" y1="80" x2="410.5" y2="80" stroke="#4a7c59" stroke-width="2.5"/>
+<line x1="388.9" y1="75" x2="388.9" y2="85" stroke="#4a7c59" stroke-width="2"/><line x1="410.5" y1="75" x2="410.5" y2="85" stroke="#4a7c59" stroke-width="2"/>
+<circle cx="399.7" cy="80" r="5.5" fill="#4a7c59"/>
+<text x="399.7" y="70" font-size="11" fill="#1c2b1e" text-anchor="middle">67.24 ± 0.35</text>
+<text x="10" y="124" font-size="13" fill="#1c2b1e">DESI DR2 + BBN, 2025</text><text x="10" y="139" font-size="11" fill="#5b6b5e">baryon acoustic oscillations</text>
+<line x1="420.9" y1="126" x2="456.6" y2="126" stroke="#4a7c59" stroke-width="2.5"/>
+<line x1="420.9" y1="121" x2="420.9" y2="131" stroke="#4a7c59" stroke-width="2"/><line x1="456.6" y1="121" x2="456.6" y2="131" stroke="#4a7c59" stroke-width="2"/>
+<circle cx="438.8" cy="126" r="5.5" fill="#4a7c59"/>
+<text x="438.8" y="116" font-size="11" fill="#1c2b1e" text-anchor="middle">68.51 ± 0.58</text>
+<text x="10" y="170" font-size="13" fill="#1c2b1e">CCHP (Freedman), 2025</text><text x="10" y="185" font-size="11" fill="#5b6b5e">red giants, Webb</text>
+<line x1="438.5" y1="172" x2="555.4" y2="172" stroke="#b8924a" stroke-width="2.5"/>
+<line x1="438.5" y1="167" x2="438.5" y2="177" stroke="#b8924a" stroke-width="2"/><line x1="555.4" y1="167" x2="555.4" y2="177" stroke="#b8924a" stroke-width="2"/>
+<circle cx="496.9" cy="172" r="5.5" fill="#b8924a"/>
+<text x="496.9" y="162" font-size="11" fill="#1c2b1e" text-anchor="middle">70.4 ± 1.9</text>
+<text x="10" y="216" font-size="13" fill="#1c2b1e">SH0ES (Riess), 2022</text><text x="10" y="231" font-size="11" fill="#5b6b5e">Cepheids and supernovae</text>
+<line x1="546.2" y1="218" x2="610.2" y2="218" stroke="#c5364a" stroke-width="2.5"/>
+<line x1="546.2" y1="213" x2="546.2" y2="223" stroke="#c5364a" stroke-width="2"/><line x1="610.2" y1="213" x2="610.2" y2="223" stroke="#c5364a" stroke-width="2"/>
+<circle cx="578.2" cy="218" r="5.5" fill="#c5364a"/>
+<text x="578.2" y="208" font-size="11" fill="#1c2b1e" text-anchor="middle">73.04 ± 1.04</text>
+<text x="10" y="262" font-size="13" fill="#1c2b1e">H0DN, 2026</text><text x="10" y="277" font-size="11" fill="#5b6b5e">network of local distances</text>
+<line x1="567.4" y1="264" x2="617.2" y2="264" stroke="#c5364a" stroke-width="2.5"/>
+<line x1="567.4" y1="259" x2="567.4" y2="269" stroke="#c5364a" stroke-width="2"/><line x1="617.2" y1="259" x2="617.2" y2="269" stroke="#c5364a" stroke-width="2"/>
+<circle cx="592.3" cy="264" r="5.5" fill="#c5364a"/>
+<text x="592.3" y="254" font-size="11" fill="#1c2b1e" text-anchor="middle">73.5 ± 0.81</text>
+<line x1="300" y1="296" x2="700" y2="296" stroke="#1c2b1e"/>
+<line x1="300.0" y1="296" x2="300.0" y2="301" stroke="#1c2b1e"/><text x="300.0" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">64</text>
+<line x1="361.5" y1="296" x2="361.5" y2="301" stroke="#1c2b1e"/><text x="361.5" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">66</text>
+<line x1="423.1" y1="296" x2="423.1" y2="301" stroke="#1c2b1e"/><text x="423.1" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">68</text>
+<line x1="484.6" y1="296" x2="484.6" y2="301" stroke="#1c2b1e"/><text x="484.6" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">70</text>
+<line x1="546.2" y1="296" x2="546.2" y2="301" stroke="#1c2b1e"/><text x="546.2" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">72</text>
+<line x1="607.7" y1="296" x2="607.7" y2="301" stroke="#1c2b1e"/><text x="607.7" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">74</text>
+<line x1="669.2" y1="296" x2="669.2" y2="301" stroke="#1c2b1e"/><text x="669.2" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">76</text>
+<text x="500" y="330" font-size="11" text-anchor="middle" fill="#3d4a3f">H₀, km/s per megaparsec</text>
+</svg></div>
+      <div class="ar-cap">Green: from the early universe within ΛCDM · red: from the distance ladder · yellow: from red giants and carbon stars, independently of Cepheids · bars are errors (1σ)</div>
+    </div>
+    <p>Seven sigma is no longer a statistical fluke. So the error is either in one of the methods or in the model itself. The first long seemed more likely: the distance ladder has many rungs, and systematic errors are possible on each. The main suspicion fell on Cepheids in distant galaxies, whose light blends with that of neighbouring stars. In 2023–2024 the James Webb telescope, which sees more sharply than Hubble in the infrared, rechecked these Cepheids and confirmed the earlier measurements.</p>
+    <p>But the picture is not entirely clear-cut. Wendy Freedman’s group, which calibrates supernovae not with Cepheids but with the brightest red giants and special carbon stars, gets about 70, between the two camps and in agreement with both within the error. Independent methods that need no ladder, such as time delays between the images of gravitationally lensed quasars or gravitational waves from neutron star mergers, so far either lean towards higher values or are too imprecise to settle the dispute.</p>
+    <p>If the error is not in the measurements, then something is missing from the model. There are hundreds of proposals: “early dark energy”, which appeared briefly before recombination and shortened the sound horizon; extra light particles; a change in the mass of the electron in the early universe; the idea that we live inside a huge void of reduced density. The trouble is that almost every solution that fixes H₀ spoils agreement with something else; in particular, the ACT data of 2025 did not support the most popular versions of early dark energy. As of the end of 2026 there is no convincing solution.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-desi">
+  <div style="max-width:880px;">
+    <div class="section-num">Part III · Open questions · 2024–2026</div>
+    <div class="disc-meta">is the cosmological constant constant?</div>
+    <h2>Is <em>dark energy</em> changing?</h2>
+    <p>In the ΛCDM model dark energy is strictly constant: its density varies neither in space nor in time. Cosmologists describe this by the number w, the ratio of pressure to energy density. For a cosmological constant w = −1 always. If dark energy is some slowly varying field, w can differ from −1 and change with time.</p>
+    <p>The DESI spectroscopic survey on the Mayall telescope in Arizona, the largest three-dimensional map of the universe with tens of millions of galaxies and quasars, set out to test this. From BAO in different epochs it reconstructs the history of expansion over the last 11 billion years. In April 2024 the first data gave an unexpected hint: dark energy, it seems, is not constant. In March 2025 the second data release (DR2) strengthened the signal. If dark energy is described by two numbers, the present value of w and the rate of its change, the data prefer a version in which dark energy was stronger in the past and is now weakening.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">How strong DESI’s hint of changing dark energy is</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">DESI + CMB<small>only BAO and the microwave background</small></div><div class="ar-row-b"><div class="ar-fill" style="width:62%;background:#b8924a"></div></div><div class="ar-row-v">3.1σ</div></div>
+        <div class="ar-row"><div class="ar-row-l">+ Pantheon+ supernovae<small>the most conservative catalogue</small></div><div class="ar-row-b"><div class="ar-fill" style="width:56%;background:#b8924a"></div></div><div class="ar-row-v">2.8σ</div></div>
+        <div class="ar-row"><div class="ar-row-l">+ Union3 supernovae</div><div class="ar-row-b"><div class="ar-fill" style="width:76%;background:#c5364a"></div></div><div class="ar-row-v">3.8σ</div></div>
+        <div class="ar-row"><div class="ar-row-l">+ DES supernovae (5 years)<small>3.2σ after recalibration</small></div><div class="ar-row-b"><div class="ar-fill" style="width:84%;background:#c5364a"></div></div><div class="ar-row-v">4.2σ</div></div>
+        <div class="ar-row"><div class="ar-row-l">Discovery threshold<small>as accepted in physics</small></div><div class="ar-row-b"><div class="ar-fill" style="width:100%;background:#3d5240"></div></div><div class="ar-row-v">5σ</div></div>
+      </div>
+      <div class="ar-cap">Significance of the preference for changing dark energy over a constant Λ · from DESI DR2 (2025) combined with the microwave background and three supernova catalogues · σ is a standard deviation; in physics 3σ is called “evidence” and 5σ a “discovery”</div>
+    </div>
+    <p>The conclusion calls for caution, and DESI’s own authors show it. The significance depends strongly on which supernova catalogue is added: from 2.8 to 4.2 sigma. Independent groups have shown that a noticeable part of the signal may come from nearby supernovae in one of the catalogues, and without them the preference weakens. At the end of 2025 the DES team refined the calibration of its catalogue, and the strongest signal fell from 4.2 to 3.2 sigma; after revision the other two catalogues give 3.2 and 3.4. A Bayesian analysis, which takes into account that the new model is more flexible, gives about three sigma. No combination yet reaches the discovery threshold. The answer will come from the next DESI releases and from the Euclid and Rubin Observatory surveys.</p>
+    <p>If the signal is confirmed, it will be the biggest change in cosmology since 1998. It would mean that dark energy is not a property of the vacuum but something dynamic, and that the distant future of the universe may differ from eternal accelerated expansion. One more subtlety is linked to this question: if dark energy is taken to be constant, DESI data together with the microwave background leave an upper limit of about 0.064 eV for the sum of the neutrino masses, almost touching the minimum of about 0.059 eV required by observations of neutrino oscillations. Two fields of physics have come so close to each other that the slightest shift could turn agreement into contradiction.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-jwst">
+  <div style="max-width:880px;">
+    <div class="section-num">Part III · Open questions</div>
+    <div class="disc-meta">early galaxies and other mismatches</div>
+    <h2>Webb and <em>small puzzles</em></h2>
+    <p>The James Webb Space Telescope, at work since 2022, sees galaxies whose light has been stretched 15 times by expansion. The record holder at the end of 2026 is the galaxy MoM-z14 with a redshift of 14.44: we see it as it was 280 million years after the beginning. The very first images showed that there were more bright and massive galaxies in the first half billion years than models of galaxy formation expected. This set off a wave of headlines about a “crisis” and even “the end of the Big Bang”.</p>
+    <p>The reality is more modest. The ΛCDM model determines how many dark matter halos of a given mass should exist in each epoch. So far no reliably confirmed galaxy breaks this limit. What is surprising is something else: stars in these halos seem to have been born more efficiently and in more violent bursts than calculations assumed, and that is a question for the astrophysics of galaxies, not for the cosmological model. On spectroscopic checking some of the early “too massive” candidates turned out to be further away or closer than thought, or brighter because of active black holes and not stars.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">The model’s mismatches and how serious they are</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Problem</th><th>What it is about</th><th>How serious</th></tr>
+        <tr><td>The Hubble tension</td><td>H₀ from the early universe ≈ 67–68.5, from the distance ladder ≈ 73</td><td style="color:#c5364a">serious: about 5–7σ</td></tr>
+        <tr><td>Changing dark energy</td><td>DESI prefers w different from −1</td><td style="color:#b8924a">a hint: about 3σ, depends on the data</td></tr>
+        <tr><td>Early galaxies</td><td>more bright galaxies at z &gt; 10 than expected</td><td style="color:#b8924a">a question for galaxy physics; ΛCDM not violated so far</td></tr>
+        <tr><td>The lithium problem</td><td>old stars contain about 3 times less lithium-7 than nucleosynthesis gives</td><td style="color:#b8924a">long-standing; probably stellar physics, but not proven</td></tr>
+        <tr><td>Neutrino mass</td><td>the cosmological limit almost touches the minimum from laboratory data</td><td style="color:#b8924a">to be watched: could become a tension</td></tr>
+        <tr><td>The S₈ tension</td><td>according to weak lensing, structure seemed a few percent less “clumpy” than the microwave background implies</td><td style="color:#4a7c59">has eased: new data (KiDS, 2025) agree with the microwave background</td></tr>
+        <tr><td>Small scales</td><td>cusps at the centres of dwarf galaxies, “missing satellites”</td><td style="color:#4a7c59">largely resolved by taking ordinary matter into account and by the discovery of faint dwarfs</td></tr>
+        <tr><td>Anomalies of the microwave background</td><td>the “cold spot”, the weak signal on the very largest scales</td><td style="color:#4a7c59">2–3σ, picked out in hindsight; probably chance</td></tr>
+      </table></div>
+      <div class="ar-cap">Assessments as of the end of 2026 · σ shows how unlikely the discrepancy is if both the data and the model are right; 5σ is a chance of less than one in a million</div>
+    </div>
+    <p>It is important to understand how this list works. No mismatch refutes the basic picture: expansion, a hot beginning, the microwave background, nucleosynthesis, the growth of structure from ripples. It is the details that are in question: whether dark energy is constant, whether some ingredient of the early universe has been missed, whether we understand the physics of star formation correctly. This is not the “crisis in cosmology” news stories are fond of but the normal state of a living science: the model is accurate enough for its deviations to have become measurable.</p>
+    <p class="hist-back"><a href="#map">↑ To the map</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="myths">
+  <div style="max-width:880px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">what is often said wrongly about the model</div>
+    <h2>Eight <em>misconceptions</em> about cosmology</h2>
+    <div class="ar-panel">
+      <div class="ar-sub">The myth and how it really is</div>
+      <div class="ar-grid ar-g2">
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">“The Big Bang was an explosion at one point”</div><div class="ar-card-d">There is no centre and no emptiness for anything to fly out into. All of space expanded at once, and every point of it was part of a hot dense medium.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">“The visible universe is a ball with a radius of 13.8 bn light years”</div><div class="ar-card-d">While the light was travelling, its sources moved away. The radius of the observable universe today is about 46.5 bn light years.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">“Nothing can recede faster than light”</div><div class="ar-card-d">The speed-of-light limit applies to motion through space. The distance to galaxies further than ~14.5 bn light years is growing faster than light.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">“Everything expands, and so do we”</div><div class="ar-card-d">Bound systems such as atoms, planets, galaxies and our Local Group do not expand. Only the distances between unbound groups of galaxies grow.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">“The Big Bang theory explains where the universe came from”</div><div class="ar-card-d">It describes evolution from a hot dense phase onwards. About what was “before”, and whether there was any before, the model says nothing.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">“Webb has disproved the Big Bang”</div><div class="ar-card-d">Early galaxies raise questions about how fast stars were born. Expansion, the microwave background and nucleosynthesis have not gone anywhere.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">“Dark matter and dark energy are the same thing”</div><div class="ar-card-d">They are opposites. Dark matter attracts and gathers matter into galaxies. Dark energy pushes apart and speeds up the expansion.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">“Cosmology is untestable: you can’t put the universe in a laboratory”</div><div class="ar-card-d">The model made risky predictions, the microwave background, its spectrum, the acoustic peaks, polarisation, BAO, the share of helium, and they came true. The steady-state universe lost on tests like these.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="ecology">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">what ecology has to do with it</div>
+    <h2>Cosmology and <em>the ecological view</em></h2>
+    <p>A model of the universe seems infinitely remote from ecology. In fact it answers several questions that bear directly on our relationship with the Earth.</p>
+    <p><strong>We are literally made of this history.</strong> Hydrogen nuclei, protons, formed in the first microseconds of the universe’s existence. Hydrogen makes up about a tenth of the mass of the human body and is part of every molecule of water. So the oldest part of us is three times older than the Sun and the Earth. The oxygen in that same water molecule, the carbon in every cell and the calcium in our bones were forged in stars that lived and died before the solar system appeared. The iron in our blood is largely a legacy of exploded white dwarfs, the same type Ia supernovae that revealed the acceleration. The cycles of matter that ecologists discuss on scales of years and centuries continue a cycle that began billions of years ago.</p>
+    <p><strong>There is no spare planet, and that follows from the scales.</strong> The nearest star is 4.2 light years away. Voyager 1, the fastest object leaving the solar system, would take about 75,000 years to cover that distance. More than six thousand exoplanets have been found, but for none of them has it been shown that one could live there. Cosmology gives a sober sense of space: the Earth is not a launch pad but the only home in any foreseeable future.</p>
+    <p><strong>The view from outside changed attitudes to the Earth.</strong> The “Earthrise” photograph, taken by the crew of Apollo 8 on 24 December 1968, and the “Blue Marble” of Apollo 17 in 1972 became icons of the environmental movement; the first Earth Day was held in 1970. In 1990, at Carl Sagan’s request, Voyager 1 photographed the Earth from about six billion kilometres away as a “pale blue dot” smaller than a pixel. The writer Frank White gave the name “overview effect” to what many astronauts describe after a flight: a keen sense of the planet’s fragility and unity.</p>
+    <p><strong>Consensus is agreement between independent lines of evidence.</strong> Cosmology gives the clearest example of how scientific knowledge works. The model rests not on authority and not on a single experiment but on the fact that the microwave background, supernovae, the distribution of galaxies and the composition of old stars, measured by different methods, point to the same thing. Knowledge about the climate works the same way: the growth of CO₂ (<a href="essay-keeling-curve.html">the Keeling Curve</a>), the isotopic composition of carbon, satellite measurements and ice cores are different lines converging in one picture. And just as in cosmology, unresolved questions of detail do not cancel the reliability of the foundation. More on this in the essay <a href="essay-truth-and-climate.html">“Truth is the main question of ecology”</a>.</p>
+    <p><strong>We live in a lucky window for observation.</strong> Accelerated expansion is gradually carrying distant galaxies beyond the horizon. In a hundred to a hundred and fifty billion years all galaxies outside our Local Group, by then merged into one, will have gone beyond the horizon, and later the microwave background too will be stretched until it cannot be detected. Astronomers of a hypothetical civilisation of that time will see only their own galaxy and emptiness around it, with nothing to measure the recession of galaxies by. Like Einstein in 1917 they will decide that the universe is static, and they will be right by all the data available to them. This is a cosmic version of the <a href="term-shifting-baseline.html">shifting baseline</a>: what can be known depends on when you look. We are lucky to live in an age when the history of the universe is still visible. The history of the Earth is in a similar position: many traces, glaciers, ancient forests, species, are vanishing faster than we can read them.</p>
+    <p><strong>Scale without cynicism.</strong> The Sun will become a red giant in about five billion years, and the Earth will become uninhabitable earlier, in about a billion years, because of the slow growth of the Sun’s luminosity. Against such a background it is easy to decide that nothing humanity does matters. But cosmology says the opposite: in 13.8 billion years, we are the only known place where matter examines itself and can decide something. That thought, of humans as a geological and perhaps cosmic force, is the subject of the essay <a href="essay-vernadsky.html">on Vernadsky</a>.</p>
+  </div>
+</section>
+
+<section class="content-section" id="honest">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">criticism of the subject</div>
+    <h2>An honest <em>look</em></h2>
+    <p><strong>An accurate model is not the same as an understood one.</strong> ΛCDM describes superbly but explains poorly. Of its contents, 95% are labelled with the words “dark matter” and “dark energy”, which in essence mean “something that behaves like this”. The model’s parameters have been measured to within a percent, but why they are what they are is unknown. It is more honest to call this very good phenomenology than a final theory.</p>
+    <p><strong>The comparison with epicycles is not empty, but it is not right either.</strong> Critics say that dark matter and dark energy are modern versions of Ptolemy’s epicycles: invisible additions to save the model. The difference is that these additions predicted things not yet seen, acoustic peaks, BAO, lensing by clusters, and the predictions came true. Epicycles could not do that. But the caution itself is justified: if dark matter is never found in any detector, the question of modifying gravity will return.</p>
+    <p><strong>Inflation and the multiverse are on the edge of the testable.</strong> Inflation has made predictions that came true, but it is a family of models able to adjust to almost any data. The multiverse, which follows from many of its versions, may turn out to be untestable in principle. When it is written about as a scientific fact, that is an exaggeration.</p>
+    <p><strong>Crisis headlines and their opposite.</strong> News that “cosmology is in crisis” or that “Webb has disproved the Big Bang” distorts the picture as much as the confidence that “everything has long been known”. The Hubble tension is real and serious, but it does not touch the basic picture of a hot expanding universe. The BICEP2 story showed that large teams make mistakes too, and that scientific checking works in the end. A good practice that has become standard in cosmology is “blind” analysis: the DESI, KiDS and other teams process data with the figures hidden and reveal them only once all procedures have been checked, so as not to bend the result towards expectations.</p>
+    <p><strong>The figures in this article will go out of date.</strong> The values of the parameters and the significance of the tensions are given as of the end of 2026. The next DESI releases and the Euclid and Rubin Observatory surveys may noticeably change the section on open questions. If that happens, the text will be updated and the changes noted in the <a href="../corrections.html" hreflang="ru">corrections log</a>.</p>
+    <p><strong>On priority.</strong> The article contains many Soviet names: Friedmann, Gamow, Zeldovich, Sunyaev, Starobinsky, Linde, Mukhanov. This is not patriotic levelling: their contribution is recognised by science worldwide, and many of these works are classics. But it should not be overrated either: most discoveries were made in parallel in several countries, and arguments about who was first usually tell us less than how the ideas were tested.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="outro">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <h2>Conclusion: <em>six numbers and ninety-five percent unknown</em></h2>
+    <p>In a little over a hundred years cosmology has travelled from an equation that Einstein “fixed” so that the world would stand still to a model that calculates from six numbers the age of the universe, its make-up and the pattern of spots on the microwave sky. The path was not straight. Friedmann went unnoticed, Lemaître went untranslated, Zwicky was not believed, Alpher and Herman’s prediction was forgotten, and the microwave background was found by accident while pigeons were being cleaned out of an antenna. What proved decisive each time was not arguments about world views but risky predictions that could be tested and that came true.</p>
+    <p>Today the ΛCDM model is one of the most precise and best-tested constructions in science and at the same time an honest admission of ignorance: most of the world in it is labelled with the word “dark”. The Hubble tension and DESI’s hints of changing dark energy may turn out to be measurement errors, or they may be the first cracks through which a deeper theory can be seen. In any case this is not the end of the story but its most interesting chapter.</p>
+    <p>For the ecological view two things are worth taking from this story. The first is scale: we live on the only known inhabited planet, made of matter from the first minutes and from long-dead stars, and we have no other. The second is method: knowledge that can be relied on comes from the agreement of independent evidence and from a willingness to examine openly whatever does not add up.</p>
+    <p style="margin-top:2rem;">Read also: <a href="essay-ten-discoveries.html">Ten discoveries that widened the world: from the moons of Jupiter to accelerating expansion</a> · <a href="essay-kosmologicheskaya-kartina-mira.html">How the cosmological picture of the world has changed</a> · <a href="essay-nauchnaya-kartina-mira.html">How the scientific picture of the world has changed</a> · <a href="essay-vernadsky.html">Vernadsky: thought as a geological force</a> · <a href="essay-keeling-curve.html">The Keeling Curve: how we saw that the air is changing</a> · <a href="essay-truth-and-climate.html">Truth is the main question of ecology</a> · <a href="essay-knowledge-web.html">The web of knowledge</a></p>
+    <div class="sources">
+      <div class="src-title"><small>Sources</small>What the text is based on</div>
+      <ol class="src-list" id="src">
+        <li>Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. Astronomy &amp; Astrophysics, 641, A6.</li>
+        <li><span class="src-a">Einstein A.</span> (1917). Kosmologische Betrachtungen zur allgemeinen Relativitätstheorie. Sitzungsberichte der Preußischen Akademie der Wissenschaften; de Sitter W. (1917). MNRAS, 78, 3.</li>
+        <li><span class="src-a">Friedmann A.</span> (1922). Über die Krümmung des Raumes. Zeitschrift für Physik, 10, 377; (1924) Zeitschrift für Physik, 21, 326; Friedmann A. A. The World as Space and Time (1923, in Russian).</li>
+        <li><span class="src-a">Lemaître G.</span> (1927). Annales de la Société Scientifique de Bruxelles, A47, 49; (1931) The beginning of the world from the point of view of quantum theory. Nature, 127, 706.</li>
+        <li><span class="src-a">Leavitt H., Pickering E.</span> (1912). Harvard College Observatory Circular, 173; Hubble E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. PNAS, 15, 168; IAU Resolution B4 (2018).</li>
+        <li><span class="src-a">Alpher R., Bethe H., Gamow G.</span> (1948). The origin of chemical elements. Physical Review, 73, 803; Alpher R., Herman R. (1948). Nature, 162, 774.</li>
+        <li><span class="src-a">Bondi H., Gold T.</span> (1948). MNRAS, 108, 252; Hoyle F. (1948). MNRAS, 108, 372; Burbidge E. M., Burbidge G., Fowler W., Hoyle F. (1957). Reviews of Modern Physics, 29, 547.</li>
+        <li><span class="src-a">Penzias A., Wilson R.</span> (1965). ApJ, 142, 419; Dicke R. et al. (1965). ApJ, 142, 414; Doroshkevich A. G., Novikov I. D. (1964). Doklady Akademii Nauk SSSR, 154, 809 (in Russian).</li>
+        <li><span class="src-a">Mather J. et al.</span> (1990). ApJ, 354, L37; Smoot G. et al. (1992). ApJ, 396, L1; Strukov I. et al. (1992). MNRAS, 258, 37P; Fixsen D. (2009). ApJ, 707, 916.</li>
+        <li><span class="src-a">Zwicky F.</span> (1933). Helvetica Physica Acta, 6, 110; Rubin V., Ford W. K., Thonnard N. (1980). ApJ, 238, 471; Einasto J., Kaasik A., Saar E. (1974). Nature, 250, 309; Ostriker J., Peebles P. J. E. (1973). ApJ, 186, 467; Clowe D. et al. (2006). ApJ, 648, L109.</li>
+        <li><span class="src-a">Zeldovich Ya. B.</span> (1970). Astronomy &amp; Astrophysics, 5, 84; Sunyaev R., Zeldovich Ya. (1970). Astrophysics and Space Science, 7, 3; Peebles P. J. E., Yu J. (1970). ApJ, 162, 815; Blumenthal G. et al. (1984). Nature, 311, 517.</li>
+        <li><span class="src-a">de Lapparent V., Geller M., Huchra J.</span> (1986). ApJ, 302, L1; Springel V. et al. (2005). Nature, 435, 629; Eisenstein D. et al. (2005). ApJ, 633, 560; Cole S. et al. (2005). MNRAS, 362, 505.</li>
+        <li><span class="src-a">Starobinsky A.</span> (1980). Physics Letters B, 91, 99; Guth A. (1981). Physical Review D, 23, 347; Linde A. (1982). Physics Letters B, 108, 389; Albrecht A., Steinhardt P. (1982). PRL, 48, 1220; Mukhanov V., Chibisov G. (1981). JETP Letters, 33, 549 (Russian edition).</li>
+        <li>BICEP2/Keck and Planck Collaborations (2015). PRL, 114, 101301; BICEP/Keck Collaboration (2021). PRL, 127, 151301.</li>
+        <li><span class="src-a">Riess A. et al.</span> (1998). AJ, 116, 1009; Perlmutter S. et al. (1999). ApJ, 517, 565; Phillips M. (1993). ApJ, 413, L105; Weinberg S. (1989). The cosmological constant problem. Reviews of Modern Physics, 61, 1.</li>
+        <li><span class="src-a">Macquart J.-P. et al.</span> (2020). A census of baryons in the Universe from localized fast radio bursts. Nature, 581, 391.</li>
+        <li><span class="src-a">Louis T. et al.</span> / ACT Collaboration (2025). The Atacama Cosmology Telescope: DR6 power spectra, likelihoods and ΛCDM parameters. arXiv:2503.14452; Camphuis E. et al. / SPT-3G (2025). arXiv:2506.20707.</li>
+        <li><span class="src-a">Riess A. et al.</span> (2022). ApJ Letters, 934, L7; Freedman W. et al. (2025). Status report on the Chicago-Carnegie Hubble Program. ApJ; H0DN Collaboration (2026). The Local Distance Network: a community consensus report on the measurement of the Hubble constant at ~1% precision. Astronomy &amp; Astrophysics, 708, A166.</li>
+        <li>DESI Collaboration (2025). DESI DR2 Results II: Measurements of baryon acoustic oscillations and cosmological constraints. arXiv:2503.14738.</li>
+        <li><span class="src-a">Naidu R. et al.</span> (2025). A cosmic miracle: a remarkably luminous galaxy at z = 14.44 confirmed with JWST. Open Journal of Astrophysics (2026).</li>
+        <li><span class="src-a">Krauss L., Scherrer R.</span> (2007). The return of a static universe and the end of cosmology. General Relativity and Gravitation, 39, 1545.</li>
+        <li><span class="src-a">Kragh H.</span> Cosmology and Controversy: The Historical Development of Two Theories of the Universe (1996); Peebles P. J. E. Cosmology's Century (2020); Nobel Committee for Physics materials for 1978, 2006, 2011 and 2019.</li>
+      </ol>
+<p class="src-all"><a href="bibliography.html">All the sources of this site are in the bibliography</a></p>
+    </div>
+    <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
+      — the EcoConsciousness editors, Science section
+    </div>
+  </div>
+</section>
+
+<style>
+.hist-nav a.ar-card{text-decoration:none;color:inherit;display:block;position:relative;transition:background .2s,transform .2s;}
+.hist-nav a.ar-card:hover{background:var(--warm);transform:translateY(-2px);}
+.hist-nav a.ar-card:focus-visible{outline:2px solid var(--moss);outline-offset:2px;}
+.hist-go{display:block;margin-top:.6rem;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);}
+.hist-back{margin-top:1.6rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;}
+.hist-back a{color:var(--moss);text-decoration:none;}
+.hist-back a:hover{text-decoration:underline;}
+section[id^="s-"],#myths,#ecology,#honest,#outro,#context{scroll-margin-top:5rem;}
+#map{scroll-margin-top:4rem;}
+.ar-grid>*{min-width:0;}
+.soc-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin:0 0 1.2rem;font-size:.74rem;color:var(--ink-light);}
+.soc-legend i{display:inline-block;width:12px;height:12px;margin-right:.4rem;vertical-align:-1px;}
+#map .ar-card-n{font-size:1.35rem;}
+#s-timeline .ar-months{grid-template-columns:repeat(4,1fr);}
+@media(max-width:860px){#s-timeline .ar-months{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:700px){.hist-nav.ar-grid{grid-template-columns:1fr 1fr;}.hist-nav .ar-card-d{display:none;}.hist-nav .ar-card-n{font-size:1.05rem;}.hist-nav .ar-card-h{font-size:.95rem;}.hist-nav .hist-go{margin-top:.35rem;}#s-precision .ar-table,#s-jwst .ar-table{min-width:560px;}}
+</style>
+
+<style>
+.ar-panel{background:var(--warm);border:1px solid rgba(74,124,89,.18);padding:1.6rem 1.4rem 1.1rem;margin:1.8rem 0;}
+.ar-sub{font-family:'Jost',sans-serif;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1rem;text-align:center;}
+.ar-cap{font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.08em;color:var(--sage-text,#6b8a70);text-align:center;margin-top:.9rem;line-height:1.6;}
+.ar-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.ar-list{list-style:none;padding:0;margin:1.2rem 0;}
+.ar-list li{padding:.7rem 0 .7rem 1.1rem;border-left:2px solid var(--fern);margin-bottom:.6rem;line-height:1.75;}
+.ar-rows{display:flex;flex-direction:column;gap:.65rem;}
+.ar-row{display:grid;grid-template-columns:200px 1fr 84px;align-items:center;gap:.9rem;}
+.ar-row-l{font-size:.85rem;color:var(--ink);line-height:1.35;}
+.ar-row-l small{display:block;color:var(--ink-light);font-size:.72rem;}
+.ar-row-b{background:rgba(74,124,89,.08);height:24px;border-radius:2px;overflow:hidden;}
+.ar-fill{height:100%;}
+.ar-row-v{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);text-align:right;}
+.ar-grid{display:grid;gap:.6rem;}
+.ar-g2{grid-template-columns:repeat(2,1fr);}.ar-g3{grid-template-columns:repeat(3,1fr);}.ar-g4{grid-template-columns:repeat(4,1fr);}
+.ar-card{background:var(--paper);border:1px solid rgba(74,124,89,.22);border-top:4px solid var(--c,#6ea87e);padding:.85rem .95rem;}
+.ar-card-n{font-family:'Cormorant Garamond',serif;font-size:1.7rem;line-height:1;color:var(--c,#4a7c59);}
+.ar-card-h{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin:.25rem 0 .3rem;line-height:1.25;}
+.ar-card-d{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card ul{margin:.2rem 0 0;padding-left:1.05rem;font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card li{margin-bottom:.25rem;}
+.ar-dark{background:#4a7c59;border-color:#4a7c59;}
+.ar-dark .ar-card-n{color:#d3e6d0;}.ar-dark .ar-card-h{color:#faf6ef;}.ar-dark .ar-card-d,.ar-dark ul{color:rgba(250,246,239,.85);}
+.ar-warn{background:#f3e5dc;border-color:rgba(122,79,46,.3);--c:#7a4f2e;}
+.ar-table{width:100%;border-collapse:collapse;font-size:.8rem;line-height:1.45;min-width:620px;}
+.ar-table th{font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);text-align:left;padding:.5rem .6rem;border-bottom:1px solid rgba(74,124,89,.3);font-weight:500;}
+.ar-table td{padding:.55rem .6rem;border-bottom:1px solid rgba(74,124,89,.12);color:var(--ink-light);vertical-align:top;}
+.ar-table td:first-child{color:var(--ink);font-weight:500;}
+.ar-table th,.ar-table td{overflow-wrap:normal;word-break:normal;}
+.ar-stack{display:flex;height:46px;border-radius:3px;overflow:hidden;font-family:'Jost',sans-serif;font-size:.74rem;color:#faf6ef;}
+.ar-stack>div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 .25rem;}
+.ar-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin-top:.7rem;font-size:.74rem;color:var(--ink-light);}
+.ar-legend span{display:inline-flex;align-items:center;gap:.4rem;}
+.ar-legend i{display:inline-block;width:12px;height:12px;}
+.ar-check{margin:0;padding-left:1.4rem;}
+.ar-check li{margin-bottom:.6rem;line-height:1.6;font-size:.9rem;color:var(--ink-light);}
+.ar-check b{color:var(--ink);font-weight:500;}
+.ar-months{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;}
+.ar-m{background:var(--paper);border:1px solid rgba(74,124,89,.2);border-top:4px solid var(--c,#6ea87e);padding:.6rem .65rem;font-size:.72rem;line-height:1.45;color:var(--ink-light);}
+.ar-m b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:500;color:var(--ink);margin-bottom:.15rem;}
+.ar-h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem;color:var(--ink);}
+@media(max-width:860px){ .ar-g4{grid-template-columns:repeat(2,1fr);} .ar-g3{grid-template-columns:repeat(2,1fr);} .ar-months{grid-template-columns:repeat(3,1fr);} }
+@media(max-width:700px){
+  .ar-scroll svg{min-width:620px;}
+  .ar-row{grid-template-columns:1fr 76px;}
+  .ar-row-l{grid-column:1 / -1;}
+  .ar-g2,.ar-g3,.ar-g4{grid-template-columns:1fr;}
+  .ar-months{grid-template-columns:repeat(2,1fr);}
+  .ar-stack{font-size:.62rem;}
+}
+</style>
+
+<section class="related"><div class="related-inner"><div class="related-label">Read on</div><div class="related-grid"><a href="essay-kropotkin.html" class="related-card"><img class="card-thumb" src="../assets/img/kropotkin-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">Kropotkin in Siberia: what he looked for and did not find</div></a><a href="essay-biomimicry.html" class="related-card"><img class="card-thumb" src="../assets/img/biomimicry-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">Biomimicry: how nature solves problems that we have only posed</div></a><a href="term-shifting-baseline.html" class="related-card"><img class="card-thumb" src="../assets/img/shifting-baseline-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Concept</div><div class="related-card-title">Shifting baseline</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Texts</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">The Aral and the Zone</a><a href="place-curonian.html" class="gf-nav-link">The Curonian Spit</a><a href="place-kola.html" class="gf-nav-link">Monchegorsk and Nikel</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadsky</a><a href="essay-nauchnaya-kartina-mira.html" class="gf-nav-link">How the scientific picture of the world changed</a><a href="essay-kosmologicheskaya-kartina-mira.html" class="gf-nav-link">How the cosmological picture of the world changed</a><a href="essay-ten-discoveries.html" class="gf-nav-link">Ten discoveries that widened the world</a><a href="essay-standard-cosmology.html" class="gf-nav-link">The standard cosmological model</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin in Siberia</a><a href="essay-biomimicry.html" class="gf-nav-link">Biomimicry</a><a href="term-shifting-baseline.html" class="gf-nav-link">Shifting baseline</a><a href="essay-place-based.html" class="gf-nav-link">Gary Snyder’s six questions</a><a href="essay-crisis-of-education.html" class="gf-nav-link">A crisis of education</a><a href="essay-knowledge-web.html" class="gf-nav-link">The web of knowledge</a><a href="term-hyperobject.html" class="gf-nav-link">Hyperobject</a><a href="term-conviviality.html" class="gf-nav-link">Conviviality</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgia</a><a href="essay-eco-anxiety.html" class="gf-nav-link">What happens to us</a><a href="essay-climate-anxiety-symptom.html" class="gf-nav-link">Climate anxiety: illness or good sense?</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Eco-anxiety in children</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Truth and ecology</a><a href="essay-consciousness-evolution.html" class="gf-nav-link">The evolution of consciousness</a><a href="essay-psychology-history.html" class="gf-nav-link">The history of psychology</a><a href="essay-psychology-basics.html" class="gf-nav-link">Foundations of psychology</a><a href="essay-sociology-basics.html" class="gf-nav-link">Foundations of sociology</a><a href="essay-network-states.html" class="gf-nav-link">Network states</a><a href="essay-doughnut.html" class="gf-nav-link">Doughnut economics</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Where the dirt went</a><a href="essay-critical-minerals.html" class="gf-nav-link">Lithium and cobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Carbon markets</a><a href="term-commons.html" class="gf-nav-link">The commons</a><a href="essay-community-power.html" class="gf-nav-link">Nobody saves the planet alone</a><a href="essay-demarchy.html" class="gf-nav-link">Demarchy: decisions by lot</a><a href="essay-commons.html" class="gf-nav-link">Between state and market</a><a href="essay-community-survives.html" class="gf-nav-link">What a community needs</a><a href="essay-moneyless-year.html" class="gf-nav-link">A year without money</a><a href="essay-greenwashing.html" class="gf-nav-link">Greenwashing</a><a href="essay-right-to-repair.html" class="gf-nav-link">The right to repair</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">A dispute about decoupling</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Raworth and the official</a><a href="essay-carbon-offsets.html" class="gf-nav-link">An honest offset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument or signboard</a><a href="revisions.html" class="gf-nav-link">What did not hold up</a><a href="revision-limits.html" class="gf-nav-link">The Limits to Growth</a><a href="revision-ehrlich.html" class="gf-nav-link">Paul Ehrlich’s Population Bomb</a><a href="revision-nuclear.html" class="gf-nav-link">The anti-nuclear movement</a><a href="revision-organic.html" class="gf-nav-link">Can organic farming feed the world?</a><a href="number-15.html" class="gf-nav-link">One and a half degrees</a><a href="number-third.html" class="gf-nav-link">A third of all food</a><a href="essay-tech-history.html" class="gf-nav-link">Technology, our second nature</a><a href="thing-tomato.html" class="gf-nav-link">Biography of a winter tomato</a><a href="thing-battery.html" class="gf-nav-link">Biography of an AA battery</a><a href="thing-server.html" class="gf-nav-link">Biography of a server rack</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biography of a jacket</a><a href="essay-building-technologies.html" class="gf-nav-link">What to build from and how</a><a href="essay-van-boat.html" class="gf-nav-link">Van and boat</a><a href="essay-alternative-building.html" class="gf-nav-link">Six ways to build a house differently</a><a href="essay-stone.html" class="gf-nav-link">Natural stone</a><a href="number-embodied.html" class="gf-nav-link">The embodied energy of a house</a><a href="essay-small-house.html" class="gf-nav-link">The small house</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">A tiny house on wheels</a><a href="essay-yurt.html" class="gf-nav-link">The yurt</a><a href="essay-clay-earth.html" class="gf-nav-link">Clay and earth</a><a href="essay-wood-clt.html" class="gf-nav-link">Wood and CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Morning light</a><a href="essay-rammed-earth.html" class="gf-nav-link">Rammed earth</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modular house</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame house</a><a href="essay-passive-design.html" class="gf-nav-link">Passive design</a><a href="essay-cob.html" class="gf-nav-link">Cob</a><a href="essay-straw-bale.html" class="gf-nav-link">Straw bales</a><a href="essay-design-climate.html" class="gf-nav-link">Designing for the climate</a><a href="essay-passive-heating.html" class="gf-nav-link">Passive heating</a><a href="essay-greenhouse-home.html" class="gf-nav-link">Greenhouse house</a><a href="essay-passive-cooling.html" class="gf-nav-link">Passive cooling</a><a href="essay-hempcrete.html" class="gf-nav-link">Hempcrete</a><a href="essay-earth-shelter.html" class="gf-nav-link">Earth-sheltered house</a><a href="essay-earthship.html" class="gf-nav-link">Earthship</a><a href="essay-vernacular.html" class="gf-nav-link">Vernacular architecture</a><a href="essay-eco-technologies.html" class="gf-nav-link">Eco-technologies</a><a href="essay-renewable-energy.html" class="gf-nav-link">Home renewable energy</a><a href="essay-rooftop-solar.html" class="gf-nav-link">Solar panels on the roof</a><a href="essay-hot-water.html" class="gf-nav-link">Hot water</a><a href="essay-rainwater.html" class="gf-nav-link">Rainwater</a><a href="essay-water-saving.html" class="gf-nav-link">Saving water</a><a href="essay-water-wise-garden.html" class="gf-nav-link">A garden without extra water</a><a href="essay-construction-waste.html" class="gf-nav-link">Building without rubbish</a><a href="essay-reclaimed.html" class="gf-nav-link">Reused materials</a><a href="essay-heritage-buildings.html" class="gf-nav-link">The greenest building</a><a href="essay-keeling-curve.html" class="gf-nav-link">The Keeling Curve</a><a href="essay-carbon-cycle.html" class="gf-nav-link">The carbon cycle</a><a href="essay-emissions-map.html" class="gf-nav-link">The map of emissions</a><a href="essay-clean-electricity.html" class="gf-nav-link">Clean electricity</a><a href="essay-diet-carbon.html" class="gf-nav-link">The footprint of a plate</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtual water</a><a href="essay-bread.html" class="gf-nav-link">Bread</a><a href="essay-flight-carbon.html" class="gf-nav-link">The plane in the room</a><a href="essay-slow-life.html" class="gf-nav-link">Slower does not mean lazier</a><a href="essay-slow-travel.html" class="gf-nav-link">Thirty days in one place</a><a href="essay-leave-no-trace.html" class="gf-nav-link">A holiday without a trace</a><a href="essay-carbon-budget.html" class="gf-nav-link">A personal carbon budget</a><a href="essay-seasonal-food.html" class="gf-nav-link">Food of season and place</a><a href="essay-trees-air.html" class="gf-nav-link">A tree made of air</a><a href="essay-trees-carbon.html" class="gf-nav-link">Trees: a living pump</a><a href="essay-mycorrhiza.html" class="gf-nav-link">How a forest works</a><a href="essay-forest-activism.html" class="gf-nav-link">Forest activism</a><a href="essay-outdoor-school.html" class="gf-nav-link">A school under the open sky</a><a href="essay-eco-trail.html" class="gf-nav-link">An ecological trail by the school</a><a href="essay-planetary-health.html" class="gf-nav-link">Human health and the planet</a><a href="essay-heat-health.html" class="gf-nav-link">Heat and health</a><a href="essay-clean-air.html" class="gf-nav-link">The air we breathe</a><a href="essay-forest-medicine.html" class="gf-nav-link">The forest as medicine</a><a href="essay-sponge-city.html" class="gf-nav-link">The city that drinks the rain</a><a href="essay-living-soil.html" class="gf-nav-link">Soil is alive</a><a href="essay-compost-return.html" class="gf-nav-link">The arrow back</a><a href="essay-apartment-compost.html" class="gf-nav-link">Compost in a flat</a><a href="essay-dacha-compost.html" class="gf-nav-link">Compost at the country house</a><a href="glossary.html" class="gf-nav-link">Glossary</a><a href="method.html" class="gf-nav-link">How these texts are made</a><a href="lab-hyperobject-room.html" class="gf-nav-link">A hyperobject in one room</a><a href="lab-illich-benyus.html" class="gf-nav-link">Illich and Benyus</a><a href="lab-illich-social.html" class="gf-nav-link">Illich and the developer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">The aletheia of plastic</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Heidegger and the mall builder</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton versus Raworth</a><a href="lab-15min-city.html" class="gf-nav-link">A day in a 15-minute city</a><a href="lab-bateson-gpt.html" class="gf-nav-link">Bateson versus ChatGPT</a><a href="lab-benyus-engineer.html" class="gf-nav-link">Benyus and the oil engineer</a><a href="paths.html" class="gf-nav-link">Reading trails</a><a href="thinkers.html" class="gf-nav-link">Index of names</a><a href="places.html" class="gf-nav-link">Map of places</a><a href="calc.html" class="gf-nav-link">Calculators</a><a href="map-ecology.html" class="gf-nav-link">Map of ecological thought</a><a href="map-philosophy.html" class="gf-nav-link">Map of philosophical disputes</a><a href="map-social.html" class="gf-nav-link">Map of sociology and psychology</a><a href="map-growth.html" class="gf-nav-link">The growth dispute</a><a href="map-energy.html" class="gf-nav-link">The energy dispute</a><a href="bibliography.html" class="gf-nav-link">Bibliography</a></div></div>
+      <div><div class="gf-col-title">Navigation</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Home</a>
+        <a href="about.html" class="gf-nav-link">About</a>
+        <a href="search.html" class="gf-nav-link">Search</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EcoConsciousness</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

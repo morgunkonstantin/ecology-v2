@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-tech-history.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technology is our second nature. And our first trouble — EcoConsciousness</title>
+  <meta name="description" content="The history of technology and its ecological footprint, from fire to artificial intelligence. Mumford, Haber–Bosch, the Great Acceleration, the Jevons paradox, Illich.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-tech-history.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-tech-history.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Technology is our second nature. And our first trouble">
+  <meta property="og:description" content="The history of technology and its ecological footprint, from fire to artificial intelligence. Mumford, Haber–Bosch, the Great Acceleration, the Jevons paradox, Illich.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/tech-history-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A woman looks out over a valley where a road leads from a campfire and a plough past a water mill and factories to wind turbines, solar panels and a green city.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.essay-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:2rem;}
+.essay-meta{display:flex;gap:3rem;padding:1.4rem 0;border-top:1px solid rgba(74,124,89,.18);border-bottom:1px solid rgba(74,124,89,.18);flex-wrap:wrap;}
+.essay-meta-item{font-size:.78rem;color:var(--ink-light);}
+.essay-meta-item strong{display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.3rem;}
+.essay>p{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.75;color:var(--ink);margin-bottom:1.8rem;}
+.essay>p:first-of-type::first-letter{font-size:4.6rem;font-weight:400;line-height:.85;float:left;margin:.25rem .6rem 0 0;color:var(--moss);font-family:'Cormorant Garamond',serif;}
+.essay h2 small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--clay);font-weight:400;margin-bottom:.7rem;}
+.essay blockquote p{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;color:var(--ink-light);line-height:1.5;margin-bottom:.6rem!important;}
+.essay blockquote cite{font-family:'Jost',sans-serif;font-style:normal;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);}
+.sb::before,.sb::after{content:'';flex:1;max-width:100px;height:1px;background:rgba(74,124,89,.25);}
+.idea{margin:3rem 0;padding:2.2rem 2.5rem 2.2rem 3rem;background:var(--cream);border-left:3px solid var(--moss);position:relative;}
+.idea::before{content:'Idea';position:absolute;top:-.7rem;left:2.2rem;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);background:var(--paper);padding:0 .6rem;}
+.idea p{font-family:'Cormorant Garamond',serif!important;font-size:1.15rem!important;font-style:italic;color:var(--ink)!important;line-height:1.55!important;margin:0!important;}
+.interlude small{font-family:'Jost',sans-serif;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);display:block;margin-bottom:1rem;}
+.interlude p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.7;color:rgba(211,230,208,.78);margin-bottom:1.3rem;}
+.numbers-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.num-card{background:var(--cream);padding:1.4rem 1.1rem;text-align:center;}
+.num-card .n-big{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.num-card .n-lbl{font-size:.74rem;line-height:1.5;color:var(--ink-light);}
+.timeline-mini{margin:2.5rem 0;border-left:2px solid var(--fern);padding-left:1.8rem;}
+.tm-row{margin-bottom:1.3rem;position:relative;}
+.tm-row:last-child{margin-bottom:0;}
+.tm-row::before{content:'';position:absolute;left:-2.1rem;top:.4rem;width:7px;height:7px;border-radius:50%;background:var(--moss);}
+.tm-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.25rem;}
+.tm-event{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);line-height:1.4;}
+.tm-event em{font-style:italic;color:var(--moss);}
+.sig{margin-top:5rem;padding-top:3rem;border-top:1px solid rgba(74,124,89,.18);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;}
+.sig-a{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink-light);font-style:italic;}
+.sig-m{font-size:.74rem;letter-spacing:.1em;color:var(--sage);text-transform:uppercase;}
+.rel{background:var(--cream);padding:4rem;border-top:1px solid rgba(74,124,89,.15);}
+.rel-in{max-width:1100px;margin:0 auto;}
+.rel-label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.15);}
+.rel-card{background:var(--cream);padding:1.6rem;text-decoration:none;transition:background .25s;}
+.rel-kind{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.5rem;}
+.reading-bar{position:fixed;top:0;left:0;height:2px;background:var(--moss);z-index:400;width:0%;transition:width .1s linear;}
+@media(max-width:720px){ .essay-hero,.essay,.rel{padding-left:1.5rem;padding-right:1.5rem;} .interlude{margin-left:-1.5rem;margin-right:-1.5rem;padding-left:1.5rem;padding-right:1.5rem;} .rel-grid{grid-template-columns:1fr;} .essay-meta{flex-direction:column;gap:1rem;} .numbers-row{grid-template-columns:1fr 1fr;} }
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Technology is our second nature. And our first trouble","headline":"Technology is our second nature. And our first trouble","description":"The history of technology and its ecological footprint, from fire to artificial intelligence. Mumford, Haber–Bosch, the Great Acceleration, the Jevons paradox, Illich.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/tech-history-og.jpg","author":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-tech-history.html","inLanguage":"ru"},"datePublished":"2026-10-06","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Technology is our second nature. And our first trouble","item":"https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="search.html">Search</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../essay-tech-history.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="essay-tech-history.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/essay-tech-history.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+    <a href="search.html" class="g-ov-simple-link">Search</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">Technology is our second nature. And our first trouble</span></nav>
+
+<div class="reading-bar" id="rb"></div>
+
+<figure class="hero-cover hero-cover--essay" style="--cover-x-mobile:10%;">
+  <img src="../assets/img/tech-history-hero-2000.webp"
+       srcset="../assets/img/tech-history-hero-1200.webp 1200w, ../assets/img/tech-history-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="A woman looks out over a valley where a road leads from a campfire and a plough past a water mill and factories to wind turbines, solar panels and a green city.">
+</figure>
+
+<section class="essay-hero">
+  <div class="essay-tag">Essay · Technologies</div>
+  <h1>Technology:<br><em>our second nature.</em><br>And our first trouble</h1>
+  <div class="essay-meta">
+    <div class="essay-meta-item"><strong>Section</strong>Technologies</div>
+    <div class="essay-meta-item"><strong>Type</strong>Historical essay</div>
+    <div class="essay-meta-item"><strong>Topics</strong>Mumford · Haber–Bosch · The Jevons paradox · Illich · Biomimicry</div>
+    <div class="essay-meta-item"><strong>Time</strong>≈ 20 min</div>
+  </div>
+</section>
+
+<article class="essay">
+
+  <p>In 2023 scientists described a strange find. At Nyayanga in Kenya they had found stone tools between 2.6 and 3 million years old, the bones of hippos butchered with them, and beside them two teeth of Paranthropus, an extinct relative that was not our ancestor. Who made the tools is unknown: perhaps an early human, and perhaps not a human at all. Technology turned out to be older than our species. It was not born in us; we were born in it.</p>
+
+  <p>This turns the usual picture upside down. We generally imagine technology as a tool that a human being creates and applies. But in a deeper sense the reverse is true: technology shapes the human being. Our brain adapted to fire, cooking, language, tools. Our anatomy is the result of millions of years of coevolution with what we make. Technology is not the opposite of nature. It is the continuation of nature by other means. It is our <em class="t">second nature</em>, inseparable from the first.</p>
+
+  <p>And that is exactly why the ecological crisis cannot be solved by “the right technology”: technology itself is the force that brought us to this crisis. This is not a call to give technology up; in principle it cannot be given up, it is part of what we are. It is a call to understand its history and learn to think about it differently. What follows is an attempt to tell that history from one particular angle: what technology has done to the biosphere over its long, strange life of many thousands of years.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Part I</small>What technology is <em>and what it is not</em></h2>
+
+  <p>When we say “technology”, an image of hardware comes to mind: a smartphone, a car, a server room. That is the everyday meaning of the word, and it narrows the notion radically. In the classical definition, technology is any organised way of changing the world. Fire is a technology. The wheel is a technology. Crop rotation is a technology. Money is a technology too. So, by the way, is language. All these phenomena share a structure: they enlarge human capabilities by transforming something in the world.</p>
+
+  <p>In his fundamental work “Technics and Civilization” of 1934 Lewis Mumford taught us to look beyond machines. In that spirit it is useful to distinguish two things. There is technique: particular methods and tools. And there is technology: a system of thinking, a way of organising society, a manner of perceiving the world cast in material. When we say “industrial technology”, we mean not only machines and factories but the whole complex: working time by the clock, the division of labour, cities as machines, the human being as a resource. Technology is not machines. It is a way of thinking that machines make visible.</p>
+
+  <blockquote>
+    <p>“The clock, not the steam-engine, is the key-machine of the modern industrial age”</p>
+    <cite>Lewis Mumford, “Technics and Civilization”, 1934</cite>
+  </blockquote>
+
+  <p>The clock, according to Mumford, set the rhythm, the measurability and the separation of human beings from natural time. Twenty years later, in “The Question Concerning Technology” (1953), Martin Heidegger sharpened this thought to the point of radicalism. Modern technology, he wrote, turns the world into <em class="t">standing reserve</em>, Bestand. A forest ceases to be a forest and becomes “timber” or a “logging stock”. A river becomes hydroelectric potential. Land becomes building area or farmland. Even the human being becomes “human resources”. This shift lies not in technology as such but in the way of seeing the world that technology imposes.</p>
+
+  <p>The same thought was developed independently by the French philosopher Jacques Ellul in the book “The Technological Society” (1954). His central term is <em class="t">La Technique</em>, the “technical system”. It is not a sum of machines but the very logic of searching for the most efficient method, regardless of aims, values and context. La Technique does not depend on whether you have a democracy or a dictatorship, capitalism or socialism. Everywhere it works in the same way, optimises the same thing, rebuilds society by the same method.</p>
+
+  <div class="idea"><p>Technology is never neutral. Every technology has a built-in view of the world, even the simplest. A hammer turns everything into a nail. A calculator turns any task into numbers. AI turns any task into pattern recognition.</p></div>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Part II</small>From fire to the plough: <em>the first great inversion</em></h2>
+
+  <p>The first technology to change our species as a biological organism was fire. Archaeological data indicate that the controlled use of fire began about a million years ago, already with Homo erectus. Several hundred thousand years later fire had become a universal part of human life. And its consequences proved greater than we are used to thinking.</p>
+
+  <p>In the book “Catching Fire” the anthropologist Richard Wrangham proposed an influential though disputed hypothesis: <em class="t">cooked food</em> allowed our ancestors to spend less energy on digestion and direct the energy released to the development of the brain. Modern humans are not physically adapted to a raw diet; without fire we could not be what we are. Fire is not “an improvement in the quality of life”, it is part of our biology.</p>
+
+  <p>Besides, fire radically widened our range. Before it was mastered, people lived mainly in warm lands. With fire they settled firmly in temperate and cold latitudes and made their way into northern Europe and Siberia. Fire literally created most of the modern geography of humanity. And the first large changes to landscapes, the burning of savannah for hunting, are also linked with fire and began tens of thousands of years ago.</p>
+
+  <p>But the real inversion came later, about 10,000–12,000 years ago, at the close of the last ice age. It happened independently in several regions, thousands of years apart: in the Middle East (the Fertile Crescent), in China (rice in the Yangtze valley), in Mesoamerica (maize), in New Guinea (taro and yams). People began deliberately to grow plants and domesticate animals. This was the <em class="t">agrarian revolution</em>.</p>
+
+  <div class="timeline-mini">
+    <div class="tm-row"><div class="tm-era">~1 million years ago</div><div class="tm-event">Controlled <em>fire</em>: Homo erectus in Africa. Biology rebuilt around cooking.</div></div>
+    <div class="tm-row"><div class="tm-era">~50,000 years ago</div><div class="tm-event">The first large-scale burning of <em>savannahs</em>: deliberate change of the landscape.</div></div>
+    <div class="tm-row"><div class="tm-era">~12,000 years ago</div><div class="tm-event">The agrarian revolution: <em>several centres</em>, independently. Permanent settlements.</div></div>
+    <div class="tm-row"><div class="tm-era">~5,000 years ago</div><div class="tm-event">Metallurgy: copper, bronze, later iron. <em>Cities and states.</em></div></div>
+    <div class="tm-row"><div class="tm-era">~4,000 years ago</div><div class="tm-event">Salinisation and erosion in Mesopotamia: <em>one of the first ecological crises</em> of farming.</div></div>
+  </div>
+
+  <p>The agrarian revolution changed everything. Surpluses appeared, and with them social stratification, the state, armies, taxes, slavery, hierarchies. Before farming, hunter-gatherers worked, by well-known though disputed estimates, 3–5 hours a day and were probably healthier than the early farmers. But farming made it possible to feed many times more people from the same area, and so it won not as “the best way of life” but as the way that supports large populations. Since then demography has set the rules.</p>
+
+  <p>The ecological footprint became noticeable already in the first agriculture. In a thousand years of intensive farming the civilisations of Mesopotamia, Sumer, Akkad, Babylon, exhausted their lands. Irrigation systems led to a rise in groundwater and the salinisation of soils. Erosion ate away the arable layer faster than it could recover. By the archaeologists’ classic estimate, by 1700 BC yields in southern Mesopotamia had more than halved, and the centre of civilisation moved north. How far salt itself was to blame, historians still dispute. This is one of the first ecological disasters connected with technology, and it was local.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Part III</small>Coal and steam: <em>the moment of rupture</em></h2>
+
+  <p>For ten thousand years after the agrarian revolution the world changed slowly. Technologies accumulated, mills, sailing ships, metallurgy, Gutenberg’s printing press of 1440, but the pace of change was comparable with the length of a human life. A son saw the same world as his father. Only in the eighteenth century did something new happen.</p>
+
+  <p>In 1769 the Scottish engineer James Watt patented an improved steam engine. The steam engine itself had been known since the end of the seventeenth century but was inefficient. Watt made it pay. Coal, which had been used for heating houses, turned into a source of work: engines could be placed anywhere, regardless of rivers and water wheels. This changed the geography of industry and made mass mechanisation possible.</p>
+
+  <p>Over the next fifty years England went through the most radical transformation that any single society had ever gone through in so short a time. Weaving mills, ironworks, railways, coal mines. The rural population poured into the cities. A new class appeared, the factory workers. Forms of social organisation arose that had never been seen before, and forms of social suffering that had never been seen before either. All this was brilliantly described by Engels in “The Condition of the Working Class in England” of 1845 and by dozens of other chroniclers.</p>
+
+  <p>From the ecological point of view, the following happened. Before 1800 the concentration of CO₂ in the atmosphere was stable at about 280 ppm, the same as for thousands of years before. Then it began to rise. Slowly at first: by 1900 it had reached 296 ppm. That is sixteen units more in a century. Today the concentration is almost 430 ppm and rising by 2–3 ppm a year. The curve grows ever steeper.</p>
+
+  <blockquote>
+    <p>The industrial revolution was not only a revolution of machines. It was a revolution in the relations of human beings with time, space, energy and their own labour</p>
+    <cite>A thought shared by historians of the period, in our paraphrase</cite>
+  </blockquote>
+
+  <p>Besides coal, the most important component of the industrial revolution was <em class="t">fossil time</em>. Coal is preserved solar energy of the Carboniferous period, about 300 million years ago. Burning it within decades, we release energy that the planet accumulated over tens of millions of years. It is a one-way loan from geological history, and it is structurally limited by the volume of that history.</p>
+
+  <p>A remark is needed here. The industrial revolution is often described purely as an evil, but that is a simplification. Over two hundred years, thanks to it, child mortality in Europe has fallen from 30% to 0.4%. Average life expectancy has risen from 35 to 80 years. Hunger has become a rare exception instead of the norm. Literacy has become universal. These are all real achievements, and to deny them is dishonest. The industrial revolution gave humanity possibilities that no generation had had before. The price of those possibilities is what we are now trying to understand and pay.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Part IV</small>The age of acceleration: <em>1950, the breaking point</em></h2>
+
+  <p>If you look at graphs of practically any indicator of human activity, population, energy consumption, fertiliser use, metal mining, plastic production, CO₂ concentration, methane emissions, loss of biodiversity, they all show the same strange shape. A long flat curve over thousands of years. And a sharp, almost vertical rise from about 1950.</p>
+
+  <p>Researchers of the International Geosphere-Biosphere Programme (IGBP) called this phenomenon the <em class="t">Great Acceleration</em>. It is not a metaphor, it is a statistical fact. The same trajectory is observed in 24 key indicators of human activity and ecological impact. Something happened around 1950 that changed the quality of humanity’s relations with the biosphere.</p>
+
+  <div class="numbers-row">
+    <div class="num-card"><div class="n-big">×3</div><div class="n-lbl">population since 1950 (2.5 → 8 billion)</div></div>
+    <div class="num-card"><div class="n-big">×6</div><div class="n-lbl">world energy consumption</div></div>
+    <div class="num-card"><div class="n-big">×9</div><div class="n-lbl">use of nitrogen fertilisers (since 1961)</div></div>
+    <div class="num-card"><div class="n-big">×200</div><div class="n-lbl">plastic production since 1950</div></div>
+  </div>
+
+  <p>At the foundation of the Great Acceleration lie several key technologies without which it would have been impossible. In first place is the Haber–Bosch process (1909, industrial from 1913). The German chemists Fritz Haber and Carl Bosch developed a way of synthesising ammonia from atmospheric nitrogen. Before that, nitrogen fertilisers were obtained from bird guano on the islands of Peru and from Chilean saltpetre, both limited resources. Afterwards they became almost inexhaustible. This helped to raise cereal yields several times over and to feed the population explosion of the twentieth century.</p>
+
+  <p>But the Haber–Bosch process has a dark side. It consumes about 1–2% of the world’s energy, more than many individual countries. Producing one tonne of ammonia takes 30–40 GJ of energy, usually from natural gas. And above all, about half of all the synthetic nitrogen that reaches the soil is not taken up by plants. It goes into groundwater, rivers and the ocean, and disrupts the planetary nitrogen cycle. This is one of the <em class="t"><a class="term" href="glossary.html#planetarnye-granicy">planetary boundaries</a></em> that we have already considerably exceeded.</p>
+
+  <p>The second component is the Green Revolution of the 1950s–1970s, linked with the name of Norman Borlaug. It was a programme for intensifying agriculture: high-yielding varieties of wheat and rice, synthetic fertilisers, pesticides, irrigation, mechanisation. It is often credited with saving more than a billion people from hunger, although no exact count is possible. Borlaug received the Nobel Peace Prize in 1970. Without the Green Revolution the modern world would be impossible.</p>
+
+  <p>But the Green Revolution has its price too. It made farming dependent on inputs from outside: fertilisers, pesticides, diesel fuel, patented seeds. Local varieties adapted to regional conditions have largely disappeared, replaced by a few “universal” hybrids. The biodiversity of agriculture has collapsed. Soil degradation has become widespread. And paradoxically, despite the gigantic growth of production, about 670 million people went hungry in 2024: there is far more food, but not always where it is needed most.</p>
+
+  <p>To the list of technologies of the Great Acceleration should be added nuclear energy (1942), penicillin and mass antibiotics (1940s), the mass production of plastic (after 1950), the car as a mass phenomenon (1950s in Europe), household electronics, container shipping (1956, Malcolm McLean), computers. Each of these technologies made a revolution in its own way. Each brought enormous benefits. And each made its contribution to the ecological footprint that we are now trying to rethink.</p>
+
+  <div class="interlude">
+    <div class="interlude-in">
+      <small>The notion of the Anthropocene</small>
+      <h3>We live in an epoch that geologists discussed for fifteen years and officially did not recognise</h3>
+      <p>In 2000 the Dutch chemist and Nobel laureate Paul Crutzen proposed the term <em style="color:var(--fern);">Anthropocene</em>, an epoch in which human activity has become the leading geological force. For many years a special working group of geologists discussed which point should count as its beginning.</p>
+      <p>One of the candidates was 16 July 1945, the moment of the first nuclear test, Trinity, in New Mexico. From that moment an isotopic trace is found in sedimentary rocks all over the world, the trace of radioactive particles from nuclear tests. It will last for millions of years. By it, future geologists will be able to recognise our time.</p>
+      <p>In the end the working group chose the beginning of the 1950s, the time of the Great Acceleration. But in March 2024 the commission on the Quaternary period rejected the proposal: human influence began much earlier and cannot be reduced to a single date. Officially we still live in the Holocene. But the idea of technology as a geological force has stayed, and remains one of the most radical formulations of our situation.</p>
+    </div>
+  </div>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Part V</small>The invisible revolution: <em>digital infrastructure</em></h2>
+
+  <p>Unlike the industrial revolution, the digital one is often described as “immaterial”. Email instead of a paper letter, a video call instead of a business trip, a download instead of the delivery of a physical disc: it seems that we are moving to a “light” economy that leaves no trace. That is an illusion. Digital infrastructure is one of the most resource-intensive systems humanity has ever built. It is just that its appetite for resources is hidden from the user’s eyes.</p>
+
+  <p>Take a single smartphone. It contains about 60 different chemical elements, roughly half the periodic table. Among them are rare-earth metals (neodymium, dysprosium, terbium, for speakers and magnets), cobalt (for the battery), indium and gallium (for the screen), tantalum (for capacitors), lithium (for the battery). Many of these metals are mined in conditions of ecological and social disaster: cobalt in the Democratic Republic of the Congo, tin in Indonesia, lithium in Chile and Argentina. Producing one smartphone is associated with about 70 kg of CO₂ emissions and dozens of other ecological traces.</p>
+
+  <p>Data centres, the invisible foundation of the whole digital world, consume about 1–2% of the world’s electricity, and the share is growing. One large data centre can consume as much as 100,000 households. Cooling them takes an enormous amount of water: in 2023 data centres in the USA spent about 66 billion litres on it, and, together with the water for the power stations that feed them, many times more. These resources are invisible to the end user, for whom “sending a file to the cloud” is simply the press of a button.</p>
+
+  <p>Training one large language model of the early 2020s cost, by different estimates, from 25 to 550 tonnes of CO₂ emissions: much depends on what powers the data centre. The upper figure is roughly 120 cars over a year of use. And that is only the training of one model. The daily use (inference) of such a model by millions of people creates a load that may well exceed the training. The artificial intelligence boom of the 2020s has put data centres among the largest new consumers of electricity; against this background big technology companies have suddenly begun to invest in nuclear power.</p>
+
+  <div class="numbers-row">
+    <div class="num-card"><div class="n-big">60</div><div class="n-lbl">elements of the periodic table in one smartphone</div></div>
+    <div class="num-card"><div class="n-big">~70 kg</div><div class="n-lbl">of CO₂ emissions to produce one phone</div></div>
+    <div class="num-card"><div class="n-big">1–2%</div><div class="n-lbl">of the world’s electricity: data centres</div></div>
+    <div class="num-card"><div class="n-big">×5</div><div class="n-lbl">how many times faster electronic waste is growing than its documented recycling</div></div>
+  </div>
+
+  <p>And there is one more, especially heavy side of the digital age: electronic waste. It is the fastest-growing waste stream in the world, and it is growing five times faster than its documented recycling. In 2022, 62 million tonnes of electronics were thrown away; that is about one and a half million 40-tonne lorries, which, lined up, would stretch around the equator. Only about 22% of this waste is officially recycled. The fate of the rest is not properly recorded: dumps, burning, export to countries in Africa and Asia, where children extract copper from wires over toxic fires.</p>
+
+  <p>The digital revolution differs from earlier ones in that its ecological footprint has mostly been moved to where the user does not see it. The mines are in Africa. The assembly plants are in South-East Asia. The data centres are in special industrial zones. The electronic waste is in Africa again. In the lofts and cafés of developed countries, where users work at light laptops, all of it seems immaterial. That is the main trick of modern technology: it has learned to hide its price.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Part VI</small>The Jevons paradox: <em>why efficiency does not save us</em></h2>
+
+  <p>In 1865 the British economist William Stanley Jevons wrote the book “The Coal Question”, in which he asked a strange question. Watt’s steam engines were several times more efficient than their predecessors, that is, they needed less coal per unit of work. It was logical to expect that Britain would consume less coal. But the opposite was happening: as efficiency grew, so did the total consumption of coal. Jevons asked himself why.</p>
+
+  <p>His explanation proved brilliant and disturbing. When a technology becomes more efficient, using it becomes cheaper. So it becomes economically worthwhile for a larger number of uses. More steam engines appear, in more fields, in greater volumes. The total consumption of the resource grows even though each separate engine becomes more economical. This phenomenon is now called the <em class="t">Jevons paradox</em>, or the rebound effect.</p>
+
+  <blockquote>
+    <p>“It is wholly a confusion of ideas to suppose that the economical use of fuel is equivalent to a diminished consumption. The very contrary is the truth”</p>
+    <cite>William Stanley Jevons, “The Coal Question”, 1865</cite>
+  </blockquote>
+
+  <p>This paradox runs through the whole history of technology. LEDs use 5–10 times less electricity than incandescent bulbs. With their mass adoption, the world’s electricity consumption for lighting should have dropped sharply. But over the last decade it has stayed at about the same level: LEDs are cheap, floor area is growing, and people light streets, parks, billboards and landscape design as they never did before. The brightness of cities is increasing.</p>
+
+  <p>Efficient engines → more cars and more kilometres. Efficient houses → people live in bigger houses. Efficient aviation → more flights. Efficient computers → more computing on consumer devices and in data centres. Each separate technology has become more economical, and the total consumption of everything it takes part in has grown.</p>
+
+  <p>A fundamental conclusion follows: <em class="t">efficiency alone does not solve the ecological problem</em>. It is part of the solution but not enough. To really reduce the total impact, we must either limit overall consumption (by political, economic or cultural means) or radically change the architecture of the system: move to fundamentally different models in which the rebound effect does not work.</p>
+
+  <div class="idea"><p>No technology will “solve the ecological crisis” while the logic of endless growth and growing consumption remains. This is not a technical problem but a systemic one.</p></div>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Part VII</small>A different paradigm: <em>convivial tools</em></h2>
+
+  <p>In 1973 the Austrian-American philosopher Ivan Illich wrote a short and uncomfortable book, “<a class="term" href="glossary.html#konvivialnost">Tools for Conviviality</a>”. Its main idea: technologies come in two types. <em class="t">Convivial</em> ones strengthen human capabilities while remaining under human control. And <em class="t">manipulative</em> ones replace human beings and subordinate them.</p>
+
+  <p>Illich gives a simple example. The bicycle is a convivial tool. It strengthens the natural human ability to move about without taking it away. A bicycle can be understood, mended and used by oneself. It does not require a huge supporting infrastructure: a special road, a separate service industry, a system of insurance. The bicycle is an extension of the human being.</p>
+
+  <p>The car is a manipulative tool. It does not “strengthen” the ability to walk but replaces it. It requires a huge infrastructure: roads, petrol stations, repair shops, insurance companies, traffic rules, car parks, a whole industry. It atrophies what it was meant to improve: people who own a car stop walking and lose their health. It shapes cities to suit itself, turning them into systems of access by car. The machine does not serve the human being; the human being serves the machine, maintaining it, paying for it, rebuilding life around it.</p>
+
+  <blockquote>
+    <p>A convivial society is one in which everyone can use tools while being as little as possible under the control of others</p>
+    <cite>Ivan Illich’s idea in our paraphrase</cite>
+  </blockquote>
+
+  <p>Illich was not against technology; he was against a particular variety of it, the one that, as it takes on great scale and complexity, ceases to be under the control of the individual and the community. His criterion is how far a tool preserves the autonomy of its user. That criterion is strikingly relevant today, in the age of algorithms, AI and platforms.</p>
+
+  <p>Other thinkers were working in a similar direction alongside Illich. In the book “Small Is Beautiful” (1973) Ernst Schumacher proposed the concept of <em class="t">appropriate technology</em>: technology on the scale of the community, understandable to the user, using local resources. In the book “<a class="term" href="glossary.html#biomimikriya">Biomimicry</a>” (1997) Janine Benyus proposed learning from nature, copying not its forms but its principles of organisation. Not to fell a forest to make paper but to copy the cellular structure of wood and reproduce it from renewable biomaterials.</p>
+
+  <p>The alternative paradigm of technology does not call for primitivism or a rejection of modernity. It offers a different criterion of choice. Not “what is more efficient”. Not “what is more innovative”. But <em class="t">what is in proportion to human beings and to nature at the same time</em>. What strengthens our abilities without destroying our surroundings. What can be understood, repaired, passed on. What does not demand sacrifices from people we do not see.</p>
+
+  <p>Much of this paradigm already works. The open source movement is a convivial alternative to proprietary software. Small solar installations on roofs are a convivial alternative to huge power stations. Local repair cafés, started in Amsterdam in 2009, now operate in dozens of countries. Biomimetic materials made of mycelium are leaving the laboratories for commercial production. This is not a utopia; it is already reality, only still a marginal one.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Part VIII</small>Conclusion: <em>which technologies we need</em></h2>
+
+  <p>The history of technology is a history of changing the world on an ever larger scale at an ever greater speed. Each revolution increased the possibilities of humanity and, at the same time, its ecological footprint. We have come the way from mastering fire to managing the planetary biosphere in a million years, and the overwhelming majority of these changes happened in the last two hundred, the most dramatic of them in the last seventy.</p>
+
+  <p>We are now at a point where this footprint is beginning to destroy the very planetary foundation on which technology exists. This is not a contradiction; it is the natural consequence of the trajectory. Technology is not neutral. Every technology reproduces the logic of its time and extends its influence. So the ecological crisis is not a failure of the system but its natural result.</p>
+
+  <p>Neither apocalyptic despair nor the naive faith that “a new miracle technology” will save us follows from this. Something else does: technology is so deeply interwoven with the whole arrangement of society that what needs changing is not separate tools but the very way of thinking about them. That is hard. It is slow. It gives no quick publicity effects and does not excite the markets. But there is no alternative.</p>
+
+  <p>Which technologies do we need? The ones that disappear. A language once mastered is invisible to its speaker. The bicycle is an outdated technology of the nineteenth century that remains one of the most efficient. The first passive house, built in Darmstadt in 1991, still spends less on heating than many “smart” buildings of the 2020s. Compost, a technology two thousand years old, is still one of the best ways of returning organic matter to the soil. The urban architecture of the fifteenth to eighteenth centuries, not optimised for the car, proves better suited to today’s climate crisis than modernist districts. Not everything new is best. Often the best is the old, properly understood.</p>
+
+  <p>The idea we would like to leave with the reader: technology is not a problem-solving tool separate from us. It is part of how we are. And so a change in our technologies is always a change in ourselves. We choose not “between technologies” but a type of society, a type of life, a type of relations with the world. Today this choice has become especially pressing, and especially interesting.</p>
+
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--moss);text-align:center;font-size:1.25rem;">The best technology is the one that makes itself unnecessary and leaves only life.</p>
+
+  <div class="sig">
+    <div class="sig-a">— the EcoConsciousness editors, Technologies section</div>
+    <div class="sig-m">Essay · October 2026</div>
+  </div>
+</article>
+
+
+<section class="related"><div class="related-inner"><div class="related-label">Read on</div><div class="related-grid"><a href="thing-tomato.html" class="related-card"><img class="card-thumb" src="../assets/img/tomato-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Biography of a thing</div><div class="related-card-title">Biography of a winter tomato</div></a><a href="thing-battery.html" class="related-card"><img class="card-thumb" src="../assets/img/battery-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Biography of a thing</div><div class="related-card-title">Biography of an AA battery</div></a><a href="thing-server.html" class="related-card"><img class="card-thumb" src="../assets/img/server-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Biography of a thing</div><div class="related-card-title">Biography of a server rack</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Texts</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">The Aral and the Zone</a><a href="place-curonian.html" class="gf-nav-link">The Curonian Spit</a><a href="place-kola.html" class="gf-nav-link">Monchegorsk and Nikel</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadsky</a><a href="essay-nauchnaya-kartina-mira.html" class="gf-nav-link">How the scientific picture of the world changed</a><a href="essay-kosmologicheskaya-kartina-mira.html" class="gf-nav-link">How the cosmological picture of the world changed</a><a href="essay-ten-discoveries.html" class="gf-nav-link">Ten discoveries that widened the world</a><a href="essay-standard-cosmology.html" class="gf-nav-link">The standard cosmological model</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin in Siberia</a><a href="essay-biomimicry.html" class="gf-nav-link">Biomimicry</a><a href="term-shifting-baseline.html" class="gf-nav-link">Shifting baseline</a><a href="essay-place-based.html" class="gf-nav-link">Gary Snyder’s six questions</a><a href="essay-crisis-of-education.html" class="gf-nav-link">A crisis of education</a><a href="essay-knowledge-web.html" class="gf-nav-link">The web of knowledge</a><a href="term-hyperobject.html" class="gf-nav-link">Hyperobject</a><a href="term-conviviality.html" class="gf-nav-link">Conviviality</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgia</a><a href="essay-eco-anxiety.html" class="gf-nav-link">What happens to us</a><a href="essay-climate-anxiety-symptom.html" class="gf-nav-link">Climate anxiety: illness or good sense?</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Eco-anxiety in children</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Truth and ecology</a><a href="essay-consciousness-evolution.html" class="gf-nav-link">The evolution of consciousness</a><a href="essay-psychology-history.html" class="gf-nav-link">The history of psychology</a><a href="essay-psychology-basics.html" class="gf-nav-link">Foundations of psychology</a><a href="essay-sociology-basics.html" class="gf-nav-link">Foundations of sociology</a><a href="essay-network-states.html" class="gf-nav-link">Network states</a><a href="essay-doughnut.html" class="gf-nav-link">Doughnut economics</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Where the dirt went</a><a href="essay-critical-minerals.html" class="gf-nav-link">Lithium and cobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Carbon markets</a><a href="term-commons.html" class="gf-nav-link">The commons</a><a href="essay-community-power.html" class="gf-nav-link">Nobody saves the planet alone</a><a href="essay-demarchy.html" class="gf-nav-link">Demarchy: decisions by lot</a><a href="essay-commons.html" class="gf-nav-link">Between state and market</a><a href="essay-community-survives.html" class="gf-nav-link">What a community needs</a><a href="essay-moneyless-year.html" class="gf-nav-link">A year without money</a><a href="essay-greenwashing.html" class="gf-nav-link">Greenwashing</a><a href="essay-right-to-repair.html" class="gf-nav-link">The right to repair</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">A dispute about decoupling</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Raworth and the official</a><a href="essay-carbon-offsets.html" class="gf-nav-link">An honest offset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument or signboard</a><a href="revisions.html" class="gf-nav-link">What did not hold up</a><a href="revision-limits.html" class="gf-nav-link">The Limits to Growth</a><a href="revision-ehrlich.html" class="gf-nav-link">Paul Ehrlich’s Population Bomb</a><a href="revision-nuclear.html" class="gf-nav-link">The anti-nuclear movement</a><a href="revision-organic.html" class="gf-nav-link">Can organic farming feed the world?</a><a href="number-15.html" class="gf-nav-link">One and a half degrees</a><a href="number-third.html" class="gf-nav-link">A third of all food</a><a href="essay-tech-history.html" class="gf-nav-link">Technology, our second nature</a><a href="thing-tomato.html" class="gf-nav-link">Biography of a winter tomato</a><a href="thing-battery.html" class="gf-nav-link">Biography of an AA battery</a><a href="thing-server.html" class="gf-nav-link">Biography of a server rack</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biography of a jacket</a><a href="essay-building-technologies.html" class="gf-nav-link">What to build from and how</a><a href="essay-van-boat.html" class="gf-nav-link">Van and boat</a><a href="essay-alternative-building.html" class="gf-nav-link">Six ways to build a house differently</a><a href="essay-stone.html" class="gf-nav-link">Natural stone</a><a href="number-embodied.html" class="gf-nav-link">The embodied energy of a house</a><a href="essay-small-house.html" class="gf-nav-link">The small house</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">A tiny house on wheels</a><a href="essay-yurt.html" class="gf-nav-link">The yurt</a><a href="essay-clay-earth.html" class="gf-nav-link">Clay and earth</a><a href="essay-wood-clt.html" class="gf-nav-link">Wood and CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Morning light</a><a href="essay-rammed-earth.html" class="gf-nav-link">Rammed earth</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modular house</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame house</a><a href="essay-passive-design.html" class="gf-nav-link">Passive design</a><a href="essay-cob.html" class="gf-nav-link">Cob</a><a href="essay-straw-bale.html" class="gf-nav-link">Straw bales</a><a href="essay-design-climate.html" class="gf-nav-link">Designing for the climate</a><a href="essay-passive-heating.html" class="gf-nav-link">Passive heating</a><a href="essay-greenhouse-home.html" class="gf-nav-link">Greenhouse house</a><a href="essay-passive-cooling.html" class="gf-nav-link">Passive cooling</a><a href="essay-hempcrete.html" class="gf-nav-link">Hempcrete</a><a href="essay-earth-shelter.html" class="gf-nav-link">Earth-sheltered house</a><a href="essay-earthship.html" class="gf-nav-link">Earthship</a><a href="essay-vernacular.html" class="gf-nav-link">Vernacular architecture</a><a href="essay-eco-technologies.html" class="gf-nav-link">Eco-technologies</a><a href="essay-renewable-energy.html" class="gf-nav-link">Home renewable energy</a><a href="essay-rooftop-solar.html" class="gf-nav-link">Solar panels on the roof</a><a href="essay-hot-water.html" class="gf-nav-link">Hot water</a><a href="essay-rainwater.html" class="gf-nav-link">Rainwater</a><a href="essay-water-saving.html" class="gf-nav-link">Saving water</a><a href="essay-water-wise-garden.html" class="gf-nav-link">A garden without extra water</a><a href="essay-construction-waste.html" class="gf-nav-link">Building without rubbish</a><a href="essay-reclaimed.html" class="gf-nav-link">Reused materials</a><a href="essay-heritage-buildings.html" class="gf-nav-link">The greenest building</a><a href="essay-keeling-curve.html" class="gf-nav-link">The Keeling Curve</a><a href="essay-carbon-cycle.html" class="gf-nav-link">The carbon cycle</a><a href="essay-emissions-map.html" class="gf-nav-link">The map of emissions</a><a href="essay-clean-electricity.html" class="gf-nav-link">Clean electricity</a><a href="essay-diet-carbon.html" class="gf-nav-link">The footprint of a plate</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtual water</a><a href="essay-bread.html" class="gf-nav-link">Bread</a><a href="essay-flight-carbon.html" class="gf-nav-link">The plane in the room</a><a href="essay-slow-life.html" class="gf-nav-link">Slower does not mean lazier</a><a href="essay-slow-travel.html" class="gf-nav-link">Thirty days in one place</a><a href="essay-leave-no-trace.html" class="gf-nav-link">A holiday without a trace</a><a href="essay-carbon-budget.html" class="gf-nav-link">A personal carbon budget</a><a href="essay-seasonal-food.html" class="gf-nav-link">Food of season and place</a><a href="essay-trees-air.html" class="gf-nav-link">A tree made of air</a><a href="essay-trees-carbon.html" class="gf-nav-link">Trees: a living pump</a><a href="essay-mycorrhiza.html" class="gf-nav-link">How a forest works</a><a href="essay-forest-activism.html" class="gf-nav-link">Forest activism</a><a href="essay-outdoor-school.html" class="gf-nav-link">A school under the open sky</a><a href="essay-eco-trail.html" class="gf-nav-link">An ecological trail by the school</a><a href="essay-planetary-health.html" class="gf-nav-link">Human health and the planet</a><a href="essay-heat-health.html" class="gf-nav-link">Heat and health</a><a href="essay-clean-air.html" class="gf-nav-link">The air we breathe</a><a href="essay-forest-medicine.html" class="gf-nav-link">The forest as medicine</a><a href="essay-sponge-city.html" class="gf-nav-link">The city that drinks the rain</a><a href="essay-living-soil.html" class="gf-nav-link">Soil is alive</a><a href="essay-compost-return.html" class="gf-nav-link">The arrow back</a><a href="essay-apartment-compost.html" class="gf-nav-link">Compost in a flat</a><a href="essay-dacha-compost.html" class="gf-nav-link">Compost at the country house</a><a href="glossary.html" class="gf-nav-link">Glossary</a><a href="method.html" class="gf-nav-link">How these texts are made</a><a href="lab-hyperobject-room.html" class="gf-nav-link">A hyperobject in one room</a><a href="lab-illich-benyus.html" class="gf-nav-link">Illich and Benyus</a><a href="lab-illich-social.html" class="gf-nav-link">Illich and the developer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">The aletheia of plastic</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Heidegger and the mall builder</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton versus Raworth</a><a href="lab-15min-city.html" class="gf-nav-link">A day in a 15-minute city</a><a href="lab-bateson-gpt.html" class="gf-nav-link">Bateson versus ChatGPT</a><a href="lab-benyus-engineer.html" class="gf-nav-link">Benyus and the oil engineer</a><a href="paths.html" class="gf-nav-link">Reading trails</a><a href="thinkers.html" class="gf-nav-link">Index of names</a><a href="places.html" class="gf-nav-link">Map of places</a><a href="calc.html" class="gf-nav-link">Calculators</a><a href="map-ecology.html" class="gf-nav-link">Map of ecological thought</a><a href="map-philosophy.html" class="gf-nav-link">Map of philosophical disputes</a><a href="map-social.html" class="gf-nav-link">Map of sociology and psychology</a><a href="map-growth.html" class="gf-nav-link">The growth dispute</a><a href="map-energy.html" class="gf-nav-link">The energy dispute</a><a href="bibliography.html" class="gf-nav-link">Bibliography</a></div></div>
+      <div><div class="gf-col-title">Navigation</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Home</a>
+        <a href="about.html" class="gf-nav-link">About</a>
+        <a href="search.html" class="gf-nav-link">Search</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EcoConsciousness</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

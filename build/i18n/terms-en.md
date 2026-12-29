@@ -6,7 +6,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 1 | **EcoConsciousness** | ЭкоСознание | — the **EcoConsciousness** editors, the Symptom series · Psychology section ([essay-climate-anxiety-symptom](https://morgunkonstantin.github.io/ecology-v2/en/essay-climate-anxiety-symptom.html)) | Does the name read well, or does it sound like a wellness brand? |  |
+| 1 | **EcoConsciousness** | ЭкоСознание | Three calculations based on the figures in the **EcoConsciousness** essays: the carbon footprint of a way of life, the carbon and water in a food basket, … ([calc](https://morgunkonstantin.github.io/ecology-v2/en/calc.html)) | Does the name read well, or does it sound like a wellness brand? |  |
 | 2 | **a different lens** | другая линза | Not a collection of tips but **a different lens**. ([about](https://morgunkonstantin.github.io/ecology-v2/en/about.html)) | Natural as the site’s central image? |  |
 | 3 | **What did not hold up** | рубрика «Что не подтвердилось» | … with a genealogy, the best formulation and the strongest objection, and the series“**What did not hold up**”, which examines only our own side. ([method](https://morgunkonstantin.github.io/ecology-v2/en/method.html)) | Good name for a series on failed forecasts? |  |
 | 4 | **One place over time** | формат «Одно место во времени» | Type **One place over time** ([essay-aral-zone](https://morgunkonstantin.github.io/ecology-v2/en/essay-aral-zone.html)) | Good label for a series? |  |
@@ -18,7 +18,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 |---|---|---|---|---|---|
 | 6 | **zapovednik** | заповедник | As a rule you cannot simply walk into a **zapovednik**, a strict nature reserve: most of its territory is closed to tourists, and visits are … ([essay-leave-no-trace](https://morgunkonstantin.github.io/ecology-v2/en/essay-leave-no-trace.html)) | Kept as a Russian word with an explanation. Is that comfortable to read? |  |
 | 7 | **industrial barren** | индустриальная пустошь | An **industrial barren** as the most studied site of its kind in the world. ([place-kola](https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html)) | Used in the scientific literature; is it clear to a general reader? |  |
-| 8 | **living matter** | живое вещество (Вернадский) | The biosphere as a product of life, **living matter** as a measurable quantity, Gaia compared with Vernadsky, and why the noosphere remains … ([essay-vernadsky](https://morgunkonstantin.github.io/ecology-v2/en/essay-vernadsky.html)) | Standard in English translations of Vernadsky? |  |
+| 8 | **living matter** | живое вещество (Вернадский) | Vladimir Vernadsky understood this before others: in“The Biosphere” (1926) he showed that **living matter** is not a passenger on the planet but a geological force that transforms its crust, ocean … ([essay-nauchnaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-nauchnaya-kartina-mira.html)) | Standard in English translations of Vernadsky? |  |
 | 9 | **answer for the biosphere** | отвечать за биосферу | Gary Snyder, bioregionalism and place-based education: why you cannot **answer for the biosphere** without knowing where your tap water comes from. ([essay-place-based](https://morgunkonstantin.github.io/ecology-v2/en/essay-place-based.html)) | “Answer for” or “take responsibility for”? |  |
 
 ## Community and economy
@@ -141,7 +141,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
-| 61 | **demarchy** | демархия | … not to fall apart · Nobody saves the planet alone · The commons as an institution · **Demarchy**: what if decisions were made by lot? · GDP measures speed. ([essay-network-states](https://morgunkonstantin.github.io/ecology-v2/en/essay-network-states.html)) | Clear without a gloss, or better “sortition”? |  |
+| 61 | **demarchy** | демархия | **Demarchy** means appointing decision-makers not by election but by lot. ([essay-demarchy](https://morgunkonstantin.github.io/ecology-v2/en/essay-demarchy.html)) | Clear without a gloss, or better “sortition”? |  |
 | 62 | **ridged hut** | двускатный шалаш | the ancient form of the **ridged hut** · the boom in holiday A-frames in the 1950s and 60s · the symbol of the“cabin in the … ([essay-a-frame](https://morgunkonstantin.github.io/ecology-v2/en/essay-a-frame.html)) | Natural for the ancient roof-to-the-ground shelter? |  |
 | 63 | **machinists** | швеи | The fabric is cut to patterns, and **machinists** assemble the jacket on a production line. ([lab-jacket-biography](https://morgunkonstantin.github.io/ecology-v2/en/lab-jacket-biography.html)) | British usage; acceptable for all readers, or “garment workers”? |  |
 | 64 | **heat recovery** | рекуперация | The earthship uses modern technologies: solar panels, **heat recovery**, water harvesting. ([essay-alternative-building](https://morgunkonstantin.github.io/ecology-v2/en/essay-alternative-building.html)) | Keep, or “heat-recovery ventilation”? |  |
@@ -223,7 +223,7 @@ The texts were translated from Russian. Please look at the expressions below: do
 | No. | Our choice | Original | In the text | Question | Answer |
 |---|---|---|---|---|---|
 | 102 | **penny bun** | белый гриб | Fungi: **penny bun**, birch bolete, orange birch bolete, slippery jacks, chanterelles, fly agarics, … ([essay-mycorrhiza](https://morgunkonstantin.github.io/ecology-v2/en/essay-mycorrhiza.html)) | Or “cep / porcini”? |  |
-| 103 | **casts** | копролиты | mix the layers, make channels for water and air, turn litter into **casts**, crumbs of fertile earth ([essay-living-soil](https://morgunkonstantin.github.io/ecology-v2/en/essay-living-soil.html)) | Usual term for worm casts? |  |
+| 103 | **casts** | копролиты | … school, the culture of abundance, the Knowledge Web project, and a check of his 2001 fore**casts** against the reality of 2026. ([essay-knowledge-web](https://morgunkonstantin.github.io/ecology-v2/en/essay-knowledge-web.html)) | Usual term for worm casts? |  |
 | 104 | **the least finished part** | самая недостроенная часть | In the essay“The arrow back” we wrote that the return of matter is the **least finished** part of any cycle. ([essay-apartment-compost](https://morgunkonstantin.github.io/ecology-v2/en/essay-apartment-compost.html)) | Does the headline read naturally? |  |
 | 105 | **district hot water** | центральное горячее водоснабжение | … the sun and a heat pump work in the Russian climate, what someone living in a flat with **district hot water** can do, and which simple habits save the most. ([essay-hot-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-hot-water.html)) | Clear to British readers? |  |
 | 106 | **the summer shutdown** | летнее отключение воды | The **summer shutdown**. ([essay-hot-water](https://morgunkonstantin.github.io/ecology-v2/en/essay-hot-water.html)) | Clear without more context? |  |
@@ -287,3 +287,47 @@ The texts were translated from Russian. Please look at the expressions below: do
 | 134 | **Roma wagons** | цыганские кибитки | Life in a van is not new either, from **Roma wagons** to post-war camper vans, but it became a conscious mass movement (van life) in the 2010s. ([essay-van-boat](https://morgunkonstantin.github.io/ecology-v2/en/essay-van-boat.html)) | Confirm. |  |
 | 135 | **shared workday** | толока | A yearly **shared workday** in the park. ([essay-community-power](https://morgunkonstantin.github.io/ecology-v2/en/essay-community-power.html)) | Or “work bee”? |  |
 | 136 | **Ringing Cedars movement** | движение «Звенящие кедры» | The settlements of the **Ringing Cedars** movement. ([essay-community-power](https://morgunkonstantin.github.io/ecology-v2/en/essay-community-power.html)) | Confirm. |  |
+
+## Added: demarchy, scientific picture of the world, history of technology, history of psychology
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 137 | **scientific picture of the world** | научная картина мира | Nine historical milestones in the **scientific picture of the world**: from the closed cosmos of antiquity through Newton’s mechanics, relativity and the … ([essay-nauchnaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-nauchnaya-kartina-mira.html)) | Or “scientific worldview”? |  |
+| 138 | **chamber of long time** | палата долгого времени | Lot instead of elections · Stratified sample · Deliberation · A **chamber of long time** · Representation of future generations ([essay-demarchy](https://morgunkonstantin.github.io/ecology-v2/en/essay-demarchy.html)) | Natural? |  |
+| 139 | **fossil time** | ископаемое время | Besides coal, the most important component of the industrial revolution was **fossil time**. ([essay-tech-history](https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html)) | Natural? |  |
+| 140 | **second nature** | вторая природа | … the world: from the moons of Jupiter to accelerating expansion · Technology is our **second nature**. ([essay-knowledge-web](https://morgunkonstantin.github.io/ecology-v2/en/essay-knowledge-web.html)) | The play on the idiom works? |  |
+
+## Added: web of knowledge, foundations of psychology and sociology, ten discoveries
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 141 | **dragons of inaction** | драконы бездействия | The psychologist Robert Gifford called the barriers between knowledge and action the“**dragons of inaction**”. ([essay-psychology-basics](https://morgunkonstantin.github.io/ecology-v2/en/essay-psychology-basics.html)) | Gifford’s own phrase; confirm. |  |
+| 142 | **“three dots” discovery** | открытие-многоточие | The discovery of pulsars is an example of a“**three dots**” discovery. ([essay-ten-discoveries](https://morgunkonstantin.github.io/ecology-v2/en/essay-ten-discoveries.html)) | Natural? Or “open-ended”? |  |
+| 143 | **a time of transition** | переходный период | … the article Connections Reductionism Institutions The brain Abundance The Knowledge Web **A time of transition** 25 years later Ecology An honest look Summary ([essay-knowledge-web](https://morgunkonstantin.github.io/ecology-v2/en/essay-knowledge-web.html)) | Natural? |  |
+| 144 | **associations of domination** | союзы господства (Herrschaftsverbände) | … organisations, from an enterprise and an army to a church, a university and a state, **associations of domination** (German Herrschaftsverbände, in the English edition“imperatively coordinated … ([essay-sociology-basics](https://morgunkonstantin.github.io/ecology-v2/en/essay-sociology-basics.html)) | The usual rendering? |  |
+
+## Added: the standard cosmological model and the cosmological picture of the world
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 145 | **cosmological picture of the world** | космологическая картина мира | Nine milestones in the **cosmological picture of the world**, from the mythological cosmos with its firmament through heliocentrism, the infinite … ([essay-kosmologicheskaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-kosmologicheskaya-kartina-mira.html)) | Or “cosmological worldview”? |  |
+| 146 | **ripples** | рябь плотности | amplitude of the primordial density **ripples**: a number around 2 × 10⁻⁹, the square of the relative deviations, which are themselves … ([essay-standard-cosmology](https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html)) | Clear for density fluctuations? |  |
+| 147 | **opening-up of the world** | размыкание мира | In chronological order, as a continuous **opening-up of the world** in which every milestone moves humans away from the centre: from the middle of the … ([essay-kosmologicheskaya-kartina-mira](https://morgunkonstantin.github.io/ecology-v2/en/essay-kosmologicheskaya-kartina-mira.html)) | Natural? |  |
+
+## Added: index of names, reading trails, map of places and calculators
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 148 | **Reading trails** | Тропы чтения | **Reading trails** ([paths](https://morgunkonstantin.github.io/ecology-v2/en/paths.html)) | Natural, or “Reading paths”? |  |
+| 149 | **the Russian line** | русская линия (традиция мысли) | … and dependence, place as a textbook, how to count, where we were wrong, if you disagree, **the Russian line**, carbon from leaf to sky, a house to fit the climate, when you are anxious, the economy … ([paths](https://morgunkonstantin.github.io/ecology-v2/en/paths.html)) | Clear? Or “the Russian thread”? |  |
+| 150 | **industrial barren** | техногенная пустошь | An **industrial barren** as the most studied site of its kind in the world. ([place-kola](https://morgunkonstantin.github.io/ecology-v2/en/place-kola.html)) | Confirm. |  |
+| 151 | **The Black Lands** | Чёрные земли (Калмыкия) | **The Black Lands**, Kalmykia ([places](https://morgunkonstantin.github.io/ecology-v2/en/places.html)) | Or keep “Chyornye Zemli”? |  |
+| 152 | **Transbaikalia** | Забайкалье | Siberia, Yakutia, **Transbaikalia**, the Urals and the Russian Far East have gone through such episodes almost every summer … ([essay-clean-air](https://morgunkonstantin.github.io/ecology-v2/en/essay-clean-air.html)) | Confirm. |  |
+
+## Added: the idea maps
+
+| No. | Our choice | Original | In the text | Question | Answer |
+|---|---|---|---|---|---|
+| 153 | **outside the camps** | вне лагерей (в споре об энергии) | **Outside the camps** ([map-energy](https://morgunkonstantin.github.io/ecology-v2/en/map-energy.html)) | Natural as a filter label, or “unaligned”? |  |
+| 154 | **bet** | ставка (фильтр карты энергии) | **Bet** ([map-energy](https://morgunkonstantin.github.io/ecology-v2/en/map-energy.html)) | Clear as a filter label? |  |
+| 155 | **one-line thesis** | тезис в строку | **A one-line thesis is a paraphrase**. ([map-ecology](https://morgunkonstantin.github.io/ecology-v2/en/map-ecology.html)) | Natural? |  |

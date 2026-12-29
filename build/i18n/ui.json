@@ -31,7 +31,13 @@
    "revisions": "Series",
    "glossary": "About the site",
    "method": "About the site",
-   "lab-": "Laboratory"
+   "lab-": "Laboratory",
+   "paths": "Routes",
+   "thinkers": "Reference",
+   "places": "Map",
+   "calc": "Calculators",
+   "map-": "Interactive map",
+   "bibliography": "Reference"
   },
   "short": {
    "essay-aral-zone.html": "The Aral and the Zone",
@@ -138,7 +144,17 @@
    "essay-climate-anxiety-symptom.html": "Climate anxiety: illness or good sense?",
    "essay-van-boat.html": "Van and boat",
    "essay-crisis-of-education.html": "A crisis of education",
-   "essay-community-power.html": "Nobody saves the planet alone"
+   "essay-community-power.html": "Nobody saves the planet alone",
+   "essay-demarchy.html": "Demarchy: decisions by lot",
+   "essay-nauchnaya-kartina-mira.html": "How the scientific picture of the world changed",
+   "essay-tech-history.html": "Technology, our second nature",
+   "essay-psychology-history.html": "The history of psychology",
+   "essay-knowledge-web.html": "The web of knowledge",
+   "essay-psychology-basics.html": "Foundations of psychology",
+   "essay-sociology-basics.html": "Foundations of sociology",
+   "essay-ten-discoveries.html": "Ten discoveries that widened the world",
+   "essay-kosmologicheskaya-kartina-mira.html": "How the cosmological picture of the world changed",
+   "essay-standard-cosmology.html": "The standard cosmological model"
   },
   "hero": {
    "sup": "An ecological view of life",
@@ -164,11 +180,16 @@
     "sub": "Concepts that change what we notice, and the people who came up with them.",
     "pages": [
      "essay-vernadsky.html",
+     "essay-nauchnaya-kartina-mira.html",
+     "essay-kosmologicheskaya-kartina-mira.html",
+     "essay-ten-discoveries.html",
+     "essay-standard-cosmology.html",
      "essay-kropotkin.html",
      "essay-biomimicry.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
      "essay-crisis-of-education.html",
+     "essay-knowledge-web.html",
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
@@ -177,6 +198,9 @@
      "essay-kids-eco-anxiety.html",
      "essay-truth-and-climate.html",
      "essay-consciousness-evolution.html",
+     "essay-psychology-history.html",
+     "essay-psychology-basics.html",
+     "essay-sociology-basics.html",
      "essay-network-states.html"
     ]
    },
@@ -190,6 +214,7 @@
      "essay-carbon-markets.html",
      "term-commons.html",
      "essay-community-power.html",
+     "essay-demarchy.html",
      "essay-commons.html",
      "essay-community-survives.html",
      "essay-moneyless-year.html",
@@ -212,6 +237,7 @@
      "revision-organic.html",
      "number-15.html",
      "number-third.html",
+     "essay-tech-history.html",
      "thing-tomato.html",
      "thing-battery.html",
      "thing-server.html",
@@ -322,6 +348,22 @@
      "lab-bateson-gpt.html",
      "lab-benyus-engineer.html"
     ]
+   },
+   {
+    "title": "Find your way",
+    "sub": "Routes through the texts, the people behind them, the places they describe, maps of long disputes, and numbers for your own life.",
+    "pages": [
+     "paths.html",
+     "thinkers.html",
+     "places.html",
+     "calc.html",
+     "map-ecology.html",
+     "map-philosophy.html",
+     "map-social.html",
+     "map-growth.html",
+     "map-energy.html",
+     "bibliography.html"
+    ]
    }
   ],
   "idea": "Idea",
@@ -330,6 +372,30 @@
   "css": {
    "Наблюдение": "Observation",
    "Гипотеза": "Hypothesis"
+  },
+  "small": {
+   "да": "yes",
+   "нет": "no",
+   "отчасти": "partly",
+   "Откуда: ": "From: ",
+   "Вопрос к себе: ": "Question to yourself: "
+  },
+  "search": "Search",
+  "biblio": {
+   "title": "Bibliography",
+   "desc": "All the sources behind the texts in one alphabetical list, with a search box and links to the texts that cite them.",
+   "tag": "Sources",
+   "h1": "Biblio<em>graphy</em>",
+   "lead": "Everything the texts on this site rely on: %d books, papers, reports and databases from %d texts, in alphabetical order. Under each entry are the texts that cite it; a work used by several texts is listed once.",
+   "placeholder": "Author, title, year",
+   "label": "Search the bibliography",
+   "index": "Alphabetical index",
+   "where": "Cited in:",
+   "empty": "Nothing found.",
+   "found": "Found: ",
+   "of": " of ",
+   "total": "Sources in total: ",
+   "all": "All the sources of this site are in the bibliography"
   }
  },
  "sr": {
@@ -364,7 +430,13 @@
    "revisions": "Serija",
    "glossary": "O sajtu",
    "method": "O sajtu",
-   "lab-": "Laboratorija"
+   "lab-": "Laboratorija",
+   "paths": "Rute",
+   "thinkers": "Priručnik",
+   "places": "Mapa",
+   "calc": "Kalkulatori",
+   "map-": "Interaktivna mapa",
+   "bibliography": "Priručnik"
   },
   "short": {
    "essay-aral-zone.html": "Aral i Zona",
@@ -471,7 +543,17 @@
    "essay-climate-anxiety-symptom.html": "Klimatska anksioznost: bolest ili zdrav razum?",
    "essay-van-boat.html": "Kombi i brod",
    "essay-crisis-of-education.html": "Kriza obrazovanja",
-   "essay-community-power.html": "Niko ne spasava planetu sam"
+   "essay-community-power.html": "Niko ne spasava planetu sam",
+   "essay-demarchy.html": "Demarhija: odluke žrebom",
+   "essay-nauchnaya-kartina-mira.html": "Kako se menjala naučna slika sveta",
+   "essay-tech-history.html": "Tehnologija, naša druga priroda",
+   "essay-psychology-history.html": "Istorija psihologije",
+   "essay-knowledge-web.html": "Mreža znanja",
+   "essay-psychology-basics.html": "Osnovi psihologije",
+   "essay-sociology-basics.html": "Osnovi sociologije",
+   "essay-ten-discoveries.html": "Deset otkrića koja su raširila svet",
+   "essay-kosmologicheskaya-kartina-mira.html": "Kako se menjala kosmološka slika sveta",
+   "essay-standard-cosmology.html": "Standardni kosmološki model"
   },
   "hero": {
    "sup": "Ekološki pogled na život",
@@ -497,11 +579,16 @@
     "sub": "Pojmovi koji menjaju ono što primećujemo i ljudi koji su do njih došli.",
     "pages": [
      "essay-vernadsky.html",
+     "essay-nauchnaya-kartina-mira.html",
+     "essay-kosmologicheskaya-kartina-mira.html",
+     "essay-ten-discoveries.html",
+     "essay-standard-cosmology.html",
      "essay-kropotkin.html",
      "essay-biomimicry.html",
      "term-shifting-baseline.html",
      "essay-place-based.html",
      "essay-crisis-of-education.html",
+     "essay-knowledge-web.html",
      "term-hyperobject.html",
      "term-conviviality.html",
      "essay-solastalgia.html",
@@ -510,6 +597,9 @@
      "essay-kids-eco-anxiety.html",
      "essay-truth-and-climate.html",
      "essay-consciousness-evolution.html",
+     "essay-psychology-history.html",
+     "essay-psychology-basics.html",
+     "essay-sociology-basics.html",
      "essay-network-states.html"
     ]
    },
@@ -523,6 +613,7 @@
      "essay-carbon-markets.html",
      "term-commons.html",
      "essay-community-power.html",
+     "essay-demarchy.html",
      "essay-commons.html",
      "essay-community-survives.html",
      "essay-moneyless-year.html",
@@ -545,6 +636,7 @@
      "revision-organic.html",
      "number-15.html",
      "number-third.html",
+     "essay-tech-history.html",
      "thing-tomato.html",
      "thing-battery.html",
      "thing-server.html",
@@ -655,6 +747,22 @@
      "lab-bateson-gpt.html",
      "lab-benyus-engineer.html"
     ]
+   },
+   {
+    "title": "Kako se snaći",
+    "sub": "Rute kroz tekstove, ljudi koji stoje iza njih, mesta o kojima govore, mape dugih sporova i brojevi za vaš život.",
+    "pages": [
+     "paths.html",
+     "thinkers.html",
+     "places.html",
+     "calc.html",
+     "map-ecology.html",
+     "map-philosophy.html",
+     "map-social.html",
+     "map-growth.html",
+     "map-energy.html",
+     "bibliography.html"
+    ]
    }
   ],
   "idea": "Ideja",
@@ -663,6 +771,30 @@
   "css": {
    "Наблюдение": "Zapažanje",
    "Гипотеза": "Hipoteza"
+  },
+  "small": {
+   "да": "da",
+   "нет": "ne",
+   "отчасти": "delimično",
+   "Откуда: ": "Odakle: ",
+   "Вопрос к себе: ": "Pitanje za sebe: "
+  },
+  "search": "Pretraga",
+  "biblio": {
+   "title": "Bibliografija",
+   "desc": "Svi izvori na koje se oslanjaju tekstovi, u jednom abecednom spisku, s pretragom i vezama ka tekstovima u kojima se navode.",
+   "tag": "Izvori",
+   "h1": "Biblio<em>grafija</em>",
+   "lead": "Sve na šta se oslanjaju tekstovi na sajtu: %d knjiga, članaka, izveštaja i baza podataka iz %d tekstova, po abecednom redu. Ispod svake stavke su tekstovi u kojima se navodi; rad koji koristi više tekstova naveden je jednom.",
+   "placeholder": "Autor, naslov, godina",
+   "label": "Pretraga bibliografije",
+   "index": "Abecedni indeks",
+   "where": "Navodi se u:",
+   "empty": "Ništa nije pronađeno.",
+   "found": "Pronađeno: ",
+   "of": " od ",
+   "total": "Ukupno izvora: ",
+   "all": "Svi izvori sajta nalaze se u bibliografiji"
   }
  }
 }

@@ -15,6 +15,9 @@
   var root = document.getElementById('pmap');
   if (!root) return;
   var $ = function (id) { return document.getElementById(id); };
+  // Подписи интерфейса: на страницах перевода их задаёт window.ARGMAP_UI (build/make_i18n.py).
+  var U = window.ARGMAP_UI || {};
+  var u = function (ru) { return U[ru] || ru; };
   var ERAS = C.eras, TOP = C.topics, G = C.groups || null;
   var T = {}, PH = {}, ORDER = [];
   C.P.forEach(function (r) {
@@ -41,7 +44,7 @@
   LINKS.forEach(function (l) { ADJ[l.a].push(l); ADJ[l.b].push(l); });
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var nAg = LINKS.filter(function (l) { return l.k === 'ag'; }).length;
-  $('stats').innerHTML = [[C.P.length, C.people || 'мыслителей', ''], [ORDER.length, 'тезисов', ''], [nAg, 'согласий', 'ag'], [LINKS.length - nAg, 'споров', 'di']]
+  $('stats').innerHTML = [[C.P.length, C.people || u('мыслителей'), ''], [ORDER.length, u('тезисов'), ''], [nAg, u('согласий'), 'ag'], [LINKS.length - nAg, u('споров'), 'di']]
     .map(function (x) { return '<div class="stat ' + x[2] + '"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>'; }).join('');
 
   var st = { sel: {}, n: 0, mode: '', pid: '', hover: '', topic: 'all', kind: 'all', trad: 'all', q: '' };
@@ -49,10 +52,10 @@
     return list.map(function (x) { return '<button class="c' + (attr === 'kind' ? ' k-' + x[0] : '') + '" data-' + attr + '="' + esc(x[0]) + '"' + (first ? ' aria-pressed="' + (x[0] === 'all') + '"' : '') + '>' + esc(x[1]) + '</button>'; }).join('');
   };
   $('eras').insertAdjacentHTML('beforeend', chips(ERAS.map(function (e, i) { return [String(i), e[0]]; }), 'era', false));
-  $('topics').insertAdjacentHTML('beforeend', chips([['all', 'Все']].concat(Object.keys(TOP).map(function (k) { return [k, TOP[k]]; })), 'topic', true));
+  $('topics').insertAdjacentHTML('beforeend', chips([['all', u('Все')]].concat(Object.keys(TOP).map(function (k) { return [k, TOP[k]]; })), 'topic', true));
   if (G) { $('trads').querySelector('span').textContent = G.label; $('trads').insertAdjacentHTML('beforeend', chips(G.list, 'trad', true)); }
   else $('trads').hidden = true;
-  $('kinds').insertAdjacentHTML('beforeend', chips([['all', 'Все'], ['ag', 'Согласие'], ['di', 'Спор'], ['none', 'Скрыть']], 'kind', true));
+  $('kinds').insertAdjacentHTML('beforeend', chips([['all', u('Все')], ['ag', u('Согласие')], ['di', u('Спор')], ['none', u('Скрыть')]], 'kind', true));
 
   var html = '';
   ERAS.forEach(function (e, ei) {
@@ -107,7 +110,7 @@
   function other(l, own) { return l.a === own ? l.b : l.a; }
   function item(l, own, showOwn) {
     var t = T[other(l, own)], p = PH[t.pid];
-    return '<button class="li" data-go="' + t.id + '"><b>' + esc(p.name) + ', ' + esc(p.dates) + '</b>' + esc(t.tx) + (showOwn ? '<small>к тезису: «' + esc(T[own].tx) + '»</small>' : '') + '</button>';
+    return '<button class="li" data-go="' + t.id + '"><b>' + esc(p.name) + ', ' + esc(p.dates) + '</b>' + esc(t.tx) + (showOwn ? '<small>' + u('к тезису:') + ' ' + u('«') + esc(T[own].tx) + u('»') + '</small>' : '') + '</button>';
   }
   function panel() {
     var pn = $('panel'), ids = Object.keys(st.sel);
@@ -115,28 +118,28 @@
     if (!ids.length) {
       var top = ORDER.slice().sort(function (a, b) { return ADJ[b].length - ADJ[a].length; }).slice(0, 7);
       pn.classList.add('idle');
-      pn.innerHTML = '<div class="ph3">Как читать карту</div><div class="legend"><span><i style="border-color:var(--ag)"></i>согласие, развитие</span><span><i style="border-color:var(--di)"></i>спор, критика</span></div><p>Каждая дуга соединяет два тезиса. Длинные дуги у левого края — диалоги через десятилетия и века. Нажмите на тезис или на имя.</p><div class="ph4">Самые обсуждаемые тезисы</div>' +
-        top.map(function (id) { return '<button class="li" data-go="' + id + '"><b>' + esc(PH[T[id].pid].name) + ' · связей: ' + ADJ[id].length + '</b>' + esc(T[id].tx) + '</button>'; }).join('');
+      pn.innerHTML = '<div class="ph3">' + u('Как читать карту') + '</div><div class="legend"><span><i style="border-color:var(--ag)"></i>' + u('согласие, развитие') + '</span><span><i style="border-color:var(--di)"></i>' + u('спор, критика') + '</span></div><p>' + u('Каждая дуга соединяет два тезиса. Длинные дуги у левого края — диалоги через десятилетия и века. Нажмите на тезис или на имя.') + '</p><div class="ph4">' + u('Самые обсуждаемые тезисы') + '</div>' +
+        top.map(function (id) { return '<button class="li" data-go="' + id + '"><b>' + esc(PH[T[id].pid].name) + ' · ' + u('связей:') + ' ' + ADJ[id].length + '</b>' + esc(T[id].tx) + '</button>'; }).join('');
       return;
     }
     pn.classList.remove('idle');
     var head, ls = [];
     if (st.mode === 'p') {
       var p = PH[st.pid];
-      head = '<button class="x" data-x>Закрыть</button><div class="ph3">' + esc(p.name) + '</div><div class="who">' + esc(p.dates) + ' · ' + esc(ERAS[p.era][0]) + ' · тезисов: ' + p.ts.length + '</div>';
+      head = '<button class="x" data-x>' + u('Закрыть') + '</button><div class="ph3">' + esc(p.name) + '</div><div class="who">' + esc(p.dates) + ' · ' + esc(ERAS[p.era][0]) + ' · ' + u('тезисов:') + ' ' + p.ts.length + '</div>';
       p.ts.forEach(function (id) { ADJ[id].forEach(function (l) { ls.push([l, id]); }); });
     } else {
       var id = ids[0], t = T[id], q = PH[t.pid];
-      head = '<button class="x" data-x>Закрыть</button><div class="ph3">' + esc(q.name) + '</div><div class="who">' + esc(q.dates) + ' · ' + esc(TOP[t.tp] || '') + '</div><blockquote>' + esc(t.tx) + '</blockquote>';
+      head = '<button class="x" data-x>' + u('Закрыть') + '</button><div class="ph3">' + esc(q.name) + '</div><div class="who">' + esc(q.dates) + ' · ' + esc(TOP[t.tp] || '') + '</div><blockquote>' + esc(t.tx) + '</blockquote>';
       ADJ[id].forEach(function (l) { ls.push([l, id]); });
     }
     var grp = function (k) {
       var a = ls.filter(function (x) { return x[0].k === k; }).sort(function (x, y) { return ORDER.indexOf(other(x[0], x[1])) - ORDER.indexOf(other(y[0], y[1])); });
-      return a.length ? '<div class="ph4 ' + k + '"><i></i>' + (k === 'ag' ? 'Согласие и развитие' : 'Спор и критика') + ' · ' + a.length + '</div>' + a.map(function (x) { return item(x[0], x[1], st.mode === 'p'); }).join('') : '';
+      return a.length ? '<div class="ph4 ' + k + '"><i></i>' + u(k === 'ag' ? 'Согласие и развитие' : 'Спор и критика') + ' · ' + a.length + '</div>' + a.map(function (x) { return item(x[0], x[1], st.mode === 'p'); }).join('') : '';
     };
     var rd = (window.ARGMAP_READ || {})[st.mode === 'p' ? st.pid : T[ids[0]].pid];
-    var read = rd && rd.length ? '<div class="ph4 rd"><i></i>Читать на сайте</div>' + rd.map(function (r) { return '<a class="li rd" href="' + esc(r[0]) + '">' + esc(r[1]) + '</a>'; }).join('') : '';
-    pn.innerHTML = head + read + (ls.length ? grp('ag') + grp('di') : '<p>Для этого тезиса на карте пока нет связей.</p>');
+    var read = rd && rd.length ? '<div class="ph4 rd"><i></i>' + u('Читать на сайте') + '</div>' + rd.map(function (r) { return '<a class="li rd" href="' + esc(r[0]) + '">' + esc(r[1]) + '</a>'; }).join('') : '';
+    pn.innerHTML = head + read + (ls.length ? grp('ag') + grp('di') : '<p>' + u('Для этого тезиса на карте пока нет связей.') + '</p>');
   }
   var smooth = function () { return matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'; };
   function setHash(h) { try { history.replaceState(null, '', h || location.pathname + location.search); } catch (e) {} }

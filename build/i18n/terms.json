@@ -3623,6 +3623,982 @@
    "ru": "Росс Джексон",
    "question": "Potvrditi.",
    "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Demarhija",
+   "term": "demarhija",
+   "ru": "демархия (demarchy)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "građanska skupština",
+   "term": "građanska skupština",
+   "ru": "гражданская ассамблея (citizens’ assembly)",
+   "question": "Ili „građanski sabor“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "većanje",
+   "term": "većanje",
+   "ru": "обсуждение, делиберация",
+   "question": "Ili „deliberacija“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "dom dugog vremena",
+   "term": "dom dugog vremena",
+   "ru": "палата долгого времени",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Džonu Bernhajmu",
+   "term": "Džon Bernhajm",
+   "ru": "Джон Бёрнхейм (Burnheim)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Elen Landemor",
+   "term": "Elen Landemor",
+   "ru": "Элен Ландемор (Landemore)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Bernar Manen",
+   "term": "Bernar Manen",
+   "ru": "Бернар Манен (Manin)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "zvezda nekretnica",
+   "term": "zvezde nekretnice",
+   "ru": "неподвижные звёзды",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "sublunarni",
+   "term": "sublunarni svet",
+   "ru": "подлунный мир",
+   "question": "Ili „podmesečev“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "emergentnosti",
+   "term": "emergentnost",
+   "ru": "эмерджентность",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "disipativnih struktura",
+   "term": "disipativne strukture",
+   "ru": "диссипативные структуры",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "parantropa",
+   "term": "parantrop",
+   "ru": "парантроп",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Njajangi",
+   "term": "Njajanga",
+   "ru": "Ньяянга (Nyayanga)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Ričard Rangam",
+   "term": "Ričard Rangam",
+   "ru": "Ричард Рэнгем (Wrangham)",
+   "question": "Transkripcija? Postoji li srpsko izdanje knjige „Catching Fire“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Žak Elil",
+   "term": "Žak Elil",
+   "ru": "Жак Эллюль (Ellul)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "fosilno vreme",
+   "term": "fosilno vreme",
+   "ru": "ископаемое время",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "povratni efekat",
+   "term": "povratni efekat",
+   "ru": "эффект отскока (rebound)",
+   "question": "Ili „efekat odskoka“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "primerene tehnologije",
+   "term": "primerena tehnologija",
+   "ru": "подходящая технология (appropriate technology)",
+   "question": "Ili „odgovarajuća“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Istina je upravo suprotna",
+   "term": "citat Dževonsa",
+   "ru": "цитата Джевонса",
+   "question": "Prevod redakcije. Postoji li objavljen?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "ključna je mašina",
+   "term": "citat Mamforda o satu",
+   "ru": "цитата Мамфорда о часах",
+   "question": "Prevod redakcije. Proveriti srpsko izdanje.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "zone narednog razvoja",
+   "term": "zona narednog razvoja",
+   "ru": "зона ближайшего развития",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Beres Frederik Skiner",
+   "term": "Beres Frederik Skiner",
+   "ru": "Беррес Скиннер (Burrhus)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Nad-ja",
+   "term": "Nad-ja",
+   "ru": "Сверх-Я",
+   "question": "Ili „Superego“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "potkrepljenje",
+   "term": "potkrepljenje",
+   "ru": "подкрепление",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "nezatvoreni geštalt",
+   "term": "nezatvoreni geštalt",
+   "ru": "незакрытый гештальт",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "Kriza ponovljivosti",
+   "term": "kriza ponovljivosti",
+   "ru": "кризис воспроизводимости",
+   "question": "Ili „kriza replikacije“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "teoriju izgleda",
+   "term": "teorija izgleda",
+   "ru": "теория перспектив (prospect theory)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: demarhija, naučna slika sveta, istorija tehnologije, istorija psihologije",
+   "find": "podsticanja",
+   "term": "podsticanje (nudge)",
+   "ru": "подталкивание",
+   "question": "Postoji li bolji izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Džejms Berk",
+   "term": "Džejms Berk",
+   "ru": "Джеймс Бёрк (James Burke)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Klaudslija Šovela",
+   "term": "Klaudsli Šovel",
+   "ru": "Клаудсли Шовелл (Shovell)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "dezintermedijacija",
+   "term": "dezintermedijacija",
+   "ru": "дезинтермедиация",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "kulture oskudice",
+   "term": "kultura oskudice i kultura izobilja",
+   "ru": "культура дефицита и культура изобилия",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Zaglupljivanje",
+   "term": "zaglupljivanje",
+   "ru": "оглупление (dumbing down)",
+   "question": "Ili bolji izraz?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Pristrasnost preživelih",
+   "term": "pristrasnost preživelih",
+   "ru": "ошибка выжившего",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Daning–Krugerov efekat",
+   "term": "Daning–Krugerov efekat",
+   "ru": "эффект Даннинга — Крюгера",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "fenomen Bader–Majnhof",
+   "term": "fenomen Bader–Majnhof",
+   "ru": "феномен Баадера — Майнхоф",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "kognitivno restrukturiranje",
+   "term": "kognitivno restrukturiranje",
+   "ru": "когнитивная реструктуризация",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "tehnika prazne stolice",
+   "term": "tehnika prazne stolice",
+   "ru": "техника пустого стула",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "zmajevima nečinjenja",
+   "term": "zmajevi nečinjenja",
+   "ru": "драконы бездействия (dragons of inaction)",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "psihička otupelost",
+   "term": "psihička otupelost",
+   "ru": "психическое онемение (psychic numbing)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "razumevajuća sociologija",
+   "term": "razumevajuća sociologija",
+   "ru": "понимающая социология",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "društveno delanje",
+   "term": "društveno delanje",
+   "ru": "социальное действие",
+   "question": "Ili „socijalno delanje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Celishodno racionalno",
+   "term": "celishodno racionalno delanje",
+   "ru": "целерациональное действие",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "savezima gospodarenja",
+   "term": "savezi gospodarenja",
+   "ru": "союзы господства (Herrschaftsverbände)",
+   "question": "Ili „savezi vlasti“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Um, osoba i društvo",
+   "term": "naslov Midove knjige",
+   "ru": "«Разум, Я и общество»",
+   "question": "Proveriti srpsko izdanje.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Kako se predstavljamo u svakodnevnom životu",
+   "term": "naslov Gofmanove knjige",
+   "ru": "«Представление себя другим…»",
+   "question": "Proveriti srpsko izdanje.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Socijalna konstrukcija zbilje",
+   "term": "naslov Bergerove i Lukmanove knjige",
+   "ru": "«Социальное конструирование реальности»",
+   "question": "Hrvatski naslov; postoji li srpski?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "elitu vlasti",
+   "term": "elita vlasti",
+   "ru": "властвующая элита (power elite)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "pseudookruženje",
+   "term": "pseudookruženje",
+   "ru": "псевдосреда",
+   "question": "Ili „pseudosredina“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "dođošem",
+   "term": "dođoš",
+   "ru": "понаехавший",
+   "question": "Ton odgovara?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "dualnost strukture",
+   "term": "dualnost strukture",
+   "ru": "дуальность структуры",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Bernejz",
+   "term": "Edvard Bernejz",
+   "ru": "Эдвард Бернейс (Bernays)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "0800 300 303",
+   "term": "broj Centra „Srce“",
+   "ru": "телефон доверия",
+   "question": "Proveriti da li broj radi i kada.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Kosmičko pozadinsko zračenje",
+   "term": "kosmičko pozadinsko zračenje",
+   "ru": "реликтовое излучение",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "supralunarni",
+   "term": "supralunarni svet",
+   "ru": "надлунный мир",
+   "question": "Ili „nadmesečev“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "luminozno",
+   "term": "luminoznost",
+   "ru": "светимость",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Hablova napetost",
+   "term": "Hablova napetost",
+   "ru": "напряжение Хаббла",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "Henrijete Livit",
+   "term": "Henrijeta Livit",
+   "ru": "Генриетта Ливитт (Leavitt)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mreža znanja, osnovi psihologije i sociologije, deset otkrića",
+   "find": "„čupave“ tragove",
+   "term": "čupavi tragovi (scruff)",
+   "ru": "«пушок» на ленте Джоселин Белл",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "nabor",
+   "term": "nabori",
+   "ru": "рябь (ripples)",
+   "question": "Prirodno za neravnine gustine? Ili „talasići“, „fluktuacije“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "zgušnjenja",
+   "term": "zgušnjenja",
+   "ru": "сгустки",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "jata Metak",
+   "term": "jato Metak",
+   "ru": "скопление Пуля (Bullet Cluster)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "crveni pomak",
+   "term": "crveni pomak",
+   "ru": "красное смещение",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "Olbersov paradoks",
+   "term": "Olbersov paradoks",
+   "ru": "парадокс Ольберса",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "lestvica udaljenosti",
+   "term": "lestvica udaljenosti",
+   "ru": "лестница расстояний",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "gravitaciona sočiva",
+   "term": "gravitaciona sočiva",
+   "ru": "гравитационные линзы",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "multiverzum",
+   "term": "multiverzum",
+   "ru": "мультивселенная",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "rejonizacije",
+   "term": "rejonizacija",
+   "ru": "реионизация",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "kosmička varijansa",
+   "term": "kosmička varijansa",
+   "ru": "космическая дисперсия",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "model saglasnosti",
+   "term": "model saglasnosti",
+   "ru": "модель согласия (concordance)",
+   "question": "Ili „konkordantni model“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "prvobitnim atomom",
+   "term": "prvobitni atom",
+   "ru": "первичный атом (primeval atom)",
+   "question": "Ili „praatom“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "Džon Hakra",
+   "term": "Džon Hakra",
+   "ru": "Джон Хукра (Huchra)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "Džer",
+   "term": "Džer Ju",
+   "ru": "Джер Ю (Jer Yu)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "Endru Makelar",
+   "term": "Endru Makelar",
+   "ru": "Эндрю Мак-Келлар (McKellar)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "Žerara de Vokulera",
+   "term": "Žerar de Vokuler",
+   "ru": "Жерар де Вокулёр",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "Aleksandar Koare",
+   "term": "Aleksandar Koare",
+   "ru": "Александр Койре (Koyré)",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "Plavi kliker",
+   "term": "Plavi kliker",
+   "ru": "«Голубой мрамор» (Blue Marble)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "efektom pregleda",
+   "term": "efekat pregleda",
+   "ru": "эффект обзора (overview effect)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: kosmološki model i kosmološka slika sveta",
+   "find": "pretekli su nas",
+   "term": "pretekli su nas",
+   "ru": "Ребята, нас опередили",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Čitalačke staze",
+   "term": "Čitalačke staze",
+   "ru": "Тропы чтения",
+   "question": "Prirodno kao naslov? Ili „Staze za čitanje“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Registar imena",
+   "term": "Registar imena",
+   "ru": "Указатель имён",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "ruska linija",
+   "term": "ruska linija",
+   "ru": "русская линия (традиция мысли)",
+   "question": "Prirodno? Ili „ruska nit“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Kuća po meri klime",
+   "term": "Kuća po meri klime",
+   "ru": "Дом по климату",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "postav",
+   "term": "postav (Gestell)",
+   "ru": "постав (Хайдеггер)",
+   "question": "Ustaljen srpski prevod?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "etike zemlje",
+   "term": "etika zemlje",
+   "ru": "земельная этика (land ethic)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "pristup sposobnosti",
+   "term": "pristup sposobnosti",
+   "ru": "подход возможностей (capability approach)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Almanah peščane oblasti",
+   "term": "„Almanah peščane oblasti“",
+   "ru": "«Альманах песчаного края» (Леопольд)",
+   "question": "Postoji li srpsko izdanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Mišljenje u sistemima",
+   "term": "„Mišljenje u sistemima“",
+   "ru": "«Азбука системного мышления» (Медоуз)",
+   "question": "Postoji li srpsko izdanje?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Nikolas Džordžesku-Regen",
+   "term": "Nikolas Džordžesku-Regen",
+   "ru": "Николас Джорджеску-Рёген",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Donela Medouz",
+   "term": "Donela Medouz",
+   "ru": "Донелла Медоуз",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Dženin Benjus",
+   "term": "Dženin Benjus",
+   "ru": "Дженин Бенюс",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Džulijan Sajmon",
+   "term": "Džulijan Sajmon",
+   "ru": "Джулиан Саймон",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Male Koreli",
+   "term": "Male Koreli",
+   "ru": "Малые Корелы",
+   "question": "Ili „Malije Koreli“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Kamena step",
+   "term": "Kamena step",
+   "ru": "Каменная степь",
+   "question": "Prevesti ili „Kamenaja step“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Crne zemlje",
+   "term": "Crne zemlje",
+   "ru": "Чёрные земли (Калмыкия)",
+   "question": "Prevesti ili ostaviti?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Oljhon",
+   "term": "Oljhon",
+   "ru": "Ольхон",
+   "question": "Ili „Olhon“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "Oljokma",
+   "term": "Oljokma",
+   "ru": "Олёкма",
+   "question": "Transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "jezerca",
+   "term": "jezerca",
+   "ru": "пруды (степные)",
+   "question": "Ili „ribnjaci“, „bare“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "gasna toplana-elektrana",
+   "term": "gasna toplana-elektrana",
+   "ru": "газовая ТЭЦ",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: registar imena, čitalačke staze, mapa mesta i kalkulatori",
+   "find": "na skupštini stanara",
+   "term": "skupština stanara",
+   "ru": "собрание собственников",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "zamršenom obalom",
+   "term": "zamršena obala",
+   "ru": "«спутанный берег» (Дарвин)",
+   "question": "Ima li ustaljen prevod Darvinovog „tangled bank“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "biotičke zajednice",
+   "term": "biotička zajednica",
+   "ru": "биотическое сообщество (Леопольд)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "„zalihu“",
+   "term": "zaliha",
+   "ru": "«состоящее в наличии», Bestand (Хайдеггер)",
+   "question": "Zaliha, stanje na raspolaganju ili nešto treće?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Heuristika straha",
+   "term": "heuristika straha",
+   "ru": "эвристика страха (Йонас)",
+   "question": "Ustaljeno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "ostati s nevoljom",
+   "term": "ostati s nevoljom",
+   "ru": "«остаться со сложностью» (Харауэй)",
+   "question": "Kako se prevodi „staying with the trouble“?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "parlament stvari",
+   "term": "parlament stvari",
+   "ru": "«парламент вещей» (Латур)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "faustovska pogodba|faustovske pogodbe",
+   "term": "faustovska pogodba",
+   "ru": "«фаустова сделка» (Вайнберг)",
+   "question": "Pogodba ili nagodba?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "vrhunac nafte",
+   "term": "vrhunac nafte",
+   "ru": "пик нефти",
+   "question": "Vrhunac, pik ili peak oil?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "statusna dobra",
+   "term": "statusna dobra",
+   "ru": "позиционные блага (Хирш)",
+   "question": "Statusna ili poziciona dobra?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Dekroasans",
+   "term": "dekroasans",
+   "ru": "декруассанс (Латуш)",
+   "question": "Transkribovati ili ostaviti décroissance / odrast?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Istorija je istorija klasnih borbi",
+   "term": "klasna borba",
+   "ru": "классовая борьба",
+   "question": "Potvrditi formulaciju.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "izvan tabora",
+   "term": "izvan tabora",
+   "ru": "вне лагерей (в споре об энергии)",
+   "question": "Prirodno?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "svet života",
+   "term": "svet života",
+   "ru": "жизненный мир (Хабермас)",
+   "question": "Svet života ili životni svet?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "strukturacija",
+   "term": "strukturacija",
+   "ru": "структурация (Гидденс)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Fluidna modernost",
+   "term": "fluidna modernost",
+   "ru": "текучая современность (Бауман)",
+   "question": "Fluidna ili tečna modernost?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Jađnjavalkja",
+   "term": "Jađnjavalkja",
+   "ru": "Яджнявалкья",
+   "question": "Ispravna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Huejneng",
+   "term": "Huejneng",
+   "ru": "Хуэйнэн",
+   "question": "Ispravna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Džuang Ce",
+   "term": "Džuang Ce",
+   "ru": "Чжуан-цзы",
+   "question": "Džuang Ce ili Čuang Ce?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "Čamičan",
+   "term": "Đakomo Čamičan",
+   "ru": "Джакомо Чамичан",
+   "question": "Ispravna transkripcija?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "protežna stvar",
+   "term": "protežna stvar",
+   "ru": "вещь протяжённая (Декарт)",
+   "question": "Protežna ili rasprostrta stvar?",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "vela neznanja",
+   "term": "veo neznanja",
+   "ru": "«занавес неведения» (Ролз)",
+   "question": "Potvrditi.",
+   "answer": ""
+  },
+  {
+   "group": "Dodato: mape ideja",
+   "find": "biće-ka-smrti",
+   "term": "biće-ka-smrti",
+   "ru": "бытие-к-смерти (Хайдеггер)",
+   "question": "Potvrditi.",
+   "answer": ""
   }
  ],
  "en": [
@@ -4712,6 +5688,158 @@
    "term": "Ringing Cedars movement",
    "ru": "движение «Звенящие кедры»",
    "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: demarchy, scientific picture of the world, history of technology, history of psychology",
+   "find": "scientific picture of the world",
+   "term": "scientific picture of the world",
+   "ru": "научная картина мира",
+   "question": "Or “scientific worldview”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: demarchy, scientific picture of the world, history of technology, history of psychology",
+   "find": "chamber of long time",
+   "term": "chamber of long time",
+   "ru": "палата долгого времени",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: demarchy, scientific picture of the world, history of technology, history of psychology",
+   "find": "fossil time",
+   "term": "fossil time",
+   "ru": "ископаемое время",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: demarchy, scientific picture of the world, history of technology, history of psychology",
+   "find": "second nature",
+   "term": "second nature",
+   "ru": "вторая природа",
+   "question": "The play on the idiom works?",
+   "answer": ""
+  },
+  {
+   "group": "Added: web of knowledge, foundations of psychology and sociology, ten discoveries",
+   "find": "dragons of inaction",
+   "term": "dragons of inaction",
+   "ru": "драконы бездействия",
+   "question": "Gifford’s own phrase; confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: web of knowledge, foundations of psychology and sociology, ten discoveries",
+   "find": "three dots",
+   "term": "“three dots” discovery",
+   "ru": "открытие-многоточие",
+   "question": "Natural? Or “open-ended”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: web of knowledge, foundations of psychology and sociology, ten discoveries",
+   "find": "[Aa] time of transition",
+   "term": "a time of transition",
+   "ru": "переходный период",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: web of knowledge, foundations of psychology and sociology, ten discoveries",
+   "find": "associations of domination",
+   "term": "associations of domination",
+   "ru": "союзы господства (Herrschaftsverbände)",
+   "question": "The usual rendering?",
+   "answer": ""
+  },
+  {
+   "group": "Added: the standard cosmological model and the cosmological picture of the world",
+   "find": "cosmological picture of the world",
+   "term": "cosmological picture of the world",
+   "ru": "космологическая картина мира",
+   "question": "Or “cosmological worldview”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: the standard cosmological model and the cosmological picture of the world",
+   "find": "ripples",
+   "term": "ripples",
+   "ru": "рябь плотности",
+   "question": "Clear for density fluctuations?",
+   "answer": ""
+  },
+  {
+   "group": "Added: the standard cosmological model and the cosmological picture of the world",
+   "find": "opening-up of the world",
+   "term": "opening-up of the world",
+   "ru": "размыкание мира",
+   "question": "Natural?",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "Reading trails",
+   "term": "Reading trails",
+   "ru": "Тропы чтения",
+   "question": "Natural, or “Reading paths”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "the Russian line",
+   "term": "the Russian line",
+   "ru": "русская линия (традиция мысли)",
+   "question": "Clear? Or “the Russian thread”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "industrial barren",
+   "term": "industrial barren",
+   "ru": "техногенная пустошь",
+   "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "The Black Lands",
+   "term": "The Black Lands",
+   "ru": "Чёрные земли (Калмыкия)",
+   "question": "Or keep “Chyornye Zemli”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: index of names, reading trails, map of places and calculators",
+   "find": "Transbaikalia",
+   "term": "Transbaikalia",
+   "ru": "Забайкалье",
+   "question": "Confirm.",
+   "answer": ""
+  },
+  {
+   "group": "Added: the idea maps",
+   "find": "Outside the camps",
+   "term": "outside the camps",
+   "ru": "вне лагерей (в споре об энергии)",
+   "question": "Natural as a filter label, or “unaligned”?",
+   "answer": ""
+  },
+  {
+   "group": "Added: the idea maps",
+   "find": "^Bet$",
+   "term": "bet",
+   "ru": "ставка (фильтр карты энергии)",
+   "question": "Clear as a filter label?",
+   "answer": ""
+  },
+  {
+   "group": "Added: the idea maps",
+   "find": "A one-line thesis is a paraphrase",
+   "term": "one-line thesis",
+   "ru": "тезис в строку",
+   "question": "Natural?",
    "answer": ""
   }
  ]

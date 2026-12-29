@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-tech-history.html — руками не править -->
+<html lang="sr-Latn" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tehnologija je naša druga priroda. I prva nevolja — EkoSvest</title>
+  <meta name="description" content="Istorija tehnologije i njen ekološki trag, od vatre do veštačke inteligencije. Mamford, Haber–Boš, Veliko ubrzanje, Dževonsov paradoks, Ilič.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-tech-history.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-tech-history.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-tech-history.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-tech-history.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tehnologija je naša druga priroda. I prva nevolja">
+  <meta property="og:description" content="Istorija tehnologije i njen ekološki trag, od vatre do veštačke inteligencije. Mamford, Haber–Boš, Veliko ubrzanje, Dževonsov paradoks, Ilič.">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/sr/essay-tech-history.html">
+  <meta property="og:site_name" content="EkoSvest">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/tech-history-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Žena gleda dolinu u kojoj put vodi od logorske vatre i pluga preko vodenice i fabrika do vetrenjača, solarnih panela i zelenog grada.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.essay-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:2rem;}
+.essay-meta{display:flex;gap:3rem;padding:1.4rem 0;border-top:1px solid rgba(74,124,89,.18);border-bottom:1px solid rgba(74,124,89,.18);flex-wrap:wrap;}
+.essay-meta-item{font-size:.78rem;color:var(--ink-light);}
+.essay-meta-item strong{display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.3rem;}
+.essay>p{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.75;color:var(--ink);margin-bottom:1.8rem;}
+.essay>p:first-of-type::first-letter{font-size:4.6rem;font-weight:400;line-height:.85;float:left;margin:.25rem .6rem 0 0;color:var(--moss);font-family:'Cormorant Garamond',serif;}
+.essay h2 small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--clay);font-weight:400;margin-bottom:.7rem;}
+.essay blockquote p{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;color:var(--ink-light);line-height:1.5;margin-bottom:.6rem!important;}
+.essay blockquote cite{font-family:'Jost',sans-serif;font-style:normal;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);}
+.sb::before,.sb::after{content:'';flex:1;max-width:100px;height:1px;background:rgba(74,124,89,.25);}
+.idea{margin:3rem 0;padding:2.2rem 2.5rem 2.2rem 3rem;background:var(--cream);border-left:3px solid var(--moss);position:relative;}
+.idea::before{content:'Ideja';position:absolute;top:-.7rem;left:2.2rem;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);background:var(--paper);padding:0 .6rem;}
+.idea p{font-family:'Cormorant Garamond',serif!important;font-size:1.15rem!important;font-style:italic;color:var(--ink)!important;line-height:1.55!important;margin:0!important;}
+.interlude small{font-family:'Jost',sans-serif;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);display:block;margin-bottom:1rem;}
+.interlude p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.7;color:rgba(211,230,208,.78);margin-bottom:1.3rem;}
+.numbers-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.num-card{background:var(--cream);padding:1.4rem 1.1rem;text-align:center;}
+.num-card .n-big{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.num-card .n-lbl{font-size:.74rem;line-height:1.5;color:var(--ink-light);}
+.timeline-mini{margin:2.5rem 0;border-left:2px solid var(--fern);padding-left:1.8rem;}
+.tm-row{margin-bottom:1.3rem;position:relative;}
+.tm-row:last-child{margin-bottom:0;}
+.tm-row::before{content:'';position:absolute;left:-2.1rem;top:.4rem;width:7px;height:7px;border-radius:50%;background:var(--moss);}
+.tm-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.25rem;}
+.tm-event{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);line-height:1.4;}
+.tm-event em{font-style:italic;color:var(--moss);}
+.sig{margin-top:5rem;padding-top:3rem;border-top:1px solid rgba(74,124,89,.18);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;}
+.sig-a{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink-light);font-style:italic;}
+.sig-m{font-size:.74rem;letter-spacing:.1em;color:var(--sage);text-transform:uppercase;}
+.rel{background:var(--cream);padding:4rem;border-top:1px solid rgba(74,124,89,.15);}
+.rel-in{max-width:1100px;margin:0 auto;}
+.rel-label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.15);}
+.rel-card{background:var(--cream);padding:1.6rem;text-decoration:none;transition:background .25s;}
+.rel-kind{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.5rem;}
+.reading-bar{position:fixed;top:0;left:0;height:2px;background:var(--moss);z-index:400;width:0%;transition:width .1s linear;}
+@media(max-width:720px){ .essay-hero,.essay,.rel{padding-left:1.5rem;padding-right:1.5rem;} .interlude{margin-left:-1.5rem;margin-right:-1.5rem;padding-left:1.5rem;padding-right:1.5rem;} .rel-grid{grid-template-columns:1fr;} .essay-meta{flex-direction:column;gap:1rem;} .numbers-row{grid-template-columns:1fr 1fr;} }
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Tehnologija je naša druga priroda. I prva nevolja","headline":"Tehnologija je naša druga priroda. I prva nevolja","description":"Istorija tehnologije i njen ekološki trag, od vatre do veštačke inteligencije. Mamford, Haber–Boš, Veliko ubrzanje, Dževonsov paradoks, Ilič.","inLanguage":"sr-Latn","url":"https://morgunkonstantin.github.io/ecology-v2/sr/essay-tech-history.html","publisher":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/tech-history-og.jpg","author":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-tech-history.html","inLanguage":"ru"},"datePublished":"2026-10-06","isPartOf":{"@type":"WebSite","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Početna","item":"https://morgunkonstantin.github.io/ecology-v2/sr/"},{"@type":"ListItem","position":2,"name":"Tehnologija je naša druga priroda. I prva nevolja","item":"https://morgunkonstantin.github.io/ecology-v2/sr/essay-tech-history.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Pređi na sadržaj</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Glavni meni">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eko<em>Svest</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Tekstovi</a></li>
+      <li><a href="about.html">O projektu</a></li>
+      <li><a href="search.html">Pretraga</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Jezik sajta"><a href="../essay-tech-history.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="../en/essay-tech-history.html" lang="en" hreflang="en" title="English">EN</a><a href="essay-tech-history.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski" aria-current="true">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Tamna tema" title="Tamna tema">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Početna</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Tekstovi</a>
+    <a href="about.html" class="g-ov-simple-link">O projektu</a>
+    <a href="search.html" class="g-ov-simple-link">Pretraga</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Putanja"><a href="index.html">Početna</a> <span class="bc-sep">→</span> <span class="bc-current">Tehnologija je naša druga priroda. I prva nevolja</span></nav>
+
+<div class="reading-bar" id="rb"></div>
+
+<figure class="hero-cover hero-cover--essay" style="--cover-x-mobile:10%;">
+  <img src="../assets/img/tech-history-hero-2000.webp"
+       srcset="../assets/img/tech-history-hero-1200.webp 1200w, ../assets/img/tech-history-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="Žena gleda dolinu u kojoj put vodi od logorske vatre i pluga preko vodenice i fabrika do vetrenjača, solarnih panela i zelenog grada.">
+</figure>
+
+<section class="essay-hero">
+  <div class="essay-tag">Esej · Tehnologije</div>
+  <h1>Tehnologija:<br><em>naša druga priroda.</em><br>I prva nevolja</h1>
+  <div class="essay-meta">
+    <div class="essay-meta-item"><strong>Rubrika</strong>Tehnologije</div>
+    <div class="essay-meta-item"><strong>Tip</strong>Istorijski esej</div>
+    <div class="essay-meta-item"><strong>Teme</strong>Mamford · Haber–Boš · Dževonsov paradoks · Ilič · Biomimikrija</div>
+    <div class="essay-meta-item"><strong>Vreme</strong>≈ 20 min</div>
+  </div>
+</section>
+
+<article class="essay">
+
+  <p>Godine 2023. naučnici su opisali neobičan nalaz. U Njajangi u Keniji našli su kamene alatke stare između 2,6 i 3 miliona godina, kosti nilskih konja raskomadanih njima i, pored njih, dva zuba parantropa, izumrlog srodnika koji nije bio naš predak. Ko je napravio te alatke, ne zna se: možda rani čovek, a možda i uopšte ne čovek. Tehnologija se pokazala starijom od naše vrste. Nije se ona rodila u nama; mi smo se rodili u njoj.</p>
+
+  <p>To preokreće uobičajenu sliku. Tehnologiju obično zamišljamo kao alat koji čovek stvara i primenjuje. Ali u dubljem smislu važi obrnuto: tehnologija oblikuje čoveka. Naš mozak prilagodio se vatri, kuvanju, jeziku, oruđima. Naša anatomija rezultat je miliona godina koevolucije s onim što pravimo. Tehnologija nije suprotna prirodi. Ona je nastavak prirode drugim sredstvima. Naša <em class="t">druga priroda</em>, neodvojiva od prve.</p>
+
+  <p>I upravo zato se ekološka kriza ne može rešiti „pravom tehnologijom“: sama tehnologija je sila koja nas je do te krize dovela. To nije poziv da se tehnologija odbaci; ona se u načelu i ne može odbaciti, deo je onoga što jesmo. To je poziv da razumemo njenu istoriju i naučimo da o njoj mislimo drugačije. U nastavku je pokušaj da se ta istorija ispriča iz jednog određenog ugla: šta je tehnologija učinila s biosferom tokom svog dugog, čudnog života od mnogo hiljada godina.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Deo I</small>Šta je tehnologija <em>i šta nije</em></h2>
+
+  <p>Kad kažemo „tehnologija“, u glavi se javlja slika gvožđarije: pametni telefon, automobil, serverska sala. To je svakodnevno značenje reči i ono radikalno sužava pojam. U klasičnoj definiciji tehnologija je svaki organizovan način menjanja sveta. Vatra je tehnologija. Točak je tehnologija. Plodored je tehnologija. I novac je tehnologija. Pa, uzgred, i jezik. Sve te pojave imaju zajedničku strukturu: uvećavaju čovekove mogućnosti tako što nešto u svetu preobražavaju.</p>
+
+  <p>Luis Mamford je u svom temeljnom delu „Tehnika i civilizacija“ iz 1934. učio da se gleda šire od mašina. U tom duhu korisno je razlikovati dve stvari. Postoji tehnika: konkretni postupci i alati. I postoji tehnologija: sistem mišljenja, način organizacije društva, način opažanja sveta izliven u materijalu. Kad kažemo „industrijska tehnologija“, ne mislimo samo na mašine i fabrike, nego na čitav sklop: radno vreme po satu, podelu rada, gradove kao mašine, čoveka kao resurs. Tehnologija nisu mašine. To je način mišljenja koji mašine čine vidljivim.</p>
+
+  <blockquote>
+    <p>„Sat, a ne parna mašina, ključna je mašina modernog industrijskog doba“</p>
+    <cite>Luis Mamford, „Tehnika i civilizacija“, 1934</cite>
+  </blockquote>
+
+  <p>Sat je, prema Mamfordu, zadao ritam, merljivost i odvajanje čoveka od prirodnog vremena. Dvadeset godina kasnije Martin Hajdeger je u „Pitanju o tehnici“ (1953) tu misao zaoštrio do radikalnosti. Savremena tehnika, pisao je, pretvara svet u <em class="t">raspoloživu zalihu</em>, Bestand. Šuma prestaje da bude šuma i postaje „drvna građa“ ili „fond za seču“. Reka postaje hidroenergetski potencijal. Zemlja postaje građevinska površina ili obradivo zemljište. Čak i čovek postaje „ljudski resurs“. Taj pomak nije u tehnologiji kao takvoj, nego u načinu gledanja na svet koji tehnologija nameće.</p>
+
+  <p>Istu misao nezavisno je razvijao francuski filozof Žak Elil u knjizi „Tehnološko društvo“ (1954). Njegov središnji pojam je <em class="t">La Technique</em>, „tehnički sistem“. To nije zbir mašina, nego sama logika traženja najefikasnijeg načina, bez obzira na ciljeve, vrednosti i okolnosti. La Technique ne zavisi od toga imate li demokratiju ili diktaturu, kapitalizam ili socijalizam. Svuda radi jednako, optimizuje isto i preustrojava društvo na isti način.</p>
+
+  <div class="idea"><p>Tehnologija nikad nije neutralna. Svaka tehnologija ima ugrađen pogled na svet, čak i najjednostavnija. Čekić sve pretvara u ekser. Kalkulator svaki zadatak pretvara u brojeve. Veštačka inteligencija svaki zadatak pretvara u prepoznavanje obrazaca.</p></div>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Deo II</small>Od vatre do pluga: <em>prva velika inverzija</em></h2>
+
+  <p>Prva tehnologija koja je našu vrstu izmenila kao biološki organizam jeste vatra. Arheološki podaci ukazuju na to da je kontrolisana upotreba vatre počela pre oko milion godina, još kod Homo erectusa. Nekoliko stotina hiljada godina kasnije vatra je postala opšti deo ljudskog života. A njene posledice pokazale su se većim nego što smo navikli da mislimo.</p>
+
+  <p>Antropolog Ričard Rangam je u knjizi „Catching Fire“ izneo uticajnu, mada spornu hipotezu: <em class="t">kuvana hrana</em> omogućila je našim precima da troše manje energije na varenje i da oslobođenu energiju usmere na razvoj mozga. Savremeni čovek fizički nije prilagođen sirovoj ishrani; bez vatre ne bismo mogli da budemo ono što jesmo. Vatra nije „poboljšanje kvaliteta života“, ona je deo naše biologije.</p>
+
+  <p>Osim toga, vatra je radikalno proširila područje čoveka. Pre nego što su njome ovladali, ljudi su živeli uglavnom u toplim krajevima. S vatrom su se čvrsto nastanili u umerenim i hladnim širinama, prodrli u severnu Evropu i Sibir. Vatra je doslovno stvorila veći deo savremene geografije čovečanstva. I prve krupne promene predela, paljenje savane radi lova, takođe su povezane s vatrom i počele su pre više desetina hiljada godina.</p>
+
+  <p>Ali prava inverzija dogodila se kasnije, pre oko 10–12 hiljada godina, na izmaku poslednjeg ledenog doba. Dogodila se nezavisno u nekoliko regiona, s razlikom od više hiljada godina: na Bliskom istoku (Plodni polumesec), u Kini (pirinač u dolini Jangcea), u Mezoamerici (kukuruz), na Novoj Gvineji (taro i jam). Ljudi su počeli namerno da gaje biljke i pripitomljavaju životinje. To je bila <em class="t">agrarna revolucija</em>.</p>
+
+  <div class="timeline-mini">
+    <div class="tm-row"><div class="tm-era">pre oko milion godina</div><div class="tm-event">Kontrolisana <em>vatra</em>: Homo erectus u Africi. Biologija se preustrojava prema kuvanju.</div></div>
+    <div class="tm-row"><div class="tm-era">pre oko 50 hiljada godina</div><div class="tm-event">Prva paljenja <em>savana</em> velikih razmera: namerno menjanje predela.</div></div>
+    <div class="tm-row"><div class="tm-era">pre oko 12 hiljada godina</div><div class="tm-event">Agrarna revolucija: <em>nekoliko središta</em>, nezavisno. Stalna naselja.</div></div>
+    <div class="tm-row"><div class="tm-era">pre oko 5 hiljada godina</div><div class="tm-event">Metalurgija: bakar, bronza, kasnije gvožđe. <em>Gradovi i države.</em></div></div>
+    <div class="tm-row"><div class="tm-era">pre oko 4 hiljade godina</div><div class="tm-event">Zaslanjivanje i erozija u Mesopotamiji: <em>jedna od prvih ekoloških kriza</em> zemljoradnje.</div></div>
+  </div>
+
+  <p>Agrarna revolucija promenila je sve. Pojavili su se viškovi, a s njima društveno raslojavanje, država, vojske, porezi, ropstvo, hijerarhije. Pre zemljoradnje lovci-sakupljači radili su, prema poznatim mada spornim procenama, 3–5 sati dnevno i verovatno su bili zdraviji od ranih zemljoradnika. Ali zemljoradnja je omogućila da se s iste površine prehrani višestruko više ljudi i zato nije pobedila kao „najbolji način života“, nego kao način koji održava velike populacije. Otad pravila postavlja demografija.</p>
+
+  <p>Ekološki trag postao je osetan već u prvoj poljoprivredi. Mesopotamske civilizacije, Sumer, Akad, Vavilon, iscrple su za hiljadu godina intenzivne zemljoradnje svoju zemlju. Sistemi za navodnjavanje doveli su do podizanja podzemnih voda i zaslanjivanja zemljišta. Erozija je izjedala obradivi sloj brže nego što se on obnavljao. Prema klasičnoj proceni arheologa, do 1700. godine pre n. e. prinosi u južnoj Mesopotamiji pali su za više od polovine, a središte civilizacije pomerilo se na sever. Koliko je kriva upravo so, istoričari se i danas spore. To je jedna od prvih ekoloških katastrofa povezanih s tehnologijom, i bila je lokalna.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Deo III</small>Ugalj i para: <em>trenutak raskida</em></h2>
+
+  <p>Tokom deset hiljada godina posle agrarne revolucije svet se menjao sporo. Tehnologije su se gomilale, mlinovi, jedrenjaci, metalurgija, Gutenbergova štamparska presa iz 1440, ali tempo promena bio je uporediv s trajanjem ljudskog života. Sin je gledao isti svet kao i otac. Tek u XVIII veku dogodilo se nešto novo.</p>
+
+  <p>Škotski inženjer Džejms Vat patentirao je 1769. usavršenu parnu mašinu. Sama parna mašina bila je poznata od kraja XVII veka, ali je bila neefikasna. Vat ju je učinio isplativom. Ugalj, kojim su se ranije grejale kuće, pretvorio se u izvor rada: mašine su se mogle postaviti bilo gde, nezavisno od reka i vodeničnih točkova. To je promenilo geografiju industrije i omogućilo masovnu mehanizaciju.</p>
+
+  <p>Za sledećih pedeset godina Engleska je prošla kroz najradikalniji preobražaj koji je ijedno društvo dotad doživelo za tako kratko vreme. Tkačnice, železare, železnice, rudnici uglja. Seosko stanovništvo nagrnulo je u gradove. Pojavila se nova klasa, fabrički radnici. Nastali su dotad neviđeni oblici društvene organizacije i dotad neviđeni oblici društvene patnje. Sve je to sjajno opisao Engels u „Položaju radničke klase u Engleskoj“ iz 1845. i desetine drugih hroničara.</p>
+
+  <p>S ekološkog stanovišta dogodilo se sledeće. Do 1800. koncentracija CO₂ u atmosferi bila je stabilna, na oko 280 ppm, isto kao hiljadama godina pre toga. Zatim je počela da raste. U početku sporo: do 1900. dostigla je 296 ppm. To je šesnaest jedinica više za jedan vek. Danas je koncentracija gotovo 430 ppm i raste za 2–3 ppm godišnje. Kriva postaje sve strmija.</p>
+
+  <blockquote>
+    <p>Industrijska revolucija nije bila samo revolucija mašina. To je bila revolucija u odnosima čoveka s vremenom, prostorom, energijom i sopstvenim radom</p>
+    <cite>Misao istoričara tog doba u našoj parafrazi</cite>
+  </blockquote>
+
+  <p>Osim uglja, najvažnija komponenta industrijske revolucije bilo je <em class="t">fosilno vreme</em>. Ugalj je konzervisana sunčeva energija iz perioda karbona, od pre oko 300 miliona godina. Sagorevajući ga za nekoliko decenija, oslobađamo energiju koju je planeta nakupljala desetinama miliona godina. To je jednosmerna pozajmica od geološke istorije i strukturno je ograničena obimom te istorije.</p>
+
+  <p>Ovde je potrebna napomena. Industrijska revolucija se često opisuje isključivo kao zlo, ali to je pojednostavljivanje. Za dvesta godina, zahvaljujući njoj, smrtnost dece u Evropi pala je sa 30% na 0,4%. Prosečan životni vek porastao je sa 35 na 80 godina. Glad je umesto pravila postala redak izuzetak. Pismenost je postala opšta. Sve su to stvarna dostignuća i nepošteno je poricati ih. Industrijska revolucija dala je čovečanstvu mogućnosti kakve ranije nije imala nijedna generacija. Cena tih mogućnosti je ono što sada pokušavamo da razumemo i platimo.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Deo IV</small>Vek ubrzanja: <em>1950, tačka preloma</em></h2>
+
+  <p>Ako se pogledaju grafikoni gotovo svih pokazatelja ljudske delatnosti, broja stanovnika, potrošnje energije, upotrebe đubriva, vađenja metala, proizvodnje plastike, koncentracije CO₂, emisija metana, gubitka biodiverziteta, svi pokazuju isti čudan oblik. Duga ravna kriva hiljadama godina. I nagao, gotovo vertikalan uspon od otprilike 1950.</p>
+
+  <p>Istraživači Međunarodnog programa za geosferu i biosferu (IGBP) nazvali su tu pojavu <em class="t">Velikim ubrzanjem</em> (Great Acceleration). To nije metafora, nego statistička činjenica. Kod 24 ključna pokazatelja ljudske delatnosti i ekološkog uticaja vidi se ista putanja. Oko 1950. dogodilo se nešto što je kvalitativno promenilo odnose čovečanstva s biosferom.</p>
+
+  <div class="numbers-row">
+    <div class="num-card"><div class="n-big">×3</div><div class="n-lbl">stanovništvo od 1950 (2,5 → 8 milijardi)</div></div>
+    <div class="num-card"><div class="n-big">×6</div><div class="n-lbl">potrošnja energije u svetu</div></div>
+    <div class="num-card"><div class="n-big">×9</div><div class="n-lbl">upotreba azotnih đubriva (od 1961)</div></div>
+    <div class="num-card"><div class="n-big">×200</div><div class="n-lbl">proizvodnja plastike od 1950</div></div>
+  </div>
+
+  <p>U temelju Velikog ubrzanja leži nekoliko ključnih tehnologija bez kojih bi ono bilo nemoguće. Na prvom mestu je Haber–Bošov proces (1909, industrijski od 1913). Nemački hemičari Fric Haber i Karl Boš razvili su način sinteze amonijaka iz atmosferskog azota. Pre toga azotna đubriva dobijala su se iz ptičjeg guana na ostrvima Perua i iz čileanske šalitre, a oba resursa su ograničena. Posle toga postala su gotovo neiscrpna. To je pomoglo da se prinosi žitarica višestruko povećaju i da se prehrani demografska eksplozija XX veka.</p>
+
+  <p>Ali Haber–Bošov proces ima i tamnu stranu. Troši oko 1–2% svetske energije, više od mnogih pojedinačnih zemalja. Za proizvodnju jedne tone amonijaka potrebno je 30–40 GJ energije, obično iz prirodnog gasa. I najvažnije: oko polovine celokupnog sintetičkog azota koji dospe u zemljište biljke ne usvoje. On odlazi u podzemne vode, u reke, u okean i remeti planetarni ciklus azota. To je jedna od <em class="t"><a class="term" href="glossary.html#planetarnye-granicy">planetarnih granica</a></em> koju smo već znatno prekoračili.</p>
+
+  <p>Druga komponenta je Zelena revolucija od 1950-ih do 1970-ih, povezana s imenom Normana Borloga. Bio je to program intenziviranja poljoprivrede: visokorodne sorte pšenice i pirinča, sintetička đubriva, pesticidi, navodnjavanje, mehanizacija. Često joj se pripisuje da je od gladi spasla više od milijardu ljudi, mada se to ne može tačno izračunati. Borlog je 1970. dobio Nobelovu nagradu za mir. Bez Zelene revolucije savremeni svet ne bi bio moguć.</p>
+
+  <p>Ali i Zelena revolucija ima svoju cenu. Učinila je poljoprivredu zavisnom od spoljnih ulaganja: đubriva, pesticida, dizel goriva, patentiranog semena. Domaće sorte prilagođene regionalnim uslovima uglavnom su nestale, zamenilo ih je nekoliko „univerzalnih“ hibrida. Biodiverzitet poljoprivrede urušio se. Degradacija zemljišta postala je sveprisutna. I, paradoksalno, uprkos ogromnom rastu proizvodnje, 2024. je gladovalo oko 670 miliona ljudi: hrane je mnogo više, ali ne uvek kod onih kojima je najpotrebnija.</p>
+
+  <p>Spisku tehnologija Velikog ubrzanja treba dodati nuklearnu energiju (1942), penicilin i masovnu primenu antibiotika (1940-e), masovnu proizvodnju plastike (posle 1950), automobil kao masovnu pojavu (1950-e u Evropi), kućnu elektroniku, kontejnerski prevoz (1956, Malkom Maklin), računare. Svaka od tih tehnologija na svoj način izvela je revoluciju. Svaka je donela ogromne koristi. I svaka je dala svoj doprinos ekološkom tragu koji sada pokušavamo da preispitamo.</p>
+
+  <div class="interlude">
+    <div class="interlude-in">
+      <small>Pojam antropocena</small>
+      <h3>Živimo u epohi o kojoj su geolozi raspravljali petnaest godina i koju zvanično nisu priznali</h3>
+      <p>Holandski hemičar i nobelovac Paul Krucen predložio je 2000. termin <em style="color:var(--fern);">antropocen</em>, epoha u kojoj je ljudska delatnost postala vodeća geološka sila. Posebna radna grupa geologa mnogo godina je raspravljala koju tačku treba smatrati njenim početkom.</p>
+      <p>Jedan od kandidata bio je 16. jul 1945, trenutak prve nuklearne probe „Triniti“ u Novom Meksiku. Od tog trenutka u sedimentnim stenama širom sveta nalazi se izotopski trag, trag radioaktivnih čestica od nuklearnih proba. Taj trag sačuvaće se milionima godina. Po njemu će budući geolozi moći da prepoznaju naše vreme.</p>
+      <p>Radna grupa je na kraju izabrala početak 1950-ih, vreme Velikog ubrzanja. Ali u martu 2024. komisija za kvartar odbila je predlog: uticaj čoveka počeo je mnogo ranije i ne može se svesti na jedan datum. Zvanično i dalje živimo u holocenu. A misao o tehnologiji kao geološkoj sili ostala je i dalje je jedna od najradikalnijih formulacija našeg položaja.</p>
+    </div>
+  </div>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Deo V</small>Nevidljiva revolucija: <em>digitalna infrastruktura</em></h2>
+
+  <p>Za razliku od industrijske revolucije, digitalna se često opisuje kao „nematerijalna“. Imejl umesto papirnog pisma, video-poziv umesto službenog puta, preuzimanje umesto dostave diska: čini se da prelazimo u „laku“ ekonomiju koja ne ostavlja trag. To je iluzija. Digitalna infrastruktura jedan je od sistema s najvećom potrošnjom resursa koje je čovečanstvo ikad sagradilo. Samo je ta potrošnja skrivena od očiju korisnika.</p>
+
+  <p>Uzmimo jedan pametni telefon. U njemu ima oko 60 različitih hemijskih elemenata, otprilike polovina periodnog sistema. Među njima su retkozemni metali (neodijum, disprozijum, terbijum, za zvučnike i magnete), kobalt (za bateriju), indijum i galijum (za ekran), tantal (za kondenzatore), litijum (za bateriju). Mnogi od tih metala vade se u uslovima ekološke i društvene katastrofe: kobalt u Demokratskoj Republici Kongo, kalaj u Indoneziji, litijum u Čileu i Argentini. Proizvodnja jednog pametnog telefona povezana je s oko 70 kg emisija CO₂ i desetinama drugih ekoloških tragova.</p>
+
+  <p>Data-centri, nevidljiva osnova čitavog digitalnog sveta, troše oko 1–2% svetske električne energije i taj udeo raste. Jedan veliki data-centar može da troši koliko i 100 hiljada domaćinstava. Za njihovo hlađenje potrebna je ogromna količina vode: u SAD su data-centri 2023. na to potrošili oko 66 milijardi litara, a zajedno s vodom za elektrane koje ih napajaju višestruko više. Ti resursi su nevidljivi krajnjem korisniku, za kojeg je „poslati fajl u oblak“ prosto pritisak na dugme.</p>
+
+  <p>Obučavanje jednog velikog jezičkog modela s početka 2020-ih stajalo je, prema različitim procenama, od 25 do 550 tona emisija CO₂: mnogo zavisi od toga čime se data-centar napaja. Gornja cifra je otprilike 120 automobila za godinu dana vožnje. A to je samo obučavanje jednog modela. Svakodnevna upotreba (inference) takvog modela od strane miliona ljudi stvara opterećenje koje može i da premaši obučavanje. Procvat veštačke inteligencije 2020-ih svrstao je data-centre među najveće nove potrošače električne energije; u tim okolnostima velike tehnološke kompanije odjednom su počele da ulažu u nuklearnu energiju.</p>
+
+  <div class="numbers-row">
+    <div class="num-card"><div class="n-big">60</div><div class="n-lbl">elemenata periodnog sistema u jednom pametnom telefonu</div></div>
+    <div class="num-card"><div class="n-big">~70 kg</div><div class="n-lbl">emisija CO₂ za proizvodnju jednog telefona</div></div>
+    <div class="num-card"><div class="n-big">1–2%</div><div class="n-lbl">svetske električne energije: data-centri</div></div>
+    <div class="num-card"><div class="n-big">×5</div><div class="n-lbl">toliko puta brže raste elektronski otpad od njegove evidentirane reciklaže</div></div>
+  </div>
+
+  <p>A postoji još jedna, posebno teška strana digitalnog doba: elektronski otpad. To je tok otpada koji najbrže raste na svetu, i to pet puta brže od svoje evidentirane reciklaže. Godine 2022. bačeno je 62 miliona tona elektronike; to je otprilike milion i po kamiona od 40 tona, koji bi se, poređani u niz, protegli oko ekvatora. Samo oko 22% tog otpada zvanično se reciklira. Sudbina ostatka nije valjano zabeležena: deponije, spaljivanje, izvoz u zemlje Afrike i Azije, gde deca vade bakar iz žica na otrovnim vatrama.</p>
+
+  <p>Digitalna revolucija razlikuje se od prethodnih po tome što je njen ekološki trag uglavnom izmešten tamo gde ga korisnik ne vidi. Rudnici su u Africi. Fabrike za sklapanje u jugoistočnoj Aziji. Data-centri u posebnim industrijskim zonama. Elektronski otpad opet u Africi. U potkrovljima i kafićima razvijenih zemalja, gde korisnici rade za lakim laptopovima, čini se da je sve to nematerijalno. U tome i jeste glavni trik savremene tehnike: naučila je da krije svoju cenu.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Deo VI</small>Dževonsov paradoks: <em>zašto nas efikasnost ne spasava</em></h2>
+
+  <p>Britanski ekonomista Vilijam Stenli Dževons napisao je 1865. knjigu „Pitanje uglja“, u kojoj je postavio čudno pitanje. Vatove parne mašine bile su nekoliko puta efikasnije od prethodnih, dakle trošile su manje uglja po jedinici rada. Bilo je logično očekivati da će Britanija trošiti manje uglja. Ali događalo se obrnuto: s rastom efikasnosti rasla je i ukupna potrošnja uglja. Dževons se zapitao zašto.</p>
+
+  <p>Njegovo objašnjenje pokazalo se genijalnim i uznemirujućim. Kad tehnologija postane efikasnija, njena upotreba postaje jeftinija. Dakle, postaje isplativa za veći broj primena. Pojavljuje se više parnih mašina, u više oblasti, u većem obimu. Ukupna potrošnja resursa raste iako svaki pojedini primerak postaje štedljiviji. Ta pojava se danas zove <em class="t">Dževonsov paradoks</em> ili povratni efekat.</p>
+
+  <blockquote>
+    <p>„Potpuna je zbrka pojmova pretpostaviti da je štedljiva upotreba goriva isto što i njegova manja potrošnja. Istina je upravo suprotna“</p>
+    <cite>Vilijam Stenli Dževons, „Pitanje uglja“, 1865</cite>
+  </blockquote>
+
+  <p>Taj paradoks prožima čitavu istoriju tehnologije. LED sijalice troše 5–10 puta manje struje od sijalica sa žarnom niti. S njihovim masovnim uvođenjem svetska potrošnja struje za osvetljenje trebalo je naglo da padne. Ali tokom poslednje decenije ostala je otprilike na istom nivou: LED sijalice su jeftine, površina zgrada raste i ljudi osvetljavaju ulice, parkove, bilborde, uređene predele kako ranije nisu. Osvetljenost gradova raste.</p>
+
+  <p>Efikasni motori → više automobila i više kilometara. Efikasne kuće → ljudi žive u većim kućama. Efikasna avijacija → više letova. Efikasni računari → više računanja na uređajima potrošača i u data-centrima. Svaka pojedina tehnologija postala je štedljivija, a ukupna potrošnja svega u čemu učestvuje porasla je.</p>
+
+  <p>Iz toga sledi temeljan zaključak: <em class="t">sama efikasnost ne rešava ekološki problem</em>. Ona je deo rešenja, ali nedovoljan. Da bi se ukupni uticaj zaista smanjio, treba ili ograničiti ukupnu potrošnju (političkim, ekonomskim ili kulturnim sredstvima) ili radikalno promeniti arhitekturu sistema, preći na načelno drugačije modele u kojima povratni efekat ne deluje.</p>
+
+  <div class="idea"><p>Nijedna tehnologija neće „rešiti ekološku krizu“ dok opstaje logika beskrajnog rasta i rasta potrošnje. To nije tehnički, nego sistemski problem.</p></div>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Deo VII</small>Druga paradigma: <em>konvivijalni alati</em></h2>
+
+  <p>Austrijsko-američki filozof Ivan Ilič napisao je 1973. kratku i neprijatnu knjigu „<a class="term" href="glossary.html#konvivialnost">Konvivijalnost</a>“ (Tools for Conviviality). Glavna ideja: tehnologije su dvojake. <em class="t">Konvivijalne</em> su one koje pojačavaju čovekove mogućnosti i ostaju pod njegovom kontrolom. A <em class="t">manipulativne</em> su one koje čoveka zamenjuju i potčinjavaju ga sebi.</p>
+
+  <p>Ilič navodi jednostavan primer. Bicikl je konvivijalan alat. On pojačava prirodnu čovekovu sposobnost kretanja, a ne oduzima je. Bicikl se može razumeti, popraviti, koristiti samostalno. Ne traži ogromnu prateću infrastrukturu: poseban put, zasebnu industriju održavanja, sistem osiguranja. Bicikl je produžetak čoveka.</p>
+
+  <p>Automobil je manipulativan alat. On ne „pojačava“ sposobnost hodanja, nego je zamenjuje. Traži ogromnu infrastrukturu: puteve, benzinske pumpe, radionice, osiguravajuća društva, saobraćajne propise, parkinge, čitavu granu privrede. On zakržljava ono što je trebalo da poboljša: ljudi koji imaju automobil prestaju da hodaju i gube zdravlje. On gradove oblikuje po svojoj meri i pretvara ih u sisteme pristupa automobilom. Mašina ne služi čoveku; čovek služi mašini, održava je, plaća je, preuređuje svoj život oko nje.</p>
+
+  <blockquote>
+    <p>Konvivijalno društvo je ono u kojem svako može da se služi alatima, a da pritom što manje bude pod tuđom kontrolom</p>
+    <cite>Misao Ivana Iliča u našoj parafrazi</cite>
+  </blockquote>
+
+  <p>Ilič nije bio protiv tehnologije; bio je protiv određene njene vrste, koja s velikom razmerom i složenošću izmiče kontroli pojedinca i zajednice. Njegovo merilo je koliko alat čuva samostalnost korisnika. To merilo je danas zadivljujuće aktuelno, u doba algoritama, veštačke inteligencije i platformi.</p>
+
+  <p>Uporedo s Iličem radili su i drugi mislioci sličnog usmerenja. Ernst Šumaher je u knjizi „Malo je lepo“ (1973) predložio koncepciju <em class="t">primerene tehnologije</em> (appropriate technology), srazmerne zajednici, razumljive korisniku, oslonjene na lokalne resurse. Dženin Benjus je u knjizi „<a class="term" href="glossary.html#biomimikriya">Biomimikrija</a>“ (1997) predložila da učimo od prirode i ne kopiramo oblike, nego načela organizacije. Ne seći šumu radi papira, nego kopirati ćelijsku strukturu drveta i ponoviti je u obnovljivim biomaterijalima.</p>
+
+  <p>Alternativna paradigma tehnologije ne poziva na primitivizam ni na odbacivanje savremenosti. Ona nudi drugačije merilo izbora. Ne „šta je efikasnije“. Ne „šta je inovativnije“. Nego <em class="t">šta je istovremeno srazmerno i čoveku i prirodi</em>. Šta pojačava naše mogućnosti, a ne razara naše okruženje. Šta se može razumeti, popraviti, preneti dalje. Šta ne traži žrtve onih koje ne vidimo.</p>
+
+  <p>Mnogo toga iz te paradigme već radi. Pokret otvorenog koda konvivijalna je alternativa vlasničkom softveru. Male solarne elektrane na krovovima konvivijalna su alternativa ogromnim elektranama. Lokalni kafei za popravke (repair cafés), pokrenuti u Amsterdamu 2009, danas rade u desetinama zemalja. Biomimetički materijali od micelijuma izlaze iz laboratorija u komercijalnu proizvodnju. To nije utopija; to je već stvarnost, samo još marginalna.</p>
+
+  <div class="sb"><span>❦</span></div>
+  <h2><small>Deo VIII</small>Zaključak: <em>kakve su nam tehnologije potrebne</em></h2>
+
+  <p>Istorija tehnologije je istorija sve većih razmera menjanja sveta sve većom brzinom. Svaka revolucija uvećavala je mogućnosti čovečanstva i istovremeno njegov ekološki trag. Prešli smo put od ovladavanja vatrom do upravljanja planetarnom biosferom za milion godina, pri čemu se velika većina tih promena dogodila u poslednjih dvesta godina, a najdramatičnije u poslednjih sedamdeset.</p>
+
+  <p>Sada smo u tački u kojoj taj trag počinje da razara sam planetarni temelj na kojem tehnologija postoji. To nije protivrečnost; to je zakonita posledica putanje. Tehnologija nije neutralna. Svaka tehnologija ponavlja logiku svog vremena i širi njen uticaj. Zato ekološka kriza nije kvar sistema, nego njegov zakonit rezultat.</p>
+
+  <p>Iz toga ne sledi ni apokaliptično očajanje ni naivna vera da će nas spasti „nova čudesna tehnologija“. Sledi nešto drugo: tehnologija je toliko duboko isprepletana s čitavim ustrojstvom društva da ne treba menjati pojedine alate, nego sam način mišljenja o njima. To je teško. To je sporo. To ne daje brze marketinške efekte i ne uzbuđuje tržišta. Ali alternative nema.</p>
+
+  <p>Kakve su nam tehnologije potrebne? One koje iščezavaju. Savladan jezik nevidljiv je onome ko ga govori. Bicikl je zastarela tehnologija XIX veka koja ostaje jedna od najefikasnijih. Prva pasivna kuća, sagrađena u Darmštatu 1991, i danas troši na grejanje manje od mnogih „pametnih“ zgrada 2020-ih. Kompost, tehnologija stara dva milenijuma, i dalje je jedan od najboljih načina da se organska materija vrati zemljištu. Gradska arhitektura od XV do XVIII veka, neprilagođena automobilu, pokazuje se bolje pripremljenom za današnju klimatsku krizu od modernističkih četvrti. Nije sve novo najbolje. Često je najbolje pravilno shvaćeno staro.</p>
+
+  <p>Misao koju bismo želeli da ostavimo čitaocu: tehnologija nije alat za rešavanje problema odvojen od nas. Ona je deo onoga kakvi jesmo. Zato je promena u našim tehnologijama uvek promena u nama samima. Ne biramo „između tehnologija“, nego tip društva, tip života, tip odnosa sa svetom. Danas je taj izbor postao naročito oštar i naročito zanimljiv.</p>
+
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--moss);text-align:center;font-size:1.25rem;">Najbolja tehnologija je ona koja sebe učini nepotrebnom i ostavi samo život.</p>
+
+  <div class="sig">
+    <div class="sig-a">— redakcija EkoSvesti, rubrika „Tehnologije“</div>
+    <div class="sig-m">Esej · Oktobar 2026</div>
+  </div>
+</article>
+
+
+<section class="related"><div class="related-inner"><div class="related-label">Čitajte dalje</div><div class="related-grid"><a href="thing-tomato.html" class="related-card"><img class="card-thumb" src="../assets/img/tomato-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Biografija stvari</div><div class="related-card-title">Biografija zimskog paradajza</div></a><a href="thing-battery.html" class="related-card"><img class="card-thumb" src="../assets/img/battery-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Biografija stvari</div><div class="related-card-title">Biografija jedne baterije AA</div></a><a href="thing-server.html" class="related-card"><img class="card-thumb" src="../assets/img/server-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Biografija stvari</div><div class="related-card-title">Biografija jednog serverskog ormana</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eko<em>Svest</em></span></a>
+      <p class="gf-tagline">Ekološki pogled kao sočivo za svaku oblast života</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Tekstovi</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">Aral i Zona</a><a href="place-curonian.html" class="gf-nav-link">Kuronska prevlaka</a><a href="place-kola.html" class="gf-nav-link">Mončegorsk i Nikelj</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadski</a><a href="essay-nauchnaya-kartina-mira.html" class="gf-nav-link">Kako se menjala naučna slika sveta</a><a href="essay-kosmologicheskaya-kartina-mira.html" class="gf-nav-link">Kako se menjala kosmološka slika sveta</a><a href="essay-ten-discoveries.html" class="gf-nav-link">Deset otkrića koja su raširila svet</a><a href="essay-standard-cosmology.html" class="gf-nav-link">Standardni kosmološki model</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin u Sibiru</a><a href="essay-biomimicry.html" class="gf-nav-link">Biomimikrija</a><a href="term-shifting-baseline.html" class="gf-nav-link">Pomeranje polazne tačke</a><a href="essay-place-based.html" class="gf-nav-link">Šest pitanja Gerija Snajdera</a><a href="essay-crisis-of-education.html" class="gf-nav-link">Kriza obrazovanja</a><a href="essay-knowledge-web.html" class="gf-nav-link">Mreža znanja</a><a href="term-hyperobject.html" class="gf-nav-link">Hiperobjekat</a><a href="term-conviviality.html" class="gf-nav-link">Konvivijalnost</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgija</a><a href="essay-eco-anxiety.html" class="gf-nav-link">Šta se događa s nama</a><a href="essay-climate-anxiety-symptom.html" class="gf-nav-link">Klimatska anksioznost: bolest ili zdrav razum?</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Ekoanksioznost kod dece</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Istina i ekologija</a><a href="essay-consciousness-evolution.html" class="gf-nav-link">Evolucija svesti</a><a href="essay-psychology-history.html" class="gf-nav-link">Istorija psihologije</a><a href="essay-psychology-basics.html" class="gf-nav-link">Osnovi psihologije</a><a href="essay-sociology-basics.html" class="gf-nav-link">Osnovi sociologije</a><a href="essay-network-states.html" class="gf-nav-link">Mrežne države</a><a href="essay-doughnut.html" class="gf-nav-link">Ekonomija krofne</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Kuda je otišla prljavština</a><a href="essay-critical-minerals.html" class="gf-nav-link">Litijum i kobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Tržišta ugljenika</a><a href="term-commons.html" class="gf-nav-link">Zajednička dobra</a><a href="essay-community-power.html" class="gf-nav-link">Niko ne spasava planetu sam</a><a href="essay-demarchy.html" class="gf-nav-link">Demarhija: odluke žrebom</a><a href="essay-commons.html" class="gf-nav-link">Između države i tržišta</a><a href="essay-community-survives.html" class="gf-nav-link">Šta je zajednici potrebno</a><a href="essay-moneyless-year.html" class="gf-nav-link">Godina bez novca</a><a href="essay-greenwashing.html" class="gf-nav-link">Grinvošing</a><a href="essay-right-to-repair.html" class="gf-nav-link">Pravo na popravku</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">Spor o razdvajanju</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Ravort i činovnik</a><a href="essay-carbon-offsets.html" class="gf-nav-link">Pošten ofset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument ili izlog</a><a href="revisions.html" class="gf-nav-link">Šta se nije potvrdilo</a><a href="revision-limits.html" class="gf-nav-link">„Granice rasta“</a><a href="revision-ehrlich.html" class="gf-nav-link">„Populaciona bomba“ Pola Erliha</a><a href="revision-nuclear.html" class="gf-nav-link">Antinuklearni pokret</a><a href="revision-organic.html" class="gf-nav-link">Organska poljoprivreda</a><a href="number-15.html" class="gf-nav-link">Stepen i po</a><a href="number-third.html" class="gf-nav-link">Trećina hrane</a><a href="essay-tech-history.html" class="gf-nav-link">Tehnologija, naša druga priroda</a><a href="thing-tomato.html" class="gf-nav-link">Biografija zimskog paradajza</a><a href="thing-battery.html" class="gf-nav-link">Biografija jedne baterije AA</a><a href="thing-server.html" class="gf-nav-link">Biografija jednog serverskog ormana</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biografija jakne</a><a href="essay-building-technologies.html" class="gf-nav-link">Od čega i kako graditi</a><a href="essay-van-boat.html" class="gf-nav-link">Kombi i brod</a><a href="essay-alternative-building.html" class="gf-nav-link">Šest načina da se kuća izgradi drugačije</a><a href="essay-stone.html" class="gf-nav-link">Prirodni kamen</a><a href="number-embodied.html" class="gf-nav-link">Ugrađena energija kuće</a><a href="essay-small-house.html" class="gf-nav-link">Mala kuća</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">Minijaturna kuća na točkovima</a><a href="essay-yurt.html" class="gf-nav-link">Jurta</a><a href="essay-clay-earth.html" class="gf-nav-link">Glina i zemlja</a><a href="essay-wood-clt.html" class="gf-nav-link">Drvo i CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Jutarnja svetlost</a><a href="essay-rammed-earth.html" class="gf-nav-link">Nabijena zemlja</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modularna kuća</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame kuća</a><a href="essay-passive-design.html" class="gf-nav-link">Pasivni dizajn</a><a href="essay-cob.html" class="gf-nav-link">Kob</a><a href="essay-straw-bale.html" class="gf-nav-link">Bale slame</a><a href="essay-design-climate.html" class="gf-nav-link">Projektovanje prema klimi</a><a href="essay-passive-heating.html" class="gf-nav-link">Pasivno grejanje</a><a href="essay-greenhouse-home.html" class="gf-nav-link">Kuća-staklenik</a><a href="essay-passive-cooling.html" class="gf-nav-link">Pasivno hlađenje</a><a href="essay-hempcrete.html" class="gf-nav-link">Konopljin beton</a><a href="essay-earth-shelter.html" class="gf-nav-link">Ukopana kuća</a><a href="essay-earthship.html" class="gf-nav-link">Earthship</a><a href="essay-vernacular.html" class="gf-nav-link">Vernakularna arhitektura</a><a href="essay-eco-technologies.html" class="gf-nav-link">Ekotehnologije</a><a href="essay-renewable-energy.html" class="gf-nav-link">Obnovljiva energija kuće</a><a href="essay-rooftop-solar.html" class="gf-nav-link">Solarni paneli na krovu</a><a href="essay-hot-water.html" class="gf-nav-link">Topla voda</a><a href="essay-rainwater.html" class="gf-nav-link">Kišnica</a><a href="essay-water-saving.html" class="gf-nav-link">Ušteda vode</a><a href="essay-water-wise-garden.html" class="gf-nav-link">Vrt bez viška vode</a><a href="essay-construction-waste.html" class="gf-nav-link">Gradnja bez otpada</a><a href="essay-reclaimed.html" class="gf-nav-link">Ponovo upotrebljeni materijali</a><a href="essay-heritage-buildings.html" class="gf-nav-link">Najzelenija kuća</a><a href="essay-keeling-curve.html" class="gf-nav-link">Kilingova kriva</a><a href="essay-carbon-cycle.html" class="gf-nav-link">Kruženje ugljenika</a><a href="essay-emissions-map.html" class="gf-nav-link">Mapa emisija</a><a href="essay-clean-electricity.html" class="gf-nav-link">Čista struja</a><a href="essay-diet-carbon.html" class="gf-nav-link">Trag tanjira</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtuelna voda</a><a href="essay-bread.html" class="gf-nav-link">Hleb</a><a href="essay-flight-carbon.html" class="gf-nav-link">Avion u sobi</a><a href="essay-slow-life.html" class="gf-nav-link">Sporije ne znači lenje</a><a href="essay-slow-travel.html" class="gf-nav-link">Trideset dana na jednom mestu</a><a href="essay-leave-no-trace.html" class="gf-nav-link">Odmor bez traga</a><a href="essay-carbon-budget.html" class="gf-nav-link">Lični ugljenični budžet</a><a href="essay-seasonal-food.html" class="gf-nav-link">Hrana sezone i mesta</a><a href="essay-trees-air.html" class="gf-nav-link">Drvo od vazduha</a><a href="essay-trees-carbon.html" class="gf-nav-link">Drveće: živa pumpa</a><a href="essay-mycorrhiza.html" class="gf-nav-link">Kako je uređena šuma</a><a href="essay-forest-activism.html" class="gf-nav-link">Šumski aktivizam</a><a href="essay-outdoor-school.html" class="gf-nav-link">Škola pod otvorenim nebom</a><a href="essay-eco-trail.html" class="gf-nav-link">Ekološka staza kraj škole</a><a href="essay-planetary-health.html" class="gf-nav-link">Zdravlje čoveka i planete</a><a href="essay-heat-health.html" class="gf-nav-link">Vrućina i zdravlje</a><a href="essay-clean-air.html" class="gf-nav-link">Vazduh koji dišemo</a><a href="essay-forest-medicine.html" class="gf-nav-link">Šuma kao lek</a><a href="essay-sponge-city.html" class="gf-nav-link">Grad koji pije kišu</a><a href="essay-living-soil.html" class="gf-nav-link">Zemljište je živo</a><a href="essay-compost-return.html" class="gf-nav-link">Strelica unazad</a><a href="essay-apartment-compost.html" class="gf-nav-link">Kompost u stanu</a><a href="essay-dacha-compost.html" class="gf-nav-link">Kompost na vikendici</a><a href="glossary.html" class="gf-nav-link">Pojmovnik</a><a href="method.html" class="gf-nav-link">Kako nastaju ovi tekstovi</a><a href="lab-hyperobject-room.html" class="gf-nav-link">Hiperobjekat u jednoj sobi</a><a href="lab-illich-benyus.html" class="gf-nav-link">Ilič i Benjus</a><a href="lab-illich-social.html" class="gf-nav-link">Ilič i programer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">Aletheia plastike</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Hajdeger i graditelj</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton protiv Ravort</a><a href="lab-15min-city.html" class="gf-nav-link">Dan u petnaestominutnom gradu</a><a href="lab-bateson-gpt.html" class="gf-nav-link">Bejtson protiv ChatGPT-ja</a><a href="lab-benyus-engineer.html" class="gf-nav-link">Benjus i naftni inženjer</a><a href="paths.html" class="gf-nav-link">Čitalačke staze</a><a href="thinkers.html" class="gf-nav-link">Registar imena</a><a href="places.html" class="gf-nav-link">Mapa mesta</a><a href="calc.html" class="gf-nav-link">Kalkulatori</a><a href="map-ecology.html" class="gf-nav-link">Mapa ekološke misli</a><a href="map-philosophy.html" class="gf-nav-link">Mapa filozofskih sporova</a><a href="map-social.html" class="gf-nav-link">Mapa sociologije i psihologije</a><a href="map-growth.html" class="gf-nav-link">Spor o rastu</a><a href="map-energy.html" class="gf-nav-link">Spor o energiji</a><a href="bibliography.html" class="gf-nav-link">Bibliografija</a></div></div>
+      <div><div class="gf-col-title">Navigacija</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Početna</a>
+        <a href="about.html" class="gf-nav-link">O projektu</a>
+        <a href="search.html" class="gf-nav-link">Pretraga</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Ceo sajt na ruskom</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EkoSvest</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

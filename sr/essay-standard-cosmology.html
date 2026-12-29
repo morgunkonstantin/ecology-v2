@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-standard-cosmology.html — руками не править -->
+<html lang="sr-Latn" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Standardni kosmološki model — EkoSvest</title>
+  <meta name="description" content="Veliki pregled savremenog kosmološkog modela ΛCDM: od čega se sastoji svemir, šest parametara, istorija od prve sekunde, kako je model nastajao, od Ajnštajna, Fridmana i Lemetra do satelita Plank, i gde se danas ne slaže s podacima: Hablova napetost, DESI, „Veb“.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-standard-cosmology.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-standard-cosmology.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-standard-cosmology.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-standard-cosmology.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Standardni kosmološki model">
+  <meta property="og:description" content="Veliki pregled savremenog kosmološkog modela ΛCDM: od čega se sastoji svemir, šest parametara, istorija od prve sekunde, kako je model nastajao, od Ajnštajna, Fridmana i Lemetra do satelita Plank, i gde se danas ne slaže s podacima: Hablova napetost, DESI, „Veb“.">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/sr/essay-standard-cosmology.html">
+  <meta property="og:site_name" content="EkoSvest">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/standard-cosmology-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Iz sjajnog bljeska levo razvija se kupa svemira koji se širi: oblak čestica, zatim niti kosmičke mreže i spiralne galaksije; desno pod drvetom, na padini iznad Zemlje, sede osoba s rancem i pas i gledaju u nebo.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+.methods-table{margin:2rem 0;border:1px solid rgba(74,124,89,.15);overflow-x:auto;}
+.methods-row{display:grid;grid-template-columns:180px repeat(4,1fr);gap:0;border-bottom:1px solid rgba(74,124,89,.1);min-width:760px;}
+.methods-row:last-child{border-bottom:none;}
+.methods-row.header{background:var(--ink);}
+.methods-row.header > div{color:var(--sage);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:.9rem 1rem;}
+.methods-row > div{background:var(--paper);padding:.95rem 1rem;font-size:.85rem;color:var(--ink-light);line-height:1.5;border-right:1px solid rgba(74,124,89,.08);}
+.content-section.alt .methods-row > div{background:var(--cream);}
+.methods-row > div:last-child{border-right:none;}
+.methods-row > .method-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.methods-row.header > .method-name{color:var(--sage);font-style:normal;}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.season-card{background:var(--paper);padding:1.8rem 1.5rem;transition:background .25s;display:flex;flex-direction:column;}
+.content-section.alt .season-card{background:var(--cream);}
+.season-card:hover{background:var(--warm);}
+.season-icon{font-size:1.9rem;margin-bottom:.7rem;line-height:1;}
+.season-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink);margin-bottom:.2rem;}
+.season-name em{font-style:italic;color:var(--moss);}
+.season-months{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem;}
+.season-actions{font-size:.83rem;line-height:1.7;color:var(--ink-light);margin-bottom:.8rem;}
+.season-watch{font-size:.78rem;line-height:1.6;color:var(--ink-light);padding-top:.7rem;border-top:1px dashed rgba(74,124,89,.18);margin-top:auto;}
+.season-watch strong{color:var(--rust);font-weight:400;}
+.timeline{margin:2rem 0;position:relative;border-left:1px solid rgba(74,124,89,.2);padding-left:2rem;}
+.timeline-item{margin-bottom:2rem;position:relative;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:.3rem;width:9px;height:9px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 3px var(--paper);}
+.content-section.alt .timeline-item::before{box-shadow:0 0 0 3px var(--cream);}
+.timeline-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.4rem;}
+.timeline-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);margin-bottom:.5rem;line-height:1.3;}
+.timeline-name em{font-style:italic;color:var(--moss);}
+.timeline-desc{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+.timeline-desc em{font-style:italic;color:var(--moss);}
+.case-block{background:var(--ink);padding:4rem 3.5rem;margin:2rem 0;}
+.case-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;}
+.case-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--cream);line-height:1.25;margin-bottom:1.3rem;}
+.case-block h3 em{font-style:italic;color:var(--fern);}
+.case-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;color:rgba(211,230,208,.75);margin-bottom:1rem;}
+.case-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);}
+.case-stat{background:rgba(255,255,255,.04);padding:1.4rem 1.2rem;text-align:center;}
+.case-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--fern);font-weight:300;line-height:1;margin-bottom:.4rem;}
+.case-stat-lbl{font-size:.72rem;color:rgba(211,230,208,.65);line-height:1.5;}
+.case-link{display:inline-flex;align-items:center;gap:.6rem;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fern);text-decoration:none;border-bottom:1px solid rgba(110,168,126,.4);padding-bottom:.3rem;margin-top:1rem;}
+.case-link:hover{border-color:var(--fern);}
+@media(max-width:800px){ .case-inner{grid-template-columns:1fr;gap:2rem;} .case-block{padding:2.5rem 1.5rem;} .seasons-grid{grid-template-columns:1fr 1fr;} .methods-row{grid-template-columns:140px repeat(4,1fr);min-width:660px;} }
+@media(max-width:540px){ .seasons-grid{grid-template-columns:1fr;} .case-stats{grid-template-columns:1fr 1fr;} }
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.cycle-card{background:var(--paper);padding:1.8rem 1.6rem;text-align:center;transition:background .25s;}
+.content-section.alt .cycle-card{background:var(--cream);}
+.cycle-card:hover{background:var(--warm);}
+.cycle-step{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.cycle-icon{font-size:2rem;margin-bottom:.8rem;line-height:1;}
+.cycle-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.5rem;}
+.cycle-name em{font-style:italic;color:var(--moss);}
+.cycle-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.can-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0;}
+.can-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:400;margin-bottom:1rem;}
+.can-col.yes h4{color:var(--moss);}
+.can-col.no h4{color:var(--rust);}
+.can-list{list-style:none;display:flex;flex-direction:column;gap:0;}
+.can-item{font-size:.85rem;line-height:1.6;color:var(--ink-light);padding:.45rem 0;border-bottom:1px dashed rgba(74,124,89,.12);}
+.can-item:last-child{border-bottom:none;}
+.can-item::before{margin-right:.5rem;}
+.can-col.yes .can-item::before{content:'✓';color:var(--fern);}
+.can-col.no .can-item::before{content:'✗';color:var(--rust);}
+.soil-block{background:var(--ink);padding:4rem 3.5rem;margin:3rem 0;}
+.soil-inner{max-width:720px;margin:0 auto;}
+.soil-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;font-style:italic;color:var(--cream);line-height:1.3;margin-bottom:1.5rem;}
+.soil-block h3 em{color:var(--fern);}
+.soil-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(211,230,208,.75);margin-bottom:1.2rem;}
+.soil-block p:last-child{margin-bottom:0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.stat-card{background:var(--paper);padding:1.6rem 1.2rem;text-align:center;}
+.content-section.alt .stat-card{background:var(--cream);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.q-list{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;}
+.q-item{padding:1.2rem 0;border-bottom:1px solid rgba(74,124,89,.1);}
+.q-item:last-child{border-bottom:none;}
+.q-question{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem;font-weight:400;}
+.q-question em{font-style:italic;color:var(--moss);}
+.q-answer{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:800px){ .cycle-grid{grid-template-columns:1fr 1fr;} .can-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .soil-block{padding:2.5rem 1.5rem;} }
+@media(max-width:540px){ .cycle-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+.section-num{font-family:'Cormorant Garamond',serif;font-size:0.85rem;letter-spacing:0.3em;color:var(--moss);margin-bottom:1rem;font-style:italic;}
+.disc-meta{font-family:'Jost',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:var(--ink-light);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(74,124,89,0.15);font-weight:300;line-height:1.7;}
+.content-section p{font-size:1rem;line-height:1.85;color:var(--ink);margin-top:1.2rem;}
+.content-section p strong{color:var(--moss);font-weight:500;}
+.content-section p em{font-style:italic;color:var(--ink-light);}
+.content-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:0.5rem;}
+.content-section h2 em{color:var(--moss);font-style:italic;display:block;}
+</style>
+<style>
+/* ── Источники: единый блок для всех эссе и лабораторий ── */
+.sources{margin:5rem 0 0;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.2);}
+.src-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;margin-bottom:1.6rem;}
+.src-title small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--clay-text);font-weight:400;margin-bottom:.6rem;}
+.src-list{list-style:none;counter-reset:src;padding:0;margin:0;}
+.src-list li{position:relative;padding-left:2.4rem;margin-bottom:1.1rem;font-size:.86rem;
+  line-height:1.7;color:var(--ink-light);}
+.src-list li::before{counter-increment:src;content:counter(src,decimal-leading-zero);
+  position:absolute;left:0;top:.15rem;font-family:'Jost',sans-serif;font-size:.66rem;
+  letter-spacing:.1em;color:var(--sage-text);}
+.src-a{color:var(--ink);}
+/* ── Ссылка на термин глоссария ── */
+a.term{color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text);}
+a.term:hover{border-bottom-style:solid;color:var(--moss);}
+/* ── Вопросы-врезка ── */
+.quiz{background:var(--warm);padding:2.2rem 2.4rem;margin:2.5rem 0;border-left:3px solid var(--moss);}
+.quiz ol{margin:0;padding-left:1.4rem;}
+.quiz li{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.6;
+  color:var(--ink);margin-bottom:.9rem;}
+.quiz li:last-child{margin-bottom:0;}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Standardni kosmološki model","headline":"Standardni kosmološki model","description":"Veliki pregled savremenog kosmološkog modela ΛCDM: od čega se sastoji svemir, šest parametara, istorija od prve sekunde, kako je model nastajao, od Ajnštajna, Fridmana i Lemetra do satelita Plank, i gde se danas ne slaže s podacima: Hablova napetost, DESI, „Veb“.","inLanguage":"sr-Latn","url":"https://morgunkonstantin.github.io/ecology-v2/sr/essay-standard-cosmology.html","publisher":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/standard-cosmology-og.jpg","author":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-standard-cosmology.html","inLanguage":"ru"},"datePublished":"2026-12-01","isPartOf":{"@type":"WebSite","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Početna","item":"https://morgunkonstantin.github.io/ecology-v2/sr/"},{"@type":"ListItem","position":2,"name":"Standardni kosmološki model","item":"https://morgunkonstantin.github.io/ecology-v2/sr/essay-standard-cosmology.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Pređi na sadržaj</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Glavni meni">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eko<em>Svest</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Tekstovi</a></li>
+      <li><a href="about.html">O projektu</a></li>
+      <li><a href="search.html">Pretraga</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Jezik sajta"><a href="../essay-standard-cosmology.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="../en/essay-standard-cosmology.html" lang="en" hreflang="en" title="English">EN</a><a href="essay-standard-cosmology.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski" aria-current="true">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Tamna tema" title="Tamna tema">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Početna</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Tekstovi</a>
+    <a href="about.html" class="g-ov-simple-link">O projektu</a>
+    <a href="search.html" class="g-ov-simple-link">Pretraga</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Putanja"><a href="index.html">Početna</a> <span class="bc-sep">→</span> <span class="bc-current">Standardni kosmološki model</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:85%;">
+  <img src="../assets/img/standard-cosmology-hero-2000.webp"
+       srcset="../assets/img/standard-cosmology-hero-1200.webp 1200w, ../assets/img/standard-cosmology-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="667" fetchpriority="high" decoding="async"
+       alt="Iz sjajnog bljeska levo razvija se kupa svemira koji se širi: oblak čestica, zatim niti kosmičke mreže i spiralne galaksije; desno pod drvetom, na padini iznad Zemlje, sede osoba s rancem i pas i gledaju u nebo.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Veliki pregledni esej · Nauka</div>
+    <h1>Standardni<br><em>kosmološki</em><br>model</h1>
+    <p class="hero-lead">Fizičari danas imaju model celog svemira koji staje u šest brojeva. On opisuje kako su za trinaest celih i osam desetih milijardi godina iz vrele i gotovo homogene sredine izrasle galaksije, i predviđa raspored pega na nebu s tačnošću do delova procenta. Pritom je pet procenata sveta u njemu ono od čega smo sačinjeni mi, a ostalih devedeset pet su materija i energija čiju prirodu niko ne zna. Ovaj pregled govori o tome šta tvrdi model ΛCDM, na kojim posmatranjima stoji, kako je sastavljan više od sto godina i gde se na njemu danas vide pukotine. Mapa ispod je sadržaj: pritisnite karticu da pređete na poglavlje.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">Šta je unutra</div><div class="meta-value">Sastav svemira · šest parametara · istorija od prve sekunde · Ajnštajn, Fridman, Lemetr, Habl · Gamov i kosmičko pozadinsko zračenje · tamna materija · inflacija · ubrzanje · Plank · Hablova napetost · DESI · „Veb“</div></div>
+    <div><div class="meta-label">Glavno pitanje</div><div class="meta-value">Kako model u kojem je 95% nepoznato može da bude tako tačan i gde prestaje njegova pouzdanost</div></div>
+    <div><div class="meta-label">Za ekologiju</div><div class="meta-value">Vodonik u našoj vodi triput je stariji od Sunca, a najbolji primer naučnog konsenzusa je slaganje nezavisnih linija podataka</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#context" class="active">Kontekst</a> <a href="#map">Mapa</a> <a href="#s-composition">Model danas</a> <a href="#s-einstein">Kako je nastajao</a> <a href="#s-hubble">Pukotine</a> <a href="#myths">Mitovi</a> <a href="#ecology">Ekologija</a> <a href="#honest">Pošten pogled</a> <a href="#outro">Zaključak</a>
+</div>
+
+<section class="content-section" id="context">
+  <div style="max-width:820px;">
+    <div class="section-num">Umesto uvoda</div>
+    <div class="disc-meta">model u sedam tvrdnji</div>
+    <h2>Šta je <em>„standardni model“</em> svemira</h2>
+    <p>Reč „kosmologija“ zvuči filozofski, ali je to danas oblast fizike s tabelama parametara, greškama merenja i sporovima o trećoj decimali. Njen glavni rezultat je <strong>standardni kosmološki model</strong>, koji se naziva ΛCDM (čita se „lambda-ce-de-em“). Λ je grčko slovo lambda, oznaka kosmološke konstante, to jest tamne energije. CDM je Cold Dark Matter, hladna tamna materija. Već samo ime pošteno kaže da su dva glavna sastojka modela nepoznanice.</p>
+    <p>Ako se model sažme na nekoliko rečenica, dobija se otprilike ovo:</p>
+    <ul class="ar-list">
+      <li><strong>Svemir se širi.</strong> Udaljenosti između dalekih galaksija rastu, i to ne zato što galaksije lete kroz prostor, nego zato što se rasteže sam prostor.</li>
+      <li><strong>Svemir je bio vreo i gust.</strong> Pre oko 13,8 milijardi godina sva materija koju posmatramo bila je sabijena u vrelu, gotovo homogenu plazmu. Taj trenutak i evolucija koja je usledila nazivaju se Veliki prasak.</li>
+      <li><strong>Na velikim razmerama svemir je homogen.</strong> Ako se posmatraju kocke stranice od stotina miliona svetlosnih godina, one liče jedna na drugu. To je kosmološki princip: svet nema središte ni povlašćen pravac.</li>
+      <li><strong>Prostor je u celini ravan.</strong> Zbir uglova ogromnog trougla od svetlosnih zraka jednak je 180°, koliko umemo da izmerimo.</li>
+      <li><strong>Obične materije ima oko 5%.</strong> Još oko 27% je tamna materija, koja privlači, ali ne svetli. Oko 68% je tamna energija, koja tera širenje da ubrzava.</li>
+      <li><strong>Struktura je izrasla iz sićušnih nabora.</strong> Galaksije i jata nastali su iz neravnina gustine od jednog stohiljaditog dela, koje je gravitacija pojačavala milijardama godina.</li>
+      <li><strong>Sve to opisuje šest brojeva.</strong> Kad ih znamo, možemo izračunati starost svemira, njegov sastav, sliku kosmičkog pozadinskog zračenja i raspored galaksija.</li>
+    </ul>
+    <p>Sajt već ima tekst <a href="essay-kosmologicheskaya-kartina-mira.html">„Kako se menjala kosmološka slika sveta“</a>, o tome kako se od mitološke „trospratne kuće“, preko Ptolemejevih sfera, Kopernika i Njutnovog beskonačnog svemira, menjala čovekova predstava o sopstvenom mestu u svetu. Ovaj pregled počinje tamo gde taj tekst prelazi u savremenost: 1915. godine, kada je kosmologija prvi put dobila jednačinu. Manje će nas zanimati slika sveta, a više ustrojstvo modela: odakle u njemu svaka pojedinost, čime je proverena i šta se u njemu zasad ne slaže.</p>
+    <p>Do XX veka nauka, strogo uzev, nije imala kosmologiju kao fizičku teoriju. Njutnov svemir bio je beskonačan, večan i statičan, ali niko nije mogao da napiše jednačinu za njega u celini: gravitacija beskonačnog broja zvezda davala je besmislene beskonačnosti. A „Olbersov paradoks“, zašto je noćno nebo tamno ako zvezda ima beskonačno mnogo i svaki zrak pogleda pre ili kasnije udari u zvezdu, ostao je nerešena zagonetka. Rešenje će doći tek s konačnom starošću svemira: svetlost predalekih zvezda jednostavno još nije stigla do nas.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="map">
+  <div style="max-width:920px;">
+    <div class="section-num">1915–2026</div>
+    <div class="disc-meta">pritisnite karticu da pređete na poglavlje</div>
+    <h2>Mapa <em>teksta</em></h2>
+    <div class="ar-panel">
+      <div class="ar-sub">Model, njegova istorija i njegove pukotine</div>
+      <div class="soc-legend"><span><i style="background:#4a7c59"></i>model danas</span><span><i style="background:#6e8fa8"></i>kako je nastajao</span><span><i style="background:#3d5240"></i>tamna strana</span><span><i style="background:#c5364a"></i>otvorena pitanja</span></div>
+      <div class="ar-grid ar-g4 hist-nav">
+        <a class="ar-card" href="#s-composition" style="--c:#4a7c59"><div class="ar-card-n">5 · 27 · 68</div><div class="ar-card-h">Od čega se sastoji svemir</div><div class="ar-card-d">obična materija, tamna materija, tamna energija</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-params" style="--c:#4a7c59"><div class="ar-card-n">6 brojeva</div><div class="ar-card-h">Parametri modela</div><div class="ar-card-d">šta treba znati da bi se izračunao svemir</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-timeline" style="--c:#4a7c59"><div class="ar-card-n">13,8 mlrd.</div><div class="ar-card-h">Istorija svemira</div><div class="ar-card-d">od prvog delića sekunde do danas</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-expansion" style="--c:#4a7c59"><div class="ar-card-n">46,5 mlrd.</div><div class="ar-card-h">Šta znači „širi se“</div><div class="ar-card-d">rastezanje prostora, crveni pomak, horizonti</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-einstein" style="--c:#6e8fa8"><div class="ar-card-n">1915–1917</div><div class="ar-card-h">Ajnštajn</div><div class="ar-card-d">gravitacija kao geometrija i prvi model svemira</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-friedmann" style="--c:#6e8fa8"><div class="ar-card-n">1922–1931</div><div class="ar-card-h">Fridman, Lemetr, Habl</div><div class="ar-card-d">svemir koji se širi</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-gamow" style="--c:#6e8fa8"><div class="ar-card-n">1946–1957</div><div class="ar-card-h">Gamov i vreo početak</div><div class="ar-card-d">sinteza elemenata protiv stacionarnog svemira</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-cmb" style="--c:#6e8fa8"><div class="ar-card-n">1964–1965</div><div class="ar-card-h">Kosmičko pozadinsko zračenje</div><div class="ar-card-d">odjek vrelog svemira u radio-anteni</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-darkmatter" style="--c:#3d5240"><div class="ar-card-n">1933–2006</div><div class="ar-card-h">Tamna materija</div><div class="ar-card-d">od Cvikija i Rubinove do jata Metak</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-structure" style="--c:#3d5240"><div class="ar-card-n">1970–2005</div><div class="ar-card-h">Kosmička mreža</div><div class="ar-card-d">Zeldovič, hladna tamna materija, simulacije</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-inflation" style="--c:#6e8fa8"><div class="ar-card-n">1979–1983</div><div class="ar-card-h">Inflacija</div><div class="ar-card-d">Starobinski, Gut, Linde: odakle nabori</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-acceleration" style="--c:#3d5240"><div class="ar-card-n">1998</div><div class="ar-card-h">Ubrzanje</div><div class="ar-card-d">supernove i tamna energija</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-precision" style="--c:#6e8fa8"><div class="ar-card-n">1989–2018</div><div class="ar-card-h">Precizna kosmologija</div><div class="ar-card-d">COBE, WMAP, Plank, pregledi galaksija</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-hubble" style="--c:#c5364a"><div class="ar-card-n">67 ili 73?</div><div class="ar-card-h">Hablova napetost</div><div class="ar-card-d">dva načina merenja širenja daju različite brojeve</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-desi" style="--c:#c5364a"><div class="ar-card-n">2024–2026</div><div class="ar-card-h">Menja li se tamna energija</div><div class="ar-card-d">šta je video pregled DESI</div><span class="hist-go">čitati →</span></a> <a class="ar-card" href="#s-jwst" style="--c:#c5364a"><div class="ar-card-n">z ≈ 14</div><div class="ar-card-h">„Veb“ i male zagonetke</div><div class="ar-card-d">rane galaksije, litijum, neutrini</div><span class="hist-go">čitati →</span></a>
+      </div>
+      <div class="ar-cap">Prve četiri kartice govore šta model tvrdi sada · zatim kako je nastajao, približno redom otkrića · poslednje tri gde se model danas ne slaže s podacima</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="s-composition">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo I · Model danas</div>
+    <div class="disc-meta">sastav svemira</div>
+    <h2>Od čega se sastoji <em>svemir</em></h2>
+    <p>Najpoznatija slika savremene kosmologije je kružni dijagram na kojem obična materija dobija tanku krišku. Prema konačnim podacima satelita Plank (2018), energija svemira danas se deli ovako: oko <strong>68,5%</strong> je tamna energija, oko <strong>26,5%</strong> tamna materija, oko <strong>4,9%</strong> obična, „barionska“ materija: protoni, neutroni i elektroni od kojih su sačinjene zvezde, planete, voda i mi. Neutrini i zračenje zajedno čine manje od pola procenta.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Sastav svemira danas i pre 13,8 milijardi godina</div>
+      <div class="ar-h3" style="margin-top:.2rem;font-size:1.1rem;text-align:center;">Danas</div>
+      <div class="ar-stack">
+        <div style="width:68.5%;background:#4a7c59">tamna energija · 68,5%</div>
+        <div style="width:26.5%;background:#3d5240">tamna materija · 26,5%</div>
+        <div style="width:5%;background:#b8924a">5 %</div>
+      </div>
+      <div class="ar-h3" style="margin-top:1.4rem;font-size:1.1rem;text-align:center;">380 hiljada godina posle početka</div>
+      <div class="ar-stack">
+        <div style="width:63%;background:#3d5240">tamna materija · 63%</div>
+        <div style="width:15%;background:#c5364a">fotoni · 15%</div>
+        <div style="width:12%;background:#b8924a">atomi · 12%</div>
+        <div style="width:10%;background:#6e8fa8">neutrini</div>
+      </div>
+      <div class="ar-legend"><span><i style="background:#4a7c59"></i>tamna energija</span><span><i style="background:#3d5240"></i>tamna materija</span><span><i style="background:#b8924a"></i>obična materija</span><span><i style="background:#c5364a"></i>zračenje</span><span><i style="background:#6e8fa8"></i>neutrini (10%)</span></div>
+      <div class="ar-cap">Danas: prema satelitu Plank, 2018 · u epohi pozadinskog zračenja: prema proceni NASA/WMAP · tamna energija je tada bila zanemarljivo mala: njena gustina se ne menja, a gustina materije i zračenja sa širenjem opada</div>
+    </div>
+    <p>Važno je razumeti da se ti udeli menjaju s vremenom. Kad se prostor rastegne dvostruko po svakoj osi, zapremina poraste osam puta, pa gustina materije opadne osam puta. Zračenje gubi još brže: razređivanju se dodaje i to što se svaki foton rasteže i crveni, gubeći energiju. A gustina tamne energije u modelu ΛCDM je stalna. Zato su u mladom svemiru glavni bili zračenje i tamna materija, a tamna energija je „prevladala“ srazmerno skoro, po kosmičkim merilima gotovo juče.</p>
+    <p>Koliko je svemir prazan, teško je zamisliti. Srednja gustina celog sadržaja, uključujući tamnu energiju, iznosi oko pet masa protona po kubnom metru. Na običnu materiju dolazi u proseku jedan atom vodonika na otprilike četiri kubna metra. Čak i najbolji vakuum u laboratorijama na Zemlji milijardama puta je gušći od prosečnog svemira.</p>
+    <p>A i obična materija je uglavnom nevidljiva. U zvezdama je manje od desetine nje. Ostalo je razređeni vreli gas oko galaksija, u jatima i u tankim nitima između njih. Dugo se oko trećine bariona koje je proračun zahtevao uopšte nije moglo naći; to se zvalo „problem nestalih bariona“. Taj manjak je 2020. popunjen s neočekivane strane: po tome koliko brzi radio-bljeskovi iz dalekih galaksija kasne na različitim frekvencijama dok prolaze kroz međugalaktički gas, uspelo se da se taj gas „izmeri“, i zbir se složio s predviđanjem.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-params">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo I · Model danas</div>
+    <div class="disc-meta">šest brojeva</div>
+    <h2>Svemir <em>u šest parametara</em></h2>
+    <p>Reč „model“ ovde znači nešto sasvim određeno: sistem jednačina (opšta teorija relativnosti plus fizika čestica i zračenja) i skup brojeva koje jednačine ne predviđaju i koje treba izmeriti. U minimalnoj verziji modela ΛCDM takvih brojeva je šest. Sve ostalo, starost, Hablova konstanta, udeli tamne energije i materije, izračunava se iz njih.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Šest parametara modela ΛCDM</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Parametar</th><th>Šta znači</th><th>Planck 2018</th></tr>
+        <tr><td>Ω<sub>b</sub>h²</td><td>gustina obične materije</td><td>0,0224 ± 0,0002</td></tr>
+        <tr><td>Ω<sub>c</sub>h²</td><td>gustina hladne tamne materije</td><td>0,120 ± 0,001</td></tr>
+        <tr><td>θ<sub>*</sub></td><td>ugaona veličina „zvučnog horizonta“ na mikrotalasnom nebu, oko 0,6° (glavna pega na karti je oko jednog stepena)</td><td>0,010409 ± 0,000003 rad</td></tr>
+        <tr><td>τ</td><td>optička dubina: koji deo pozadinske svetlosti se rasejao na gasu koji su jonizovale prve zvezde</td><td>0,054 ± 0,007</td></tr>
+        <tr><td>A<sub>s</sub></td><td>amplituda prvobitnih nabora gustine: broj oko 2 × 10⁻⁹, kvadrat relativnih odstupanja, koja su sama reda 1/20.000</td><td>(2,10 ± 0,03) × 10⁻⁹</td></tr>
+        <tr><td>n<sub>s</sub></td><td>kako jačina nabora zavisi od razmere: 1 znači jednako na svim razmerama; malo manje od 1 je predviđanje inflacije</td><td>0,965 ± 0,004</td></tr>
+        <tr><td colspan="3" style="color:var(--moss);font-weight:500;padding-top:1rem;">Šta iz njih sledi</td></tr>
+        <tr><td>Starost</td><td>vreme od vrelog početka do danas</td><td>13,79 ± 0,02 mlrd. godina</td></tr>
+        <tr><td>H₀</td><td>Hablova konstanta, brzina širenja danas</td><td>67,4 ± 0,5 km/s/Mpc</td></tr>
+        <tr><td>Ω<sub>Λ</sub> / Ω<sub>m</sub></td><td>udeli tamne energije i sve materije</td><td>0,685 / 0,315</td></tr>
+        <tr><td>Ω<sub>k</sub></td><td>zakrivljenost prostora (0 je ravan)</td><td>0,001 ± 0,002</td></tr>
+      </table></div>
+      <div class="ar-cap">h je Hablova konstanta podeljena sa 100 km/s/Mpc · vrednosti: Plank 2018 (s podacima o gravitacionim sočivima i barionskim akustičkim oscilacijama) · ACT i SPT su ih 2025. potvrdili sa sličnom tačnošću; n<sub>s</sub> je kod teleskopa ACT malo veći, oko 0,974</div>
+    </div>
+    <p>Zašto baš tih šest? Zato što ih je najlakše neposredno izmeriti iz pozadinskog zračenja. Ugaona veličina pega na „fotografiji iz detinjstva“ svemira u suštini je lenjir poznate dužine viđen s poznate udaljenosti. Visina vrhova u spektru pega zavisi od odnosa obične i tamne materije. Opšti kontrast zavisi od amplitude početnih nabora. Model sa šest brojeva prilagođava se hiljadama nezavisnih tačaka u spektru pozadinskog zračenja i pogađa ih. To je glavni argument u njegovu korist: parametara je malo, a proverljivih posledica mnogo.</p>
+    <p>Vredi primetiti čega na spisku nema. Masa neutrina u minimalnom modelu utvrđena je na najmanjoj dopuštenoj vrednosti. Tamna energija smatra se strogo stalnom. Prostor strogo ravnim. Svaka takva pretpostavka može se ublažiti dodavanjem parametra, i upravo tako kosmolozi ispituju čvrstinu modela. Zasad gotovo sva takva proširenja ili nisu potrebna podacima ili daju samo nagoveštaje; o njima je reč u poslednjem delu.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-timeline">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo I · Model danas</div>
+    <div class="disc-meta">istorija svemira prema modelu</div>
+    <h2>13,8 milijardi godina <em>na jednoj traci</em></h2>
+    <p>Model dopušta da se „film pusti unazad“. Ako se danas sve razilazi, ranije je bilo bliže, gušće i vrelije, i po zakonima fizike može se obnoviti šta se dešavalo u svakoj etapi. Koliko je takva rekonstrukcija pouzdana, zavisi od epohe: što je bliže početku, to je u njoj više ekstrapolacije.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Glavne epohe istorije svemira</div>
+      <div class="ar-months">
+        <div class="ar-m" style="--c:#5b6b5e"><b>10⁻⁴³ s</b>Plankova epoha. Potrebna je kvantna teorija gravitacije, a nje nema</div>
+        <div class="ar-m" style="--c:#8a6a3e"><b>~10⁻³⁶–10⁻³² s</b>Inflacija (hipoteza): prostor se naduvava 10²⁶ puta i više</div>
+        <div class="ar-m" style="--c:#6e8fa8"><b>10⁻¹¹ s</b>Elektroslabi prelaz: čestice dobijaju masu preko Higsovog polja</div>
+        <div class="ar-m" style="--c:#6e8fa8"><b>10 μs</b>Kvarkovi se skupljaju u protone i neutrone</div>
+        <div class="ar-m" style="--c:#6e8fa8"><b>1 s</b>Neutrini prestaju da reaguju i lete slobodno sve do danas</div>
+        <div class="ar-m" style="--c:#b8924a"><b>3–20 min</b>Nukleosinteza: ~75% vodonika, ~25% helijuma po masi, tragovi deuterijuma i litijuma</div>
+        <div class="ar-m" style="--c:#4a7c59"><b>~50 hilj. god.</b>Materija počinje da preovlađuje nad zračenjem, zgušnjenja rastu</div>
+        <div class="ar-m" style="--c:#c5364a"><b>380 hilj. god.</b>Rekombinacija: pojavljuju se atomi, svemir je providan, polazi svetlost pozadinskog zračenja</div>
+        <div class="ar-m" style="--c:#5b6b5e"><b>do ~100 mil. god.</b>Tamno doba: svetlećih objekata još nema</div>
+        <div class="ar-m" style="--c:#4a7c59"><b>~100–200 mil. god.</b>Prve zvezde i galaksije, „kosmička zora“</div>
+        <div class="ar-m" style="--c:#4a7c59"><b>~1 mlrd. god.</b>Svetlost zvezda ponovo je jonizovala međugalaktički gas</div>
+        <div class="ar-m" style="--c:#b8924a"><b>9,2 mlrd. god.</b>Sunce i Zemlja (pre 4,6 mlrd. godina); tamna energija ubrzo prevladava</div>
+      </div>
+      <div class="ar-cap">Vreme se računa od vrelog početka · rane epohe do nukleosinteze oslanjaju se na fiziku čestica, u akceleratorima samo delimično proverenu; Plankova epoha i inflacija su izvan proverenog</div>
+    </div>
+    <p>Najproverljiviji deo trake počinje od prve sekunde. Ovde deluje fizika koju poznajemo iz akceleratora i nuklearnih reaktora, i postoje neposredni „svedoci“. Nukleosinteza u prvim minutima ostavila je za sobom određen odnos lakih elemenata: oko četvrtine mase obične materije je helijum, a na svakih sto hiljada atoma vodonika dolazi približno dva i po atoma deuterijuma. Ti brojevi mere se u najstarijim zvezdama i u oblacima dalekog gasa i slažu se s proračunom, uz jedan poznati izuzetak, litijum, o kojem će biti reči na kraju.</p>
+    <p>Drugi svedok je kosmičko pozadinsko zračenje. Dok je svemir bio vreliji od oko 3000 stepeni, elektroni nisu mogli da se zadrže u atomima i svetlost se stalno rasejavala na njima, kao u magli. Oko 380 hiljada godina posle početka magla se razišla: nastali su neutralni atomi i svetlost je poletela slobodno. Vidimo je danas, širenjem rastegnutu oko 1100 puta, kao mikrotalase temperature 2,725 stepeni iznad apsolutne nule.</p>
+    <p>Dalje dolazi „tamno doba“: gas se hladi, tamna materija se skuplja u zgušnjenja, ali još ništa ne svetli. Zatim se pale prve zvezde i galaksije. Njihovo ultraljubičasto zračenje postepeno ponovo jonizuje međugalaktički vodonik; ta epoha rejonizacije završava se otprilike s prvom milijardom godina. Oko devet milijardi godina posle početka rađaju se Sunce i Zemlja. A nešto ranije, pre oko šest milijardi godina, širenje, koje je dotad kočila gravitacija materije, počelo je da ubrzava.</p>
+    <p>Početak trake ostaje najmanje pouzdan. „Nulti trenutak“, u kojem bi gustina bila beskonačna, nije predviđanje modela, nego znak da model tamo prestaje da važi: opšta teorija relativnosti ne uzima u obzir kvantne efekte, a kvantne teorije gravitacije proverene ogledom nema. Zato savremena kosmologija pošteno ne govori o „početku svega“, nego o vreloj gustoj fazi iz koje se razvio svemir koji posmatramo. Šta je bilo „pre“ i da li je uopšte bilo, ne zna.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-expansion">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo I · Model danas</div>
+    <div class="disc-meta">šta širenje zaista znači</div>
+    <h2>Šta znači <em>„svemir se širi“</em></h2>
+    <p>Širenje svemira najmanje je intuitivna tačka modela i o njoj se najčešće govori netačno. To nije eksplozija koja razbacuje krhotine iz jedne tačke u prazninu. Praznine „spolja“ nema, središta nema. Širenje znači da raste razmera samog prostora: udaljenost između bilo koje dve daleke galaksije uvećava se isti broj puta za isto vreme.</p>
+    <p>Klasična analogija je kolač sa suvim grožđem koji raste u rerni. Svako zrno vidi da se sva ostala od njega udaljavaju, i to dalja brže. Nijedno zrno nije u središtu: slika je ista iz svakog od njih. Iz toga odmah sledi zakon koji je 1929. u podacima našao Edvin Habl: brzina udaljavanja srazmerna je udaljenosti.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Zašto je brzina udaljavanja srazmerna udaljenosti</div>
+      <div class="ar-scroll"><svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shema širenja: za isto vreme udaljenosti do svih galaksija se udvostručuju, pa se dalje udaljavaju brže" style="width:100%;height:auto;display:block;font-family:Jost,sans-serif;">
+<text x="10" y="49" font-size="12" fill="#3d4a3f">trenutak 1</text><text x="10" y="146" font-size="12" fill="#3d4a3f">trenutak 2</text><text x="10" y="161" font-size="10" fill="#5b6b5e">sve dvostruko dalje</text>
+<circle cx="150" cy="45" r="9" fill="#c5364a"/>
+<circle cx="150" cy="150" r="9" fill="#c5364a"/>
+<line x1="150" y1="56" x2="150" y2="138" stroke="#c5364a" stroke-width="1.2" stroke-dasharray="4 4"/>
+<circle cx="215" cy="45" r="9" fill="#4a7c59"/>
+<circle cx="280" cy="150" r="9" fill="#4a7c59"/>
+<line x1="215" y1="56" x2="280" y2="138" stroke="#4a7c59" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="215" y="25" font-size="11" text-anchor="middle" fill="#1c2b1e">1</text>
+<text x="280" y="182" font-size="12" text-anchor="middle" fill="#1c2b1e">2</text>
+<text x="280" y="202" font-size="12" text-anchor="middle" fill="#4a7c59">+1</text>
+<circle cx="280" cy="45" r="9" fill="#6e8fa8"/>
+<circle cx="410" cy="150" r="9" fill="#6e8fa8"/>
+<line x1="280" y1="56" x2="410" y2="138" stroke="#6e8fa8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="280" y="25" font-size="11" text-anchor="middle" fill="#1c2b1e">2</text>
+<text x="410" y="182" font-size="12" text-anchor="middle" fill="#1c2b1e">4</text>
+<text x="410" y="202" font-size="12" text-anchor="middle" fill="#4a7c59">+2</text>
+<circle cx="345" cy="45" r="9" fill="#b8924a"/>
+<circle cx="540" cy="150" r="9" fill="#b8924a"/>
+<line x1="345" y1="56" x2="540" y2="138" stroke="#b8924a" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="345" y="25" font-size="11" text-anchor="middle" fill="#1c2b1e">3</text>
+<text x="540" y="182" font-size="12" text-anchor="middle" fill="#1c2b1e">6</text>
+<text x="540" y="202" font-size="12" text-anchor="middle" fill="#4a7c59">+3</text>
+<circle cx="410" cy="45" r="9" fill="#8a6a3e"/>
+<circle cx="670" cy="150" r="9" fill="#8a6a3e"/>
+<line x1="410" y1="56" x2="670" y2="138" stroke="#8a6a3e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="410" y="25" font-size="11" text-anchor="middle" fill="#1c2b1e">4</text>
+<text x="670" y="182" font-size="12" text-anchor="middle" fill="#1c2b1e">8</text>
+<text x="670" y="202" font-size="12" text-anchor="middle" fill="#4a7c59">+4</text>
+<text x="150" y="25" font-size="11" text-anchor="middle" fill="#c5364a">mi</text>
+<text x="10" y="182" font-size="11" fill="#1c2b1e">udaljenost</text><text x="10" y="202" font-size="11" fill="#4a7c59">prirast</text>
+</svg></div>
+      <div class="ar-cap">Za isto vreme sve udaljenosti su se udvostručile · galaksija na udaljenosti 1 odmakla se za 1, na udaljenosti 4 za 4 · isto će videti posmatrač u bilo kojoj drugoj galaksiji</div>
+    </div>
+    <p>Iz takvog ustrojstva sledi nekoliko stvari koje izgledaju paradoksalno.</p>
+    <p><strong>Crveni pomak nije Doplerov efekat.</strong> Svetlost daleke galaksije ne crveni zato što izvor „beži“, kao sirena vozila koje se udaljava, nego zato što se, dok je svetlost putovala, rastegao sam prostor, a s njim i talas. Kosmolozi to označavaju slovom z: svetlost pozadinskog zračenja rastegla se 1 + z ≈ 1100 puta, svetlost najdaljih poznatih galaksija oko 15 puta.</p>
+    <p><strong>Daleke galaksije udaljavaju se brže od svetlosti i to je dopušteno.</strong> Teorija relativnosti zabranjuje da se svetlost prestigne u sopstvenoj okolini, a ne zabranjuje da raste udaljenost između dalekih tačaka. Udaljenost na kojoj je brzina udaljavanja jednaka brzini svetlosti, „Hablov poluprečnik“, danas je oko 14,5 milijardi svetlosnih godina. Galaksije iza njega udaljavaju se brže od svetlosti, a mnoge od njih pritom vidimo: njihova svetlost odaslata je davno, kad je do njih bilo bliže.</p>
+    <p><strong>Vidljivi svemir je veći od 13,8 milijardi svetlosnih godina.</strong> Dok je svetlost 13,8 milijardi godina putovala ka nama, izvor je stigao da ode mnogo dalje. Danas su najdalje tačke čija je svetlost mogla da stigne do nas na oko 46,5 milijardi svetlosnih godina. Vidljivi svemir je lopta prečnika oko 93 milijarde svetlosnih godina. Šta je izvan nje? Verovatno isti takav svemir, ali se u načelu ne može videti.</p>
+    <p><strong>Ne širi se sve.</strong> Atomi, ljudi, planete, Sunčev sistem, pa ni Mlečni put ne rastu: drže ih elektromagnetne sile ili gravitacija, mnogostruko jače od efekta širenja na tim razmerama. Širenje je primetno samo između grupa i jata galaksija koje gravitacija ne povezuje. Naša Lokalna grupa, uključujući Andromedu, vezan je sistem, i Andromeda nam se, naprotiv, približava.</p>
+    <p><strong>Svemir možda nema rub.</strong> Prostor koji je homogen i ravan verovatno je beskonačan ili bar mnogo veći od vidljivog dela. Znači, Veliki prasak se nije desio „u jednoj tački“, nego svuda odjednom: svaka tačka današnjeg prostora nekada je bila deo vrele guste sredine.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-einstein">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo II · 1915–1917 · Berlin, Lajden</div>
+    <div class="disc-meta">svemir dobija jednačinu</div>
+    <h2>Ajnštajn: <em>gravitacija kao geometrija</em></h2>
+    <p>U novembru 1915. Albert Ajnštajn završio je opštu teoriju relativnosti. Njena glavna ideja: gravitacija nije sila koja kroz prazninu vuče tela jedno ka drugom, nego zakrivljenost prostor-vremena koju stvaraju masa i energija. Materija govori prostoru kako da se zakrivi, a prostor govori materiji kako da se kreće. Prvi put se pojavila teorija u kojoj geometrija celog sveta nije nepomična scena, nego učesnik događaja, podređen jednačinama.</p>
+    <p>Već 1917. Ajnštajn je teoriju primenio na ceo svemir. Pošao je od dve pretpostavke koje su se činile očiglednim: svemir je na velikim razmerama homogen i ne menja se s vremenom. Prva se pokazala tačnom i postala kosmološki princip. S drugom je nastao problem: jednačine nisu dopuštale statičan svet, jer je gravitacija materije težila da ga sabije. Da bi svemir ostao nepomičan, Ajnštajn je u jednačine dodao nov sabirak s konstantom Λ, „kosmološki član“, koji je na velikim udaljenostima delovao kao odbijanje. Dobio se svet konačan, zatvoren kao površina lopte, ali trodimenzionalan, i nepomičan.</p>
+    <p>Iste godine holandski astronom Vilem de Siter našao je drugo rešenje: svemir gotovo bez materije, u kojem postoji samo Λ. U njemu je svetlost dalekih objekata morala da crveni. Tada je to izgledalo kao matematička zanimljivost. Danas znamo da se upravo ka takvom svemiru, kojim vlada Λ, naš svet i kreće u dalekoj budućnosti.</p>
+    <p>Ajnštajnovo rešenje pokazalo se nestabilnim: najmanje odstupanje, i svet počinje ili da se sabija ili da se širi. To je 1930. pokazao Artur Edington. Kad je širenje otkriveno, Ajnštajn se odrekao Λ. Čuvene reči o kosmološkoj konstanti kao „najvećoj životnoj greški“ stigle su do nas u prepričavanju Džordža Gamova. Sam Ajnštajn ih nigde nije zapisao, ali su se nečeg sličnog sećali i drugi fizičari, i deo istoričara smatra priču verovatnom. Ironija je u nečemu drugom: posle 80 godina Λ se vratila u jednačine, ali ne da zaustavi širenje, nego da objasni njegovo ubrzanje.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Tri moguće geometrije svemira</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#8a6a3e"><div class="ar-card-n">Ω &gt; 1</div><div class="ar-card-h">Zatvorena</div><div class="ar-card-d">kao površina lopte, samo u tri dimenzije: konačna zapremina bez ruba, zbir uglova trougla veći od 180°, paralelni zraci se sustiču</div></div>
+        <div class="ar-card ar-dark" style="--c:#d3e6d0"><div class="ar-card-n">Ω = 1</div><div class="ar-card-h">Ravna</div><div class="ar-card-d">euklidska geometrija školskog udžbenika: zbir uglova je 180°, paralelni zraci ostaju paralelni. To je ono što merimo</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">Ω &lt; 1</div><div class="ar-card-h">Otvorena</div><div class="ar-card-d">kao sedlo: zbir uglova trougla manji od 180°, paralelni zraci se razilaze, zapremina je beskonačna</div></div>
+      </div>
+      <div class="ar-cap">Ω je gustina svemira u odnosu na „kritičnu“ · prema pozadinskom zračenju i BAO zakrivljenost je nula s tačnošću od oko 0,2% · kakva će biti geometrija, odlučuju Ajnštajnove jednačine i sastav svemira</div>
+    </div>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-friedmann">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo II · 1922–1931 · Petrograd, Leven, Maunt Vilson</div>
+    <div class="disc-meta">svemir počinje da se kreće</div>
+    <h2>Fridman, Lemetr, Habl: <em>svet se širi</em></h2>
+    <p>Prvi koji je ozbiljno shvatio da Ajnštajnove jednačine hoće kretanje bio je petrogradski matematičar i meteorolog <strong>Aleksandar Fridman</strong>. U nemačkom časopisu Zeitschrift für Physik objavio je 1922. rad „O zakrivljenosti prostora“, u kojem je pokazao da homogen svemir po Ajnštajnovim jednačinama ne mora da bude statičan. Njegov poluprečnik može da raste, da se smanjuje ili da pulsira, zavisno od toga koliko u njemu ima materije. Godine 1924. dodao je rešenja za beskonačan svemir negativne zakrivljenosti. Ajnštajn je najpre odgovorio kratkom beleškom da je Fridman pogrešio u računu, ali je 1923. javno priznao da je pogrešio sam i da su Fridmanova rešenja tačna. Fridman je umro 1925, u 37. godini, od trbušnog tifusa i nije saznao da njegova matematika opisuje stvarni svet.</p>
+    <p>Nezavisno od njega je 1927. do svemira koji se širi došao belgijski sveštenik i astrofizičar <strong>Žorž Lemetr</strong>, i za razliku od Fridmana povezao ga je s posmatranjima. Uzeo je brzine maglina koje je izmerio Vesto Slajfer (od 1912. Slajfer je na opservatoriji Louel otkrio da su spektri većine spiralnih maglina pomereni ka crvenom) i Hablove procene udaljenosti. Lemetr je izveo da brzina udaljavanja treba da raste srazmerno udaljenosti i procenio je koeficijent na oko 625 km/s po megaparseku. Rad je izašao na francuskom u malo poznatom belgijskom časopisu i gotovo nije primećen. Kad je 1931. prevođen na engleski, Lemetr je sam uklonio iz prevoda svoju procenu, jer je dotad već izašao Hablov rad.</p>
+    <p>Najpre je trebalo shvatiti da su magline uopšte zasebne galaksije. Ključ je bio rad <strong>Henrijete Livit</strong> s Harvardske opservatorije: 1912. je otkrila da je kod promenljivih zvezda cefeida period pulsiranja povezan s luminoznošću. Kad se izmeri period, može se saznati pravi sjaj zvezde, a kad se on uporedi s prividnim, i udaljenost. Godine 1923–1924. <strong>Edvin Habl</strong> našao je cefeide u Andromedinoj maglini i pokazao da se ona nalazi daleko izvan Mlečnog puta. Jednim saopštenjem svemir se napunio milijardama galaksija.</p>
+    <p>Habl je 1929. uporedio udaljenosti i brzine za dvadesetak galaksija i dobio pravu: što je galaksija dalja, to se brže udaljava. On sam je dugo bio oprezan u tumačenju i nije tvrdio da se svemir širi. Ali za teoretičare se sve složilo: rešenja Fridmana i Lemetra dobila su potvrdu u posmatranjima. Ajnštajn je 1931. posetio opservatoriju Maunt Vilson i konačno se odrekao statičnog svemira. Međunarodna astronomska unija je 2018. preporučila da se zakon širenja naziva Habl–Lemetrovim zakonom i tako vratila prvenstvo Belgijancu.</p>
+    <p>Iste 1931. Lemetr je napravio sledeći korak, koji je išao mnogo teže: ako se svemir širi, u prošlosti je bio sabijen i imao je početak. Nazvao ga je „prvobitnim atomom“, supergustim stanjem iz kojeg se sve razvilo. Mnogim fizičarima ideja je izgledala sumnjivo slična biblijskom stvaranju, tim pre što je njen autor bio sveštenik. Sam Lemetr je insistirao da je to fizička hipoteza, a ne teologija, i kasnije je molio papu Pija XII da kosmologiju ne koristi kao dokaz vere.</p>
+    <p>Rana merenja imala su ozbiljan problem. Hablov koeficijent od oko 500 davao je „starost“ širenja od oko dve milijarde godina, manje od starosti Zemlje prema radioaktivnom raspadu. Ta kriza starosti podgrevala je sumnju u samu ideju početka. Razrešila se kad se pokazalo da nisu grešili teoretičari, nego skala udaljenosti.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Kako se menjala procena Hablove konstante</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Lemetr, 1927<small>prema tuđim podacima: Slajferove brzine, Hablove udaljenosti · 1/H₀ ≈ 1,6 mlrd. godina</small></div><div class="ar-row-b"><div class="ar-fill" style="width:100.0%;background:#8a6a3e"></div></div><div class="ar-row-v">625</div></div>
+        <div class="ar-row"><div class="ar-row-l">Habl, 1929<small>prvi „Hablov zakon“ na osnovu 24 galaksije · 1/H₀ ≈ 2,0 mlrd. godina</small></div><div class="ar-row-b"><div class="ar-fill" style="width:80.0%;background:#8a6a3e"></div></div><div class="ar-row-v">500</div></div>
+        <div class="ar-row"><div class="ar-row-l">Bade, 1952<small>dve populacije zvezda: skala udaljenosti se udvostručila · 1/H₀ ≈ 3,9 mlrd. godina</small></div><div class="ar-row-b"><div class="ar-fill" style="width:40.0%;background:#b8924a"></div></div><div class="ar-row-v">250</div></div>
+        <div class="ar-row"><div class="ar-row-l">Sendidž, 1958<small>Hablove „najsjajnije zvezde“ pokazale su se kao oblaci gasa · 1/H₀ ≈ 13,0 mlrd. godina</small></div><div class="ar-row-b"><div class="ar-fill" style="width:12.0%;background:#b8924a"></div></div><div class="ar-row-v">75</div></div>
+        <div class="ar-row"><div class="ar-row-l">Sendidž i Taman, 1970-e<small>jedna strana dugog spora · 1/H₀ ≈ 17,8 mlrd. godina</small></div><div class="ar-row-b"><div class="ar-fill" style="width:8.8%;background:#6e8fa8"></div></div><div class="ar-row-v">55</div></div>
+        <div class="ar-row"><div class="ar-row-l">De Vokuler, 1970-e<small>druga strana istog spora · 1/H₀ ≈ 9,8 mlrd. godina</small></div><div class="ar-row-b"><div class="ar-fill" style="width:16.0%;background:#6e8fa8"></div></div><div class="ar-row-v">100</div></div>
+        <div class="ar-row"><div class="ar-row-l">„Habl“, Key Project, 2001<small>kosmički teleskop zatvara spor 50 protiv 100 · 1/H₀ ≈ 13,6 mlrd. godina</small></div><div class="ar-row-b"><div class="ar-fill" style="width:11.5%;background:#4a7c59"></div></div><div class="ar-row-v">72</div></div>
+        <div class="ar-row"><div class="ar-row-l">Plank, 2018<small>prema pozadinskom zračenju i modelu ΛCDM · 1/H₀ ≈ 14,5 mlrd. godina</small></div><div class="ar-row-b"><div class="ar-fill" style="width:10.8%;background:#4a7c59"></div></div><div class="ar-row-v">67,4</div></div>
+        <div class="ar-row"><div class="ar-row-l">SH0ES, 2022<small>prema cefeidama i supernovama · 1/H₀ ≈ 13,4 mlrd. godina</small></div><div class="ar-row-b"><div class="ar-fill" style="width:11.7%;background:#c5364a"></div></div><div class="ar-row-v">73</div></div>
+      </div>
+      <div class="ar-cap">H₀ u km/s po megaparseku · 1/H₀ je „Hablovo vreme“, gruba mera starosti širenja: u modelu ΛCDM prava starost mu je gotovo jednaka (13,8 mlrd. godina pri 1/H₀ ≈ 14,5) · za jedan vek procena se smanjila gotovo deset puta, i sve to vreme greške su bile u udaljenostima, a ne u brzinama</div>
+    </div>
+    <p>Valter Bade je 1952. otkrio da postoje dva tipa cefeida različite luminoznosti, i sve vangalaktičke udaljenosti odjednom su se udvostručile. Alan Sendidž je 1958. pokazao da su objekti koje je Habl u dalekim galaksijama smatrao najsjajnijim zvezdama zapravo oblaci svetlećeg gasa, i udaljenosti su opet porasle. Zatim je dvadeset godina trajao žestok spor: Sendidžova grupa dobijala je oko 50, grupa Žerara de Vokulera oko 100. Spor je zatvorio kosmički teleskop „Habl“, nazvan po pronalazaču zakona: 2001. je njegov ključni projekat dao 72 ± 8. Činilo se da je tema zatvorena. Kao što ćemo videti u poslednjem delu, ponovo se otvorila.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-gamow">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo II · 1946–1957 · Vašington, Kembridž</div>
+    <div class="disc-meta">vreo početak protiv večnog svemira</div>
+    <h2>Gamov i <em>vreli svemir</em></h2>
+    <p>Lemetr je govorio o gustom početku. <strong>Džordž Gamov</strong>, fizičar iz Odese koji je radio u Lenjingradu i 1933. ostao na Zapadu, postavio je sledeće pitanje: ako je rani svemir bio gust, kolika mu je bila temperatura? Gamov je bio stručnjak za nuklearnu fiziku i rasuđivao je ovako: u veoma vreloj i gustoj sredini moraju da teku nuklearne reakcije, kao u zvezdama. Možda su svi hemijski elementi nastali u prvim minutima postojanja sveta?</p>
+    <p>Godine 1948. Gamov i njegov doktorand <strong>Ralf Alfer</strong> objavili su rad o poreklu elemenata. Šale radi Gamov je među autore dodao svog prijatelja Hansa Betea, da bi se dobilo „Alfer, Bete, Gamov“, kao „alfa, beta, gama“, i rad je izašao 1. aprila. Iza šale je stajala ozbiljna fizika, iako je rad u pojedinostima grešio. Pravac se pokazao tačnim: kasniji proračuni, Alfera, Folina i Hermana 1953, Hojla i Tejlera 1964. i Piblsa 1966, pokazali su da vreo svemir za nekoliko minuta pretvori oko četvrtine materije u helijum. Upravo toliki udeo helijuma i vidi se svuda, u zvezdama, maglinama, međugalaktičkom gasu, a zvezde ga za celu istoriju ne bi mogle toliko proizvesti.</p>
+    <p>Iste godine su Alfer i <strong>Robert Herman</strong> izveli zaključak koji će postati presudan: vreo početak morao je da ostavi za sobom zračenje koje, ohlađeno širenjem, danas ispunjava ceo svemir. Njegovu temperaturu procenili su na oko 5 kelvina. Predviđanje je objavljeno, ali gotovo zaboravljeno: radio-astronomi nisu tražili takav signal, a sami autori smatrali su ga nemerljivim.</p>
+    <p>Gamovljeva teorija imala je i neuspeh: nije mogla da objasni elemente teže od litijuma. U prirodi nema stabilnih jezgara mase 5 i 8 i lanac sinteze u svemiru koji se hladi na njima se prekida. Teški elementi, kako se pokazalo, nastaju u zvezdama. To su 1957. pokazali Margaret i Džefri Berbidž, Vilijam Fauler i Fred Hojl u čuvenom radu koji se po prvim slovima prezimena naziva B²FH. Tako je nastala podela rada koju prihvatamo danas: vodonik, helijum i tragovi litijuma su iz prvih minuta svemira, ugljenik, kiseonik, gvožđe i sve ostalo iz zvezda i zvezdanih eksplozija.</p>
+    <p>Glavni Gamovljev protivnik bio je isti taj <strong>Fred Hojl</strong>. Godine 1948. on, kao i Herman Bondi i Tomas Gold, ponudio je <strong>teoriju stacionarnog svemira</strong>. Ona je prihvatala širenje, ali poricala početak: kako se galaksije razilaze, u prostoru koji se prazni neprekidno i veoma sporo rađa se nova materija, pa svemir u proseku uvek izgleda isto. To je bila lepa, logična i, što je važno, proverljiva teorija. U radijskoj emisiji BBC-ja 1949. Hojl ju je suprotstavio ideji početka i tu ideju nazvao „velikim praskom“. To se često naziva ruganjem, ali istoričar Helge Krag smatra da je Hojl prosto tražio živopisnu sliku za slušaoce. Naziv se odomaćio tek posle dvadesetak godina.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Kako se rešio spor dva modela</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Provera</th><th>Stacionarni svemir</th><th>Vreo Veliki prasak</th><th>Šta su pokazala posmatranja</th></tr>
+        <tr><td>Broj radio-izvora s udaljenošću</td><td>jednak u svim epohama</td><td>ranije je bilo drugačije</td><td>u prošlosti je izvora više (Kembridž, 1950-e – 1961)</td></tr>
+        <tr><td>Kvazari</td><td>treba da ih ima i blizu i daleko</td><td>odlika rane epohe</td><td>svi su daleko (od 1963): svemir evoluira</td></tr>
+        <tr><td>Udeo helijuma</td><td>samo iz zvezda: primetno manje od uočenog</td><td>oko 25% iz prvih minuta</td><td>oko 25% svuda</td></tr>
+        <tr><td>Pozadinsko zračenje</td><td>ne predviđa</td><td>nekoliko kelvina, spektar apsolutno crnog tela</td><td>2,7 K, idealan spektar (1965, 1990)</td></tr>
+      </table></div>
+      <div class="ar-cap">Stacionarna teorija nije izgubila zato što je bila nenaučna, nego zato što je dala proverljiva predviđanja, a ona se nisu obistinila</div>
+    </div>
+    <p>Spor se nije vodio samo u naučnim časopisima. Papa Pije XII izjavio je 1951. da savremena nauka potvrđuje stvaranje sveta, i Veliki prasak se kod mnogih povezao s religijom, a stacionarni svemir, naprotiv, sa svetovnim pogledom na svet. Lemetr je bio nezadovoljan: smatrao je da mešanje fizike i vere šteti obema. U SSSR-u je istih godina zvanična filozofija, naprotiv, ideju početka svemira žigosala kao „idealističku“. Nauka je taj spor zatvorila merenjima, a ne argumentima o pogledu na svet.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-cmb">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo II · 1964–1965 · Holmdel, Prinston</div>
+    <div class="disc-meta">svetlost stara 13,8 milijardi godina</div>
+    <h2>Kosmičko pozadinsko zračenje: <em>odjek vrelog početka</em></h2>
+    <p>Radio-astronomi <strong>Arno Penzijas</strong> i <strong>Robert Vilson</strong> iz Belovih laboratorija podešavali su 1964. u Nju Džerziju veliku levkastu antenu, sagrađenu za satelitske veze. Prijemnik je uporno pokazivao suvišan šum, ravan zagrevanju od oko 3,5 stepena iznad apsolutne nule, jednak u svakom pravcu, danju i noću, u svako doba godine. Proverili su sve: spojeve, elektroniku, čak su iz levka iselili par golubova i očistili ono što su inženjeri uviđavno nazivali „belom dielektričnom materijom“. Šum je ostao.</p>
+    <p>Nekoliko desetina kilometara dalje, na Prinstonu, grupa Roberta Dikea u to vreme sastavljala je uređaj upravo da bi našla preostalo zračenje vrelog svemira; teorijski deo iznova je izveo mladi Džejms Pibls, ne znajući za radove Alfera i Hermana. Kad je Penzijas telefonirao Dikeu, ovaj je spustio slušalicu i rekao kolegama: „Momci, pretekli su nas.“ U istom broju časopisa izašla su 1965. dva rada: kratko saopštenje Penzijasa i Vilsona o „suvišnoj temperaturi antene“ i objašnjenje grupe s Prinstona. Nobelovu nagradu za 1978. dobili su Penzijas i Vilson.</p>
+    <p>Ta priča ima i sovjetsku stranu. <strong>Andrej Doroškevič</strong> i <strong>Igor Novikov</strong> iz grupe Jakova Zeldoviča izračunali su 1964. da zračenje vrelog svemira treba da preovlađuje u mikrotalasnom području i izričito naveli da je za njegovo traženje najpogodnija upravo levkasta antena Belovih laboratorija. Na Zapadu rad nisu primetili. A još 1941. kanadski astronom Endru Makelar je po pobuđenosti molekula cijana u međuzvezdanom gasu dobio temperaturu od oko 2,3 K; tada niko nije shvatio šta to znači.</p>
+    <p>Kosmičko pozadinsko zračenje (skraćeno CMB; na ruskom se zove „reliktno“) najvažnije je posmatranje kosmologije. To je svetlost odaslata kad je svemir imao 380 hiljada godina i temperaturu od oko 3000 stepeni. Širenje je njene talase rasteglo 1100 puta i danas se ohladila na 2,725 kelvina. U svakom kubnom centimetru oko nas ima oko 400 takvih fotona. Mali deo „snega“ na ekranu starog analognog televizora koji nije podešen na kanal takođe su oni.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Šta je zapisano u pozadinskoj svetlosti</div>
+      <div class="ar-grid ar-g4">
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-n">2,725 K</div><div class="ar-card-h">Idealan spektar</div><div class="ar-card-d">poklapa se sa zračenjem apsolutno crnog tela tačnije od svakog laboratorijskog uzorka: svemir je bio u toplotnoj ravnoteži</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-n">1 : 1000</div><div class="ar-card-h">Dipol</div><div class="ar-card-d">na jednoj strani neba malo toplije, na drugoj malo hladnije: to je naše kretanje u odnosu na pozadinsko zračenje, oko 370 km/s</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">1 : 100 000</div><div class="ar-card-h">Nabori</div><div class="ar-card-d">sićušne pege toplije i hladnije od proseka, zameci budućih galaksija i jata</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">polarizacija</div><div class="ar-card-h">Pravac oscilovanja</div><div class="ar-card-d">svetlost je pri poslednjem rasejanju malo polarizovana; otkrivena je 2002. i daje još jednu nezavisnu proveru modela</div></div>
+      </div>
+      <div class="ar-cap">Gotovo idealna homogenost glavna je zagonetka koju je inflacija rešavala · nabori su glavna sirovina precizne kosmologije: iz rasporeda pega mere se svih šest parametara modela</div>
+    </div>
+    <p>Najdragoceniji u pozadinskom zračenju su njegovi nabori. U vreloj plazmi ranog svemira zgušnjenja tamne materije privlačila su materiju, a pritisak svetlosti gurao ju je nazad. Nastajali su zvučni talasi, doslovno zvuk koji kroz plazmu putuje brzinom od oko polovine brzine svetlosti. U trenutku kad je svemir postao providan, te oscilacije su se zamrzle i utisnule na nebu kao pege karakteristične veličine. Njihovo postojanje su još 1960-ih i 1970-ih predviđali Andrej Saharov, Rašid Sunjajev i Jakov Zeldovič, kao i Džejms Pibls i Džer Ju. Spektar tih pega je niz vrhova nalik na alikvote muzičkog instrumenta. Položaj i visina vrhova zavise od geometrije prostora i od toga koliko u svemiru ima obične i tamne materije. Izmeriti ih znači „čuti“ od čega je svet sačinjen.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-darkmatter">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo II · 1933–2006 · Pasadena, Tartu, Vašington</div>
+    <div class="disc-meta">masa koja se ne vidi</div>
+    <h2>Tamna materija: <em>nevidljivi kostur</em></h2>
+    <p>Godine 1933. švajcarski astronom <strong>Fric Cviki</strong>, koji je radio na Kalteku, izmerio je brzine galaksija u jatu Berenikina kosa. Kretale su se tako brzo da vidljiva masa zvezda nije bila dovoljna da jato drži na okupu: odavno je trebalo da se razleti. Cviki je pretpostavio da u jatu ima mnogo „tamne materije“ (dunkle Materie), koja ne svetli, ali privlači. Njegova procena je zbog tadašnje skale udaljenosti bila jako preuveličana, a on sam važio je za nezgodnog čoveka, pa zaključak četrdeset godina niko nije ozbiljno shvatao.</p>
+    <p>U nauku su ga vratile galaksije. <strong>Vera Rubin</strong> i Kent Ford su 1970-ih izmerili kojom brzinom zvezde i gas kruže na različitim udaljenostima od središta spiralnih galaksija. Ako je masa skupljena tamo gde je svetlost, brzina bi prema rubu trebalo da opada, kao kod dalekih planeta Sunčevog sistema, koje se kreću sporije od bliskih. Umesto toga krive rotacije ostajale su ravne daleko izvan vidljivog diska. Isto su pokazala i radio-posmatranja vodonika Alberta Bosme. Znači, svaku galaksiju okružuje masivan nevidljivi halo. Godine 1973–1974. do istog zaključka su iz teorijskih razmatranja i kretanja satelita došli Džeremaja Ostrajker i Pibls na Prinstonu i, nezavisno, Jan Ejnasto s kolegama u Tartuu: bez teškog haloa diskovi galaksija bili bi nestabilni, a sateliti galaksija kretali bi se drugačije.</p>
+    <p>Otada su dokazi tamne materije stigli iz sasvim različitih oblasti i upravo njihova nezavisnost čini zaključak snažnim.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Šest nezavisnih svedočanstava tamne materije</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">1970-e</div><div class="ar-card-h">Rotacija galaksija</div><div class="ar-card-d">rubovi diskova okreću se prebrzo za vidljivu masu</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">1933 / 1970-e</div><div class="ar-card-h">Jata galaksija</div><div class="ar-card-d">brzine galaksija i vreli rendgenski gas zahtevaju 5–6 puta više mase nego što je ima u običnoj materiji</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">od 1980-ih</div><div class="ar-card-h">Gravitaciona sočiva</div><div class="ar-card-d">jata savijaju svetlost pozadinskih galaksija jače nego što dopušta njihova vidljiva masa</div></div>
+        <div class="ar-card ar-dark" style="--c:#d3e6d0"><div class="ar-card-n">2006</div><div class="ar-card-h">Jato Metak</div><div class="ar-card-d">u sudaru dva jata gas je usporio na sredini, a glavnina mase, vidljiva po gravitacionom sočivu, prošla je pravo zajedno s galaksijama</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">2000-e</div><div class="ar-card-h">Vrhovi pozadinskog zračenja</div><div class="ar-card-d">odnos visina zvučnih vrhova zahteva materiju koja ne učestvuje u oscilacijama plazme</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">simulacije</div><div class="ar-card-h">Rast strukture</div><div class="ar-card-d">iz nabora od 1/100.000 sama obična materija ne bi stigla da sabere galaksije za 13,8 mlrd. godina</div></div>
+      </div>
+      <div class="ar-cap">Svako svedočanstvo pojedinačno može se pokušati objasniti drugačije · teško je objasniti sva odjednom jednom alternativom, a ne uvesti nevidljivu masu</div>
+    </div>
+    <p>Posebno je upečatljivo jato Metak (1E 0657-558), koje je 2006. proučila grupa Daglasa Klova. Dva jata galaksija proletela su jedno kroz drugo. Vreli gas, u kojem je većina obične materije, sudario se, usporio i ostao na sredini; vidi se u rendgenskom području. Ali gravitaciono sočivo pokazuje da je glavnina mase otišla napred, zajedno s galaksijama. Znači, veći deo mase nisu ni gas ni zvezde, nego nešto što gotovo ne reaguje ni s gasom ni samo sa sobom.</p>
+    <p>Šta je to, ne zna se. Jasno je da nije obična materija: njenu ukupnu količinu strogo zadaju nukleosinteza i pozadinsko zračenje. Nisu ni neutrini: u Moskvi, u institutu ITEF, 1980. je saopšteno da je izmerena masa neutrina od oko 30 eV, i Zeldovičeva škola videla je u neutrinu kandidata za tamnu materiju. Merenje se nije potvrdilo, a proračuni su pokazali da bi takva „vrela“ tamna materija, razlećući se gotovo brzinom svetlosti, razmazivala male strukture i galaksije ne bi nastajale onako kako vidimo. Potrebna je „hladna“, to jest spora, tamna materija: otuda CDM u nazivu modela.</p>
+    <p>Glavni kandidati su hipotetičke čestice. Teške čestice koje slabo reaguju (WIMP) decenijama se traže u podzemnim detektorima, u akceleratorima i po proizvodima njihove anihilacije u svemiru; najveći eksperimenti, poput LZ-a u SAD, isključili su znatan deo „prirodnih“ varijanti, ali ništa nisu našli. Traže se aksioni, superlake čestice koje bi usput mogle da reše još jednu zagonetku fizike čestica. Razmatraju se prvobitne crne rupe, sterilni neutrini, „tamni sektor“ sa sopstvenim silama.</p>
+    <p>Alternativa je da se ne menja sastav svemira, nego zakoni gravitacije. Modifikovana Njutnova dinamika (MOND), koju je 1983. predložio Mordehaj Milgrom, začudo dobro opisuje rotaciju pojedinih galaksija jednom formulom. Ali joj teško idu jata, gravitaciona sočiva i naročito pozadinsko zračenje, gde je tamna materija potrebna mnogo pre pojave galaksija. Zato većina kosmologa tamnu materiju smatra materijom, zasad nepoznatom.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-structure">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo II · 1970–2005 · Moskva, Prinston, Kembridž (Masačusets)</div>
+    <div class="disc-meta">kako je iz nabora izrasla mreža</div>
+    <h2>Kosmička mreža: <em>kako su izrasle galaksije</em></h2>
+    <p>Ako je rani svemir bio gotovo homogen, odakle galaksije, jata i praznine? Odgovor modela: iz sićušnih početnih neravnina koje je gravitacija pojačavala milijardama godina. Malo gušće oblasti privlačile su materiju iz susednih i postajale još gušće, manje guste su se praznile. To je nestabilnost koju je još 1902. opisao Džejms Džins, ali u svemiru koji se širi ona napreduje sporo i trebalo je razumeti koliko joj vremena i kakve „sirovine“ treba.</p>
+    <p>Presudan doprinos dala je ovde moskovska škola <strong>Jakova Zeldoviča</strong>. Zeldovič je 1970. ponudio jednostavnu i začudo tačnu aproksimaciju: zgušnjenja materije najpre se sabijaju duž jednog pravca, praveći tanke pljosnate „palačinke“, koje se zatim ukrštaju u niti i čvorove. Kasnije su numerički proračuni pokazali da je to i opšta slika krupne strukture: zidovi i niti galaksija, čvorovi jata na njihovim presecima, ogromne praznine između njih. Godine 1970–1972. Edvard Harison, Pibls s Džerom Juom i Zeldovič nezavisno su došli do toga kakvi treba da budu početni nabori: jednako jaki na svim razmerama. Taj „spektar Harisona i Zeldoviča“ gotovo se tačno poklapa s onim što je kasnije izmereno, uz malo odstupanje, o kojem je reč u poglavlju o inflaciji.</p>
+    <p>Valeri de Laparan, Margaret Geler i Džon Hakra objavili su 1986. prvi „presek svemira“, kartu položaja hiljadu i nešto galaksija u uskom isečku neba. Galaksije su ležale na zidovima ogromnih mehurova, kao pena. Gelerova i Hakra su 1989. opisali „Veliki zid“ dug stotine miliona svetlosnih godina. U međuvremenu su Pibls i grupa koju su činili Džordž Blumental, Sandra Faber, Džoel Primak i Martin Ris pokazali da hladna tamna materija prirodno daje hijerarhijski rast: najpre mala zgušnjenja, zatim spajanja u velika. Računarski modeli s milijardama čestica, poput simulacije „Milenijum“ iz 2005, iz početnih nabora uzgajaju mrežu koja se statistički ne razlikuje od posmatrane. Džejms Pibls, čije se ime sreće gotovo u svakom poglavlju ove priče, dobio je 2019. Nobelovu nagradu za teorijska otkrića u fizičkoj kosmologiji.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Razmere strukture svemira</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Disk Mlečnog puta<small>naša Galaksija</small></div><div class="ar-row-b"><div class="ar-fill" style="width:14.3%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">100 hilj.</div></div>
+        <div class="ar-row"><div class="ar-row-l">Lokalna grupa<small>Mlečni put, Andromeda i ~80 patuljaka</small></div><div class="ar-row-b"><div class="ar-fill" style="width:42.9%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">10 mil.</div></div>
+        <div class="ar-row"><div class="ar-row-l">Jato u Devici<small>najbliže veliko jato</small></div><div class="ar-row-b"><div class="ar-fill" style="width:45.4%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">15 mil.</div></div>
+        <div class="ar-row"><div class="ar-row-l">Razmera BAO<small>„zamrznuti zvučni talas“, lenjir kosmologa</small></div><div class="ar-row-b"><div class="ar-fill" style="width:67.0%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">490 mil.</div></div>
+        <div class="ar-row"><div class="ar-row-l">Superjato Lanijakea<small>tok galaksija kojem pripadamo</small></div><div class="ar-row-b"><div class="ar-fill" style="width:67.4%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">520 mil.</div></div>
+        <div class="ar-row"><div class="ar-row-l">Vidljivi svemir<small>prečnik</small></div><div class="ar-row-b"><div class="ar-fill" style="width:99.5%;background:#3d5240"></div></div><div class="ar-row-v" style="font-size:1.05rem">93 mlrd.</div></div>
+      </div>
+      <div class="ar-cap">Udaljenosti u svetlosnim godinama, skala je logaritamska · na razmerama većim od nekoliko stotina miliona svetlosnih godina svemir postaje homogen: tako se proverava kosmološki princip</div>
+    </div>
+    <p>Godine 2005. dve grupe su, na osnovu podataka Slounovog digitalnog pregleda neba (SDSS) i australijskog pregleda 2dF, u rasporedu galaksija našle „zamrznuti zvuk“ ranog svemira. Isti zvučni talasi u plazmi koji su se na mikrotalasnom nebu utisnuli kao pege ostavili su i u rasporedu materije izdvojeno rastojanje, oko 490 miliona svetlosnih godina (150 megaparseka). Galaksije se malo češće sreću u parovima razdvojenim upravo tim rastojanjem. To su barionske akustičke oscilacije (BAO). Našli su ih tamo gde ih je model predviđao, i otada su postale „standardni lenjir“: merenjem njegove prividne veličine u raznim epohama može se obnoviti istorija širenja.</p>
+    <p>Još jedno sovjetsko predviđanje postalo je radni alat. Rašid Sunjajev i Zeldovič pokazali su 1969–1972. da vreli gas u jatima galaksija malo iskrivljuje spektar pozadinskog zračenja koje kroz njega prolazi. Efekat Sunjajeva i Zeldoviča omogućava da se jata nađu na svim udaljenostima; danas su njihovi katalozi sastavljeni prema podacima satelita Plank i teleskopa ACT i SPT.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-inflation">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo II · 1979–1983 · Moskva, Stanford, Filadelfija</div>
+    <div class="disc-meta">odakle homogenost i odakle nabori</div>
+    <h2>Inflacija: <em>prvi tren</em></h2>
+    <p>Do kraja 1970-ih su se u modelu vrelog Velikog praska nakupila pitanja na koja nije odgovarao: ne protivrečnosti, nego čudne podudarnosti.</p>
+    <p><strong>Problem horizonta.</strong> Pozadinsko zračenje sa suprotnih strana neba ima istu temperaturu s tačnošću do stohiljaditog dela. Ali u vrelom modelu te oblasti nikada nisu bile u dodiru: do trenutka kad je zračenje odaslato svetlost je stigla da pređe samo rastojanje koje odgovara otprilike dva stepena na današnjem nebu. Kako su mogle da se izjednače temperature oblasti koje nikada nisu „opštile“?</p>
+    <p><strong>Problem ravnosti.</strong> Da bi prostor danas bio ravan, u prvoj sekundi njegova gustina morala je da se poklopi s kritičnom s neverovatnom tačnošću, do šesnaeste decimale i dalje. Svako odstupanje brzo bi raslo. Zašto je svemir tako tačno podešen?</p>
+    <p><strong>Poreklo nabora.</strong> Odakle početne neravnine iz kojih su izrasle galaksije i zašto je njihov spektar gotovo jednak na svim razmerama?</p>
+    <p>Odgovor ponuđen 1979–1983. je <strong>inflacija</strong>: na samom početku, mnogo pre nukleosinteze, svemir je prošao kroz kratku fazu eksponencijalnog širenja i za ništavan delić sekunde uvećao se 10²⁶ puta ili više. To je sićušnu oblast, koja je stigla da se izjednači, rasteglo do veličine mnogo veće od vidljivog svemira, i rešen je problem horizonta. To je izravnalo svaku zakrivljenost, kao što naduvavanje balona do veličine Zemlje čini njegovu površinu lokalno ravnom, i rešen je problem ravnosti. A kvantne fluktuacije, koje uvek postoje, rastegle su se do kosmičkih razmera i postale upravo ti nabori.</p>
+    <p>Inflacija ima nekoliko autora. <strong>Aleksej Starobinski</strong> je u Moskvi 1979–1980. izgradio model u kojem eksponencijalno širenje nastaje iz kvantnih popravki jednačina gravitacije; model Starobinskog dugo je bio jedan od najboljih po slaganju s podacima, mada se u kombinaciji s merenjima ACT i DESI iz 2025. našao na oko dve greške od najbolje procene. <strong>Alan Gut</strong> je u SAD 1979–1981. formulisao ideju kao rešenje problema horizonta i ravnosti i dao joj ime; njegova varijanta, međutim, nije mogla pravilno da se završi. Godine 1982. <strong>Andrej Linde</strong> u Moskvi i nezavisno Andreas Albreht i Pol Stajnhart predložili su „novu inflaciju“, bez tog nedostatka, a 1983. Linde i „haotičnu“. <strong>Vjačeslav Muhanov</strong> i Genadij Čibisov izračunali su 1981. kako kvantne fluktuacije stvaraju neravnine i predvideli da njihov spektar treba da bude malčice nejednak: na velikim razmerama nabori su malo jači nego na malim.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Predviđanja inflacije i njihova provera</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Predviđanje</th><th>Šta je izmereno</th><th>Status</th></tr>
+        <tr><td>Prostor je ravan</td><td>zakrivljenost 0,001 ± 0,002</td><td style="color:#4a7c59">potvrđeno</td></tr>
+        <tr><td>Spektar nabora je malo nagnut: n<sub>s</sub> nešto manji od 1</td><td>n<sub>s</sub> = 0,965 ± 0,004, razlika od 1 veća je od osam grešaka</td><td style="color:#4a7c59">potvrđeno</td></tr>
+        <tr><td>Nabori su Gausovi: raspodela odstupanja je kao slučajan šum</td><td>odstupanje od Gausove raspodele nije nađeno (Plank)</td><td style="color:#4a7c59">potvrđeno</td></tr>
+        <tr><td>Korelacije na razmerama većim od horizonta</td><td>poseban obrazac veze temperature i polarizacije pozadinskog zračenja (WMAP, 2003)</td><td style="color:#4a7c59">potvrđeno</td></tr>
+        <tr><td>Prvobitni gravitacioni talasi (B-modovi polarizacije)</td><td>nisu nađeni: udeo r &lt; 0,036 (BICEP/Keck, 2021)</td><td style="color:#b8924a">traže se; najjednostavniji modeli već su isključeni</td></tr>
+      </table></div>
+      <div class="ar-cap">Model Starobinskog predviđa r ≈ 0,004, što je zasad u granicama dopuštenog · otkriće prvobitnih gravitacionih talasa bilo bi najneposrednije svedočanstvo inflacije</div>
+    </div>
+    <p>S inflacijom je povezana i jedna od najpoučnijih priča kosmologije. U martu 2014. tim teleskopa BICEP2 na Južnom polu objavio je da je u polarizaciji pozadinskog zračenja našao tragove prvobitnih gravitacionih talasa, „odjek inflacije“. Vest je obišla svet, autorima su proricali Nobelovu nagradu. Posle nekoliko meseci pokazalo se da signal dobro objašnjava polarizovano zračenje prašine naše Galaksije, koju je tim potcenio; zajednička analiza s podacima satelita Plank to je 2015. potvrdila. Sama provera radila je kako treba, ali je pouka o žurbi i konferencijama za štampu pre recenzije ostala.</p>
+    <p>Status inflacije danas je dvojak. Njena predviđanja zasad se ostvaruju i ona ostaje radna hipoteza većine kosmologa. Ali to nije jedna teorija, nego porodica od stotina modela, i kritičari, među njima i jedan od njenih autora, Stajnhart, ukazuju da je tako savitljivu građevinu teško opovrgnuti. Mnogi modeli inflacije vode do „večne inflacije“ i multiverzuma, koji se možda ni u načelu ne može proveriti. Zato je u standardnom modelu inflacija pre nadgradnja nego temelj: šest parametara modela ΛCDM opisuju početne nabore, a da ne treba znati odakle su.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-acceleration">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo II · 1998 · Berkli, Kanbera</div>
+    <div class="disc-meta">svemir ubrzava</div>
+    <h2>Ubrzanje: <em>povratak lambde</em></h2>
+    <p>Sredinom 1990-ih brojevi u modelu opet se nisu slagali. Merenja jata davala su gustinu materije od oko trećine kritične. Inflacija je predviđala ravan prostor, to jest gustinu celog sadržaja jednaku kritičnoj. Gde su još dve trećine? Najstarije zvezde u zbijenim jatima izgledale su starije nego što bi dopuštao svemir od same materije pri izmerenoj Hablovoj konstanti. Neki teoretičari već su tada predlagali da se vrati Ajnštajnova Λ, ali je to izgledalo kao nameštanje.</p>
+    <p>Odgovor je stigao od supernovih tipa Ia, termonuklearnih eksplozija belih patuljaka. Sve one bljesnu sličnim, mada ne i jednakim sjajem, a 1993. Mark Filips pokazao je kako se po brzini gašenja bljesak može ispraviti na pravu luminoznost. Tako su astronomi dobili „sveće koje se mogu standardizovati“, vidljive na milijarde svetlosnih godina. Dva suparnička tima, Supernova Cosmology Project Sola Perlmutera u Berkliju i High-Z Supernova Search Team Brajana Šmita i Adama Risa, tražila su koliko širenje usporava. Oba su 1998. došla do istog zaključka: daleke supernove su mutnije nego što bi trebalo da budu u svemiru koji usporava. Širenje poslednjih nekoliko milijardi godina ne koči, nego ubrzava. Perlmuter, Šmit i Ris dobili su 2011. Nobelovu nagradu.</p>
+    <p>Uzrok je nazvan <strong>tamnom energijom</strong>. U najjednostavnijoj varijanti to i jeste kosmološka konstanta Λ, energija svojstvena samom prostoru. Njena gustina ne opada sa širenjem: što je više prostora, to je ukupno više nje. Dok je svemir bio gust, tamna energija bila je neprimetan dodatak. Ali se materija razređivala, a ona nije, i pre nekoliko milijardi godina je prevladala.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Zašto je tamna energija postala glavna tek nedavno</div>
+      <div class="ar-scroll"><svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Grafikon: gustina zračenja opada najbrže, gustina materije sporije, gustina tamne energije je stalna; zračenje ustupa mesto materiji posle oko 50 hiljada godina, materija tamnoj energiji pre oko 3,5 milijardi godina" style="width:100%;height:auto;display:block;font-family:Jost,sans-serif;">
+<rect x="70.0" y="20" width="151.7" height="260" fill="#b8924a" opacity=".10"/>
+<rect x="221.7" y="20" width="353.3" height="260" fill="#6e8fa8" opacity=".10"/>
+<rect x="575.0" y="20" width="115.0" height="260" fill="#4a7c59" opacity=".12"/>
+<line x1="70" y1="280" x2="690" y2="280" stroke="#1c2b1e" stroke-width="1"/>
+<line x1="70" y1="20" x2="70" y2="280" stroke="#1c2b1e" stroke-width="1"/>
+<line x1="70.0" y1="280" x2="70.0" y2="285" stroke="#1c2b1e"/><text x="70.0" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/100 000</text>
+<line x1="173.3" y1="280" x2="173.3" y2="285" stroke="#1c2b1e"/><text x="173.3" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/10 000</text>
+<line x1="276.7" y1="280" x2="276.7" y2="285" stroke="#1c2b1e"/><text x="276.7" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/1000</text>
+<line x1="380.0" y1="280" x2="380.0" y2="285" stroke="#1c2b1e"/><text x="380.0" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/100</text>
+<line x1="483.3" y1="280" x2="483.3" y2="285" stroke="#1c2b1e"/><text x="483.3" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">1/10</text>
+<line x1="586.7" y1="280" x2="586.7" y2="285" stroke="#1c2b1e"/><text x="586.7" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">danas</text>
+<line x1="690.0" y1="280" x2="690.0" y2="285" stroke="#1c2b1e"/><text x="690.0" y="299" font-size="11" text-anchor="middle" fill="#3d4a3f">×10</text>
+<text x="380" y="320" font-size="11" text-anchor="middle" fill="#3d4a3f">veličina svemira u odnosu na današnju (faktor razmere), logaritamska skala</text>
+<text x="18" y="150" font-size="11" fill="#3d4a3f" transform="rotate(-90 18 150)" text-anchor="middle">gustina energije, log. skala</text>
+<polyline fill="none" stroke="#b8924a" stroke-width="3"  points="70.0,30.4 80.3,34.4 90.7,38.4 101.0,42.4 111.3,46.4 121.7,50.4 132.0,54.4 142.3,58.4 152.7,62.4 163.0,66.4 173.3,70.4 183.7,74.4 194.0,78.4 204.3,82.4 214.7,86.4 225.0,90.4 235.3,94.4 245.7,98.4 256.0,102.4 266.3,106.4 276.7,110.4 287.0,114.4 297.3,118.4 307.7,122.4 318.0,126.4 328.3,130.4 338.7,134.4 349.0,138.4 359.3,142.4 369.7,146.4 380.0,150.4 390.3,154.4 400.7,158.4 411.0,162.4 421.3,166.4 431.7,170.4 442.0,174.4 452.3,178.4 462.7,182.4 473.0,186.4 483.3,190.4 493.7,194.4 504.0,198.4 514.3,202.4 524.7,206.4 535.0,210.4 545.3,214.4 555.7,218.4 566.0,222.4 576.3,226.4 586.7,230.4 597.0,234.4 607.3,238.4 617.7,242.4 628.0,246.4 638.3,250.4 648.7,254.4 659.0,258.4 669.3,262.4 679.7,266.4 690.0,270.4"/>
+<polyline fill="none" stroke="#6e8fa8" stroke-width="3"  points="70.0,45.0 80.3,48.0 90.7,51.0 101.0,54.0 111.3,57.0 121.7,60.0 132.0,63.0 142.3,66.0 152.7,69.0 163.0,72.0 173.3,75.0 183.7,78.0 194.0,81.0 204.3,84.0 214.7,87.0 225.0,90.0 235.3,93.0 245.7,96.0 256.0,99.0 266.3,102.0 276.7,105.0 287.0,108.0 297.3,111.0 307.7,114.0 318.0,117.0 328.3,120.0 338.7,123.0 349.0,126.0 359.3,129.0 369.7,132.0 380.0,135.0 390.3,138.0 400.7,141.0 411.0,144.0 421.3,147.0 431.7,150.0 442.0,153.0 452.3,156.0 462.7,159.0 473.0,162.0 483.3,165.0 493.7,168.0 504.0,171.0 514.3,174.0 524.7,177.0 535.0,180.0 545.3,183.0 555.7,186.0 566.0,189.0 576.3,192.0 586.7,195.0 597.0,198.0 607.3,201.0 617.7,204.0 628.0,207.0 638.3,210.0 648.7,213.0 659.0,216.0 669.3,219.0 679.7,222.0 690.0,225.0"/>
+<polyline fill="none" stroke="#4a7c59" stroke-width="3"  points="70.0,191.6 80.3,191.6 90.7,191.6 101.0,191.6 111.3,191.6 121.7,191.6 132.0,191.6 142.3,191.6 152.7,191.6 163.0,191.6 173.3,191.6 183.7,191.6 194.0,191.6 204.3,191.6 214.7,191.6 225.0,191.6 235.3,191.6 245.7,191.6 256.0,191.6 266.3,191.6 276.7,191.6 287.0,191.6 297.3,191.6 307.7,191.6 318.0,191.6 328.3,191.6 338.7,191.6 349.0,191.6 359.3,191.6 369.7,191.6 380.0,191.6 390.3,191.6 400.7,191.6 411.0,191.6 421.3,191.6 431.7,191.6 442.0,191.6 452.3,191.6 462.7,191.6 473.0,191.6 483.3,191.6 493.7,191.6 504.0,191.6 514.3,191.6 524.7,191.6 535.0,191.6 545.3,191.6 555.7,191.6 566.0,191.6 576.3,191.6 586.7,191.6 597.0,191.6 607.3,191.6 617.7,191.6 628.0,191.6 638.3,191.6 648.7,191.6 659.0,191.6 669.3,191.6 679.7,191.6 690.0,191.6"/>
+<circle cx="221.7" cy="89.1" r="5" fill="#1c2b1e"/>
+<circle cx="575.0" cy="191.6" r="5" fill="#1c2b1e"/>
+<text x="230.7" y="83.1" font-size="11" fill="#1c2b1e">zračenje = materija</text>
+<text x="230.7" y="97.1" font-size="11" fill="#1c2b1e">≈ 50 hilj. god.</text>
+<text x="567.0" y="211.6" font-size="11" fill="#1c2b1e" text-anchor="end">materija = tamna energija</text>
+<text x="567.0" y="225.6" font-size="11" fill="#1c2b1e" text-anchor="end">pre ≈ 3,5 mlrd. god.</text>
+<text x="88.6" y="29.6" font-size="12" fill="#8a6a3e">zračenje ∝ 1/a⁴</text>
+<text x="338.7" y="111.0" font-size="12" fill="#4d6f88">materija ∝ 1/a³</text>
+<text x="80.3" y="183.6" font-size="12" fill="#3d6b4b">tamna energija = const</text>
+<text x="145.9" y="270" font-size="10" letter-spacing="1" text-anchor="middle" fill="#3d4a3f">ERA ZRAČENJA</text>
+<text x="398.4" y="270" font-size="10" letter-spacing="1" text-anchor="middle" fill="#3d4a3f">ERA MATERIJE</text>
+<text x="632.5" y="34" font-size="10" letter-spacing="1" text-anchor="middle" fill="#3d4a3f">ERA Λ</text>
+</svg></div>
+      <div class="ar-cap">Proračun po parametrima Plank 2018 · svaka komponenta razređuje se na svoj način: zračenje najbrže, materija sporije, gustina Λ je stalna · zato je svemir prošao kroz tri epohe i sada živimo u trećoj</div>
+    </div>
+    <p>Otkriće je odmah „zakrpilo“ nekoliko rupa. Našle su se dve trećine gustine koja je nedostajala. Starost svemira postala je veća i prestala da se sukobljava sa starošću zvezda. A kad su 2000-ih pozadinsko zračenje i BAO nezavisno dali istih 70% tamne energije, nastao je „model saglasnosti“: tri sasvim različite metode, supernove, pozadinsko zračenje i raspored galaksija, seku se u jednoj tački. To i jeste ΛCDM u današnjem obliku.</p>
+    <p>Pritom je tamna energija glavna sramota teorijske fizike. Kvantna teorija polja tvrdi da vakuum mora imati energiju, a naivna procena daje njenu gustinu otprilike 10¹²⁰ puta veću od izmerene. To se naziva najgorim predviđanjem u istoriji fizike. Zašto je uočena Λ tako mala, a ipak nije nula, niko ne zna. Jedno od mogućih objašnjenja je antropičko: Stiven Vajnberg je 1987. rasuđivao da, kad bi Λ bila primetno veća, galaksije ne bi stigle da nastanu i ne bi imao ko da pita. Mnoge fizičare takav odgovor ne zadovoljava, jer objašnjava „zašto smo ovde“, a ne „zašto je svet takav“.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-precision">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo II · 1989–2018 · kosmos, Antarktik, Atakama</div>
+    <div class="disc-meta">kad je kosmologija postala precizna</div>
+    <h2>Doba <em>precizne kosmologije</em></h2>
+    <p>Još 1980-ih Hablova konstanta bila je poznata s tačnošću „do dva puta“, a o sastavu svemira uglavnom se raspravljalo. Za trideset godina sve se promenilo: glavni parametri svemira poznati su s tačnošću od oko jednog procenta. To su postigli pre svega sateliti i zemaljski teleskopi koji posmatraju pozadinsko zračenje, kao i ogromni pregledi galaksija.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Eksperimenti koji su kosmologiju učinili preciznom</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Godine</th><th>Eksperiment</th><th>Šta je dao</th></tr>
+        <tr><td>1983–1984</td><td>„Relikt-1“ (SSSR)</td><td>prvi kosmički eksperiment o anizotropiji pozadinskog zračenja; 1992. je tim Igora Strukova saopštio da je otkrio kvadrupolnu nehomogenost</td></tr>
+        <tr><td>1989–1993</td><td>COBE (NASA)</td><td>spektar pozadinskog zračenja: idealan spektar apsolutno crnog tela (1990); nabori od 1/100.000 (1992); Nobelova nagrada 2006. Džonu Maderu i Džordžu Smutu</td></tr>
+        <tr><td>1998–2000</td><td>BOOMERanG, MAXIMA</td><td>baloni iznad Antarktika i Teksasa: prvi akustički vrh na uglu od oko jednog stepena, dakle prostor je ravan</td></tr>
+        <tr><td>2001–2010</td><td>WMAP (NASA)</td><td>karta celog neba, šest parametara s tačnošću od nekoliko procenata, starost 13,7 mlrd. godina</td></tr>
+        <tr><td>2000–danas</td><td>SDSS</td><td>trodimenzionalna karta miliona galaksija; otkriće BAO (2005)</td></tr>
+        <tr><td>2009–2013</td><td>Plank (ESA)</td><td>pozadinsko zračenje s granicom tačnosti koju na velikim razmerama zadaje sama priroda; konačni parametri 2018.</td></tr>
+        <tr><td>2007–2022 / od 2007.</td><td>ACT, SPT</td><td>pozadinsko zračenje u sitnim pojedinostima sa Zemlje; katalozi jata; 2025. nezavisno su potvrdili parametre satelita Plank</td></tr>
+        <tr><td>2013–2019</td><td>DES</td><td>slaba gravitaciona sočiva i supernove: kako je rasla struktura</td></tr>
+        <tr><td>2021–danas</td><td>DESI</td><td>najveća trodimenzionalna karta, desetine miliona galaksija i kvazara; najbolja merenja BAO</td></tr>
+        <tr><td>2023–danas</td><td>Euclid (ESA), opservatorija Rubin</td><td>sledeća generacija pregleda neba: tamna materija preko gravitacionih sočiva, istorija širenja</td></tr>
+      </table></div>
+      <div class="ar-cap">Jedan red zaslužuje pažnju: tačnost satelita Plank na velikim razmerama ne ograničava uređaj, nego to što imamo samo jedan svemir i jedno nebo; to se naziva kosmička varijansa</div>
+    </div>
+    <p>Glavni rezultat tog doba nije neki pojedinačni broj, nego <strong>saglasnost</strong>. Pozadinsko zračenje govori o svemiru starom 380 hiljada godina. BAO i supernove o poslednjih deset milijardi godina. Nukleosinteza o prvim minutima. Gravitaciona sočiva i jata o rastu strukture. Metode se oslanjaju na različitu fiziku, imaju različite sistematske greške, sprovode ih različiti ljudi na različitim instrumentima. I sve ih opisuje jedan model s istih šest brojeva. Gustina obične materije, na primer, nezavisno se meri iz deuterijuma iz prvih minuta i iz vrhova pozadinskog zračenja posle 380 hiljada godina, i dobija se isto s tačnošću od nekoliko procenata.</p>
+    <p>Važno je to razumeti da bi se ispravno ocenile i „krize“ o kojima će biti reči. Model izgrađen od desetak nezavisnih linija podataka ne ruši se zbog jednog neslaganja. Ali neslaganja koja ne nestaju kad raste tačnost upravo su ono što nauku pokreće.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-hubble">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo III · Otvorena pitanja · 2019–2026</div>
+    <div class="disc-meta">dva načina da se izmeri jedan broj</div>
+    <h2>Hablova napetost: <em>67 ili 73?</em></h2>
+    <p>Najglasniji problem savremene kosmologije tiče se istog broja s kojim je sve počelo, Hablove konstante. Može se dobiti na dva suštinski različita načina.</p>
+    <p><strong>Put „iz prošlosti“.</strong> Uzimamo pozadinsko zračenje, iz njega merimo parametre modela ΛCDM i izračunavamo kojom brzinom bi svemir danas trebalo da se širi. Plank je dao 67,4 ± 0,5 km/s po megaparseku. Zemaljski teleskopi ACT i SPT nezavisno su 2025. potvrdili tu vrednost, a njihovo objedinjavanje s Plankom daje oko 67,2 ± 0,4. Blizak rezultat daje i sasvim druga kombinacija, BAO iz pregleda DESI zajedno s nukleosintezom, bez pozadinskog zračenja: oko 68,5.</p>
+    <p><strong>Put „po lestvici udaljenosti“.</strong> Udaljenosti do najbližih zvezda merimo geometrijski, paralaksom, pomoću satelita Gaja. Po njima kalibrišemo cefeide, po cefeidama supernove tipa Ia u istim galaksijama, a po supernovama udaljenosti do dalekih galaksija, gde se širenje više ne meša s lokalnim kretanjima. Tim SH0ES pod vođstvom Adama Risa dobio je 73,0 ± 1,0. Međunarodna kolaboracija H0DN je 2026. u jedinstvenu mrežu spojila mnoštvo različitih pokazatelja udaljenosti i dobila 73,5 ± 0,8, što se od ranog svemira razlikuje za oko sedam standardnih odstupanja.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Hablova napetost: merenja poslednjih godina</div>
+      <div class="ar-scroll"><svg viewBox="0 0 720 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Merenja Hablove konstante: iz ranog svemira oko 67–68,5, iz lokalnih udaljenosti oko 73–73,5 kilometara u sekundi po megaparseku" style="width:100%;height:auto;display:block;font-family:Jost,sans-serif;">
+<rect x="389.2" y="10" width="33.8" height="276" fill="#4a7c59" opacity=".08"/>
+<rect x="567.7" y="10" width="49.2" height="276" fill="#c5364a" opacity=".08"/>
+<text x="10" y="32" font-size="13" fill="#1c2b1e">Planck 2018</text><text x="10" y="47" font-size="11" fill="#5b6b5e">kosmičko pozadinsko zračenje</text>
+<line x1="389.2" y1="34" x2="420.0" y2="34" stroke="#4a7c59" stroke-width="2.5"/>
+<line x1="389.2" y1="29" x2="389.2" y2="39" stroke="#4a7c59" stroke-width="2"/><line x1="420.0" y1="29" x2="420.0" y2="39" stroke="#4a7c59" stroke-width="2"/>
+<circle cx="404.6" cy="34" r="5.5" fill="#4a7c59"/>
+<text x="404.6" y="24" font-size="11" fill="#1c2b1e" text-anchor="middle">67,4 ± 0,5</text>
+<text x="10" y="78" font-size="13" fill="#1c2b1e">Planck + ACT + SPT, 2025</text><text x="10" y="93" font-size="11" fill="#5b6b5e">kosmičko pozadinsko zračenje</text>
+<line x1="388.9" y1="80" x2="410.5" y2="80" stroke="#4a7c59" stroke-width="2.5"/>
+<line x1="388.9" y1="75" x2="388.9" y2="85" stroke="#4a7c59" stroke-width="2"/><line x1="410.5" y1="75" x2="410.5" y2="85" stroke="#4a7c59" stroke-width="2"/>
+<circle cx="399.7" cy="80" r="5.5" fill="#4a7c59"/>
+<text x="399.7" y="70" font-size="11" fill="#1c2b1e" text-anchor="middle">67,24 ± 0,35</text>
+<text x="10" y="124" font-size="13" fill="#1c2b1e">DESI DR2 + BBN, 2025</text><text x="10" y="139" font-size="11" fill="#5b6b5e">barionske akustičke oscilacije</text>
+<line x1="420.9" y1="126" x2="456.6" y2="126" stroke="#4a7c59" stroke-width="2.5"/>
+<line x1="420.9" y1="121" x2="420.9" y2="131" stroke="#4a7c59" stroke-width="2"/><line x1="456.6" y1="121" x2="456.6" y2="131" stroke="#4a7c59" stroke-width="2"/>
+<circle cx="438.8" cy="126" r="5.5" fill="#4a7c59"/>
+<text x="438.8" y="116" font-size="11" fill="#1c2b1e" text-anchor="middle">68,51 ± 0,58</text>
+<text x="10" y="170" font-size="13" fill="#1c2b1e">CCHP (Fridman), 2025</text><text x="10" y="185" font-size="11" fill="#5b6b5e">crveni džinovi, „Veb“</text>
+<line x1="438.5" y1="172" x2="555.4" y2="172" stroke="#b8924a" stroke-width="2.5"/>
+<line x1="438.5" y1="167" x2="438.5" y2="177" stroke="#b8924a" stroke-width="2"/><line x1="555.4" y1="167" x2="555.4" y2="177" stroke="#b8924a" stroke-width="2"/>
+<circle cx="496.9" cy="172" r="5.5" fill="#b8924a"/>
+<text x="496.9" y="162" font-size="11" fill="#1c2b1e" text-anchor="middle">70,4 ± 1,9</text>
+<text x="10" y="216" font-size="13" fill="#1c2b1e">SH0ES (Ris), 2022</text><text x="10" y="231" font-size="11" fill="#5b6b5e">cefeide i supernove</text>
+<line x1="546.2" y1="218" x2="610.2" y2="218" stroke="#c5364a" stroke-width="2.5"/>
+<line x1="546.2" y1="213" x2="546.2" y2="223" stroke="#c5364a" stroke-width="2"/><line x1="610.2" y1="213" x2="610.2" y2="223" stroke="#c5364a" stroke-width="2"/>
+<circle cx="578.2" cy="218" r="5.5" fill="#c5364a"/>
+<text x="578.2" y="208" font-size="11" fill="#1c2b1e" text-anchor="middle">73,04 ± 1,04</text>
+<text x="10" y="262" font-size="13" fill="#1c2b1e">H0DN, 2026</text><text x="10" y="277" font-size="11" fill="#5b6b5e">mreža lokalnih udaljenosti</text>
+<line x1="567.4" y1="264" x2="617.2" y2="264" stroke="#c5364a" stroke-width="2.5"/>
+<line x1="567.4" y1="259" x2="567.4" y2="269" stroke="#c5364a" stroke-width="2"/><line x1="617.2" y1="259" x2="617.2" y2="269" stroke="#c5364a" stroke-width="2"/>
+<circle cx="592.3" cy="264" r="5.5" fill="#c5364a"/>
+<text x="592.3" y="254" font-size="11" fill="#1c2b1e" text-anchor="middle">73,5 ± 0,81</text>
+<line x1="300" y1="296" x2="700" y2="296" stroke="#1c2b1e"/>
+<line x1="300.0" y1="296" x2="300.0" y2="301" stroke="#1c2b1e"/><text x="300.0" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">64</text>
+<line x1="361.5" y1="296" x2="361.5" y2="301" stroke="#1c2b1e"/><text x="361.5" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">66</text>
+<line x1="423.1" y1="296" x2="423.1" y2="301" stroke="#1c2b1e"/><text x="423.1" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">68</text>
+<line x1="484.6" y1="296" x2="484.6" y2="301" stroke="#1c2b1e"/><text x="484.6" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">70</text>
+<line x1="546.2" y1="296" x2="546.2" y2="301" stroke="#1c2b1e"/><text x="546.2" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">72</text>
+<line x1="607.7" y1="296" x2="607.7" y2="301" stroke="#1c2b1e"/><text x="607.7" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">74</text>
+<line x1="669.2" y1="296" x2="669.2" y2="301" stroke="#1c2b1e"/><text x="669.2" y="314" font-size="11" text-anchor="middle" fill="#3d4a3f">76</text>
+<text x="500" y="330" font-size="11" text-anchor="middle" fill="#3d4a3f">H₀, km/s po megaparseku</text>
+</svg></div>
+      <div class="ar-cap">Zeleno: iz ranog svemira u okviru ΛCDM · crveno: po lestvici udaljenosti · žuto: po crvenim džinovima i ugljeničnim zvezdama, nezavisno od cefeida · crtice su greške (1σ)</div>
+    </div>
+    <p>Sedam sigmi više nije statistička slučajnost. Znači, greška je ili u jednoj od metoda ili u samom modelu. Prvo je dugo izgledalo verovatnije: lestvica udaljenosti ima mnogo prečki i na svakoj su moguće sistematske greške. Glavna sumnja padala je na cefeide u dalekim galaksijama, gde se njihova svetlost meša sa svetlošću susednih zvezda. Teleskop „Džejms Veb“, koji u infracrvenom području vidi oštrije od „Habla“, u 2023–2024. ponovo je proverio te cefeide i potvrdio ranija merenja.</p>
+    <p>Ali slika nije sasvim jednoznačna. Grupa Vendi Fridman, koja supernove ne kalibriše po cefeidama, nego po najsjajnijim crvenim džinovima i posebnim ugljeničnim zvezdama, dobija oko 70, između dva tabora i u granicama greške u saglasnosti s oba. Nezavisne metode bez lestvice, po vremenskim razmacima između slika kvazara iza gravitacionih sočiva i po gravitacionim talasima iz spajanja neutronskih zvezda, zasad ili naginju višim vrednostima ili su previše neprecizne da presude.</p>
+    <p>Ako greška nije u merenjima, znači da modelu nešto nedostaje. Predloga ima na stotine: „rana tamna energija“, koja se nakratko pojavila pre rekombinacije i skratila zvučni horizont; dodatne lake čestice; promena mase elektrona u ranom svemiru; to da živimo unutar ogromne praznine smanjene gustine. Nevolja je u tome što gotovo svako rešenje koje popravlja H₀ kvari slaganje s nečim drugim; tako podaci ACT iz 2025. nisu podržali najpopularnije varijante rane tamne energije. Krajem 2026. ubedljivog rešenja nema.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="s-desi">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo III · Otvorena pitanja · 2024–2026</div>
+    <div class="disc-meta">da li je kosmološka konstanta konstantna</div>
+    <h2>Menja li se <em>tamna energija</em></h2>
+    <p>U modelu ΛCDM tamna energija je strogo stalna: njena gustina ne menja se ni u prostoru ni u vremenu. Kosmolozi to opisuju brojem w, odnosom pritiska i gustine energije. Za kosmološku konstantu uvek je w = −1. Ako je tamna energija neko polje koje se sporo menja, w može da se razlikuje od −1 i da se menja s vremenom.</p>
+    <p>Da to proveri poduhvatio se spektroskopski pregled DESI na teleskopu Mejol u Arizoni, najveća trodimenzionalna karta svemira: desetine miliona galaksija i kvazara. Po BAO u raznim epohama on obnavlja istoriju širenja za poslednjih 11 milijardi godina. U aprilu 2024. prvi podaci dali su neočekivan nagoveštaj: tamna energija, izgleda, nije stalna. U martu 2025. drugo izdanje podataka (DR2) pojačalo je signal. Ako se tamna energija opisuje dvama brojevima, sadašnjom vrednošću w i brzinom njene promene, podaci daju prednost varijanti u kojoj je tamna energija u prošlosti bila jača, a sada slabi.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Koliko je snažan nagoveštaj pregleda DESI o promenljivoj tamnoj energiji</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">DESI + CMB<small>samo BAO i pozadinsko zračenje</small></div><div class="ar-row-b"><div class="ar-fill" style="width:62%;background:#b8924a"></div></div><div class="ar-row-v">3,1σ</div></div>
+        <div class="ar-row"><div class="ar-row-l">+ supernove Pantheon+<small>najoprezniji katalog</small></div><div class="ar-row-b"><div class="ar-fill" style="width:56%;background:#b8924a"></div></div><div class="ar-row-v">2,8σ</div></div>
+        <div class="ar-row"><div class="ar-row-l">+ supernove Union3</div><div class="ar-row-b"><div class="ar-fill" style="width:76%;background:#c5364a"></div></div><div class="ar-row-v">3,8σ</div></div>
+        <div class="ar-row"><div class="ar-row-l">+ supernove DES (5 godina)<small>posle nove kalibracije 3,2σ</small></div><div class="ar-row-b"><div class="ar-fill" style="width:84%;background:#c5364a"></div></div><div class="ar-row-v">4,2σ</div></div>
+        <div class="ar-row"><div class="ar-row-l">Prag otkrića<small>prihvaćen u fizici</small></div><div class="ar-row-b"><div class="ar-fill" style="width:100%;background:#3d5240"></div></div><div class="ar-row-v">5σ</div></div>
+      </div>
+      <div class="ar-cap">Značajnost prednosti promenljive tamne energije nad stalnom Λ · prema podacima DESI DR2 (2025) zajedno s pozadinskim zračenjem i tri kataloga supernovih · σ je standardno odstupanje; 3σ se u fizici naziva „svedočanstvom“, 5σ „otkrićem“</div>
+    </div>
+    <p>Zaključak traži oprez i sami autori pregleda DESI ga pokazuju. Značajnost jako zavisi od toga koji se katalog supernovih doda: od 2,8 do 4,2 sigme. Nezavisne grupe pokazale su da primetan deo signala može da potiče od najbližih supernovih u jednom od kataloga i da bez njih prednost slabi. Krajem 2025. tim DES preciznije je kalibrisao svoj katalog i najjači signal opao je sa 4,2 na 3,2 sigme; kod druga dva kataloga posle revizije dobija se 3,2 i 3,4. Bajesovska analiza, koja uzima u obzir da je novi model savitljiviji, daje oko tri sigme. Nijedna kombinacija zasad ne dostiže prag otkrića. Odgovor će dati sledeća izdanja podataka DESI, pregledi Euclid i opservatorije Rubin.</p>
+    <p>Ako se signal potvrdi, biće to najveća promena u kosmologiji od 1998. To bi značilo da tamna energija nije svojstvo vakuuma, nego nešto dinamično, i da se daleka budućnost svemira može razlikovati od večnog ubrzanog širenja. S tim pitanjem povezana je još jedna tananost: ako se tamna energija smatra stalnom, podaci DESI zajedno s pozadinskim zračenjem ostavljaju za zbir masa neutrina gornju granicu od oko 0,064 eV, gotovo tik uz minimum od oko 0,059 eV, koji zahtevaju posmatranja neutrinskih oscilacija. Dve oblasti fizike prišle su jedna drugoj tako blizu da najmanji pomak može saglasnost pretvoriti u protivrečnost.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section alt" id="s-jwst">
+  <div style="max-width:880px;">
+    <div class="section-num">Deo III · Otvorena pitanja</div>
+    <div class="disc-meta">rane galaksije i druga neslaganja</div>
+    <h2>„Veb“ i <em>male zagonetke</em></h2>
+    <p>Kosmički teleskop „Džejms Veb“, koji radi od 2022, vidi galaksije čiju je svetlost širenje rasteglo 15 puta. Rekorder krajem 2026. je galaksija MoM-z14 s crvenim pomakom 14,44: vidimo je onakvu kakva je bila 280 miliona godina posle početka. Već prvi snimci pokazali su da sjajnih i masivnih galaksija u prvih pola milijarde godina ima više nego što su očekivali modeli nastanka galaksija. To je pokrenulo talas naslova o „krizi“, pa čak i o „kraju Velikog praska“.</p>
+    <p>Stvarnost je skromnija. Model ΛCDM određuje koliko haloa tamne materije potrebne mase treba da postoji u svakoj epohi. Zasad nijedna pouzdano potvrđena galaksija tu granicu ne krši. Čudno je nešto drugo: u tim haloima zvezde su se, izgleda, rađale efikasnije i u burnijim naletima nego što su pretpostavljali proračuni, a to je pitanje za astrofiziku galaksija, a ne za kosmološki model. Deo ranih „previše masivnih“ kandidata se pri spektroskopskoj proveri pokazao daljim ili bližim nego što se mislilo, ili sjajnijim zbog aktivnih crnih rupa, a ne zvezda.</p>
+    <div class="ar-panel">
+      <div class="ar-sub">Neslaganja modela i njihova ozbiljnost</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <tr><th>Problem</th><th>U čemu je suština</th><th>Koliko je ozbiljno</th></tr>
+        <tr><td>Hablova napetost</td><td>H₀ iz ranog svemira ≈ 67–68,5, po lestvici udaljenosti ≈ 73</td><td style="color:#c5364a">ozbiljno: oko 5–7σ</td></tr>
+        <tr><td>Promenljiva tamna energija</td><td>DESI daje prednost w različitom od −1</td><td style="color:#b8924a">nagoveštaj: oko 3σ, zavisi od podataka</td></tr>
+        <tr><td>Rane galaksije</td><td>sjajnih galaksija pri z &gt; 10 ima više od očekivanog</td><td style="color:#b8924a">pitanje za fiziku galaksija; ΛCDM zasad nije narušen</td></tr>
+        <tr><td>Problem litijuma</td><td>litijuma-7 u starim zvezdama ima oko 3 puta manje nego što daje nukleosinteza</td><td style="color:#b8924a">star problem; verovatno fizika zvezda, ali nije dokazano</td></tr>
+        <tr><td>Masa neutrina</td><td>kosmološka granica gotovo se dotiče minimuma iz laboratorijskih podataka</td><td style="color:#b8924a">pratiti: može postati napetost</td></tr>
+        <tr><td>Napetost S₈</td><td>prema slabim gravitacionim sočivima struktura je izgledala nekoliko procenata manje „grudvasta“ nego prema pozadinskom zračenju</td><td style="color:#4a7c59">oslabila je: novi podaci (KiDS, 2025) slažu se s pozadinskim zračenjem</td></tr>
+        <tr><td>Male razmere</td><td>šiljci gustine u središtima patuljastih galaksija, „nestali sateliti“</td><td style="color:#4a7c59">velikim delom rešeno uračunavanjem obične materije i otkrićem slabih patuljaka</td></tr>
+        <tr><td>Anomalije pozadinskog zračenja</td><td>„hladna pega“, slab signal na najvećim razmerama</td><td style="color:#4a7c59">2–3σ, izabrane naknadno; verovatno slučajnost</td></tr>
+      </table></div>
+      <div class="ar-cap">Ocene su stanje krajem 2026. · σ pokazuje koliko je neslaganje malo verovatno ako su i podaci i model tačni; 5σ je verovatnoća manja od jedan prema milion</div>
+    </div>
+    <p>Važno je razumeti kako je taj spisak ustrojen. Nijedno neslaganje ne opovrgava osnovnu sliku: širenje, vreo početak, pozadinsko zračenje, nukleosintezu, rast strukture iz nabora. U pitanju su pojedinosti: da li je tamna energija stalna, da li je u ranom svemiru propušten neki sastojak, da li ispravno razumemo fiziku nastanka zvezda. To nije „kriza kosmologije“ o kojoj se rado piše u vestima, nego normalno stanje žive nauke: model je dovoljno tačan da su njegova odstupanja postala merljiva.</p>
+    <p class="hist-back"><a href="#map">↑ Na mapu</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="myths">
+  <div style="max-width:880px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">šta se o modelu često pogrešno govori</div>
+    <h2>Osam <em>zabluda</em> o kosmologiji</h2>
+    <div class="ar-panel">
+      <div class="ar-sub">Mit i kako je zaista</div>
+      <div class="ar-grid ar-g2">
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">„Veliki prasak je eksplozija u jednoj tački“</div><div class="ar-card-d">Nema središta ni praznine u koju se nešto razleće. Širio se sav prostor odjednom i svaka njegova tačka bila je deo vrele guste sredine.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">„Vidljivi svemir je lopta poluprečnika 13,8 mlrd. svetlosnih godina“</div><div class="ar-card-d">Dok je svetlost putovala, izvori su se udaljili. Poluprečnik vidljivog svemira danas je oko 46,5 mlrd. svetlosnih godina.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">„Ništa se ne može udaljavati brže od svetlosti“</div><div class="ar-card-d">Ograničenje brzine svetlosti odnosi se na kretanje u prostoru. Udaljenost do galaksija daljih od ~14,5 mlrd. svetlosnih godina raste brže od svetlosti.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">„Širi se sve, pa i mi“</div><div class="ar-card-d">Vezani sistemi, atomi, planete, galaksije, naša Lokalna grupa, ne šire se. Rastu samo udaljenosti između nevezanih grupa galaksija.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">„Teorija Velikog praska objašnjava odakle svemir“</div><div class="ar-card-d">Ona opisuje evoluciju od vrele guste faze. O tome šta je bilo „pre“ i da li je bilo, model ništa ne tvrdi.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">„‘Veb’ je opovrgao Veliki prasak“</div><div class="ar-card-d">Rane galaksije postavljaju pitanja o tome koliko su se brzo rađale zvezde. Širenje, pozadinsko zračenje i nukleosinteza nisu nikuda nestali.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">„Tamna materija i tamna energija su isto“</div><div class="ar-card-d">To su suprotnosti. Tamna materija privlači i skuplja materiju u galaksije. Tamna energija razmiče i ubrzava širenje.</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">„Kosmologija je neproverljiva: svemir ne možeš staviti u laboratoriju“</div><div class="ar-card-d">Model je davao rizična predviđanja, pozadinsko zračenje, njegov spektar, akustičke vrhove, polarizaciju, BAO, udeo helijuma, i ona su se ostvarila. Stacionarni svemir je na takvim proverama izgubio.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="ecology">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">kakve veze ima ekologija</div>
+    <h2>Kosmologija i <em>ekološki pogled</em></h2>
+    <p>Čini se da je model svemira beskrajno daleko od ekologije. Zapravo odgovara na nekoliko pitanja koja se neposredno tiču našeg odnosa prema Zemlji.</p>
+    <p><strong>Doslovno smo sačinjeni od ove istorije.</strong> Jezgra vodonika, protoni, nastala su u prvim mikrosekundama postojanja svemira. Vodonik čini oko desetine mase ljudskog tela i ulazi u svaki molekul vode. Znači, najstariji deo nas triput je stariji od Sunca i Zemlje. Kiseonik u istom molekulu vode, ugljenik u svakoj ćeliji i kalcijum u kostima iskovani su u zvezdama koje su živele i umrle pre pojave Sunčevog sistema. Gvožđe u krvi velikim delom je nasleđe eksplodiranih belih patuljaka, istih onih supernovih Ia po kojima je otkriveno ubrzanje. Kruženja materije o kojima ekolozi govore na razmerama godina i vekova nastavak su kruženja započetog pre više milijardi godina.</p>
+    <p><strong>Rezervne planete nema, i to sledi iz razmera.</strong> Najbliža zvezda udaljena je 4,2 svetlosne godine. „Vojadžer 1“, najbrži objekat koji napušta Sunčev sistem, do nje bi leteo oko 75 hiljada godina. Nađeno je više od šest hiljada egzoplaneta, ali ni za jednu nije dokazano da se na njoj može živeti. Kosmologija daje trezven osećaj prostora: Zemlja nije lansirna rampa, nego jedini dom u doglednoj budućnosti.</p>
+    <p><strong>Pogled spolja promenio je odnos prema Zemlji.</strong> Snimak „Izlazak Zemlje“, koji je posada „Apola 8“ napravila 24. decembra 1968, i „Plavi kliker“ „Apola 17“ iz 1972. postali su ikone ekološkog pokreta; prvi Dan planete Zemlje održan je 1970. Na molbu Karla Segana je „Vojadžer 1“ 1990. s udaljenosti od oko šest milijardi kilometara snimio Zemlju kao „bledoplavu tačku“ manju od piksela. Pisac Frenk Vajt nazvao je „efektom pregleda“ ono što mnogi astronauti opisuju posle leta: oštar osećaj krhkosti i jedinstva planete.</p>
+    <p><strong>Konsenzus je slaganje nezavisnih linija podataka.</strong> Kosmologija daje najočigledniji primer kako je ustrojeno naučno znanje. Model se ne drži na autoritetu ni na jednom eksperimentu, nego na tome što pozadinsko zračenje, supernove, raspored galaksija i sastav starih zvezda, izmereni različitim metodama, ukazuju na isto. Tako je ustrojeno i znanje o klimi: rast CO₂ (<a href="essay-keeling-curve.html">Kilingova kriva</a>), izotopski sastav ugljenika, satelitska merenja, ledena jezgra, različite su linije koje se sustiču u jednoj slici. I isto kao u kosmologiji, nerešena pitanja u pojedinostima ne poništavaju pouzdanost temelja. Podrobnije o tome u eseju <a href="essay-truth-and-climate.html">„Istina je glavno pitanje ekologije“</a>.</p>
+    <p><strong>Živimo u srećnom prozoru za posmatranje.</strong> Ubrzano širenje postepeno odnosi daleke galaksije iza horizonta. Za sto do sto pedeset milijardi godina sve galaksije izvan naše Lokalne grupe, dotad spojene u jednu, otići će iza horizonta, a kasnije će se do neuhvatljivosti rastegnuti i pozadinsko zračenje. Astronomi hipotetičke civilizacije tog vremena videće samo svoju galaksiju i prazninu oko nje i neće imati čime da izmere razilaženje galaksija. Oni će, kao Ajnštajn 1917, zaključiti da je svemir statičan i biće u pravu prema svim podacima koji su im dostupni. To je kosmička varijanta <a href="term-shifting-baseline.html">pomeranja polazne tačke</a>: ono što se može znati zavisi od toga kada gledaš. Imali smo sreće da živimo u doba kad se istorija svemira još vidi. S istorijom Zemlje je slično: mnogi tragovi, lednici, drevne šume, vrste, nestaju brže nego što stižemo da ih pročitamo.</p>
+    <p><strong>Razmera bez cinizma.</strong> Sunce će postati crveni džin za oko pet milijardi godina, a Zemlja će postati nepogodna za život ranije, za oko milijardu godina, zbog sporog rasta Sunčeve luminoznosti. Na takvoj pozadini lako je zaključiti da sve što čovečanstvo radi nema značaja. Ali kosmologija kaže suprotno: u 13,8 milijardi godina mi smo jedino poznato mesto gde materija posmatra samu sebe i može nešto da odluči. O toj misli, o čoveku kao geološkoj i možda kosmičkoj sili, govori esej <a href="essay-vernadsky.html">o Vernadskom</a>.</p>
+  </div>
+</section>
+
+<section class="content-section" id="honest">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <div class="disc-meta">kritika teme</div>
+    <h2>Pošten <em>pogled</em></h2>
+    <p><strong>Tačan model ne znači i shvaćen.</strong> ΛCDM izvrsno opisuje, ali slabo objašnjava. Na 95% njegovog sadržaja stoje reči „tamna materija“ i „tamna energija“, koje u suštini znače „nešto što se ponaša ovako“. Parametri modela izmereni su s tačnošću od oko jednog procenta, ali zašto su baš takvi, ne zna se. Poštenije je to nazvati veoma dobrom fenomenologijom nego konačnom teorijom.</p>
+    <p><strong>Poređenje s epiciklima nije prazno, ali nije ni tačno.</strong> Kritičari kažu da su tamna materija i energija savremeni Ptolemejevi epicikli: nevidljivi dodaci da se model spase. Razlika je u tome što su ti dodaci predviđali ono što još nije bilo viđeno, akustičke vrhove, BAO, gravitaciona sočiva jata, i predviđanja su se ostvarila. Epicikli to nisu umeli. Ali je sam oprez opravdan: ako tamna materija nikada ne bude nađena ni u jednom detektoru, pitanje izmene gravitacije će se vratiti.</p>
+    <p><strong>Inflacija i multiverzum su na granici proverljivog.</strong> Inflacija je dala predviđanja koja su se ostvarila, ali je to porodica modela sposobna da se prilagodi gotovo svakim podacima. Multiverzum, koji sledi iz mnogih njenih varijanti, može se pokazati načelno neproverljivim. Kad se o njemu piše kao o naučnoj činjenici, to je preterivanje.</p>
+    <p><strong>Krizni naslovi i njihova suprotnost.</strong> Vesti da je „kosmologija u krizi“ ili da je „‘Veb’ opovrgao Veliki prasak“ iskrivljuju sliku jednako kao i uverenje da se „sve odavno zna“. Hablova napetost je stvarna i ozbiljna, ali ne dotiče osnovnu sliku vrelog svemira koji se širi. Priča o BICEP2 pokazala je da greše i veliki timovi i da naučna provera na kraju radi. Dobra praksa koja je u kosmologiji postala standard je „slepa“ analiza: timovi DESI, KiDS i drugi obrađuju podatke sa skrivenim brojevima i otkrivaju ih tek kad su svi postupci provereni, da rezultat ne bi namestili prema očekivanjima.</p>
+    <p><strong>Brojevi u ovom tekstu će zastareti.</strong> Vrednosti parametara i značajnost napetosti navedene su prema stanju krajem 2026. Naredna izdanja podataka DESI, pregledi Euclid i opservatorije Rubin mogu primetno promeniti deo o otvorenim pitanjima. Ako se to desi, tekst će biti ažuriran, a promene zabeležene u <a href="../corrections.html" hreflang="ru">dnevniku ispravki</a>.</p>
+    <p><strong>O prvenstvu.</strong> U tekstu ima mnogo sovjetskih imena: Fridman, Gamov, Zeldovič, Sunjajev, Starobinski, Linde, Muhanov. To nije patriotsko poravnavanje: njihov doprinos priznaje svetska nauka i mnogi od tih radova su klasika. Ali ne treba ni preterivati: većina otkrića nastajala je uporedo u nekoliko zemalja, a spor o tome ko je bio prvi obično govori manje od toga kako su se ideje proveravale.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="outro">
+  <div style="max-width:820px;">
+    <div class="section-num">—</div>
+    <h2>Zaključak: <em>šest brojeva i devedeset pet procenata nepoznatog</em></h2>
+    <p>Za nešto više od sto godina kosmologija je prešla put od jednačine koju je Ajnštajn „popravljao“ da bi svet stajao u mestu do modela koji iz šest brojeva izračunava starost svemira, njegov sastav i raspored pega na mikrotalasnom nebu. Taj put nije bio prav. Fridmana nisu primetili, Lemetra nisu preveli, Cvikiju nisu poverovali, predviđanje Alfera i Hermana su zaboravili, a pozadinsko zračenje su našli slučajno, čisteći golubove iz antene. Presudni svaki put nisu bili argumenti o pogledu na svet, nego rizična predviđanja koja su se mogla proveriti i koja su se ostvarivala.</p>
+    <p>Danas je model ΛCDM jedna od najtačnijih i najproverenijih građevina u nauci i istovremeno pošteno priznanje neznanja: veći deo sveta u njemu označen je rečju „tamno“. Hablova napetost i nagoveštaji pregleda DESI o promenljivoj tamnoj energiji mogu se pokazati kao greške merenja, a mogu i kao prve pukotine kroz koje se vidi dublja teorija. U svakom slučaju to nije kraj priče, nego njeno najzanimljivije poglavlje.</p>
+    <p>Za ekološki pogled iz ove priče vredi izneti dve stvari. Prva je razmera: živimo na jedinoj poznatoj nastanjenoj planeti, sačinjenoj od materije prvih minuta i odavno umrlih zvezda, i drugu nemamo. Druga je metod: znanje na koje se može osloniti dobija se iz slaganja nezavisnih svedočanstava i iz spremnosti da se otvoreno razmatra ono što se ne slaže.</p>
+    <p style="margin-top:2rem;">Pročitajte i: <a href="essay-ten-discoveries.html">Deset otkrića koja su raširila svet: od Jupiterovih satelita do ubrzanog širenja</a> · <a href="essay-kosmologicheskaya-kartina-mira.html">Kako se menjala kosmološka slika sveta</a> · <a href="essay-nauchnaya-kartina-mira.html">Kako se menjala naučna slika sveta</a> · <a href="essay-vernadsky.html">Vernadski: misao kao geološka sila</a> · <a href="essay-keeling-curve.html">Kilingova kriva: kako se videlo da se vazduh menja</a> · <a href="essay-truth-and-climate.html">Istina je glavno pitanje ekologije</a> · <a href="essay-knowledge-web.html">Mreža znanja</a></p>
+    <div class="sources">
+      <div class="src-title"><small>Izvori</small>Na čemu se tekst zasniva</div>
+      <ol class="src-list" id="src">
+        <li>Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. Astronomy &amp; Astrophysics, 641, A6.</li>
+        <li><span class="src-a">Einstein A.</span> (1917). Kosmologische Betrachtungen zur allgemeinen Relativitätstheorie. Sitzungsberichte der Preußischen Akademie der Wissenschaften; de Sitter W. (1917). MNRAS, 78, 3.</li>
+        <li><span class="src-a">Friedmann A.</span> (1922). Über die Krümmung des Raumes. Zeitschrift für Physik, 10, 377; (1924) Zeitschrift für Physik, 21, 326; Friedmann A. A. Svet kao prostor i vreme (1923, na ruskom).</li>
+        <li><span class="src-a">Lemaître G.</span> (1927). Annales de la Société Scientifique de Bruxelles, A47, 49; (1931) The beginning of the world from the point of view of quantum theory. Nature, 127, 706.</li>
+        <li><span class="src-a">Leavitt H., Pickering E.</span> (1912). Harvard College Observatory Circular, 173; Hubble E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. PNAS, 15, 168; IAU Resolution B4 (2018).</li>
+        <li><span class="src-a">Alpher R., Bethe H., Gamow G.</span> (1948). The origin of chemical elements. Physical Review, 73, 803; Alpher R., Herman R. (1948). Nature, 162, 774.</li>
+        <li><span class="src-a">Bondi H., Gold T.</span> (1948). MNRAS, 108, 252; Hoyle F. (1948). MNRAS, 108, 372; Burbidge E. M., Burbidge G., Fowler W., Hoyle F. (1957). Reviews of Modern Physics, 29, 547.</li>
+        <li><span class="src-a">Penzias A., Wilson R.</span> (1965). ApJ, 142, 419; Dicke R. et al. (1965). ApJ, 142, 414; Doroshkevich A. G., Novikov I. D. (1964). Doklady Akademii Nauk SSSR, 154, 809 (na ruskom).</li>
+        <li><span class="src-a">Mather J. et al.</span> (1990). ApJ, 354, L37; Smoot G. et al. (1992). ApJ, 396, L1; Strukov I. et al. (1992). MNRAS, 258, 37P; Fixsen D. (2009). ApJ, 707, 916.</li>
+        <li><span class="src-a">Zwicky F.</span> (1933). Helvetica Physica Acta, 6, 110; Rubin V., Ford W. K., Thonnard N. (1980). ApJ, 238, 471; Einasto J., Kaasik A., Saar E. (1974). Nature, 250, 309; Ostriker J., Peebles P. J. E. (1973). ApJ, 186, 467; Clowe D. et al. (2006). ApJ, 648, L109.</li>
+        <li><span class="src-a">Zeldovich Ya. B.</span> (1970). Astronomy &amp; Astrophysics, 5, 84; Sunyaev R., Zeldovich Ya. (1970). Astrophysics and Space Science, 7, 3; Peebles P. J. E., Yu J. (1970). ApJ, 162, 815; Blumenthal G. et al. (1984). Nature, 311, 517.</li>
+        <li><span class="src-a">de Lapparent V., Geller M., Huchra J.</span> (1986). ApJ, 302, L1; Springel V. et al. (2005). Nature, 435, 629; Eisenstein D. et al. (2005). ApJ, 633, 560; Cole S. et al. (2005). MNRAS, 362, 505.</li>
+        <li><span class="src-a">Starobinsky A.</span> (1980). Physics Letters B, 91, 99; Guth A. (1981). Physical Review D, 23, 347; Linde A. (1982). Physics Letters B, 108, 389; Albrecht A., Steinhardt P. (1982). PRL, 48, 1220; Mukhanov V., Chibisov G. (1981). JETP Letters, 33, 549 (rusko izdanje).</li>
+        <li>BICEP2/Keck and Planck Collaborations (2015). PRL, 114, 101301; BICEP/Keck Collaboration (2021). PRL, 127, 151301.</li>
+        <li><span class="src-a">Riess A. et al.</span> (1998). AJ, 116, 1009; Perlmutter S. et al. (1999). ApJ, 517, 565; Phillips M. (1993). ApJ, 413, L105; Weinberg S. (1989). The cosmological constant problem. Reviews of Modern Physics, 61, 1.</li>
+        <li><span class="src-a">Macquart J.-P. et al.</span> (2020). A census of baryons in the Universe from localized fast radio bursts. Nature, 581, 391.</li>
+        <li><span class="src-a">Louis T. et al.</span> / ACT Collaboration (2025). The Atacama Cosmology Telescope: DR6 power spectra, likelihoods and ΛCDM parameters. arXiv:2503.14452; Camphuis E. et al. / SPT-3G (2025). arXiv:2506.20707.</li>
+        <li><span class="src-a">Riess A. et al.</span> (2022). ApJ Letters, 934, L7; Freedman W. et al. (2025). Status report on the Chicago-Carnegie Hubble Program. ApJ; H0DN Collaboration (2026). The Local Distance Network: a community consensus report on the measurement of the Hubble constant at ~1% precision. Astronomy &amp; Astrophysics, 708, A166.</li>
+        <li>DESI Collaboration (2025). DESI DR2 Results II: Measurements of baryon acoustic oscillations and cosmological constraints. arXiv:2503.14738.</li>
+        <li><span class="src-a">Naidu R. et al.</span> (2025). A cosmic miracle: a remarkably luminous galaxy at z = 14.44 confirmed with JWST. Open Journal of Astrophysics (2026).</li>
+        <li><span class="src-a">Krauss L., Scherrer R.</span> (2007). The return of a static universe and the end of cosmology. General Relativity and Gravitation, 39, 1545.</li>
+        <li><span class="src-a">Kragh H.</span> Cosmology and Controversy: The Historical Development of Two Theories of the Universe (1996); Peebles P. J. E. Cosmology's Century (2020); građa Nobelovog komiteta za fiziku za 1978, 2006, 2011. i 2019.</li>
+      </ol>
+<p class="src-all"><a href="bibliography.html">Svi izvori sajta nalaze se u bibliografiji</a></p>
+    </div>
+    <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
+      — redakcija EkoSvesti, rubrika „Nauka“
+    </div>
+  </div>
+</section>
+
+<style>
+.hist-nav a.ar-card{text-decoration:none;color:inherit;display:block;position:relative;transition:background .2s,transform .2s;}
+.hist-nav a.ar-card:hover{background:var(--warm);transform:translateY(-2px);}
+.hist-nav a.ar-card:focus-visible{outline:2px solid var(--moss);outline-offset:2px;}
+.hist-go{display:block;margin-top:.6rem;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);}
+.hist-back{margin-top:1.6rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;}
+.hist-back a{color:var(--moss);text-decoration:none;}
+.hist-back a:hover{text-decoration:underline;}
+section[id^="s-"],#myths,#ecology,#honest,#outro,#context{scroll-margin-top:5rem;}
+#map{scroll-margin-top:4rem;}
+.ar-grid>*{min-width:0;}
+.soc-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin:0 0 1.2rem;font-size:.74rem;color:var(--ink-light);}
+.soc-legend i{display:inline-block;width:12px;height:12px;margin-right:.4rem;vertical-align:-1px;}
+#map .ar-card-n{font-size:1.35rem;}
+#s-timeline .ar-months{grid-template-columns:repeat(4,1fr);}
+@media(max-width:860px){#s-timeline .ar-months{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:700px){.hist-nav.ar-grid{grid-template-columns:1fr 1fr;}.hist-nav .ar-card-d{display:none;}.hist-nav .ar-card-n{font-size:1.05rem;}.hist-nav .ar-card-h{font-size:.95rem;}.hist-nav .hist-go{margin-top:.35rem;}#s-precision .ar-table,#s-jwst .ar-table{min-width:560px;}}
+</style>
+
+<style>
+.ar-panel{background:var(--warm);border:1px solid rgba(74,124,89,.18);padding:1.6rem 1.4rem 1.1rem;margin:1.8rem 0;}
+.ar-sub{font-family:'Jost',sans-serif;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1rem;text-align:center;}
+.ar-cap{font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.08em;color:var(--sage-text,#6b8a70);text-align:center;margin-top:.9rem;line-height:1.6;}
+.ar-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.ar-list{list-style:none;padding:0;margin:1.2rem 0;}
+.ar-list li{padding:.7rem 0 .7rem 1.1rem;border-left:2px solid var(--fern);margin-bottom:.6rem;line-height:1.75;}
+.ar-rows{display:flex;flex-direction:column;gap:.65rem;}
+.ar-row{display:grid;grid-template-columns:200px 1fr 84px;align-items:center;gap:.9rem;}
+.ar-row-l{font-size:.85rem;color:var(--ink);line-height:1.35;}
+.ar-row-l small{display:block;color:var(--ink-light);font-size:.72rem;}
+.ar-row-b{background:rgba(74,124,89,.08);height:24px;border-radius:2px;overflow:hidden;}
+.ar-fill{height:100%;}
+.ar-row-v{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);text-align:right;}
+.ar-grid{display:grid;gap:.6rem;}
+.ar-g2{grid-template-columns:repeat(2,1fr);}.ar-g3{grid-template-columns:repeat(3,1fr);}.ar-g4{grid-template-columns:repeat(4,1fr);}
+.ar-card{background:var(--paper);border:1px solid rgba(74,124,89,.22);border-top:4px solid var(--c,#6ea87e);padding:.85rem .95rem;}
+.ar-card-n{font-family:'Cormorant Garamond',serif;font-size:1.7rem;line-height:1;color:var(--c,#4a7c59);}
+.ar-card-h{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin:.25rem 0 .3rem;line-height:1.25;}
+.ar-card-d{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card ul{margin:.2rem 0 0;padding-left:1.05rem;font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card li{margin-bottom:.25rem;}
+.ar-dark{background:#4a7c59;border-color:#4a7c59;}
+.ar-dark .ar-card-n{color:#d3e6d0;}.ar-dark .ar-card-h{color:#faf6ef;}.ar-dark .ar-card-d,.ar-dark ul{color:rgba(250,246,239,.85);}
+.ar-warn{background:#f3e5dc;border-color:rgba(122,79,46,.3);--c:#7a4f2e;}
+.ar-table{width:100%;border-collapse:collapse;font-size:.8rem;line-height:1.45;min-width:620px;}
+.ar-table th{font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);text-align:left;padding:.5rem .6rem;border-bottom:1px solid rgba(74,124,89,.3);font-weight:500;}
+.ar-table td{padding:.55rem .6rem;border-bottom:1px solid rgba(74,124,89,.12);color:var(--ink-light);vertical-align:top;}
+.ar-table td:first-child{color:var(--ink);font-weight:500;}
+.ar-table th,.ar-table td{overflow-wrap:normal;word-break:normal;}
+.ar-stack{display:flex;height:46px;border-radius:3px;overflow:hidden;font-family:'Jost',sans-serif;font-size:.74rem;color:#faf6ef;}
+.ar-stack>div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 .25rem;}
+.ar-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin-top:.7rem;font-size:.74rem;color:var(--ink-light);}
+.ar-legend span{display:inline-flex;align-items:center;gap:.4rem;}
+.ar-legend i{display:inline-block;width:12px;height:12px;}
+.ar-check{margin:0;padding-left:1.4rem;}
+.ar-check li{margin-bottom:.6rem;line-height:1.6;font-size:.9rem;color:var(--ink-light);}
+.ar-check b{color:var(--ink);font-weight:500;}
+.ar-months{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;}
+.ar-m{background:var(--paper);border:1px solid rgba(74,124,89,.2);border-top:4px solid var(--c,#6ea87e);padding:.6rem .65rem;font-size:.72rem;line-height:1.45;color:var(--ink-light);}
+.ar-m b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:500;color:var(--ink);margin-bottom:.15rem;}
+.ar-h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem;color:var(--ink);}
+@media(max-width:860px){ .ar-g4{grid-template-columns:repeat(2,1fr);} .ar-g3{grid-template-columns:repeat(2,1fr);} .ar-months{grid-template-columns:repeat(3,1fr);} }
+@media(max-width:700px){
+  .ar-scroll svg{min-width:620px;}
+  .ar-row{grid-template-columns:1fr 76px;}
+  .ar-row-l{grid-column:1 / -1;}
+  .ar-g2,.ar-g3,.ar-g4{grid-template-columns:1fr;}
+  .ar-months{grid-template-columns:repeat(2,1fr);}
+  .ar-stack{font-size:.62rem;}
+}
+</style>
+
+<section class="related"><div class="related-inner"><div class="related-label">Čitajte dalje</div><div class="related-grid"><a href="essay-kropotkin.html" class="related-card"><img class="card-thumb" src="../assets/img/kropotkin-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Esej</div><div class="related-card-title">Kropotkin u Sibiru: šta je tražio i šta nije našao</div></a><a href="essay-biomimicry.html" class="related-card"><img class="card-thumb" src="../assets/img/biomimicry-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Esej</div><div class="related-card-title">Biomimikrija: kako priroda rešava zadatke koje smo mi tek postavili</div></a><a href="term-shifting-baseline.html" class="related-card"><img class="card-thumb" src="../assets/img/shifting-baseline-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Pojam</div><div class="related-card-title">Pomeranje polazne tačke</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eko<em>Svest</em></span></a>
+      <p class="gf-tagline">Ekološki pogled kao sočivo za svaku oblast života</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Tekstovi</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">Aral i Zona</a><a href="place-curonian.html" class="gf-nav-link">Kuronska prevlaka</a><a href="place-kola.html" class="gf-nav-link">Mončegorsk i Nikelj</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadski</a><a href="essay-nauchnaya-kartina-mira.html" class="gf-nav-link">Kako se menjala naučna slika sveta</a><a href="essay-kosmologicheskaya-kartina-mira.html" class="gf-nav-link">Kako se menjala kosmološka slika sveta</a><a href="essay-ten-discoveries.html" class="gf-nav-link">Deset otkrića koja su raširila svet</a><a href="essay-standard-cosmology.html" class="gf-nav-link">Standardni kosmološki model</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin u Sibiru</a><a href="essay-biomimicry.html" class="gf-nav-link">Biomimikrija</a><a href="term-shifting-baseline.html" class="gf-nav-link">Pomeranje polazne tačke</a><a href="essay-place-based.html" class="gf-nav-link">Šest pitanja Gerija Snajdera</a><a href="essay-crisis-of-education.html" class="gf-nav-link">Kriza obrazovanja</a><a href="essay-knowledge-web.html" class="gf-nav-link">Mreža znanja</a><a href="term-hyperobject.html" class="gf-nav-link">Hiperobjekat</a><a href="term-conviviality.html" class="gf-nav-link">Konvivijalnost</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgija</a><a href="essay-eco-anxiety.html" class="gf-nav-link">Šta se događa s nama</a><a href="essay-climate-anxiety-symptom.html" class="gf-nav-link">Klimatska anksioznost: bolest ili zdrav razum?</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Ekoanksioznost kod dece</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Istina i ekologija</a><a href="essay-consciousness-evolution.html" class="gf-nav-link">Evolucija svesti</a><a href="essay-psychology-history.html" class="gf-nav-link">Istorija psihologije</a><a href="essay-psychology-basics.html" class="gf-nav-link">Osnovi psihologije</a><a href="essay-sociology-basics.html" class="gf-nav-link">Osnovi sociologije</a><a href="essay-network-states.html" class="gf-nav-link">Mrežne države</a><a href="essay-doughnut.html" class="gf-nav-link">Ekonomija krofne</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Kuda je otišla prljavština</a><a href="essay-critical-minerals.html" class="gf-nav-link">Litijum i kobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Tržišta ugljenika</a><a href="term-commons.html" class="gf-nav-link">Zajednička dobra</a><a href="essay-community-power.html" class="gf-nav-link">Niko ne spasava planetu sam</a><a href="essay-demarchy.html" class="gf-nav-link">Demarhija: odluke žrebom</a><a href="essay-commons.html" class="gf-nav-link">Između države i tržišta</a><a href="essay-community-survives.html" class="gf-nav-link">Šta je zajednici potrebno</a><a href="essay-moneyless-year.html" class="gf-nav-link">Godina bez novca</a><a href="essay-greenwashing.html" class="gf-nav-link">Grinvošing</a><a href="essay-right-to-repair.html" class="gf-nav-link">Pravo na popravku</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">Spor o razdvajanju</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Ravort i činovnik</a><a href="essay-carbon-offsets.html" class="gf-nav-link">Pošten ofset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument ili izlog</a><a href="revisions.html" class="gf-nav-link">Šta se nije potvrdilo</a><a href="revision-limits.html" class="gf-nav-link">„Granice rasta“</a><a href="revision-ehrlich.html" class="gf-nav-link">„Populaciona bomba“ Pola Erliha</a><a href="revision-nuclear.html" class="gf-nav-link">Antinuklearni pokret</a><a href="revision-organic.html" class="gf-nav-link">Organska poljoprivreda</a><a href="number-15.html" class="gf-nav-link">Stepen i po</a><a href="number-third.html" class="gf-nav-link">Trećina hrane</a><a href="essay-tech-history.html" class="gf-nav-link">Tehnologija, naša druga priroda</a><a href="thing-tomato.html" class="gf-nav-link">Biografija zimskog paradajza</a><a href="thing-battery.html" class="gf-nav-link">Biografija jedne baterije AA</a><a href="thing-server.html" class="gf-nav-link">Biografija jednog serverskog ormana</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biografija jakne</a><a href="essay-building-technologies.html" class="gf-nav-link">Od čega i kako graditi</a><a href="essay-van-boat.html" class="gf-nav-link">Kombi i brod</a><a href="essay-alternative-building.html" class="gf-nav-link">Šest načina da se kuća izgradi drugačije</a><a href="essay-stone.html" class="gf-nav-link">Prirodni kamen</a><a href="number-embodied.html" class="gf-nav-link">Ugrađena energija kuće</a><a href="essay-small-house.html" class="gf-nav-link">Mala kuća</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">Minijaturna kuća na točkovima</a><a href="essay-yurt.html" class="gf-nav-link">Jurta</a><a href="essay-clay-earth.html" class="gf-nav-link">Glina i zemlja</a><a href="essay-wood-clt.html" class="gf-nav-link">Drvo i CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Jutarnja svetlost</a><a href="essay-rammed-earth.html" class="gf-nav-link">Nabijena zemlja</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modularna kuća</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame kuća</a><a href="essay-passive-design.html" class="gf-nav-link">Pasivni dizajn</a><a href="essay-cob.html" class="gf-nav-link">Kob</a><a href="essay-straw-bale.html" class="gf-nav-link">Bale slame</a><a href="essay-design-climate.html" class="gf-nav-link">Projektovanje prema klimi</a><a href="essay-passive-heating.html" class="gf-nav-link">Pasivno grejanje</a><a href="essay-greenhouse-home.html" class="gf-nav-link">Kuća-staklenik</a><a href="essay-passive-cooling.html" class="gf-nav-link">Pasivno hlađenje</a><a href="essay-hempcrete.html" class="gf-nav-link">Konopljin beton</a><a href="essay-earth-shelter.html" class="gf-nav-link">Ukopana kuća</a><a href="essay-earthship.html" class="gf-nav-link">Earthship</a><a href="essay-vernacular.html" class="gf-nav-link">Vernakularna arhitektura</a><a href="essay-eco-technologies.html" class="gf-nav-link">Ekotehnologije</a><a href="essay-renewable-energy.html" class="gf-nav-link">Obnovljiva energija kuće</a><a href="essay-rooftop-solar.html" class="gf-nav-link">Solarni paneli na krovu</a><a href="essay-hot-water.html" class="gf-nav-link">Topla voda</a><a href="essay-rainwater.html" class="gf-nav-link">Kišnica</a><a href="essay-water-saving.html" class="gf-nav-link">Ušteda vode</a><a href="essay-water-wise-garden.html" class="gf-nav-link">Vrt bez viška vode</a><a href="essay-construction-waste.html" class="gf-nav-link">Gradnja bez otpada</a><a href="essay-reclaimed.html" class="gf-nav-link">Ponovo upotrebljeni materijali</a><a href="essay-heritage-buildings.html" class="gf-nav-link">Najzelenija kuća</a><a href="essay-keeling-curve.html" class="gf-nav-link">Kilingova kriva</a><a href="essay-carbon-cycle.html" class="gf-nav-link">Kruženje ugljenika</a><a href="essay-emissions-map.html" class="gf-nav-link">Mapa emisija</a><a href="essay-clean-electricity.html" class="gf-nav-link">Čista struja</a><a href="essay-diet-carbon.html" class="gf-nav-link">Trag tanjira</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtuelna voda</a><a href="essay-bread.html" class="gf-nav-link">Hleb</a><a href="essay-flight-carbon.html" class="gf-nav-link">Avion u sobi</a><a href="essay-slow-life.html" class="gf-nav-link">Sporije ne znači lenje</a><a href="essay-slow-travel.html" class="gf-nav-link">Trideset dana na jednom mestu</a><a href="essay-leave-no-trace.html" class="gf-nav-link">Odmor bez traga</a><a href="essay-carbon-budget.html" class="gf-nav-link">Lični ugljenični budžet</a><a href="essay-seasonal-food.html" class="gf-nav-link">Hrana sezone i mesta</a><a href="essay-trees-air.html" class="gf-nav-link">Drvo od vazduha</a><a href="essay-trees-carbon.html" class="gf-nav-link">Drveće: živa pumpa</a><a href="essay-mycorrhiza.html" class="gf-nav-link">Kako je uređena šuma</a><a href="essay-forest-activism.html" class="gf-nav-link">Šumski aktivizam</a><a href="essay-outdoor-school.html" class="gf-nav-link">Škola pod otvorenim nebom</a><a href="essay-eco-trail.html" class="gf-nav-link">Ekološka staza kraj škole</a><a href="essay-planetary-health.html" class="gf-nav-link">Zdravlje čoveka i planete</a><a href="essay-heat-health.html" class="gf-nav-link">Vrućina i zdravlje</a><a href="essay-clean-air.html" class="gf-nav-link">Vazduh koji dišemo</a><a href="essay-forest-medicine.html" class="gf-nav-link">Šuma kao lek</a><a href="essay-sponge-city.html" class="gf-nav-link">Grad koji pije kišu</a><a href="essay-living-soil.html" class="gf-nav-link">Zemljište je živo</a><a href="essay-compost-return.html" class="gf-nav-link">Strelica unazad</a><a href="essay-apartment-compost.html" class="gf-nav-link">Kompost u stanu</a><a href="essay-dacha-compost.html" class="gf-nav-link">Kompost na vikendici</a><a href="glossary.html" class="gf-nav-link">Pojmovnik</a><a href="method.html" class="gf-nav-link">Kako nastaju ovi tekstovi</a><a href="lab-hyperobject-room.html" class="gf-nav-link">Hiperobjekat u jednoj sobi</a><a href="lab-illich-benyus.html" class="gf-nav-link">Ilič i Benjus</a><a href="lab-illich-social.html" class="gf-nav-link">Ilič i programer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">Aletheia plastike</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Hajdeger i graditelj</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton protiv Ravort</a><a href="lab-15min-city.html" class="gf-nav-link">Dan u petnaestominutnom gradu</a><a href="lab-bateson-gpt.html" class="gf-nav-link">Bejtson protiv ChatGPT-ja</a><a href="lab-benyus-engineer.html" class="gf-nav-link">Benjus i naftni inženjer</a><a href="paths.html" class="gf-nav-link">Čitalačke staze</a><a href="thinkers.html" class="gf-nav-link">Registar imena</a><a href="places.html" class="gf-nav-link">Mapa mesta</a><a href="calc.html" class="gf-nav-link">Kalkulatori</a><a href="map-ecology.html" class="gf-nav-link">Mapa ekološke misli</a><a href="map-philosophy.html" class="gf-nav-link">Mapa filozofskih sporova</a><a href="map-social.html" class="gf-nav-link">Mapa sociologije i psihologije</a><a href="map-growth.html" class="gf-nav-link">Spor o rastu</a><a href="map-energy.html" class="gf-nav-link">Spor o energiji</a><a href="bibliography.html" class="gf-nav-link">Bibliografija</a></div></div>
+      <div><div class="gf-col-title">Navigacija</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Početna</a>
+        <a href="about.html" class="gf-nav-link">O projektu</a>
+        <a href="search.html" class="gf-nav-link">Pretraga</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Ceo sajt na ruskom</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EkoSvest</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

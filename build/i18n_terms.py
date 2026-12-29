@@ -43,6 +43,10 @@ def sentences(lang):
             text = re.sub(r" ([.,:;?!“”)])", r"\1", text)
             for s in re.split(r"(?<=[.!?…])\s+(?=[A-ZČĆŠŽĐ„“])", text):
                 yield page, s
+    # данные в скриптах страниц: тезисы и имена карт идей, подписи калькуляторов
+    for page, pairs in json.load(open("build/i18n/scripts.json", encoding="utf-8"))[lang].items():
+        for pair in pairs if page.endswith(".html") else []:
+            yield page, re.sub(r"<[^>]+>", " ", pair[1]).strip("'")
     ui = json.load(open("build/i18n/ui.json", encoding="utf-8"))[lang]
     for s in [ui["site_title"]] + list(ui["kinds"].values()):
         yield "index.html", s

@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../essay-psychology-basics.html — руками не править -->
+<html lang="sr-Latn" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osnovi psihologije — EkoSvest</title>
+  <meta name="description" content="Pregled glavnih škola psihologije: merila naučnosti, Frojdova psihoanaliza i Jungovi arhetipovi, bihejviorizam, geštalt, kognitivne pristrasnosti i KBT, Pijaže, Vigotski i Bandura, konformizam, mehanizmi odbrane, inteligencija, i šta to znači za ekologiju.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-psychology-basics.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/essay-psychology-basics.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-psychology-basics.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/essay-psychology-basics.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/essay-psychology-basics.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Osnovi psihologije">
+  <meta property="og:description" content="Pregled glavnih škola psihologije: merila naučnosti, Frojdova psihoanaliza i Jungovi arhetipovi, bihejviorizam, geštalt, kognitivne pristrasnosti i KBT, Pijaže, Vigotski i Bandura, konformizam, mehanizmi odbrane, inteligencija, i šta to znači za ekologiju.">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/sr/essay-psychology-basics.html">
+  <meta property="og:site_name" content="EkoSvest">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/psychology-basics-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zamišljena žena za stolom sa sveskom, ogledalom i kockicama, oko nje se vijugaju trake misli.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+.methods-table{margin:2rem 0;border:1px solid rgba(74,124,89,.15);overflow-x:auto;}
+.methods-row{display:grid;grid-template-columns:180px repeat(4,1fr);gap:0;border-bottom:1px solid rgba(74,124,89,.1);min-width:760px;}
+.methods-row:last-child{border-bottom:none;}
+.methods-row.header{background:var(--ink);}
+.methods-row.header > div{color:var(--sage);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:.9rem 1rem;}
+.methods-row > div{background:var(--paper);padding:.95rem 1rem;font-size:.85rem;color:var(--ink-light);line-height:1.5;border-right:1px solid rgba(74,124,89,.08);}
+.content-section.alt .methods-row > div{background:var(--cream);}
+.methods-row > div:last-child{border-right:none;}
+.methods-row > .method-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.methods-row.header > .method-name{color:var(--sage);font-style:normal;}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.season-card{background:var(--paper);padding:1.8rem 1.5rem;transition:background .25s;display:flex;flex-direction:column;}
+.content-section.alt .season-card{background:var(--cream);}
+.season-card:hover{background:var(--warm);}
+.season-icon{font-size:1.9rem;margin-bottom:.7rem;line-height:1;}
+.season-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink);margin-bottom:.2rem;}
+.season-name em{font-style:italic;color:var(--moss);}
+.season-months{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem;}
+.season-actions{font-size:.83rem;line-height:1.7;color:var(--ink-light);margin-bottom:.8rem;}
+.season-watch{font-size:.78rem;line-height:1.6;color:var(--ink-light);padding-top:.7rem;border-top:1px dashed rgba(74,124,89,.18);margin-top:auto;}
+.season-watch strong{color:var(--rust);font-weight:400;}
+.timeline{margin:2rem 0;position:relative;border-left:1px solid rgba(74,124,89,.2);padding-left:2rem;}
+.timeline-item{margin-bottom:2rem;position:relative;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:.3rem;width:9px;height:9px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 3px var(--paper);}
+.content-section.alt .timeline-item::before{box-shadow:0 0 0 3px var(--cream);}
+.timeline-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.4rem;}
+.timeline-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);margin-bottom:.5rem;line-height:1.3;}
+.timeline-name em{font-style:italic;color:var(--moss);}
+.timeline-desc{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+.timeline-desc em{font-style:italic;color:var(--moss);}
+.case-block{background:var(--ink);padding:4rem 3.5rem;margin:2rem 0;}
+.case-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;}
+.case-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--cream);line-height:1.25;margin-bottom:1.3rem;}
+.case-block h3 em{font-style:italic;color:var(--fern);}
+.case-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;color:rgba(211,230,208,.75);margin-bottom:1rem;}
+.case-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);}
+.case-stat{background:rgba(255,255,255,.04);padding:1.4rem 1.2rem;text-align:center;}
+.case-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--fern);font-weight:300;line-height:1;margin-bottom:.4rem;}
+.case-stat-lbl{font-size:.72rem;color:rgba(211,230,208,.65);line-height:1.5;}
+.case-link{display:inline-flex;align-items:center;gap:.6rem;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fern);text-decoration:none;border-bottom:1px solid rgba(110,168,126,.4);padding-bottom:.3rem;margin-top:1rem;}
+.case-link:hover{border-color:var(--fern);}
+@media(max-width:800px){ .case-inner{grid-template-columns:1fr;gap:2rem;} .case-block{padding:2.5rem 1.5rem;} .seasons-grid{grid-template-columns:1fr 1fr;} .methods-row{grid-template-columns:140px repeat(4,1fr);min-width:660px;} }
+@media(max-width:540px){ .seasons-grid{grid-template-columns:1fr;} .case-stats{grid-template-columns:1fr 1fr;} }
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.cycle-card{background:var(--paper);padding:1.8rem 1.6rem;text-align:center;transition:background .25s;}
+.content-section.alt .cycle-card{background:var(--cream);}
+.cycle-card:hover{background:var(--warm);}
+.cycle-step{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.cycle-icon{font-size:2rem;margin-bottom:.8rem;line-height:1;}
+.cycle-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.5rem;}
+.cycle-name em{font-style:italic;color:var(--moss);}
+.cycle-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.can-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0;}
+.can-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:400;margin-bottom:1rem;}
+.can-col.yes h4{color:var(--moss);}
+.can-col.no h4{color:var(--rust);}
+.can-list{list-style:none;display:flex;flex-direction:column;gap:0;}
+.can-item{font-size:.85rem;line-height:1.6;color:var(--ink-light);padding:.45rem 0;border-bottom:1px dashed rgba(74,124,89,.12);}
+.can-item:last-child{border-bottom:none;}
+.can-item::before{margin-right:.5rem;}
+.can-col.yes .can-item::before{content:'✓';color:var(--fern);}
+.can-col.no .can-item::before{content:'✗';color:var(--rust);}
+.soil-block{background:var(--ink);padding:4rem 3.5rem;margin:3rem 0;}
+.soil-inner{max-width:720px;margin:0 auto;}
+.soil-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;font-style:italic;color:var(--cream);line-height:1.3;margin-bottom:1.5rem;}
+.soil-block h3 em{color:var(--fern);}
+.soil-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(211,230,208,.75);margin-bottom:1.2rem;}
+.soil-block p:last-child{margin-bottom:0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.stat-card{background:var(--paper);padding:1.6rem 1.2rem;text-align:center;}
+.content-section.alt .stat-card{background:var(--cream);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.q-list{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;}
+.q-item{padding:1.2rem 0;border-bottom:1px solid rgba(74,124,89,.1);}
+.q-item:last-child{border-bottom:none;}
+.q-question{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem;font-weight:400;}
+.q-question em{font-style:italic;color:var(--moss);}
+.q-answer{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:800px){ .cycle-grid{grid-template-columns:1fr 1fr;} .can-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .soil-block{padding:2.5rem 1.5rem;} }
+@media(max-width:540px){ .cycle-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+.section-num{font-family:'Cormorant Garamond',serif;font-size:0.85rem;letter-spacing:0.3em;color:var(--moss);margin-bottom:1rem;font-style:italic;}
+.disc-meta{font-family:'Jost',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:var(--ink-light);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(74,124,89,0.15);font-weight:300;line-height:1.7;}
+.content-section p{font-size:1rem;line-height:1.85;color:var(--ink);margin-top:1.2rem;}
+.content-section p strong{color:var(--moss);font-weight:500;}
+.content-section p em{font-style:italic;color:var(--ink-light);}
+.content-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:0.5rem;}
+.content-section h2 em{color:var(--moss);font-style:italic;display:block;}
+</style>
+<style>
+/* ── Источники: единый блок для всех эссе и лабораторий ── */
+.sources{margin:5rem 0 0;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.2);}
+.src-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;margin-bottom:1.6rem;}
+.src-title small{display:block;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--clay-text);font-weight:400;margin-bottom:.6rem;}
+.src-list{list-style:none;counter-reset:src;padding:0;margin:0;}
+.src-list li{position:relative;padding-left:2.4rem;margin-bottom:1.1rem;font-size:.86rem;
+  line-height:1.7;color:var(--ink-light);}
+.src-list li::before{counter-increment:src;content:counter(src,decimal-leading-zero);
+  position:absolute;left:0;top:.15rem;font-family:'Jost',sans-serif;font-size:.66rem;
+  letter-spacing:.1em;color:var(--sage-text);}
+.src-a{color:var(--ink);}
+/* ── Ссылка на термин глоссария ── */
+a.term{color:inherit;text-decoration:none;border-bottom:1px dotted var(--fern-text);}
+a.term:hover{border-bottom-style:solid;color:var(--moss);}
+/* ── Вопросы-врезка ── */
+.quiz{background:var(--warm);padding:2.2rem 2.4rem;margin:2.5rem 0;border-left:3px solid var(--moss);}
+.quiz ol{margin:0;padding-left:1.4rem;}
+.quiz li{font-family:'Cormorant Garamond',serif;font-size:1.1rem;line-height:1.6;
+  color:var(--ink);margin-bottom:.9rem;}
+.quiz li:last-child{margin-bottom:0;}
+</style>
+<style>
+/* вёрстка как у страницы раздела: подпись-линия, текст слева, инфографика справа, широкие схемы на всю ширину */
+.bx-single{max-width:820px;}
+.bx-layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:4.5rem;}
+.bx-body > h2{margin-bottom:1.6rem;}
+.bx-body .ar-list li{font-size:.95rem;color:var(--ink-light);}
+.bx-visual .ar-panel{margin:0 0 1.5rem;}
+.bx-visual .ar-g3{grid-template-columns:1fr;}
+.bx-wide{margin-top:3rem;max-width:900px;}
+.bx-wide .ar-panel{margin:0 0 1.5rem;}
+.bx-wide .ar-panel:last-child{margin-bottom:0;}
+@media(max-width:900px){.bx-layout{grid-template-columns:1fr;gap:2rem;}.bx-wide{margin-top:2rem;}}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3d2e5e6b">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Osnovi psihologije","headline":"Osnovi psihologije","description":"Pregled glavnih škola psihologije: merila naučnosti, Frojdova psihoanaliza i Jungovi arhetipovi, bihejviorizam, geštalt, kognitivne pristrasnosti i KBT, Pijaže, Vigotski i Bandura, konformizam, mehanizmi odbrane, inteligencija, i šta to znači za ekologiju.","inLanguage":"sr-Latn","url":"https://morgunkonstantin.github.io/ecology-v2/sr/essay-psychology-basics.html","publisher":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/psychology-basics-og.jpg","author":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"translationOfWork":{"@type":"Article","url":"https://morgunkonstantin.github.io/ecology-v2/essay-psychology-basics.html","inLanguage":"ru"},"datePublished":"2026-11-08","isPartOf":{"@type":"WebSite","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Početna","item":"https://morgunkonstantin.github.io/ecology-v2/sr/"},{"@type":"ListItem","position":2,"name":"Osnovi psihologije","item":"https://morgunkonstantin.github.io/ecology-v2/sr/essay-psychology-basics.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Pređi na sadržaj</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Glavni meni">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eko<em>Svest</em></span>
+    </a>
+    <ul class="g-links">
+      <li><a href="index.html#texts">Tekstovi</a></li>
+      <li><a href="about.html">O projektu</a></li>
+      <li><a href="search.html">Pretraga</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Jezik sajta"><a href="../essay-psychology-basics.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="../en/essay-psychology-basics.html" lang="en" hreflang="en" title="English">EN</a><a href="essay-psychology-basics.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski" aria-current="true">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Tamna tema" title="Tamna tema">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section"><div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Početna</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Tekstovi</a>
+    <a href="about.html" class="g-ov-simple-link">O projektu</a>
+    <a href="search.html" class="g-ov-simple-link">Pretraga</a>
+  </div></div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Putanja"><a href="index.html">Početna</a> <span class="bc-sep">→</span> <span class="bc-current">Osnovi psihologije</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:25%;">
+  <img src="../assets/img/psychology-basics-hero-2000.webp"
+       srcset="../assets/img/psychology-basics-hero-1200.webp 1200w, ../assets/img/psychology-basics-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="714" fetchpriority="high" decoding="async"
+       alt="Zamišljena žena za stolom sa sveskom, ogledalom i kockicama, oko nje se vijugaju trake misli.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Pregledni esej s infografikom · Psihologija</div>
+    <h1>Osnovi psihologije:<br><em>od Frojda</em><br>do kognitivnih pristrasnosti</h1>
+    <p class="hero-lead">Zašto postupamo suprotno sopstvenoj logici, slažemo se s grupom i kad vidimo da nije u pravu i uvek iznova pravimo iste emotivne greške? Psihologija je za vek i po ponudila nekoliko veoma različitih odgovora na ta pitanja: Frojdovo nesvesno i Jungove arhetipove, draži i potkrepljenja bihejviorista, celovite slike geštalta, kognitivne sheme i zamke mišljenja, teorije razvoja i eksperimente o moći grupe. Ovaj pregled je mapa glavnih škola i ideja: šta svaka od njih objašnjava, na čemu se zasniva, koliko vredi njena naučnost i šta sve to znači za naš odnos prema svetu i ekološkim problemima.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">Šta je unutra</div><div class="meta-value">Merila naučnosti · psihoanaliza i Jung · bihejviorizam · geštalt · kognitivna psihologija i KBT · razvoj · konformizam · mehanizmi odbrane · inteligencija</div></div>
+    <div><div class="meta-label">Glavna misao</div><div class="meta-value">Ne postoji jedna „psihologija“, postoje različiti pristupi i naučnost svakog treba procenjivati zasebno</div></div>
+    <div><div class="meta-label">Za ekologiju</div><div class="meta-value">Zašto se znanje o problemu ne pretvara u postupak i šta s tim da se radi</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#map" class="active">Mapa</a> <a href="#science">Naučnost</a> <a href="#freud">Frojd</a> <a href="#jung">Jung</a> <a href="#behavior">Bihejviorizam</a> <a href="#gestalt">Geštalt</a> <a href="#cognitive">Kognitivna</a> <a href="#cbt">KBT</a> <a href="#development">Razvoj</a> <a href="#conformity">Konformizam</a> <a href="#defense">Odbrane</a> <a href="#intelligence">Inteligencija</a> <a href="#ecology">Ekologija</a> <a href="#honest">Pošten pogled</a> <a href="#outro">Zaključak</a>
+</div>
+
+<section class="content-section" id="map">
+  <div class="section-label"><span class="section-label-num">00</span><span class="section-label-line"></span><span class="section-label-tag">vek i po traganja na jednoj traci</span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Mapa <em>psihologije</em></h2>
+      <p>Racionalno „ja“ na koje smo navikli, ono koje donosi odluke i zna zašto postupa baš tako, samo je vrh mnogo složenijeg sistema. Ispod njega rade procesi koje ne primećujemo: navike nastale potkrepljenjem, brze i štedljive, ali pogrešive sheme mišljenja, drevni mehanizmi odbrane od anksioznosti, jaka želja da budemo kao svi. Različite škole psihologije osvetljavale su različite delove tog sistema i zajedno daju prilično potpunu sliku.</p>
+  </div>
+  <div class="bx-wide">
+    <div class="ar-panel">
+      <div class="ar-sub">Prekretnice psihologije</div>
+      <div class="ar-grid ar-g4">
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">1879</div><div class="ar-card-h">Vilhelm Vunt</div><div class="ar-card-d">prva psihološka laboratorija u Lajpcigu: psihologija se odvaja od filozofije</div></div>
+        <div class="ar-card" style="--c:#7a4f2e"><div class="ar-card-n">1900</div><div class="ar-card-h">Sigmund Frojd</div><div class="ar-card-d">„Tumačenje snova“: rođenje psihoanalize i ideje nesvesnog</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-n">1912</div><div class="ar-card-h">Geštalt psihologija</div><div class="ar-card-d">Maks Verthajmer opisuje fi-fenomen: celina je više od zbira delova</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-n">1913</div><div class="ar-card-h">Džon Votson</div><div class="ar-card-d">manifest bihejviorizma: proučavati samo ponašanje koje se može posmatrati</div></div>
+        <div class="ar-card" style="--c:#8a6a3e"><div class="ar-card-n">1921</div><div class="ar-card-h">Karl Jung</div><div class="ar-card-d">„Psihološki tipovi“; kasnije kolektivno nesvesno i arhetipovi</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">1934</div><div class="ar-card-h">Lav Vigotski</div><div class="ar-card-d">„Mišljenje i govor“: kulturno-istorijska teorija razvoja</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-n">1938</div><div class="ar-card-h">B. F. Skiner</div><div class="ar-card-d">operantno uslovljavanje: ponašanjem upravljaju posledice</div></div>
+        <div class="ar-card" style="--c:#3d5240"><div class="ar-card-n">1951–1963</div><div class="ar-card-h">Aš i Milgram</div><div class="ar-card-d">eksperimenti o grupnom pritisku i pokoravanju autoritetu</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">1956</div><div class="ar-card-h">Kognitivna revolucija</div><div class="ar-card-d">psihologija se vraća proučavanju mišljenja, pamćenja, pažnje</div></div>
+        <div class="ar-card" style="--c:#6ea87e"><div class="ar-card-n">1961</div><div class="ar-card-h">Albert Bandura</div><div class="ar-card-d">eksperiment s lutkom Bobo: učenje posmatranjem</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">1960-e</div><div class="ar-card-h">Aron Bek, Albert Elis</div><div class="ar-card-d">kognitivna i kognitivno-bihejvioralna terapija</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-n">1974–1999</div><div class="ar-card-h">Pristrasnosti i inteligencija</div><div class="ar-card-d">Kaneman i Tverski o zamkama mišljenja; Katel–Horn–Kerolov model inteligencije</div></div>
+      </div>
+      <div class="ar-cap">Pregled redakcije · godine su navedene prema ključnim delima i eksperimentima · priča o svakoj prekretnici je u eseju <a href="essay-psychology-history.html">„Istorija psihologije: dvanaest prekretnica“</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="science">
+  <div class="section-label"><span class="section-label-num">01</span><span class="section-label-line"></span><span class="section-label-tag">po čemu se znanje razlikuje od mišljenja</span></div>
+  <div class="article-layout bx-layout">
+    <div class="article-body bx-body">
+      <h2>Šta psihologiju čini <em>naukom</em></h2>
+      <p>Spor o tome da li je psihologija nauka traje otkako postoji. Brzo gubi smisao ako se dogovorimo o merilima. Naučna psihologija počinje 1879, kada je Vilhelm Vunt u Lajpcigu otvorio prvu eksperimentalnu laboratoriju: pitanja o duši prvi put su počela da se proveravaju merenjem, a ne samo razmišljanjem. Otada se naučno znanje o psihi od spekulacije razlikuje po tri obeležja.</p>
+      <p>Primer razlike. Tvrdnja „ljudi koji češće borave u prirodi imaju niži nivo stresa“ može se proveriti: izmeriti stres kod različitih grupa, uporediti, ponoviti u drugoj zemlji. Ako se razlika ne pokaže, tvrdnja će biti opovrgnuta. A tvrdnju „svaka vaša nesreća posledica je karme iz prošlog života“ nijedno posmatranje ne može ni da potvrdi ni da opovrgne, i zato je ona izvan nauke, ma koliko utešno zvučala.</p>
+      <p>Važan zaključak: psihologija nije jedna teorija, nego mnogo pristupa, i oni tim merilima odgovaraju u različitoj meri. Zato je ispravnije pitati ne „da li je psihologija naučna“, nego „koliko je naučna baš ova teorija“. To vredi imati na umu i u nastavku.</p>
+    </div>
+    <div class="article-visual bx-visual">
+      <div class="ar-panel">
+      <div class="ar-sub">Tri obeležja naučne teorije</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-n">1</div><div class="ar-card-h">Proverljivost i ponovljivost</div><div class="ar-card-d">hipoteza se proverava eksperimentom koji drugi istraživači mogu da ponove u istim uslovima i dobiju sličan rezultat</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-n">2</div><div class="ar-card-h">Usaglašenost</div><div class="ar-card-d">nova teorija ne protivreči pouzdano utvrđenim činjenicama susednih nauka: biologije, fiziologije mozga, genetike</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-n">3</div><div class="ar-card-h">Opovrgljivost</div><div class="ar-card-d">merilo Karla Popera: teorija mora da navede koja bi je zapažanja opovrgla. Tvrdnja koja objašnjava svaki ishod ne objašnjava ništa</div></div>
+      </div>
+      <div class="ar-cap">Poper K. „Logika naučnog otkrića“ (1934), „Pretpostavke i pobijanja“ (1963)</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="freud">
+  <div class="section-label"><span class="section-label-num">02</span><span class="section-label-line"></span><span class="section-label-tag">svest je samo tanka kora</span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Psihoanaliza: <em>Sigmund Frojd</em></h2>
+      <p>Vekovima je čovek određivan kao razumno biće koje zna zašto nešto čini. Bečki lekar Sigmund Frojd ponudio je na razmeđu XIX i XX veka radikalno drugačiju sliku: svest je samo mali deo psihe, a ponašanjem u znatnoj meri upravljaju nesvesne želje, strahovi i sećanja koje ne puštamo u svest.</p>
+      <p>U zreloj verziji svoje teorije (delo „Ja i Ono“, 1923) Frojd je psihu opisao kao polje napetosti među trima instancama:</p>
+      <ul class="ar-list">
+      <li><b>Ono (Id).</b> Najdublji, nesvesni sloj: urođeni nagoni. Frojd je razlikovao nagone života, koje hrani psihička energija, libido, i nagone ka razaranju i agresiji. Ono ne zna za moral i vreme i traži zadovoljenje odmah.</li>
+      <li><b>Nad-ja (Superego).</b> Unutrašnji nadzornik: zabrane, ideali i savest usvojeni od roditelja i društva. Kršenje normi kažnjava osećajem krivice i stida.</li>
+      <li><b>Ja (Ego).</b> Svesni deo ličnosti okrenut stvarnosti, koji traži kompromis između zahteva Onog, zabrana Nad-ja i uslova spoljašnjeg sveta. Kad se kompromis ne nađe, nastaje anksioznost, a hroničan nerazrešen sukob, po Frojdu, vodi u neurozu.</li>
+      </ul>
+      <p><strong>Razvoj i Edipov kompleks.</strong> Frojd je smatrao da se ličnost oblikuje u detinjstvu, prolazeći psihoseksualne stupnjeve: oralni, analni, falusni, latentni i genitalni. Na falusnom stupnju, otprilike u uzrastu 3–6 godina, po njegovoj teoriji dete proživljava Edipov kompleks: privlačnost prema roditelju suprotnog pola i suparništvo s roditeljem svog pola. Razrešenje tog sukoba poistovećivanjem s roditeljem svog pola Frojd je smatrao osnovom za nastanak Nad-ja.</p>
+      <p><strong>Metode.</strong> Da bi stigao do potisnutog, Frojd je razvio metodu slobodnih asocijacija, u kojoj pacijent govori sve što mu padne na pamet, bez cenzure, zatim tumačenje snova, koje je nazivao „kraljevskim putem ka nesvesnom“, i analizu „omaški“: u govoru, u pisanju, u zaboravljanju.</p>
+  </div>
+</section>
+
+<section class="content-section alt" id="jung">
+  <div class="section-label"><span class="section-label-num">03</span><span class="section-label-line"></span><span class="section-label-tag">nesvesno zajedničko svima</span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Analitička psihologija: <em>Karl Jung</em></h2>
+      <p>Švajcarski psihijatar Karl Gustav Jung bio je jedan od najbližih Frojdovih učenika, ali su im se 1913. putevi razišli. Jung libido nije smatrao seksualnom, nego opštom životnom, stvaralačkom energijom. I ono glavno: ličnom nesvesnom, u kojem se čuvaju potisnuta iskustva jednog čoveka, dodao je još jedan, dublji sloj, <strong>kolektivno nesvesno</strong>, zajedničko celom čovečanstvu.</p>
+      <p>Sadržaj kolektivnog nesvesnog, po Jungu, jesu <strong>arhetipovi</strong>: univerzalne praslike koje se ponavljaju u mitovima, bajkama, religijama i snovima ljudi raznih doba i kultura.</p>
+      <ul class="ar-list">
+      <li><b>Persona</b> je društvena maska, uloga koju igramo u javnosti. Bez nje život u društvu nije moguć, ali je opasno srasti s njom.</li>
+      <li><b>Senka</b> je ono što u sebi ne prihvatamo: potisnuti porivi, „nedostojne“ osobine. Svoju Senku često vidimo u drugima i tamo je naročito žestoko osuđujemo.</li>
+      <li><b>Anima i Animus</b> su ženski princip u psihi muškarca i muški u psihi žene.</li>
+      <li><b>Mudri starac i Velika majka</b> su slike mudrosti i vođstva, brige i zaštite.</li>
+      <li><b>Sopstvo</b> je središte i celovitost ličnosti, ka kojoj vodi razvoj.</li>
+      </ul>
+      <p>Cilj života i terapije po Jungu je <strong>individuacija</strong>: postepeno osvešćivanje i prihvatanje svih svojih strana, pa i Senke, i sticanje celovitosti. Jungu dugujemo i pojmove introverzije i ekstraverzije, koji danas, već u merljivom obliku, ulaze u naučne modele ličnosti.</p>
+  </div>
+  <div class="bx-wide">
+    <div class="ar-panel">
+      <div class="ar-sub">Frojd i Jung: dve mape nesvesnog</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th></th><th>Sigmund Frojd</th><th>Karl Jung</th></tr></thead>
+        <tbody>
+          <tr><td>Struktura psihe</td><td>Ono, Ja, Nad-ja</td><td>Ja (svest), lično nesvesno, kolektivno nesvesno</td></tr>
+          <tr><td>Libido</td><td>pre svega seksualna energija</td><td>opšta životna, stvaralačka energija</td></tr>
+          <tr><td>Šta je u nesvesnom</td><td>potisnute želje i traume određenog čoveka</td><td>osim ličnog, i arhetipovi, zajednički svim ljudima</td></tr>
+          <tr><td>Ključne slike</td><td>Edipov kompleks, nagoni života i smrti</td><td>Persona, Senka, Anima i Animus, Mudri starac, Velika majka, Sopstvo</td></tr>
+          <tr><td>Cilj rada</td><td>učiniti nesvesno svesnim, oslabiti neurotični sukob</td><td>individuacija: spajanje svih delova ličnosti u celovito Sopstvo</td></tr>
+          <tr><td>Metode</td><td>slobodne asocijacije, tumačenje snova, analiza omaški</td><td>analiza snova i simbola, aktivna imaginacija, rad s mitovima</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="behavior">
+  <div class="section-label"><span class="section-label-num">04</span><span class="section-label-line"></span><span class="section-label-tag">proučavati samo ono što se vidi</span></div>
+  <div class="article-layout bx-layout">
+    <div class="article-body bx-body">
+      <h2>Bihejviorizam: <em>od Votsona do Skinera</em></h2>
+      <p>Dok su psihoanalitičari odlazili sve dublje u nevidljivo nesvesno, Amerikanac Džon Votson je 1913. objavio: svest, duša i doživljaji neproverljive su apstrakcije. Naučna psihologija treba da proučava samo ono što se može posmatrati i meriti, <strong>ponašanje</strong> (na engleskom behavior, otuda i ime pravca).</p>
+      <p><strong>„Mali Albert“.</strong> Votson je smatrao da odojče ima samo nekoliko urođenih emotivnih reakcija, strah, bes i ljubav, a da se celo složeno ponašanje odraslog od njih slaže pod uticajem sredine. Godine 1920. zajedno s Rozali Rejner izveo je eksperiment koji se danas smatra etički nedopustivim. Jednogodišnjem dečaku pokazivali su belog pacova, kojeg se nije bojao, i svaki put kad bi dete posegnulo za njim, iza leđa bi mu glasno udarili čekićem o metal. Ubrzo je mališan počeo da se plaši samog pacova, a zatim i drugih belih pahuljastih stvari: zeca, krzna, vate.</p>
+      <p><strong>Skiner i potkrepljenje.</strong> Beres Frederik Skiner primetio je da veći deo ponašanja nije odgovor na prethodnu draž, nego radnja zbog posledica. U „Skinerovoj kutiji“ gladan pacov, trčeći po kavezu, slučajno bi pritisnuo polugu i dobio hranu, i ubrzo bi počeo da je pritiska namerno. Ponašanje za kojim sledi <em>potkrepljenje</em> (hrana, pohvala, novac, pažnja) učvršćuje se; ponašanje bez potkrepljenja gasi se. Skiner je išao do kraja: slobodna volja je, po njegovom mišljenju, iluzija, a čoveka oblikuje sistem potkrepljenja koji se može svesno projektovati.</p>
+      <p>Bihejviorizam je dao delotvorne metode: učenje veština, lečenje fobija, bihejvioralne programe u školama i klinikama, a njegove ideje o potkrepljenju u osnovi su svakog sistema bonusa, „lajkova“ i igračkih mehanika u aplikacijama.</p>
+    </div>
+    <div class="article-visual bx-visual">
+      <div class="ar-panel">
+      <div class="ar-sub">Dve sheme učenja u bihejviorizmu</div>
+      <div class="ar-grid ar-g2">
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">Klasično uslovljavanje (Pavlov, Votson)</div><div class="ar-card-n" style="font-size:1.25rem;margin:.5rem 0 .7rem;">Draž → Reakcija</div><div class="ar-card-d">neutralna draž koja se mnogo puta poklopila s jakom počinje sama da izaziva reakciju: zvono i pljuvačka kod Pavlovljevog psa, beli pacov i strah kod „malog Alberta“</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-h">Operantno uslovljavanje (Skiner)</div><div class="ar-card-n" style="font-size:1.25rem;margin:.5rem 0 .7rem;">Situacija → Radnja → Posledica</div><div class="ar-card-d">radnja za kojom sledi potkrepljenje ponavlja se češće; bez potkrepljenja se gasi; kazna je potiskuje</div></div>
+      </div>
+      <div class="ar-cap">Ivan Pavlov opisao je uslovne reflekse kod pasa na razmeđu XIX i XX veka; njegovi radovi postali su oslonac američkog bihejviorizma</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="gestalt">
+  <div class="section-label"><span class="section-label-num">05</span><span class="section-label-line"></span><span class="section-label-tag">celina je više od zbira delova</span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Geštalt psihologija <em>i nezatvoreni geštalti</em></h2>
+      <p>Dok su bihejvioristi rastavljali ponašanje na draži i reakcije, u Nemačkoj su Maks Verthajmer, Volfgang Keler i Kurt Kofka tvrdili suprotno: svet ne opažamo po pojedinostima, nego odmah u celovitim slikama, geštaltima (nem. Gestalt: oblik, slika). Celina se ne svodi na zbir delova. Klasična demonstracija je fi-fenomen: ako dve sijalice naizmenično brzo bljeskaju, ne vidimo dva odvojena bljeska, nego jednu tačku koja se kreće. Kretanja nema, dograđuje ga mozak. I film prikazuje nepomične sličice koje vidimo kao kretanje, mada mehanizam tu, po svemu sudeći, nije sasvim isti.</p>
+      <p><strong>Geštalt terapija.</strong> Pedesetih godina XX veka Frederik (Fric) Perls preneo je ideju celovitosti s opažanja na čovekov život. Svaka potreba je figura koja izlazi u prvi plan, traži radnju i, kad se zadovolji, „zatvara se“ i ustupa mesto sledećoj. Ako situacija nije završena, ako važne reči nisu izgovorene, tuga nije proživljena, sukob s čovekom kojeg više nema ostao je prekinut, geštalt ostaje „otvoren“, psiha mu se uvek iznova vraća i to postaje izvor anksioznosti i napetosti.</p>
+      <p>Jedan od poznatih postupaka geštalt terapije je <strong>tehnika prazne stolice</strong>: čovek na praznoj stolici zamišlja onoga s kim je povezana nedovršena situacija i govori mu sve što nije stigao da kaže, a ponekad promeni mesto i odgovara u njegovo ime. To pomaže da se osećanja prožive i doživljaj dovrši. Vredi ipak imati na umu da je geštalt terapija s klasičnom geštalt psihologijom opažanja povezana pre metaforički nego naučno.</p>
+  </div>
+  <div class="bx-wide">
+    <div class="ar-panel">
+      <div class="ar-sub">Geštalt zakoni opažanja</div>
+      <div class="ar-scroll">
+      <svg viewBox="0 0 760 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tri geštalt zakona: blizina, tačke koje stoje jedna pored druge vide se kao grupe; sličnost, iste figure spajaju se u redove; zatvorenost, mozak dovršava nedovršen krug" style="width:100%;height:auto;display:block;">
+        <g font-family="Jost,sans-serif" font-size="14" fill="#1c2b1e" text-anchor="middle">
+          <g fill="#4a7c59"><circle cx="50" cy="60" r="9"/><circle cx="74" cy="60" r="9"/><circle cx="50" cy="90" r="9"/><circle cx="74" cy="90" r="9"/><circle cx="50" cy="120" r="9"/><circle cx="74" cy="120" r="9"/>
+          <circle cx="150" cy="60" r="9"/><circle cx="174" cy="60" r="9"/><circle cx="150" cy="90" r="9"/><circle cx="174" cy="90" r="9"/><circle cx="150" cy="120" r="9"/><circle cx="174" cy="120" r="9"/></g>
+          <text x="112" y="170">Blizina</text><text x="112" y="190" font-size="11" fill="#5b4636">dve grupe, a ne 12 tačaka</text>
+          <g fill="#4a7c59"><circle cx="300" cy="60" r="9"/><circle cx="330" cy="60" r="9"/><circle cx="360" cy="60" r="9"/><circle cx="390" cy="60" r="9"/><circle cx="420" cy="60" r="9"/></g>
+          <g fill="#c4956a"><rect x="291" y="81" width="18" height="18"/><rect x="321" y="81" width="18" height="18"/><rect x="351" y="81" width="18" height="18"/><rect x="381" y="81" width="18" height="18"/><rect x="411" y="81" width="18" height="18"/></g>
+          <g fill="#4a7c59"><circle cx="300" cy="120" r="9"/><circle cx="330" cy="120" r="9"/><circle cx="360" cy="120" r="9"/><circle cx="390" cy="120" r="9"/><circle cx="420" cy="120" r="9"/></g>
+          <text x="360" y="170">Sličnost</text><text x="360" y="190" font-size="11" fill="#5b4636">vidimo redove, a ne kolone</text>
+          <path d="M 640 50 A 40 40 0 1 1 600 90" fill="none" stroke="#4a7c59" stroke-width="6" stroke-linecap="round"/>
+          <text x="640" y="170">Zatvorenost</text><text x="640" y="190" font-size="11" fill="#5b4636">isprekidan prsten vidimo kao krug</text>
+        </g>
+      </svg>
+      </div>
+      <div class="ar-cap">Načela perceptivne organizacije koja su geštalt psiholozi formulisali 1920-ih · koriste ih dizajneri interfejsa, plakata i mapa</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="cognitive">
+  <div class="section-label"><span class="section-label-num">06</span><span class="section-label-line"></span><span class="section-label-tag">mozak kao štedljiv i pogrešiv računar</span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Kognitivna psihologija: <em>kako mislimo i gde grešimo</em></h2>
+      <p>Sredinom 1950-ih dogodila se „kognitivna revolucija“. Psiholozi su se vratili onome što je bihejviorizam ostavio po strani: opažanju, pažnji, pamćenju, mišljenju, govoru. Pod uticajem prvih računara psiha je počela da se opisuje kao sistem za obradu informacija sa sopstvenim shemama, ograničenjima i pravilima. Danijel Kaneman i Amos Tverski pokazali su 1970-ih da pri odlučivanju sistematski odstupamo od logike: mozak štedi snagu i koristi uprošćena pravila, heuristike, koje obično pomažu, ali u određenim situacijama predvidljivo greše. Ta odstupanja nazivaju se kognitivne pristrasnosti.</p>
+      <ul class="ar-list">
+      <li><b>Pristrasnost preživelih.</b> Zaključke izvodimo na osnovu onih koji su „stigli do cilja“, a ostale ne vidimo. Klasičan primer je analiza oštećenja aviona koji su se u Drugom svetskom ratu vratili iz borbe: statističar Abraham Vald primetio je da ne treba ojačavati mesta na kojima ima najviše rupa, nego ona na kojima ih nema, jer se avioni pogođeni tamo jednostavno nisu vratili. Tako i priče o milionerima koji su napustili studije ćute o hiljadama onih koji su ih napustili i propali.</li>
+      <li><b>Iluzija učestalosti (fenomen Bader–Majnhof).</b> Pošto naučimo novu reč ili kupimo automobil određene marke, odjednom ih srećemo svuda. Nije ih više nego ranije, samo ih pažnja sada primećuje.</li>
+      <li><b>Daning–Krugerov efekat.</b> U istraživanju iz 1999. ljudi sa slabim rezultatima na testovima logike i gramatike najviše su precenjivali svoj uspeh. Popularna slika s „vrhom gluposti“, „dolinom očaja“ i „padinom prosvetljenja“ već je internet ilustracija, a ne grafikon iz rada, ali se misao da je za procenu sopstvene kompetentnosti potrebna sama kompetentnost pokazala žilavom. Naučnici se spore koliko je u tom efektu psihologije, a koliko statistike: deo slike nastaje i iz obične greške merenja.</li>
+      <li><b>Pristrasnost potvrđivanja.</b> Radije primećujemo i pamtimo činjenice koje potvrđuju naše mišljenje, a odmahujemo na one koje mu protivreče.</li>
+      </ul>
+  </div>
+</section>
+
+<section class="content-section alt" id="cbt">
+  <div class="section-label"><span class="section-label-num">07</span><span class="section-label-line"></span><span class="section-label-tag">osećanja zavise od tumačenja</span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Kognitivno-bihejvioralna <em>terapija</em></h2>
+      <p>Iz kognitivne psihologije izrasla je kognitivno-bihejvioralna terapija (KBT), koju su 1950-ih i 1960-ih stvarali Albert Elis i Aron Bek. Njena glavna ideja je jednostavna: naša osećanja ne zavise toliko od same situacije koliko od toga kako je tumačimo. Ista poruka bez odgovora može da izazove spokoj („u poslu je“), uvređenost („ignorišu me“) ili paniku („nešto se dogodilo“). Automatske misli prolete tako brzo da ih ne primetimo, ali upravo one pokreću emociju.</p>
+      <p>Osnovno sredstvo KBT-a je dnevnik misli, koji se vodi kao jednostavan <strong>niz</strong>: <em>Situacija → Misao → Emocija → Reakcija</em>. Zapisujući šta se dogodilo, šta sam pomislio, šta osetio i šta uradio, čovek uči da primećuje automatske misli, proverava koliko su realne i zamenjuje ih odmerenijim; to se naziva kognitivno restrukturiranje. Kod strahova i anksioznih poremećaja dodaje se <strong>izlaganje</strong>: postepeno, bezbedno suočavanje sa situacijom koja plaši, posle kojeg strah slabi. KBT je jedan od najbolje proučenih pravaca psihoterapije: njegova delotvornost kod depresije i anksioznih poremećaja potvrđena je mnogim kontrolisanim istraživanjima.</p>
+  </div>
+  <div class="bx-wide">
+    <div class="ar-panel">
+      <div class="ar-sub">Zamke mišljenja i kako se s njima radi u KBT-u</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th>Pristrasnost</th><th>Automatska misao</th><th>Realnija misao</th></tr></thead>
+        <tbody>
+          <tr><td>Preterano uopštavanje</td><td>„Nikada nemam sreće“</td><td>„Danas nije uspelo. Prošle nedelje jeste“</td></tr>
+          <tr><td>Katastrofiziranje</td><td>„Ne javlja se na telefon, znači da se dogodilo nešto strašno“</td><td>„Ljudi se najčešće ne javljaju zato što su zauzeti“</td></tr>
+          <tr><td>Čitanje misli</td><td>„Osmehnuo se jer izgledam glupo“</td><td>„Ne znam zašto se osmehnuo. Možda je prosto veseo“</td></tr>
+          <tr><td>Crno-belo mišljenje</td><td>„Ako nije savršeno, znači da je propast“</td><td>„Glavno je ispalo dobro, ostalo se može popraviti“</td></tr>
+          <tr><td>„Moram“ i „treba“</td><td>„Moram uvek sve da postignem sam“</td><td>„U redu je tražiti pomoć“</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">Klasifikacija pristrasnosti prema radovima A. Beka i njegovih sledbenika · formulacije su primeri redakcije</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="development">
+  <div class="section-label"><span class="section-label-num">08</span><span class="section-label-line"></span><span class="section-label-tag">kako rastemo i učimo</span></div>
+  <div class="article-layout bx-layout">
+    <div class="article-body bx-body">
+      <h2>Razvojna psihologija: <em>Pijaže, Vigotski, Bandura</em></h2>
+      <p><strong>Žan Pijaže</strong>, švajcarski psiholog, posmatrajući decu (među njima i svoju), zaključio je da se mišljenje razvija kroz uzastopne stupnjeve i da dete ne može da „preskoči“ stupanj dok ne sazri. Razvoj, po Pijažeu, ide ispred učenja.</p>
+      <p>Na senzomotornom stupnju dete upoznaje svet kroz osete i radnje. Na preoperacionalnom se pojavljuju govor i mašta, ali je mišljenje egocentrično: mališanu je teško da zauzme tuđe gledište i uveren je da vode ima više ako se iz široke čaše prelije u usku i visoku. Na stupnju konkretnih operacija dete već razume održanje količine i logiku, ali na konkretnim stvarima. I tek adolescent ume da rasuđuje apstraktno, gradi hipoteze, razume metafore.</p>
+      <p><strong>Lav Vigotski</strong> sporio se s Pijažeom: razvoj, po njegovom mišljenju, ne sazreva prosto iznutra, nego se rađa u opštenju. Dete najpre rešava zadatke zajedno s odraslim, u dijalogu, a zatim taj spoljašnji dijalog postaje unutrašnji govor i mišljenje; Vigotski je to nazivao <em>interiorizacijom</em>. Zato se učenje ne vuče za razvojem, nego ga vodi za sobom.</p>
+      <p><strong>Albert Bandura</strong> spojio je ideje bihejviorizma i kognitivne psihologije. U čuvenim eksperimentima s početka 1960-ih deca su gledala kako odrasli udara lutku Bobo na naduvavanje, a zatim su, kad bi ostala s lutkom, zapanjujuće tačno ponavljala njegove radnje, iako ih niko za to nije potkrepljivao. Bandura je pokazao da učimo posmatrajući druge, kroz modele ponašanja. Predložio je i ideju <em>uzajamnog determinizma</em> (sredina, mišljenje i ponašanje utiču jedni na druge) i pojam <em>samoefikasnosti</em>, vere čoveka da njegovi postupci mogu nešto da promene. Ta vera, kako se pokazalo, snažno određuje hoće li se čovek uopšte prihvatiti posla.</p>
+    </div>
+    <div class="article-visual bx-visual">
+      <div class="ar-panel">
+      <div class="ar-sub">Stupnjevi razvoja mišljenja po Pijažeu</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Senzomotorni<small>0–2 godine</small></div><div class="ar-row-b"><div class="ar-fill" style="width:15%;background:#6ea87e"></div></div><div class="ar-row-v">0–2</div></div>
+        <div class="ar-row"><div class="ar-row-l">Preoperacionalni<small>govor, simboli, ali egocentrizam</small></div><div class="ar-row-b"><div class="ar-fill" style="width:50%;background:#b8924a"></div></div><div class="ar-row-v">2–7</div></div>
+        <div class="ar-row"><div class="ar-row-l">Konkretne operacije<small>logika na konkretnim predmetima</small></div><div class="ar-row-b"><div class="ar-fill" style="width:77%;background:#c4956a"></div></div><div class="ar-row-v">7–11</div></div>
+        <div class="ar-row"><div class="ar-row-l">Formalne operacije<small>apstrakcije, hipoteze</small></div><div class="ar-row-b"><div class="ar-fill" style="width:100%;background:#4a7c59"></div></div><div class="ar-row-v">12+</div></div>
+      </div>
+      <div class="ar-cap">Uzrast u godinama, okvirno · savremena istraživanja pokazuju da deca mnogo toga često savladaju ranije nego što je Pijaže mislio</div>
+    </div>
+    </div>
+  </div>
+  <div class="bx-wide">
+    <div class="ar-panel">
+      <div class="ar-sub">Zona narednog razvoja</div>
+      <div class="ar-scroll">
+      <svg viewBox="0 0 760 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tri kruga, jedan u drugom: u središtu je ono što dete ume samo; oko njega zona narednog razvoja, ono što može uz pomoć odraslog; spolja ono što zasad nije dostupno" style="width:100%;height:auto;display:block;">
+        <g font-family="Jost,sans-serif" font-size="13" fill="#1c2b1e">
+          <circle cx="200" cy="130" r="115" fill="#e3e0d4"/>
+          <circle cx="200" cy="130" r="80" fill="#a8c5a0"/>
+          <circle cx="200" cy="130" r="42" fill="#4a7c59"/>
+          <text x="200" y="134" text-anchor="middle" fill="#faf6ef" font-size="12">ume samo</text>
+          <path d="M 268 100 L 420 70" stroke="#3d5240"/><text x="428" y="74">Zona narednog razvoja:</text><text x="428" y="92" font-size="12" fill="#5b4636">ono što dete može da uradi uz pomoć odraslog</text><text x="428" y="108" font-size="12" fill="#5b4636">ili iskusnijeg druga; tu se učenje i odvija</text>
+          <path d="M 228 130 L 420 150" stroke="#3d5240"/><text x="428" y="154">Aktuelni razvoj:</text><text x="428" y="172" font-size="12" fill="#5b4636">zadaci koje dete već rešava samostalno</text>
+          <path d="M 300 200 L 420 214" stroke="#3d5240"/><text x="428" y="218">Zasad nedostupno:</text><text x="428" y="236" font-size="12" fill="#5b4636">čak i uz pomoć, prerano je</text>
+        </g>
+      </svg>
+      </div>
+      <div class="ar-cap">Prema L. S. Vigotskom · sutrašnja samostalnost deteta je današnji zajednički rad s odraslim</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="conformity">
+  <div class="section-label"><span class="section-label-num">09</span><span class="section-label-line"></span><span class="section-label-tag">moć grupe i autoriteta</span></div>
+  <div class="article-layout bx-layout">
+    <div class="article-body bx-body">
+      <h2>Konformizam <em>i pokoravanje</em></h2>
+      <p>Konformizam je sklonost da se mišljenje ili ponašanje menja pod uticajem grupe, težnja da budemo kao svi. Eksperimenti XX veka pokazali su koliko je ta sklonost jaka.</p>
+      <ul class="ar-list">
+      <li><b>Bele piramide.</b> U sovjetskim eksperimentima s decom, koje opisuju udžbenici razvojne psihologije i obično ih vezuju za ime V. S. Muhine, pred dete su stavljali crnu i belu piramidu. Nekoliko dece s kojom je to unapred dogovoreno sigurno je obe nazivalo belima, i ispitanik bi se često složio, iako je nasamo bez teškoća prepoznavao crnu. Slična je i varijanta s kašom u koju je umesto šećera stavljena so: „svi kažu da je slatka“.</li>
+      <li><b>Linije Solomona Aša (1951).</b> Studenti su morali da uporede dužinu linija, zadatak u kojem nasamo gotovo niko nije grešio. Ali kad bi nekoliko podmetnutih učesnika jednoglasno dalo pogrešan odgovor, u otprilike trećini takvih proba ispitanici su se slagali s njima, a oko tri četvrtine ljudi bar je jednom popustilo grupi uprkos sopstvenim očima.</li>
+      <li><b>„Treći talas“ Rona Džonsa (1967).</b> Školski nastavnik istorije u Kaliforniji, pokušavajući da objasni učenicima kako su obični Nemci mogli da podrže nacizam, za pet dana je razred pretvorio u pokret s parolama, pozdravima, članskim kartama i prijavljivanjem „prekršilaca“. Učenici su oduševljeno zamenjivali individualnost osećajem izabranosti i zajedništva. Priča je poznata uglavnom iz kazivanja samog Džonsa.</li>
+      <li><b>Eksperiment Stenlija Milgrama (1963).</b> Učesnik u ulozi „učitelja“ po nalogu eksperimentatora kažnjavao je „učenika“ za greške sve jačim strujnim udarima, do oznake od 450 volti. Struje zapravo nije bilo, a „učenik“ je bio glumac koji je vikao, molio da se prestane, a zatim zaćutao. Ipak je, uz mirno „eksperiment zahteva da nastavite“, 26 od 40 učesnika (65%) stiglo do najjačeg udara.</li>
+      </ul>
+      <p>Važno je da su isti eksperimenti pokazali i drugu stranu. Bio je dovoljan jedan saveznik u Ašovoj grupi koji daje tačan odgovor, pa da konformizam naglo padne. A u Milgramovim varijantama u kojima su u blizini bili drugi „učitelji“ koji odbijaju da nastave ili je eksperimentator naloge davao telefonom, poslušnost se primetno smanjivala. Pritisak je jak, ali nije svemoćan: jedan glas neslaganja menja ponašanje mnogih.</p>
+    </div>
+    <div class="article-visual bx-visual">
+      <div class="ar-panel">
+      <div class="ar-sub">Koliko je jak pritisak grupe i autoriteta</div>
+      <div class="ar-rows">
+        <div class="ar-row"><div class="ar-row-l">Aš: bar jednom popustili grupi</div><div class="ar-row-b"><div class="ar-fill" style="width:75%;background:#b8924a"></div></div><div class="ar-row-v">≈ 75%</div></div>
+        <div class="ar-row"><div class="ar-row-l">Aš: udeo proba u kojima je odgovor prilagođen grupi</div><div class="ar-row-b"><div class="ar-fill" style="width:37%;background:#c4956a"></div></div><div class="ar-row-v">≈ 37%</div></div>
+        <div class="ar-row"><div class="ar-row-l">Milgram: stigli do 450 volti</div><div class="ar-row-b"><div class="ar-fill" style="width:65%;background:#c5364a"></div></div><div class="ar-row-v">65%</div></div>
+        <div class="ar-row"><div class="ar-row-l">Burgerovo ponavljanje (2009): nastavili posle 150 volti</div><div class="ar-row-b"><div class="ar-fill" style="width:70%;background:#7a2b33"></div></div><div class="ar-row-v">≈ 70%</div></div>
+      </div>
+      <div class="ar-cap">Asch S. E. (1951, 1956); Milgram S. (1963), osnovna varijanta; Burger J. M. (2009), etičko delimično ponavljanje zaustavljeno na 150 volti</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="defense">
+  <div class="section-label"><span class="section-label-num">10</span><span class="section-label-line"></span><span class="section-label-tag">štitovi od anksioznosti</span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Odbrambeni <em>mehanizmi psihe</em></h2>
+      <p>Ideja odbrambenih mehanizama potekla je iz psihoanalize, a sistematizovala ju je Ana Frojd u knjizi „Ego i mehanizmi odbrane“ (1936). To su nesvesni načini na koje psiha smanjuje anksioznost i čuva uobičajenu sliku o sebi. U malim dozama pomažu da se prebrodi teško vreme, ali kad postanu navika, sprečavaju nas da vidimo stvarnost i rešavamo probleme.</p>
+  </div>
+  <div class="bx-wide">
+    <div class="ar-panel">
+      <div class="ar-sub">Osam odbrambenih mehanizama</div>
+      <div class="ar-scroll"><table class="ar-table">
+        <thead><tr><th>Mehanizam</th><th>Šta se događa</th><th>Primer</th></tr></thead>
+        <tbody>
+          <tr><td>Poricanje</td><td>odbijanje da se prizna bolna činjenica</td><td>čovek ne veruje u tešku dijagnozu i odlaže lečenje</td></tr>
+          <tr><td>Potiskivanje</td><td>traumatično iskustvo se „zaboravlja“ i ne pušta u svest</td><td>ne seća se zastrašujućeg događaja iz detinjstva, ali je uznemiren u sličnim situacijama</td></tr>
+          <tr><td>Projekcija</td><td>sopstvena neprihvatljiva osećanja pripisuju se drugima</td><td>ko je i sam sklon obmani, sve sumnjiči za nepoštenje</td></tr>
+          <tr><td>Reaktivna formacija</td><td>osećanje se zamenjuje suprotnim</td><td>zavist se pretvara u naglašeno divljenje</td></tr>
+          <tr><td>Pomeranje</td><td>osećanje se prenosi na bezbedan objekat</td><td>šef je vikao, pa se čovek kod kuće iskaljuje na bližnjima</td></tr>
+          <tr><td>Racionalizacija</td><td>zgodno „logično“ objašnjenje umesto pravog razloga</td><td>„pao sam na ispitu zato što je profesor bio loše volje“</td></tr>
+          <tr><td>Regresija</td><td>vraćanje na dečje načine ponašanja</td><td>pod stresom je odrastao hirovit, vređa se, čeka da ga neko spase</td></tr>
+          <tr><td>Sublimacija</td><td>energija se usmerava u društveno vredan posao</td><td>tuga ili bes pretvaraju se u stvaralaštvo, sport, društveni rad</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ar-cap">Prema A. Frojd i kasnijim klasifikacijama · sublimacija se obično smatra najzrelijom i najkorisnijom odbranom</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="intelligence">
+  <div class="section-label"><span class="section-label-num">11</span><span class="section-label-line"></span><span class="section-label-tag">šta je um i kako se menja s godinama</span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Inteligencija: <em>Katel–Horn–Kerolov model</em></h2>
+      <p>O tome šta je inteligencija psiholozi se spore duže od veka. Danas je najuticajniji hijerarhijski Katel–Horn–Kerolov model (CHC), koji je ideje Rejmonda Katela i Džona Horna o dve vrste inteligencije spojio s obimnom analizom stotina istraživanja koju je 1993. izveo Džon Kerol.</p>
+      <ul class="ar-list">
+      <li><b>Fluidna inteligencija, Gf</b>, jeste sposobnost da se rešavaju novi zadaci, uočavaju pravilnosti i rasuđuje apstraktno, nezavisno od nakupljenog znanja. Umnogome zavisi od biologije mozga, vrhunac dostiže u mladosti, a zatim postepeno opada.</li>
+      <li><b>Kristalizovana inteligencija, Gc</b>, jeste nakupljeno znanje, rečnik, iskustvo, umeće da se naučeno primeni. Raste veći deo života i održava se do duboke zrelosti.</li>
+      <li><b>Tri nivoa.</b> Na dnu je mnoštvo uskih sposobnosti (na primer, brzina čitanja ili razlikovanje zvukova); iznad njih desetak širokih (fluidna i kristalizovana inteligencija, pamćenje, brzina obrade, vizuelno-prostorne sposobnosti i druge); na vrhu je opšti faktor inteligencije g.</li>
+      </ul>
+  </div>
+  <div class="bx-wide">
+    <div class="ar-panel">
+      <div class="ar-sub">Fluidna i kristalizovana inteligencija s godinama</div>
+      <div class="ar-scroll">
+      <svg viewBox="0 0 760 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shematski grafikon: fluidna inteligencija raste do 20–25 godina, a zatim opada; kristalizovana raste do 60–70 godina, a potom polako opada" style="width:100%;height:auto;display:block;">
+        <g font-family="Jost,sans-serif" font-size="12" fill="#1c2b1e">
+          <line x1="60" y1="230" x2="720" y2="230" stroke="#3d5240"/><line x1="60" y1="230" x2="60" y2="30" stroke="#3d5240"/>
+          <g text-anchor="middle" fill="#5b4636"><text x="60" y="250">0</text><text x="170" y="250">20</text><text x="280" y="250">40</text><text x="390" y="250">60</text><text x="500" y="250">80</text></g>
+          <text x="560" y="250" fill="#5b4636">uzrast, godine</text>
+          <path d="M 60 220 C 110 120, 150 60, 185 55 C 230 50, 300 100, 390 145 C 440 170, 480 185, 520 195" fill="none" stroke="#6e8fa8" stroke-width="4"/>
+          <path d="M 60 225 C 120 170, 200 110, 300 80 C 360 65, 410 65, 450 80 C 480 92, 505 110, 520 125" fill="none" stroke="#b8924a" stroke-width="4"/>
+          <text x="190" y="44" fill="#6e8fa8" font-size="13">fluidna (Gf)</text>
+          <text x="330" y="60" fill="#b8924a" font-size="13">kristalizovana (Gc)</text>
+          <text x="570" y="110" fill="#5b4636">geni zadaju raspon,</text><text x="570" y="126" fill="#5b4636">sredina, učenje i aktivnost</text><text x="570" y="142" fill="#5b4636">određuju gde će se u njemu</text><text x="570" y="158" fill="#5b4636">čovek naći</text>
+        </g>
+      </svg>
+      </div>
+      <div class="ar-cap">Shema redakcije prema istraživanjima inteligencije po uzrastu · krive su uslovne, individualne razlike veoma su velike</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="ecology">
+  <div class="section-label"><span class="section-label-num">12</span><span class="section-label-line"></span><span class="section-label-tag">zašto se znanje ne pretvara u postupak</span></div>
+  <div class="article-layout bx-layout">
+    <div class="article-body bx-body">
+      <h2>Šta sve to znači <em>za ekologiju</em></h2>
+      <p>Ekološka kriza je u znatnoj meri kriza ponašanja: većina ljudi zna za probleme klime, zagađenja i gubitka prirode, ali se znanje retko pretvara u promenu navika i zajedničke odluke. Psiholog Robert Giford nazvao je prepreke između znanja i postupka „zmajevima nečinjenja“. Gotovo svaka od škola o kojima je bilo reči objašnjava jednog od njih.</p>
+      <p>Iz toga slede sasvim praktični zaključci. Plašiti je loša strategija: strah bez osećaja da se nešto može učiniti uključuje odbrane i poricanje, a ne postupak. Deluje nešto drugo: pokazati da mnogi već nešto preduzimaju; učiniti ekološki izbor jednostavnim i zgodnim, onim koji se podrazumeva; dati ljudima zajednički posao u kojem se rezultat vidi; govoriti ne samo o problemima, nego i o onome što uspeva. O tome su eseji <a href="essay-community-power.html">„Niko ne spasava planetu sam“</a>, <a href="essay-kids-eco-anxiety.html">„Ekološka anksioznost kod dece“</a> i <a href="essay-consciousness-evolution.html">„Evolucija svesti: karika koja nedostaje održivosti“</a>.</p>
+    </div>
+    <div class="article-visual bx-visual">
+      <div class="ar-panel">
+      <div class="ar-sub">Psihologija i ekološko ponašanje</div>
+      <div class="ar-grid ar-g3">
+        <div class="ar-card" style="--c:#7a4f2e"><div class="ar-card-h">Odbrane psihe</div><div class="ar-card-d">poricanje i racionalizacija („od mene ništa ne zavisi“, „naučnici preuveličavaju“) štite od anksioznosti, ali sprečavaju postupak. O anksioznosti govori esej „Klimatska anksioznost: bolest ili zdrav razum?“</div></div>
+        <div class="ar-card" style="--c:#6e8fa8"><div class="ar-card-h">Kognitivne pristrasnosti</div><div class="ar-card-d">daleko i postepeno čini se manje važnim od bliskog; ogromni brojevi stradalih ne izazivaju saosećanje, što se zove „psihička otupelost“; brige ima dovoljno samo za nekoliko tema odjednom</div></div>
+        <div class="ar-card" style="--c:#b8924a"><div class="ar-card-h">Konformizam</div><div class="ar-card-d">ljudi se ravnaju prema onome što rade drugi. U poznatom eksperimentu s hotelskim peškirima natpis „većina gostiju ove sobe koristi peškir više puta“ delovao je bolje od poziva da se čuva priroda (u Nemačkoj je taj rezultat uspelo da se ponovi samo delimično)</div></div>
+        <div class="ar-card" style="--c:#c5364a"><div class="ar-card-h">Potkrepljenje</div><div class="ar-card-d">navike se drže na neposrednim pogodnostima i nagradama; ekološko ponašanje pobeđuje kad postane zgodno, vidljivo i nagrađeno</div></div>
+        <div class="ar-card" style="--c:#4a7c59"><div class="ar-card-h">Učenje po primeru</div><div class="ar-card-d">deca i odrasli ekološkom ponašanju uče se gledajući druge; samoefikasnost, vera da postupci nešto menjaju, jedan je od važnih prediktora učešća</div></div>
+        <div class="ar-card ar-dark"><div class="ar-card-h">Zona narednog razvoja</div><div class="ar-card-d">najbolje uči ne predavanje, nego zajednički posao: školska staza, povrtnjak, sadnja šume, s onima koji već umeju</div></div>
+      </div>
+      <div class="ar-cap">Gifford R. (2011); Goldstein N., Cialdini R., Griskevicius V. (2008); Slovic P. (2007); Weber E. (2006); Bandura A. (1977, 2000)</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="honest">
+  <div class="section-label"><span class="section-label-num">13</span><span class="section-label-line"></span><span class="section-label-tag">kritika teme</span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Pošten <em>pogled</em></h2>
+      <p><strong>Psihoanalizu je teško proveriti.</strong> Sam Karl Poper navodio je Frojdovu teoriju kao primer učenja koje objašnjava svaki ishod i zato se ne može opovrgnuti: ako čovek voli oca, to je Edipov kompleks, ako ga mrzi, opet je to. Mnoge Frojdove i Jungove ideje važan su deo kulture i jezika, nadahnjuju terapeute i umetnike, ali ih je teško smatrati naučnim teorijama u strogom smislu. A pojedine ideje, o uticaju nesvesnih procesa i ranog iskustva, u izmenjenom obliku potvrđuju savremena istraživanja.</p>
+      <p><strong>Kriza ponovljivosti.</strong> Veliki međunarodni projekat pokušao je 2015. da ponovi sto objavljenih psiholoških eksperimenata i samo je oko 36% ponavljanja dalo isti statistički značajan rezultat. To se odnosi i na neke popularne efekte koje rado prepričavaju knjige o samopomoći. Klasični ogledi Aša i Milgrama uglavnom su se potvrđivali, ali se i oni danas čitaju s ispravkama: deo Milgramovih učesnika sumnjao je u stvarnost onoga što se događa, a pojedinosti „malog Alberta“ i „Trećeg talasa“ poznate su uglavnom iz reči autora.</p>
+      <p><strong>Etika.</strong> Eksperimente poput „malog Alberta“ i Milgramovih ogleda danas ne bi odobrio nijedan etički odbor. Upravo su se posle njih u psihologiji pojavila stroga pravila: informisani pristanak, pravo da se učešće prekine, zaštita dece.</p>
+      <p><strong>Popularna psihologija pojednostavljuje.</strong> „Zatvoriti geštalt“, „Daning–Krugerov vrh“, „to je tvoja projekcija“ zgodne su svakodnevne etikete, ali su prave teorije složenije i opreznije. Zaključci o sebi i bližnjima izvedeni iz popularnog članka loša su zamena za razgovor sa stručnjakom ako je problem ozbiljan.</p>
+  </div>
+</section>
+
+<section class="content-section" id="outro">
+  <div class="section-label"><span class="section-label-num">—</span><span class="section-label-line"></span><span class="section-label-tag"></span></div>
+  <div class="article-body bx-body bx-single">
+      <h2>Zaključak: <em>mnogo mapa istog predela</em></h2>
+      <p>Psihologija ne daje jednu sliku čoveka, nego mnogo mapa istog složenog predela. Psihoanaliza i analitička psihologija pokazale su da ponašanje pokreću sile kojih nismo svesni. Bihejviorizam, kako se navike slažu iz potkrepljenja. Geštalt, da vidimo celinu, a ne pojedinosti. Kognitivna psihologija, gde naše mišljenje sistematski greši, a KBT, kako se s tim radi. Pijaže, Vigotski i Bandura, kako rastemo i učimo, a Aš i Milgram, koliko nas snažno menja grupa. Naučnost tih mapa je različita i vredi ih koristiti znajući koja je proverena, a koja je pre metafora. Ali zajedno pomažu da bolje razumemo sebe i druge i objašnjavaju zašto je tako teško promeniti svet i šta ipak pomaže.</p>
+      <p style="margin-top:2rem;">Pročitajte i: <a href="essay-sociology-basics.html">Osnovi sociologije: od Konta do Gidensa</a> · <a href="essay-psychology-history.html">Istorija psihologije: dvanaest prekretnica</a> · <a href="essay-climate-anxiety-symptom.html">Klimatska anksioznost: bolest ili zdrav razum?</a> · <a href="essay-eco-anxiety.html">Šta se događa s nama kada nestaje svet</a> · <a href="essay-solastalgia.html">Solastalgija kroz jedno mesto</a> · <a href="essay-consciousness-evolution.html">Evolucija svesti: karika koja nedostaje održivosti</a> · <a href="lab-bateson-gpt.html">Bejtson protiv ChatGPT-ja: Laboratorija br. 05</a> · <a href="essay-kids-eco-anxiety.html">Ekološka anksioznost kod dece: kako o njoj razgovarati</a></p>
+      <div class="sources">
+      <div class="src-title"><small>Izvori</small>Na čemu se tekst zasniva</div>
+      <ol class="src-list" id="src">
+      <li><span class="src-a">Poper K.</span> Logika naučnog otkrića (1934); Pretpostavke i pobijanja (1963).</li>
+      <li><span class="src-a">Frojd S.</span> Tumačenje snova (1900); Ja i Ono (1923). Frojd A. Ego i mehanizmi odbrane (1936).</li>
+      <li><span class="src-a">Jung K. G.</span> Psihološki tipovi (1921); Arhetipovi i kolektivno nesvesno (Sabrana dela, tom 9).</li>
+      <li><span class="src-a">Watson J. B.</span> (1913). Psychology as the behaviorist views it. Psychological Review 20, 158–177; Watson J. B., Rayner R. (1920). Conditioned emotional reactions. Journal of Experimental Psychology 3, 1–14.</li>
+      <li><span class="src-a">Skinner B. F.</span> The Behavior of Organisms (1938).</li>
+      <li><span class="src-a">Wertheimer M.</span> (1912). Experimentelle Studien über das Sehen von Bewegung; Perls F., Hefferline R., Goodman P. Gestalt Therapy (1951).</li>
+      <li><span class="src-a">Tversky A., Kahneman D.</span> (1974). Judgment under uncertainty: heuristics and biases. Science 185, 1124–1131; Kruger J., Dunning D. (1999). Unskilled and unaware of it. Journal of Personality and Social Psychology 77, 1121–1134.</li>
+      <li><span class="src-a">Beck A. T.</span> Cognitive Therapy and the Emotional Disorders (1976); Ellis A. Reason and Emotion in Psychotherapy (1962).</li>
+      <li><span class="src-a">Pijaže Ž.</span> Psihologija inteligencije (1947); Vigotski L. S. Mišljenje i govor (1934).</li>
+      <li><span class="src-a">Bandura A., Ross D., Ross S. A.</span> (1961). Transmission of aggression through imitation of aggressive models. Journal of Abnormal and Social Psychology 63, 575–582; Bandura A. (1977). Self-efficacy. Psychological Review 84, 191–215.</li>
+      <li><span class="src-a">Asch S. E.</span> (1956). Studies of independence and conformity. Psychological Monographs 70; Milgram S. (1963). Behavioral study of obedience. Journal of Abnormal and Social Psychology 67, 371–378; Burger J. M. (2009). Replicating Milgram. American Psychologist 64, 1–11.</li>
+      <li><span class="src-a">Muhina V. S.</span> Razvojna psihologija: fenomenologija razvoja (na ruskom).</li>
+      <li><span class="src-a">Carroll J. B.</span> Human Cognitive Abilities: A Survey of Factor-Analytic Studies (1993); McGrew K. S. (2009). CHC theory and the human cognitive abilities project. Intelligence 37, 1–10.</li>
+      <li>Open Science Collaboration (2015). Estimating the reproducibility of psychological science. Science 349, aac4716.</li>
+      <li><span class="src-a">Gifford R.</span> (2011). The dragons of inaction. American Psychologist 66, 290–302; Goldstein N. J., Cialdini R. B., Griskevicius V. (2008). A room with a viewpoint. Journal of Consumer Research 35, 472–482.</li>
+      </ol>
+<p class="src-all"><a href="bibliography.html">Svi izvori sajta nalaze se u bibliografiji</a></p>
+      </div>
+      <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
+      — redakcija EkoSvesti, rubrika „Psihologija“
+      </div>
+  </div>
+</section>
+
+<style>
+.ar-panel{background:var(--warm);border:1px solid rgba(74,124,89,.18);padding:1.6rem 1.4rem 1.1rem;margin:1.8rem 0;}
+.ar-sub{font-family:'Jost',sans-serif;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1rem;text-align:center;}
+.ar-cap{font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.08em;color:var(--sage-text,#6b8a70);text-align:center;margin-top:.9rem;line-height:1.6;}
+.ar-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.ar-list{list-style:none;padding:0;margin:1.2rem 0;}
+.ar-list li{padding:.7rem 0 .7rem 1.1rem;border-left:2px solid var(--fern);margin-bottom:.6rem;line-height:1.75;}
+.ar-rows{display:flex;flex-direction:column;gap:.65rem;}
+.ar-row{display:grid;grid-template-columns:200px 1fr 84px;align-items:center;gap:.9rem;}
+.ar-row-l{font-size:.85rem;color:var(--ink);line-height:1.35;}
+.ar-row-l small{display:block;color:var(--ink-light);font-size:.72rem;}
+.ar-row-b{background:rgba(74,124,89,.08);height:24px;border-radius:2px;overflow:hidden;}
+.ar-fill{height:100%;}
+.ar-row-v{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);text-align:right;}
+.ar-grid{display:grid;gap:.6rem;}
+.ar-g2{grid-template-columns:repeat(2,1fr);}.ar-g3{grid-template-columns:repeat(3,1fr);}.ar-g4{grid-template-columns:repeat(4,1fr);}
+.ar-card{background:var(--paper);border:1px solid rgba(74,124,89,.22);border-top:4px solid var(--c,#6ea87e);padding:.85rem .95rem;}
+.ar-card-n{font-family:'Cormorant Garamond',serif;font-size:1.7rem;line-height:1;color:var(--c,#4a7c59);}
+.ar-card-h{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin:.25rem 0 .3rem;line-height:1.25;}
+.ar-card-d{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card ul{margin:.2rem 0 0;padding-left:1.05rem;font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.ar-card li{margin-bottom:.25rem;}
+.ar-dark{background:#4a7c59;border-color:#4a7c59;}
+.ar-dark .ar-card-n{color:#d3e6d0;}.ar-dark .ar-card-h{color:#faf6ef;}.ar-dark .ar-card-d,.ar-dark ul{color:rgba(250,246,239,.85);}
+.ar-warn{background:#f3e5dc;border-color:rgba(122,79,46,.3);--c:#7a4f2e;}
+.ar-table{width:100%;border-collapse:collapse;font-size:.8rem;line-height:1.45;min-width:620px;}
+.ar-table th{font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moss);text-align:left;padding:.5rem .6rem;border-bottom:1px solid rgba(74,124,89,.3);font-weight:500;}
+.ar-table td{padding:.55rem .6rem;border-bottom:1px solid rgba(74,124,89,.12);color:var(--ink-light);vertical-align:top;}
+.ar-table td:first-child{color:var(--ink);font-weight:500;}
+.ar-table th,.ar-table td{overflow-wrap:normal;word-break:normal;}
+.ar-stack{display:flex;height:46px;border-radius:3px;overflow:hidden;font-family:'Jost',sans-serif;font-size:.74rem;color:#faf6ef;}
+.ar-stack>div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 .25rem;}
+.ar-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:center;margin-top:.7rem;font-size:.74rem;color:var(--ink-light);}
+.ar-legend span{display:inline-flex;align-items:center;gap:.4rem;}
+.ar-legend i{display:inline-block;width:12px;height:12px;}
+.ar-check{margin:0;padding-left:1.4rem;}
+.ar-check li{margin-bottom:.6rem;line-height:1.6;font-size:.9rem;color:var(--ink-light);}
+.ar-check b{color:var(--ink);font-weight:500;}
+.ar-months{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;}
+.ar-m{background:var(--paper);border:1px solid rgba(74,124,89,.2);border-top:4px solid var(--c,#6ea87e);padding:.6rem .65rem;font-size:.72rem;line-height:1.45;color:var(--ink-light);}
+.ar-m b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:500;color:var(--ink);margin-bottom:.15rem;}
+.ar-h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem;color:var(--ink);}
+@media(max-width:860px){ .ar-g4{grid-template-columns:repeat(2,1fr);} .ar-g3{grid-template-columns:repeat(2,1fr);} .ar-months{grid-template-columns:repeat(3,1fr);} }
+@media(max-width:700px){
+  .ar-scroll svg{min-width:620px;}
+  .ar-row{grid-template-columns:1fr 76px;}
+  .ar-row-l{grid-column:1 / -1;}
+  .ar-g2,.ar-g3,.ar-g4{grid-template-columns:1fr;}
+  .ar-months{grid-template-columns:repeat(2,1fr);}
+  .ar-stack{font-size:.62rem;}
+}
+</style>
+<section class="related"><div class="related-inner"><div class="related-label">Čitajte dalje</div><div class="related-grid"><a href="essay-sociology-basics.html" class="related-card"><img class="card-thumb" src="../assets/img/sociology-basics-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Esej</div><div class="related-card-title">Osnovi sociologije</div></a><a href="essay-network-states.html" class="related-card"><img class="card-thumb" src="../assets/img/network-states-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Esej</div><div class="related-card-title">Mrežne države: ujediniti ljude ne strahom</div></a><a href="essay-vernadsky.html" class="related-card"><img class="card-thumb" src="../assets/img/vernadsky-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Esej</div><div class="related-card-title">Vernadski: misao kao geološka sila i zašto to nije uteha</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eko<em>Svest</em></span></a>
+      <p class="gf-tagline">Ekološki pogled kao sočivo za svaku oblast života</p>
+    </div>
+    <div class="gf-cols">
+      <div><div class="gf-col-title">Tekstovi</div><div class="gf-sections"><a href="essay-aral-zone.html" class="gf-nav-link">Aral i Zona</a><a href="place-curonian.html" class="gf-nav-link">Kuronska prevlaka</a><a href="place-kola.html" class="gf-nav-link">Mončegorsk i Nikelj</a><a href="essay-zapovednik.html" class="gf-nav-link">Zapovednik</a><a href="essay-vernadsky.html" class="gf-nav-link">Vernadski</a><a href="essay-nauchnaya-kartina-mira.html" class="gf-nav-link">Kako se menjala naučna slika sveta</a><a href="essay-kosmologicheskaya-kartina-mira.html" class="gf-nav-link">Kako se menjala kosmološka slika sveta</a><a href="essay-ten-discoveries.html" class="gf-nav-link">Deset otkrića koja su raširila svet</a><a href="essay-standard-cosmology.html" class="gf-nav-link">Standardni kosmološki model</a><a href="essay-kropotkin.html" class="gf-nav-link">Kropotkin u Sibiru</a><a href="essay-biomimicry.html" class="gf-nav-link">Biomimikrija</a><a href="term-shifting-baseline.html" class="gf-nav-link">Pomeranje polazne tačke</a><a href="essay-place-based.html" class="gf-nav-link">Šest pitanja Gerija Snajdera</a><a href="essay-crisis-of-education.html" class="gf-nav-link">Kriza obrazovanja</a><a href="essay-knowledge-web.html" class="gf-nav-link">Mreža znanja</a><a href="term-hyperobject.html" class="gf-nav-link">Hiperobjekat</a><a href="term-conviviality.html" class="gf-nav-link">Konvivijalnost</a><a href="essay-solastalgia.html" class="gf-nav-link">Solastalgija</a><a href="essay-eco-anxiety.html" class="gf-nav-link">Šta se događa s nama</a><a href="essay-climate-anxiety-symptom.html" class="gf-nav-link">Klimatska anksioznost: bolest ili zdrav razum?</a><a href="essay-kids-eco-anxiety.html" class="gf-nav-link">Ekoanksioznost kod dece</a><a href="essay-truth-and-climate.html" class="gf-nav-link">Istina i ekologija</a><a href="essay-consciousness-evolution.html" class="gf-nav-link">Evolucija svesti</a><a href="essay-psychology-history.html" class="gf-nav-link">Istorija psihologije</a><a href="essay-psychology-basics.html" class="gf-nav-link">Osnovi psihologije</a><a href="essay-sociology-basics.html" class="gf-nav-link">Osnovi sociologije</a><a href="essay-network-states.html" class="gf-nav-link">Mrežne države</a><a href="essay-doughnut.html" class="gf-nav-link">Ekonomija krofne</a><a href="essay-imperial-ecology.html" class="gf-nav-link">Kuda je otišla prljavština</a><a href="essay-critical-minerals.html" class="gf-nav-link">Litijum i kobalt</a><a href="essay-carbon-markets.html" class="gf-nav-link">Tržišta ugljenika</a><a href="term-commons.html" class="gf-nav-link">Zajednička dobra</a><a href="essay-community-power.html" class="gf-nav-link">Niko ne spasava planetu sam</a><a href="essay-demarchy.html" class="gf-nav-link">Demarhija: odluke žrebom</a><a href="essay-commons.html" class="gf-nav-link">Između države i tržišta</a><a href="essay-community-survives.html" class="gf-nav-link">Šta je zajednici potrebno</a><a href="essay-moneyless-year.html" class="gf-nav-link">Godina bez novca</a><a href="essay-greenwashing.html" class="gf-nav-link">Grinvošing</a><a href="essay-right-to-repair.html" class="gf-nav-link">Pravo na popravku</a><a href="lab-degrowth-ecomodern.html" class="gf-nav-link">Spor o razdvajanju</a><a href="lab-raworth-chinovnik.html" class="gf-nav-link">Ravort i činovnik</a><a href="essay-carbon-offsets.html" class="gf-nav-link">Pošten ofset</a><a href="essay-esg.html" class="gf-nav-link">ESG: instrument ili izlog</a><a href="revisions.html" class="gf-nav-link">Šta se nije potvrdilo</a><a href="revision-limits.html" class="gf-nav-link">„Granice rasta“</a><a href="revision-ehrlich.html" class="gf-nav-link">„Populaciona bomba“ Pola Erliha</a><a href="revision-nuclear.html" class="gf-nav-link">Antinuklearni pokret</a><a href="revision-organic.html" class="gf-nav-link">Organska poljoprivreda</a><a href="number-15.html" class="gf-nav-link">Stepen i po</a><a href="number-third.html" class="gf-nav-link">Trećina hrane</a><a href="essay-tech-history.html" class="gf-nav-link">Tehnologija, naša druga priroda</a><a href="thing-tomato.html" class="gf-nav-link">Biografija zimskog paradajza</a><a href="thing-battery.html" class="gf-nav-link">Biografija jedne baterije AA</a><a href="thing-server.html" class="gf-nav-link">Biografija jednog serverskog ormana</a><a href="lab-jacket-biography.html" class="gf-nav-link">Biografija jakne</a><a href="essay-building-technologies.html" class="gf-nav-link">Od čega i kako graditi</a><a href="essay-van-boat.html" class="gf-nav-link">Kombi i brod</a><a href="essay-alternative-building.html" class="gf-nav-link">Šest načina da se kuća izgradi drugačije</a><a href="essay-stone.html" class="gf-nav-link">Prirodni kamen</a><a href="number-embodied.html" class="gf-nav-link">Ugrađena energija kuće</a><a href="essay-small-house.html" class="gf-nav-link">Mala kuća</a><a href="essay-tiny-house-wheels.html" class="gf-nav-link">Minijaturna kuća na točkovima</a><a href="essay-yurt.html" class="gf-nav-link">Jurta</a><a href="essay-clay-earth.html" class="gf-nav-link">Glina i zemlja</a><a href="essay-wood-clt.html" class="gf-nav-link">Drvo i CLT</a><a href="essay-morning-light.html" class="gf-nav-link">Jutarnja svetlost</a><a href="essay-rammed-earth.html" class="gf-nav-link">Nabijena zemlja</a><a href="essay-earthbag.html" class="gf-nav-link">Earthbag</a><a href="essay-modular-prefab.html" class="gf-nav-link">Modularna kuća</a><a href="essay-a-frame.html" class="gf-nav-link">A-frame kuća</a><a href="essay-passive-design.html" class="gf-nav-link">Pasivni dizajn</a><a href="essay-cob.html" class="gf-nav-link">Kob</a><a href="essay-straw-bale.html" class="gf-nav-link">Bale slame</a><a href="essay-design-climate.html" class="gf-nav-link">Projektovanje prema klimi</a><a href="essay-passive-heating.html" class="gf-nav-link">Pasivno grejanje</a><a href="essay-greenhouse-home.html" class="gf-nav-link">Kuća-staklenik</a><a href="essay-passive-cooling.html" class="gf-nav-link">Pasivno hlađenje</a><a href="essay-hempcrete.html" class="gf-nav-link">Konopljin beton</a><a href="essay-earth-shelter.html" class="gf-nav-link">Ukopana kuća</a><a href="essay-earthship.html" class="gf-nav-link">Earthship</a><a href="essay-vernacular.html" class="gf-nav-link">Vernakularna arhitektura</a><a href="essay-eco-technologies.html" class="gf-nav-link">Ekotehnologije</a><a href="essay-renewable-energy.html" class="gf-nav-link">Obnovljiva energija kuće</a><a href="essay-rooftop-solar.html" class="gf-nav-link">Solarni paneli na krovu</a><a href="essay-hot-water.html" class="gf-nav-link">Topla voda</a><a href="essay-rainwater.html" class="gf-nav-link">Kišnica</a><a href="essay-water-saving.html" class="gf-nav-link">Ušteda vode</a><a href="essay-water-wise-garden.html" class="gf-nav-link">Vrt bez viška vode</a><a href="essay-construction-waste.html" class="gf-nav-link">Gradnja bez otpada</a><a href="essay-reclaimed.html" class="gf-nav-link">Ponovo upotrebljeni materijali</a><a href="essay-heritage-buildings.html" class="gf-nav-link">Najzelenija kuća</a><a href="essay-keeling-curve.html" class="gf-nav-link">Kilingova kriva</a><a href="essay-carbon-cycle.html" class="gf-nav-link">Kruženje ugljenika</a><a href="essay-emissions-map.html" class="gf-nav-link">Mapa emisija</a><a href="essay-clean-electricity.html" class="gf-nav-link">Čista struja</a><a href="essay-diet-carbon.html" class="gf-nav-link">Trag tanjira</a><a href="essay-virtual-water.html" class="gf-nav-link">Virtuelna voda</a><a href="essay-bread.html" class="gf-nav-link">Hleb</a><a href="essay-flight-carbon.html" class="gf-nav-link">Avion u sobi</a><a href="essay-slow-life.html" class="gf-nav-link">Sporije ne znači lenje</a><a href="essay-slow-travel.html" class="gf-nav-link">Trideset dana na jednom mestu</a><a href="essay-leave-no-trace.html" class="gf-nav-link">Odmor bez traga</a><a href="essay-carbon-budget.html" class="gf-nav-link">Lični ugljenični budžet</a><a href="essay-seasonal-food.html" class="gf-nav-link">Hrana sezone i mesta</a><a href="essay-trees-air.html" class="gf-nav-link">Drvo od vazduha</a><a href="essay-trees-carbon.html" class="gf-nav-link">Drveće: živa pumpa</a><a href="essay-mycorrhiza.html" class="gf-nav-link">Kako je uređena šuma</a><a href="essay-forest-activism.html" class="gf-nav-link">Šumski aktivizam</a><a href="essay-outdoor-school.html" class="gf-nav-link">Škola pod otvorenim nebom</a><a href="essay-eco-trail.html" class="gf-nav-link">Ekološka staza kraj škole</a><a href="essay-planetary-health.html" class="gf-nav-link">Zdravlje čoveka i planete</a><a href="essay-heat-health.html" class="gf-nav-link">Vrućina i zdravlje</a><a href="essay-clean-air.html" class="gf-nav-link">Vazduh koji dišemo</a><a href="essay-forest-medicine.html" class="gf-nav-link">Šuma kao lek</a><a href="essay-sponge-city.html" class="gf-nav-link">Grad koji pije kišu</a><a href="essay-living-soil.html" class="gf-nav-link">Zemljište je živo</a><a href="essay-compost-return.html" class="gf-nav-link">Strelica unazad</a><a href="essay-apartment-compost.html" class="gf-nav-link">Kompost u stanu</a><a href="essay-dacha-compost.html" class="gf-nav-link">Kompost na vikendici</a><a href="glossary.html" class="gf-nav-link">Pojmovnik</a><a href="method.html" class="gf-nav-link">Kako nastaju ovi tekstovi</a><a href="lab-hyperobject-room.html" class="gf-nav-link">Hiperobjekat u jednoj sobi</a><a href="lab-illich-benyus.html" class="gf-nav-link">Ilič i Benjus</a><a href="lab-illich-social.html" class="gf-nav-link">Ilič i programer</a><a href="lab-heidegger-plastic.html" class="gf-nav-link">Aletheia plastike</a><a href="lab-heidegger-builder.html" class="gf-nav-link">Hajdeger i graditelj</a><a href="lab-morton-raworth.html" class="gf-nav-link">Morton protiv Ravort</a><a href="lab-15min-city.html" class="gf-nav-link">Dan u petnaestominutnom gradu</a><a href="lab-bateson-gpt.html" class="gf-nav-link">Bejtson protiv ChatGPT-ja</a><a href="lab-benyus-engineer.html" class="gf-nav-link">Benjus i naftni inženjer</a><a href="paths.html" class="gf-nav-link">Čitalačke staze</a><a href="thinkers.html" class="gf-nav-link">Registar imena</a><a href="places.html" class="gf-nav-link">Mapa mesta</a><a href="calc.html" class="gf-nav-link">Kalkulatori</a><a href="map-ecology.html" class="gf-nav-link">Mapa ekološke misli</a><a href="map-philosophy.html" class="gf-nav-link">Mapa filozofskih sporova</a><a href="map-social.html" class="gf-nav-link">Mapa sociologije i psihologije</a><a href="map-growth.html" class="gf-nav-link">Spor o rastu</a><a href="map-energy.html" class="gf-nav-link">Spor o energiji</a><a href="bibliography.html" class="gf-nav-link">Bibliografija</a></div></div>
+      <div><div class="gf-col-title">Navigacija</div><nav class="gf-nav-links">
+        <a href="index.html" class="gf-nav-link">Početna</a>
+        <a href="about.html" class="gf-nav-link">O projektu</a>
+        <a href="search.html" class="gf-nav-link">Pretraga</a>
+        <a href="../index.html" class="gf-nav-link" hreflang="ru">Ceo sajt na ruskom</a>
+      </nav></div>
+    </div>
+  </div>
+  <div class="gf-bottom"><span class="gf-copy">© 2026 EkoSvest</span></div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>
