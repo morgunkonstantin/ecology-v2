@@ -26,6 +26,13 @@ def langs_for(page):
             or os.path.exists("build/i18n/%s/%s.json" % (l, page[:-5]))]
 
 
+def kind_of(ui, page):
+    """Подпись вида страницы: эссе, понятие, раздел, подраздел…"""
+    if page.startswith("section-"):
+        return ui["subsection_kind"] if page[8:-5] in ui["subsections"] else ui["section_kind"]
+    return next((v for k, v in ui["kinds"].items() if page.startswith(k)), ui["about"])
+
+
 def url(lang, page):
     return "%s/%s%s" % (SITE, "" if lang == "ru" else lang + "/", "" if page == "index.html" else page)
 

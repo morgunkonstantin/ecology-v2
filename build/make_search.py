@@ -12,6 +12,8 @@
 import json, os, re, glob
 from html import unescape
 
+import i18n_core as core
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 META = json.load(open("build/pages.json", encoding="utf-8"))
@@ -90,7 +92,7 @@ def translated(lang, ui, stop):
         docs.append({
             "u": page,
             "t": tr[META[page]["title"]],
-            "r": ui["section_kind"] if page.startswith("section-") else next((v for k, v in ui["kinds"].items() if page.startswith(k)), ui["about"]),
+            "r": core.kind_of(ui, page),
             "s": group.get(page, ""),
             "d": tr[META[page]["description"]],
             "w": " ".join(dict.fromkeys(words)),

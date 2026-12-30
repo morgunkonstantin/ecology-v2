@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../section-humanities.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Humanities — EcoConsciousness</title>
+  <meta name="description" content="The humanities in the order in which history shaped them, from philosophy to cultural studies, and how the encounter with ecological thinking rebuilt each of them.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/section-humanities.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/section-humanities.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/section-humanities.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-humanities.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/section-humanities.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Humanities">
+  <meta property="og:description" content="The humanities in the order in which history shaped them, from philosophy to cultural studies, and how the encounter with ecological thinking rebuilt each of them.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/section-humanities.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/humanities-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Conversations from different ages walk along a winding path: an ancient sage with a pupil, a scholar with a microscope, a psychoanalyst with a patient, a Rorschach test, and at the end two young people pass books to each other.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+.methods-table{margin:2rem 0;border:1px solid rgba(74,124,89,.15);overflow-x:auto;}
+.methods-row{display:grid;grid-template-columns:180px repeat(4,1fr);gap:0;border-bottom:1px solid rgba(74,124,89,.1);min-width:760px;}
+.methods-row:last-child{border-bottom:none;}
+.methods-row.header{background:var(--ink);}
+.methods-row.header > div{color:var(--sage);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:.9rem 1rem;}
+.methods-row > div{background:var(--paper);padding:.95rem 1rem;font-size:.85rem;color:var(--ink-light);line-height:1.5;border-right:1px solid rgba(74,124,89,.08);}
+.content-section.alt .methods-row > div{background:var(--cream);}
+.methods-row > div:last-child{border-right:none;}
+.methods-row > .method-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.methods-row.header > .method-name{color:var(--sage);font-style:normal;}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.season-card{background:var(--paper);padding:1.8rem 1.5rem;transition:background .25s;display:flex;flex-direction:column;}
+.content-section.alt .season-card{background:var(--cream);}
+.season-card:hover{background:var(--warm);}
+.season-icon{font-size:1.9rem;margin-bottom:.7rem;line-height:1;}
+.season-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink);margin-bottom:.2rem;}
+.season-name em{font-style:italic;color:var(--moss);}
+.season-months{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.9rem;}
+.season-actions{font-size:.83rem;line-height:1.7;color:var(--ink-light);margin-bottom:.8rem;}
+.season-watch{font-size:.78rem;line-height:1.6;color:var(--ink-light);padding-top:.7rem;border-top:1px dashed rgba(74,124,89,.18);margin-top:auto;}
+.season-watch strong{color:var(--rust);font-weight:400;}
+.timeline{margin:2rem 0;position:relative;border-left:1px solid rgba(74,124,89,.2);padding-left:2rem;}
+.timeline-item{margin-bottom:2rem;position:relative;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:.3rem;width:9px;height:9px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 3px var(--paper);}
+.content-section.alt .timeline-item::before{box-shadow:0 0 0 3px var(--cream);}
+.timeline-era{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.4rem;}
+.timeline-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);margin-bottom:.5rem;line-height:1.3;}
+.timeline-name em{font-style:italic;color:var(--moss);}
+.timeline-desc{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+.timeline-desc em{font-style:italic;color:var(--moss);}
+.case-block{background:var(--ink);padding:4rem 3.5rem;margin:2rem 0;}
+.case-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;}
+.case-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--cream);line-height:1.25;margin-bottom:1.3rem;}
+.case-block h3 em{font-style:italic;color:var(--fern);}
+.case-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.75;color:rgba(211,230,208,.75);margin-bottom:1rem;}
+.case-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);}
+.case-stat{background:rgba(255,255,255,.04);padding:1.4rem 1.2rem;text-align:center;}
+.case-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--fern);font-weight:300;line-height:1;margin-bottom:.4rem;}
+.case-stat-lbl{font-size:.72rem;color:rgba(211,230,208,.65);line-height:1.5;}
+.case-link{display:inline-flex;align-items:center;gap:.6rem;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fern);text-decoration:none;border-bottom:1px solid rgba(110,168,126,.4);padding-bottom:.3rem;margin-top:1rem;}
+.case-link:hover{border-color:var(--fern);}
+@media(max-width:800px){ .case-inner{grid-template-columns:1fr;gap:2rem;} .case-block{padding:2.5rem 1.5rem;} .seasons-grid{grid-template-columns:1fr 1fr;} .methods-row{grid-template-columns:140px repeat(4,1fr);min-width:660px;} }
+@media(max-width:540px){ .seasons-grid{grid-template-columns:1fr;} .case-stats{grid-template-columns:1fr 1fr;} }
+.cycle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin:2rem 0;}
+.cycle-card{background:var(--paper);padding:1.8rem 1.6rem;text-align:center;transition:background .25s;}
+.content-section.alt .cycle-card{background:var(--cream);}
+.cycle-card:hover{background:var(--warm);}
+.cycle-step{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.cycle-icon{font-size:2rem;margin-bottom:.8rem;line-height:1;}
+.cycle-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink);margin-bottom:.5rem;}
+.cycle-name em{font-style:italic;color:var(--moss);}
+.cycle-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.can-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:2rem 0;}
+.can-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:400;margin-bottom:1rem;}
+.can-col.yes h4{color:var(--moss);}
+.can-col.no h4{color:var(--rust);}
+.can-list{list-style:none;display:flex;flex-direction:column;gap:0;}
+.can-item{font-size:.85rem;line-height:1.6;color:var(--ink-light);padding:.45rem 0;border-bottom:1px dashed rgba(74,124,89,.12);}
+.can-item:last-child{border-bottom:none;}
+.can-item::before{margin-right:.5rem;}
+.can-col.yes .can-item::before{content:'✓';color:var(--fern);}
+.can-col.no .can-item::before{content:'✗';color:var(--rust);}
+.soil-block{background:var(--ink);padding:4rem 3.5rem;margin:3rem 0;}
+.soil-inner{max-width:720px;margin:0 auto;}
+.soil-block h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;font-style:italic;color:var(--cream);line-height:1.3;margin-bottom:1.5rem;}
+.soil-block h3 em{color:var(--fern);}
+.soil-block p{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.8;color:rgba(211,230,208,.75);margin-bottom:1.2rem;}
+.soil-block p:last-child{margin-bottom:0;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.stat-card{background:var(--paper);padding:1.6rem 1.2rem;text-align:center;}
+.content-section.alt .stat-card{background:var(--cream);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--moss);line-height:1;margin-bottom:.4rem;}
+.stat-label{font-size:.78rem;line-height:1.5;color:var(--ink-light);}
+.q-list{display:flex;flex-direction:column;gap:0;margin:1.5rem 0;}
+.q-item{padding:1.2rem 0;border-bottom:1px solid rgba(74,124,89,.1);}
+.q-item:last-child{border-bottom:none;}
+.q-question{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem;font-weight:400;}
+.q-question em{font-style:italic;color:var(--moss);}
+.q-answer{font-size:.88rem;line-height:1.75;color:var(--ink-light);}
+@media(max-width:800px){ .cycle-grid{grid-template-columns:1fr 1fr;} .can-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .soil-block{padding:2.5rem 1.5rem;} }
+@media(max-width:540px){ .cycle-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+.section-num{font-family:'Cormorant Garamond',serif;font-size:0.85rem;letter-spacing:0.3em;color:var(--moss);margin-bottom:1rem;font-style:italic;}
+.disc-meta{font-family:'Jost',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:var(--ink-light);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(74,124,89,0.15);font-weight:300;line-height:1.7;}
+.content-section p{font-size:1rem;line-height:1.85;color:var(--ink);margin-top:1.2rem;}
+.content-section p strong{color:var(--moss);font-weight:500;}
+.content-section p em{font-style:italic;color:var(--ink-light);}
+.content-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.15;color:var(--ink);margin-bottom:0.5rem;}
+.content-section h2 em{color:var(--moss);font-style:italic;display:block;}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=262e5454">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Humanities","headline":"Humanities","description":"The humanities in the order in which history shaped them, from philosophy to cultural studies, and how the encounter with ecological thinking rebuilt each of them.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/section-humanities.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/humanities-og.jpg","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Humanities","item":"https://morgunkonstantin.github.io/ecology-v2/en/section-humanities.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          Sections
+          <svg class="g-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="g-dropdown">
+          <a href="section-philosophy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Philosophy</span><span class="g-dd-num">01</span></a>
+          <a href="section-psychology.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-dd-name">Psychology</span><span class="g-dd-num">02</span></a>
+          <a href="section-lifestyle.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="g-dd-name">Lifestyle</span><span class="g-dd-num">03</span></a>
+          <a href="section-technologies.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-dd-name">Technologies</span><span class="g-dd-num">04</span></a>
+          <a href="section-food.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-dd-name">Food</span><span class="g-dd-num">05</span></a>
+          <a href="section-architecture.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-dd-name">Architecture</span><span class="g-dd-num">06</span></a>
+          <a href="section-economy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Economy</span><span class="g-dd-num">07</span></a>
+          <a href="section-education.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-dd-name">Education</span><span class="g-dd-num">08</span></a>
+          <a href="section-community.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Community</span><span class="g-dd-num">09</span></a>
+          <a href="section-travel.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-dd-name">Travel</span><span class="g-dd-num">10</span></a>
+          <a href="section-health.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Health</span><span class="g-dd-num">11</span></a>
+          <a href="section-science.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-dd-name">Science</span><span class="g-dd-num">12</span></a>
+        </div>
+      </li>
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="search.html">Search</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../section-humanities.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="section-humanities.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/section-humanities.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section">
+    <div class="g-ov-label">Sections</div>
+    <div class="g-ov-grid">
+      <a href="section-philosophy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Philosophy</span></a>
+      <a href="section-psychology.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-ov-name">Psychology</span></a>
+      <a href="section-lifestyle.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/></svg></span><span class="g-ov-name">Lifestyle</span></a>
+      <a href="section-technologies.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-ov-name">Technologies</span></a>
+      <a href="section-food.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-ov-name">Food</span></a>
+      <a href="section-architecture.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-ov-name">Architecture</span></a>
+      <a href="section-economy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Economy</span></a>
+      <a href="section-education.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-ov-name">Education</span></a>
+      <a href="section-community.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Community</span></a>
+      <a href="section-travel.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-ov-name">Travel</span></a>
+      <a href="section-health.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Health</span></a>
+      <a href="section-science.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-ov-name">Science</span></a>
+    </div>
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">Navigation</div>
+    <div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="revisions.html" class="g-ov-simple-link">What did not hold up</a>
+    <a href="search.html" class="g-ov-simple-link">Search</a>
+    <a href="paths.html" class="g-ov-simple-link">Reading trails</a>
+    <a href="thinkers.html" class="g-ov-simple-link">Index of names</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+    </div>
+  </div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <a href="section-science.html">Science</a> <span class="bc-sep">→</span> <span class="bc-current">Humanities</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:15%;">
+  <img src="../assets/img/humanities-hero-2000.webp"
+       srcset="../assets/img/humanities-hero-1200.webp 1200w, ../assets/img/humanities-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="Conversations from different ages walk along a winding path: an ancient sage with a pupil, a scholar with a microscope, a psychoanalyst with a patient, a Rorschach test, and at the end two young people pass books to each other.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Section · Humanities</div>
+    <h1>The humanities:<br><em>sciences of the human</em>that ran into the planet</h1>
+    <p class="hero-lead">For centuries the humanities were occupied with one subject, the human being: language, history, institutions, mind, culture. Nature remained a background, a set, a stage. But in the second half of the 20th century something happened: the ecological crisis showed that the “background” can bring the stage down, and that the “set” is writing a story of its own without asking people. Each of the humanities was forced to rebuild itself. Below are thirteen disciplines in the order in which history produced them, and what happened to each when ecology turned out to be not one theme among others but the frame of everything.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">Key shifts</div><div class="meta-value">Ecocriticism · Multispecies ethnography · Rights of nature · Ecopsychology · Ecosemiotics · Environmental history</div></div>
+    <div><div class="meta-label">Key thinkers</div><div class="meta-value">Lawrence Buell · Donna Haraway · Bruno Latour · Anna Tsing · Nicholas Georgescu-Roegen · David Abram</div></div>
+    <div><div class="meta-label">How to read</div><div class="meta-value">In chronological order, as an unfolding history of thought in which each new discipline corrects what the earlier ones missed</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#intro" class="active">Introduction</a> <a href="#philosophy">Philosophy</a> <a href="#history">History</a> <a href="#law">Law</a> <a href="#philology">Philology</a> <a href="#pedagogy">Pedagogy</a> <a href="#political">Political science</a> <a href="#religion">Religious studies</a> <a href="#economics">Economics</a> <a href="#linguistics">Linguistics</a> <a href="#anthropology">Anthropology</a> <a href="#psychology">Psychology</a> <a href="#sociology">Sociology</a> <a href="#cultural">Cultural studies</a> <a href="#outro">Conclusion</a>
+</div>
+
+
+<section class="content-section" id="intro">
+  <div style="max-width:820px;">
+    <div class="section-num">00</div>
+    <h2>Sciences of the human<br><em>in a world that is not only human</em></h2>
+    <p style="font-size:1.05rem;line-height:1.85;color:var(--ink-light);margin-top:2rem;">The division into “humanities and natural sciences” seems natural, but it is a product of history. It was set up by the positivism of the 19th century, when the sciences of nature, inspired by Newtonian mechanics, began to insist on their monopoly of exactness. In reply the humanities drew apart: we have a different subject, they said, freedom, culture, meaning. So arose the gulf that C. P. Snow in 1959 called the “two cultures”.</p>
+    <p style="font-size:1.05rem;line-height:1.85;color:var(--ink-light);margin-top:1.2rem;">In antiquity there was no such division. Aristotle wrote the “Physics” and the “Nicomachean Ethics” as two parts of one project: to understand how the world is made and the place of the human being in it. Medieval universities kept the seven liberal arts together. Kant could still write both the “Critique of Pure Reason” and the “Universal Natural History and Theory of the Heavens”. The split came later.</p>
+    <p style="font-size:1.05rem;line-height:1.85;color:var(--ink-light);margin-top:1.2rem;">The ecological crisis makes this split untenable. It turns out that you cannot study society without understanding the biosphere; you cannot understand the literature of the colonial era without the ecological history of the colonies; you cannot make sensible climate policy without working out how values shape the perception of risk. One after another the humanities return to a question they once gave up: <em>what are we, at home in the biosphere?</em></p>
+    <p style="font-size:1.05rem;line-height:1.85;color:var(--ink-light);margin-top:1.2rem;">Below are thirteen disciplines in the order of their appearance. This is not a textbook. It is a map of how each of them has refined, and goes on refining, its subject as it meets ecological thought. Some of the disciplines (philosophy, psychology, economics, education, art) have sections of their own on this site, where they are treated in more depth. Here they are present briefly, as nodes of the map.</p>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="philosophy">
+  <div style="max-width:820px;">
+    <div class="section-num">01</div>
+    <div class="disc-meta">6th century BCE · Thales, Anaximander, Heraclitus · later: Socrates, Plato, Aristotle</div>
+    <h2>Philosophy:<br><em>the mother of all sciences</em></h2>
+    <p>Philosophy arose in the Greek cities of Asia Minor in the 6th century BCE as an attempt to explain the world without turning to the gods. Thales claimed that the first principle of everything is water; Anaximander, that it is the “apeiron”, the boundless; Heraclitus, that it is fire and constant becoming. These were at once questions that are now divided between physics, metaphysics and theology, but then it was all one. Philosophy is not “a separate science” but the first attempt at systematic knowledge as such. Physics, biology, psychology, logic, ethics and politics would later separate from it, gradually, over two and a half millennia.</p>
+    <p>The classical understanding of philosophy includes the love of wisdom and the critical study of foundations: what we can know, how we should live, what being is. But from the 17th century, as natural science gained strength, philosophy began to feel its role shrinking. Logic went to the mathematicians, cosmology to the physicists, psychology to the experimenters, linguistics to the structuralists. The philosophy of the 20th century was more and more occupied with the “meta”: clarifying language, analysing methods, taking apart other people’s texts. Until the ecological crisis came, and the root questions turned out to have returned.</p>
+    <p>The ecological view of philosophy is a return to what is primary. Back in the mid-20th century <strong>Martin Heidegger</strong> wrote that Western metaphysics had forgotten being in favour of manipulating beings, and that the technological age is the highest form of this forgetting. In 1973 <strong>Arne Naess</strong> formulated <em>deep ecology</em>: the ecological crisis is not a problem of regulation but a problem of worldview. In the 2010s <strong>Timothy Morton</strong> introduced the concept of “hyperobjects”, entities such as global warming that are too large and too spread out to be seen by ordinary perception; philosophy must teach us to think them. <strong>Bruno Latour</strong>, in “We Have Never Been Modern”, shows that modernity lived in the illusion that nature and society are separate, while in reality everything was always a hybrid.</p>
+    <p>Ecological philosophy makes philosophy primary again: not a servant of the sciences but the place where the question is decided, <em>what is the ontology of the world we live in?</em> Is there a border between nature and culture, or is it a cultural border and not a natural one? What does it mean “to be” in the age of the Anthropocene? Can we think without the Cartesian subject? All the applied questions (how to reform the economy, how to rebuild cities, how to teach children) come up against these ontological ones.</p>
+    <p style="font-size:0.95rem;color:var(--ink-light);margin-top:1.5rem;font-style:italic;">→ Read more in <a href="section-philosophy.html" style="color:var(--moss);">the “Philosophy” section</a>.</p>
+  </div>
+</section>
+
+
+<section class="content-section" id="history">
+  <div style="max-width:820px;">
+    <div class="section-num">02</div>
+    <div class="disc-meta">5th century BCE · Herodotus, Thucydides · later: Polybius, Tacitus, Ibn Khaldun, Ranke</div>
+    <h2>History:<br><em>when the set became an actor</em></h2>
+    <p>History arose in ancient Greece almost on the heels of philosophy. In the 5th century BCE Herodotus wrote his “Histories”, an account of the Graeco-Persian wars richly filled with ethnography, geography and legends. Thucydides wrote his “History of the Peloponnesian War” more strictly, as a rational analysis of causes and effects, with the open intention of giving a lesson for the future. These are two models that would pass through the centuries: history as expanded ethnography and history as an inquiry into causes.</p>
+    <p>Classical historiography dealt with politics, wars and dynasties. In the 19th century Ranke gave it the form of a scholarly discipline: work with sources, criticism of documents, the effort to show “how it actually was”. In the 20th century the Annales school (Marc Bloch, Lucien Febvre, Fernand Braudel) widened the subject: the history of mentalities, of everyday life, of climate and nature. But even there the environment remained a slow background against which the real drama, political, economic and cultural, was played out.</p>
+    <p>Environmental history as a separate discipline arose in the 1970s. In the USA <strong>Donald Worster</strong> and <strong>William Cronon</strong> showed that if you look closely, ecological processes turn out to be the main thing and not the background. <strong>Alfred Crosby</strong> in “Ecological Imperialism” (1986) turns the history of European colonisation upside down: its success was not so much military as biological. Europeans brought with them wheat, pigs, rats, cows and, above all, smallpox. Empires won not by the sword but by viruses. <strong>Jared Diamond</strong> in “Guns, Germs, and Steel” (1997) argues that the very possibility of civilisations was set by biogeography: which grains, which animals, which axes of the continents.</p>
+    <p>In 2009 the Indian historian <strong>Dipesh Chakrabarty</strong> published the essay “The Climate of History: Four Theses”. His main thesis is that the Anthropocene demands a revision of the historian’s method. Until now we separated “human history” and the “history of nature” as two speeds that cannot be compared. But climate change has brought them together: humanity has become a geological force. The history of events and the history of the planet have merged. And this calls for a new historiography, able to hold the scale of a decade and the scale of a millennium at the same time.</p>
+    <p>The ecological shift in historiography is not only about new themes (the history of coal, of pesticides, of cotton). It is about the fact that classical history, the history of the isolated human being, was incomplete. The Black Death decided the fate of feudalism more strongly than any king. The Little Ice Age helped set off a chain of revolutions. The potato changed the demography of Europe. Ecological history returns these plots to the centre, where they belong.</p>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="law">
+  <div style="max-width:820px;">
+    <div class="section-num">03</div>
+    <div class="disc-meta">11th–12th centuries · University of Bologna (1088), Irnerius · the reception of Roman law · later: Hugo Grotius, John Locke, Hans Kelsen</div>
+    <h2>Law:<br><em>and the rights of nature</em></h2>
+    <p>Law as a practice has existed as long as human societies have. The Code of Hammurabi, the Laws of Manu, Roman private law: all these are legal systems of enormous depth. But jurisprudence as a university discipline arose at the end of the 11th century in Bologna, where the reception of Roman law began: commenting on, ordering and teaching the code of Justinian. Out of this movement (the glossators, the post-glossators, the Renaissance humanists) grows the whole body of European legal thought.</p>
+    <p>Classical jurisprudence is built around the category of the <em>legal subject</em>. A subject is one who can have rights and duties. In Roman law it is a free person (later this was extended to women, children and slaves). In modern times legal persons appear: corporations, states. Everything that is not a subject is an object: property, resource, thing. In law nature was always an object, either no one’s (res nullius) or someone’s property. A forest has no rights; a forest has an owner.</p>
+    <p>In 1972 the American legal scholar <strong>Christopher Stone</strong> published the essay “Should Trees Have Standing?”. His argument: just as we once extended the notion of a subject to women, to slaves, to children, to corporations, so we can extend it to natural objects. A river, a forest, a species can have legal representation, as a child has a guardian. Then the protection of nature will stop being indirect (through the rights of people who live nearby) and become direct.</p>
+    <p>It seemed an extravagant idea. But in 2008 Ecuador wrote the <strong>rights of nature</strong> into its new constitution, the first country in the world to do so. In December 2010 Bolivia passed the Law of the Rights of Mother Earth. In 2017 the Whanganui River in New Zealand received the status of a legal person, the outcome of a struggle by the local Māori that lasted more than a century. In 2021 the Canadian river Mutehekau Shipu received the same status. In Colombia the courts recognised the Atrato River and the Colombian Amazon as subjects of rights, and in Spain a law of 2022 gave this status to the saltwater lagoon of Mar Menor.</p>
+    <p>Alongside this a movement is growing to make <strong>ecocide</strong>, the systematic destruction of ecosystems, a crime on a level with genocide. The initiative led by the late British barrister Polly Higgins and continued by Stop Ecocide International has reached the international level: in September 2024 Vanuatu, Fiji and Samoa formally proposed adding ecocide to the crimes of the International Criminal Court. There is no decision yet. In his book “Wild Law” Cormac Cullinan develops the concept of “Earth jurisprudence”: law rooted in the relationships of all life on Earth, and not only in those between people.</p>
+    <p>Law is one of the most conservative disciplines. It works through precedents, through thousand-year traditions of interpretation. That is exactly why the shift in the legal frame, from anthropocentrism to the recognition of the rights of nature, is tectonic. It means that the language of law is learning to describe what used to be invisible.</p>
+  </div>
+</section>
+
+
+<section class="content-section" id="philology">
+  <div style="max-width:820px;">
+    <div class="section-num">04</div>
+    <div class="disc-meta">15th–16th centuries · Lorenzo Valla, Erasmus of Rotterdam, Guillaume Budé · later: Herder, the Brothers Grimm, Auerbach</div>
+    <h2>Philology and literary studies:<br><em>how we learned to read the pastoral</em></h2>
+    <p>Antiquity knew grammarians and rhetoricians, but they were practitioners: they taught people to write and speak. Philology as a separate pursuit was born in the Renaissance, when the humanists Lorenzo Valla, Poliziano and Erasmus began to compare manuscripts, restore ancient texts and detect forgeries. Valla’s analysis of the “Donation of Constantine” (1440) is famous: he proved that the document on which the Pope based his secular power was an 8th-century forgery. It was an act of philological courage and, in its consequences, of political courage. From this movement grows the whole of modern textual scholarship, and from that the scholarly study of literature: from Herder and the Brothers Grimm to the Russian formalists, Auerbach and the structuralists.</p>
+    <p>Classical literary studies dealt with meaning, style, composition, the history of genres. Nature was present in literature, but as a set, a symbol or an aesthetic figure. Pastoral, idyll, Gothic landscape: these were the categories in which literary studies discussed the “outer world”. The real ecological processes behind these descriptions remained unseen.</p>
+    <p><strong>Ecocriticism</strong>, a school that took shape in the 1990s, proposed a different way of reading. In 1996 <strong>Cheryll Glotfelty</strong> and <strong>Harold Fromm</strong> published “The Ecocriticism Reader”, a collection that became the manifesto of the field. Ecocriticism asks literature such questions as these: how does a text present the relationship between people and nature? What ecological ideology is built into it, even when the author did not think about it? How do genres shape our perception of landscape, climate, animals?</p>
+    <p><strong>Lawrence Buell</strong>, in the books “The Environmental Imagination” (1995) and “Writing for an Endangered World” (2001), laid the foundations of this reading, and in 2005 proposed speaking of its “waves”. He himself described two; Scott Slovic and other scholars later added a third and a fourth. The first is the rehabilitation of nature writing and pastoral (Thoreau, John Muir, Annie Dillard, today’s English nature writing by Robert Macfarlane and Kathleen Jamie). The second wave extended the field to urban and post-industrial environments. The third brought in a global and postcolonial scale: how colonialism is linked with ecological violence, how climate injustice inherits economic injustice (Rob Nixon, “Slow Violence and the Environmentalism of the Poor”). The fourth is material ecocriticism, in which a text is considered together with the materiality it reflects (Serenella Iovino, Serpil Oppermann).</p>
+    <p>What does ecocriticism give the reader? It makes visible what used to go unnoticed. Reading a Victorian novel about an industrial town, an ecocritic attends not only to class conflict but also to coal dust, rivers poisoned by dyes, canaries in the mines. Reading colonial literature, the ecocritic notices how the jungle is described: as “wild”, waiting for “civilisation”. Reading today’s climate fiction, the ecocritic asks what ecological ethics it assumes.</p>
+    <p>Literature is not a mirror of nature and not an aesthetics of landscape. It is the place where a culture works out and passes on its attitude to the non-human. Ecocriticism makes that attitude an object of analysis, and therefore an object of conscious choice.</p>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="pedagogy">
+  <div style="max-width:820px;">
+    <div class="section-num">05</div>
+    <div class="disc-meta">1657 · Jan Amos Comenius, “The Great Didactic” · later: Locke, Rousseau, Pestalozzi, Dewey, Montessori</div>
+    <h2>Pedagogy:<br><em>education cut off from place</em></h2>
+    <p>Pedagogy as systematic reflection on education begins with Jan Amos Comenius. His “Great Didactic” (1657) is the first attempt to describe a general science of teaching: how to teach everything to everyone, how to build classes, how to lead a pupil step by step from the simple to the complex. Then come Locke (“Some Thoughts Concerning Education”), Rousseau (“Emile”), Pestalozzi, Herbart. In the 19th century pedagogy became a university discipline. In the 20th it gave rise to John Dewey, Maria Montessori, Célestin Freinet, Paulo Freire and anti-pedagogy.</p>
+    <p>Classical pedagogy, from Comenius to our day, by and large asks one question: how do we pass on knowledge? In the industrial age this question took a special form: how do we efficiently turn a child into a productive member of industrial society? The factory-type school, with classes, bells, marks and a standard curriculum, is an answer to the needs of the industrial economy. It is optimised for the mass production of one and the same product: literate, disciplined, ready to be hired.</p>
+    <p>In 1994 the American ecologist and educator <strong>David Orr</strong> published the book “Earth in Mind”, with a radical thesis: the ecological crisis is first of all a crisis of education. We have met it not because our population is illiterate but because we have a <em>highly educated</em> population whose education cuts its ties with place, with the biosphere, with the consequences of its own actions. The university teaches people to be everywhere and nowhere. School prepares them for an abstract global economy and not for life in a particular ecosystem.</p>
+    <p>From this comes the concept of <strong>place-based education</strong>, education rooted in place. To teach biology not from a textbook but from the local forest. To teach history through the history of your own river. To teach economics by finding out where the food in the shops comes from and where waste ends up. <strong>Fritjof Capra</strong>, with the Center for Ecoliteracy in Berkeley, develops the concept of <em>ecoliteracy</em>, ecological literacy as the basis of 21st-century education. <strong>Richard Louv</strong> in “Last Child in the Woods” (2005) introduces the notion of “nature deficit disorder”: the effect of today’s children growing up mostly indoors, behind screens, with no direct contact with the non-human.</p>
+    <p>In Russia this line is continued by forest schools, school forestry groups and ecological trails. Internationally there are the forest schools movement, Reggio Emilia with its “third teacher”, the environment, and Waldorf experiments in bringing in the rhythms of nature.</p>
+    <p>Ecological pedagogy puts the question more deeply than “add ecology to the curriculum”. It asks how the very process of forming a human being is arranged. If school separates a child from place, no ecological knowledge gained in that school will lead to an ecological life. A different architecture of education is needed: tied to place, rooted in the biosphere, teaching not an abstract consumer but a particular inhabitant of a particular Earth.</p>
+    <p style="font-size:0.95rem;color:var(--ink-light);margin-top:1.5rem;font-style:italic;">→ Read more in <a href="section-education.html" style="color:var(--moss);">the “Education” section</a>.</p>
+  </div>
+</section>
+
+
+<section class="content-section" id="political">
+  <div style="max-width:820px;">
+    <div class="section-num">06</div>
+    <div class="disc-meta">17th century · Hobbes, “Leviathan” (1651), Locke, Montesquieu, Rousseau · later: Tocqueville, Weber, Arendt</div>
+    <h2>Political science:<br><em>who represents the river in parliament?</em></h2>
+    <p>Antiquity had political thought (Plato, Aristotle, Cicero), but the foundations of modern political theory were laid in the 17th century, and political science became a university discipline only towards the end of the 19th. Thomas Hobbes in “Leviathan” (1651) sets the basis: the state is an artificial subject created by a contract of individuals to avoid the “war of all against all”. Locke softens this: the contract limits power by guaranteeing rights. Montesquieu divides the powers. Rousseau turns it round: sovereignty belongs to the people. Out of these 17th and 18th centuries grows the whole of modern political theory.</p>
+    <p>Classical political theory assumes that the state is a contract between people for governing people. Non-humans (forests, rivers, animals, future generations) are not parties to the contract. They are silent. Their “interests”, if recognised at all, are represented by people, through parties, movements and parliaments. In law nature has no voice.</p>
+    <p>Since the 1980s <strong>green political theory</strong> has been taking shape. Its key figures are <strong>Robyn Eckersley</strong>, <strong>Andrew Dobson</strong> and <strong>John Dryzek</strong>. They ask questions to which classical theory has no answer. How do we take decisions whose consequences fall on people not yet born? What do we do with the interests of other species? Who represents an ecosystem in the making of laws? How do we avoid the democratic paradox in which the majority of one country votes for a policy that drowns the islands of another?</p>
+    <p><strong>Murray Bookchin</strong> develops <em>social ecology</em>: the ecological crisis is a consequence of hierarchical relations within society, beginning with patriarchy and slavery and ending with modern capitalism. The freedom of people and the “freedom” of nature cannot be separated. From this line grows libertarian municipalism, a decentralised politics of direct democracy on the scale of a town or region.</p>
+    <p><strong>Elinor Ostrom</strong>, the first woman to win the Nobel Prize in economics (2009), showed empirically that what is shared (the <a class="term" href="glossary.html#commons">commons</a>: forests, pastures, fishing grounds) can be successfully managed by communities themselves, without the state and without privatisation. The classic theory of the “tragedy of the commons” (Hardin, 1968) proved wrong as a general rule. Shared management is a real third option.</p>
+    <p>In his late work (“Down to Earth”, “Facing Gaia”) <strong>Bruno Latour</strong> proposes a new political map. Classical politics was divided into left and right, along the line “faster or slower modernisation”. Latour argues that this line is out of date. The new axis runs between “those bound to the Earth” and “those who dream of leaving its limits” (cosmic escapism, metaverses, the global detachment of elites). They are neither left nor right in the classical sense. It is a new political map that is only now taking shape.</p>
+    <p>The key currents are <em><a class="term" href="glossary.html#degrowth">degrowth</a></em> (Serge Latouche, Giorgos Kallis), <em>ecosocialism</em> (Michael Löwy, Andreas Malm), <em>ecomodernism</em> (An Ecomodernist Manifesto, 2015), and various kinds of eco-anarchism and bioregionalism. Each of them is an attempt to answer one question: how do we arrange politics so that it can hold the scale of the biosphere?</p>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="religion">
+  <div style="max-width:820px;">
+    <div class="section-num">07</div>
+    <div class="disc-meta">1870–1873 · Max Müller, “Introduction to the Science of Religion” · later: Tylor, Frazer, Otto, Eliade, Smith</div>
+    <h2>Religious studies:<br><em>the sacred forest returns</em></h2>
+    <p>Theology, as reflection from within a faith, had existed for millennia. But religious studies, the secular comparative study of religions as cultural phenomena, is young. Its beginning is usually traced to <strong>Friedrich Max Müller</strong>’s “Introduction to the Science of Religion” (lectures of 1870, book of 1873), in which he proposed to study different religions comparatively, without singling out one as “true”. Then come the evolutionist school (Tylor, Frazer), the phenomenology of religion (Rudolf Otto, Mircea Eliade), and the sociology of religion (Durkheim, Weber).</p>
+    <p>Classical religious studies had a strong secular and often reductionist bent. Religion was seen as a cultural phenomenon, to be approached anthropologically, sociologically or psychologically. The ecological dimension of religions, their relation to nature, landscapes and animals, stayed on the margins.</p>
+    <p>The situation changed sharply after 1967, when the historian <strong>Lynn White Jr.</strong> published a short essay in the journal Science, “The Historical Roots of Our Ecological Crisis”. Its thesis: the ecological crisis is rooted in Christian (more broadly, Judaeo-Christian) cosmology. The biblical injunction “be fruitful, and multiply, and replenish the earth, and subdue it” (Gen. 1:28) is said to have given Western civilisation a moral justification for exploiting nature. Pantheistic and animistic traditions, where nature itself is sacred, were suppressed. The article started a huge discussion that is still going on.</p>
+    <p>In reply several lines developed. <strong>Ecotheology</strong> is an attempt to rethink the relationship with nature from within Christianity: <strong>Jürgen Moltmann</strong>, <strong>Rosemary Radford Ruether</strong>, <strong>Thomas Berry</strong>. In the Catholic tradition the key moment was Pope Francis’s encyclical <strong>“Laudato Si’”</strong> (2015), the first devoted entirely to ecology; it describes the ecological crisis as a spiritual one.</p>
+    <p>Alongside this there is a revival of interest in traditions whose relationship with nature was different from the start: Buddhist ecology, the Zen approach to waste as a teacher, the Sufi reverence for creation. Indigenous spiritual traditions are seen not as “primitive” but as the source of an ontological alternative: peoples living in close connection with a place never had the kind of border between “nature” and “culture” that we have.</p>
+    <p><strong>Joanna Macy</strong> develops the “Work That Reconnects”, a practice that joins Buddhist meditation with ecological grief and activism. <strong>Robin Wall Kimmerer</strong>, a botanist and member of the Potawatomi nation, describes in “Braiding Sweetgrass” (2013) the meeting of Western science and Indigenous spirituality as two ways of knowing, both legitimate, each with a language of its own.</p>
+    <p>Religious studies has shown that “nature” is not a universal category but one conditioned by history and culture. Different traditions have different cosmologies, and cosmology decides what is considered possible at all. The ecological crisis is, among other things, a crisis of cosmology, and religious studies has turned out to be the science of cosmology as a cultural variable.</p>
+  </div>
+</section>
+
+
+<section class="content-section" id="economics">
+  <div style="max-width:820px;">
+    <div class="section-num">08</div>
+    <div class="disc-meta">1776 · Adam Smith, “The Wealth of Nations” · later: Ricardo, Mill, Marx, Marshall, Keynes, Friedman</div>
+    <h2>Economics:<br><em>a science without the Earth</em></h2>
+    <p>Separate works on economic matters had existed since antiquity (in Aristotle), but economics as an independent discipline was born with Adam Smith’s “An Inquiry into the Nature and Causes of the Wealth of Nations” in 1776. Smith described the market economy as a self-regulating system in which the pursuit of private interest, guided by an “invisible hand”, leads to the general good. Then come David Ricardo (comparative advantage, the theory of rent), John Stuart Mill (utilitarianism and economics), Karl Marx (the critique of political economy). At the end of the 19th century Alfred Marshall gave form to the neoclassical approach, with supply and demand curves, marginal utility and optimisation. The 20th century brought Keynes, Friedman’s monetarism, rational expectations.</p>
+    <p>Classical and neoclassical economics is built on a closed model: production and consumption between “firms” and “households”, with money and goods running round in a circle. Nature is present in this model only minimally: as “natural resources”, supposedly infinite, and as “externalities”, whatever did not reach the market and is therefore poorly counted in the models (pollution, emissions). The first law of thermodynamics, that matter and energy do not disappear, never entered the basic equations of economics.</p>
+    <p>In 1971 the Romanian-American mathematician and economist <strong>Nicholas Georgescu-Roegen</strong> published “The Entropy Law and the Economic Process”, a book that changed many people’s thinking. His thesis: the economy is an open subsystem of a closed biosphere, subject to the laws of thermodynamics. Every economic action turns low-entropy resources into high-entropy waste. Economic growth cannot be endless on a finite planet: the laws of thermodynamics forbid it.</p>
+    <p><strong>Herman Daly</strong>, a pupil of Georgescu-Roegen, develops <em>ecological economics</em>: a steady-state economy, in which production and consumption are kept within biophysical limits. The concept of <em>throughput</em>, the flow of matter and energy through the economy, becomes central. As early as 1966 <strong>Kenneth Boulding</strong> described the “economics of the coming spaceship Earth”: we have to rethink our economy as one of astronauts and not of cowboys.</p>
+    <p>In the 1990s <strong>William Rees</strong> and <strong>Mathis Wackernagel</strong> introduced the concept of the <em>ecological footprint</em>, and later it became the basis for calculating Overshoot Day, the day on which humanity uses up the planet’s biological production for the year; in 2024 it fell on 1 August. In 2017 Kate Raworth published “Doughnut Economics”, a new visual frame: the economy should stay between a social floor (no one should live in deprivation) and an ecological ceiling (<a class="term" href="glossary.html#planetarnye-granicy">planetary boundaries</a> should not be crossed).</p>
+    <p><strong>Tim Jackson</strong> in “Prosperity without Growth” (2009) argues that industrial prosperity is possible without GDP growth. <strong>Serge Latouche</strong>, <strong>Giorgos Kallis</strong> and the <em>degrowth</em> movement propose a whole programme of managed reduction. In parallel there arise <em>ecosocialism</em> (Michael Löwy), the <em>bioeconomy</em>, the <em>circular economy</em> and the care economy.</p>
+    <p>Classical economics will answer that all this is marginal and that science must be exact and mathematical. Ecological economics will answer that precision in a wrong model gives a precise wrong answer. We can calculate a country’s GDP very exactly, but if our model takes no account of the destruction of the biosphere, that exactness is useless.</p>
+    <p style="font-size:0.95rem;color:var(--ink-light);margin-top:1.5rem;font-style:italic;">→ Read more in <a href="section-economy.html" style="color:var(--moss);">the “Economics” section</a>.</p>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="linguistics">
+  <div style="max-width:820px;">
+    <div class="section-num">09</div>
+    <div class="disc-meta">1816 · Franz Bopp, “On the Conjugation System of Sanskrit” · later: the Brothers Grimm, Humboldt, Saussure, Chomsky</div>
+    <h2>Linguistics:<br><em>how language hides nature</em></h2>
+    <p>Ancient and medieval grammar had existed for a long time, but linguistics as a scientific discipline was born at the beginning of the 19th century with Franz Bopp’s work “On the Conjugation System of Sanskrit” (1816). William Jones had noticed the kinship of Sanskrit with Greek and Latin as early as 1786; Bopp showed it in the forms of the verb and began comparative historical linguistics. Then come Wilhelm von Humboldt (language as a way of perceiving the world) and the Brothers Grimm. At the beginning of the 20th century Ferdinand de Saussure (“Course in General Linguistics”, 1916) laid the basis of structuralism. Then the phonology of the Prague circle, Chomsky’s generative grammar, pragmatics, cognitive linguistics.</p>
+    <p>For a long time classical linguistics saw language as an autonomous system of signs, studied apart from the “world”: from material surroundings, the body, ecology. Saussure’s approach fixed this autonomy: signifier and signified are linked arbitrarily, and the referent (what the word is about) lies outside linguistic analysis. Chomsky went further still: the capacity for language is an innate structure of the brain, and particular languages are its realisations.</p>
+    <p>But another line ran in parallel. In the 1920s to 1940s <strong>Sapir and Whorf</strong> put forward the “hypothesis of linguistic relativity”: language shapes our perception of the world. Whorf believed that the Hopi language manages without time in our sense, but linguists later found in it a rich set of words and forms for time; the famous “dozens of words for snow” also turned out to be an exaggeration. The strong version of the hypothesis was not confirmed, while the mild one, “language influences attention and perception”, has found support in experiments.</p>
+    <p>In 1972 the Norwegian-American linguist <strong>Einar Haugen</strong> published the essay “The Ecology of Language”. He proposed to study a language in its environment: how it interacts with other languages, with society, with geography. In the 1990s <strong>ecolinguistics</strong> grew out of this line. <strong>Arran Stibbe</strong> in the book “Ecolinguistics: Language, Ecology and the Stories We Live By” (2015) sets out a programme: to analyse the “stories we live by”, the phrases, metaphors and turns of speech that shape our attitude to nature.</p>
+    <p>Here are some examples of the ecological analysis of language. When we say “natural resources”, we already think of nature as raw material for human use: this is not a description but an ontological commitment. “Human capital” turns lives into an asset on a balance sheet. “Gross domestic product” measures wellbeing by the flow of money and ignores the biosphere. “Economic growth” is a metaphor taken from biology but applied to a system for which growth is impossible as a permanent way of being. These phrases are not harmless: they make the ecological crisis invisible, because they make it unthinkable.</p>
+    <p>Another direction is linked with the philosopher <strong>David Abram</strong> (“The Spell of the Sensuous”, 1996). He shows how the move from oral cultures to writing gradually tore language away from place and body. In oral traditions words are bound up with the landscape, the sounds of nature, the rhythms of the body. Alphabetic writing abstracts language, makes it portable and at the same time bodiless. The ecological criticism is this: to return attention to the living, sensuous fabric of language is part of returning attention to the living world.</p>
+    <p>One more link is the parallel between <strong>the disappearance of languages and the disappearance of species</strong>. Of the world’s roughly 7,000 languages about half are threatened, and without support more than 1,500 may disappear by the end of the 21st century. Linguistic diversity and biodiversity are strongly correlated geographically: the centres of the greatest biodiversity coincide with the centres of the greatest linguistic diversity. Every language that disappears takes with it a unique body of knowledge about local plants, animals and landscapes, knowledge kept nowhere else.</p>
+  </div>
+</section>
+
+
+<section class="content-section" id="anthropology">
+  <div style="max-width:820px;">
+    <div class="section-num">10</div>
+    <div class="disc-meta">1870s · Edward Tylor, “Primitive Culture” (1871), Lewis Morgan, “Ancient Society” (1877) · later: Boas, Malinowski, Lévi-Strauss, Geertz</div>
+    <h2>Anthropology:<br><em>from a colonial science to the most radical one</em></h2>
+    <p>Anthropology is one of the youngest of the “big” humanities and perhaps the most troubled. It arose in the 1870s, at the height of European colonialism, as a science of “primitive” peoples. Edward Tylor in “Primitive Culture” (1871) describes the evolution of culture from “savagery” to civilisation, and of religion from animism to monotheism. Lewis Morgan in “Ancient Society” (1877) builds a ladder of civilisations. Half a century later Franz Boas in the USA and Malinowski in Britain reformed the discipline, but it still remained a science of “the white man about others”.</p>
+    <p>For a long time anthropology studied relations between people: kinship, ritual, myth, symbol, exchange. The non-human was present as “natural environment”, as “cultural adaptation to conditions”, but never as a participant in social life. Claude Lévi-Strauss, interpreting myths, called animals “good to think with”, that is, convenient symbols. But in the myths themselves, as would soon be found, the animals were not symbols but actors.</p>
+    <p>In the 1990s the Brazilian anthropologist <strong>Eduardo Viveiros de Castro</strong> began to develop the concept of the <em>perspectivism</em> of Amazonian peoples. His thesis is radical: in many Amazonian cosmologies all beings, humans, jaguars, tapirs, rivers, are “people” in their own perspective. The jaguar sees blood as manioc beer; vultures, tapirs and other beings have a “human” world of their own in the same way. All have culture, a point of view, sociality. What differs is not “cultures” (all have one culture) but bodies (the natures are different). This turns European metaphysics upside down: we have one nature and many cultures; they have one culture and many natures.</p>
+    <p><strong>Philippe Descola</strong> in his book “Beyond Nature and Culture” (2005) generalises: Western <em>naturalism</em> (one body, one nature, different minds) is only one of four possible ontologies, along with <em>animism</em>, <em>totemism</em> and <em>analogism</em>. The division “nature and culture” is not a universal discovery but a specific ontological position of Western civilisation, not shared by most of humanity.</p>
+    <p>Since the 2000s <strong>multispecies ethnography</strong>, the ethnography of communities of several species, has been taking shape. <strong>Donna Haraway</strong> in “When Species Meet” (2008) and “Staying with the Trouble” (2016) reflects on how to live in the “Chthulucene”, an age in which the borders of the species are blurred and everything is “with-”, a becoming-together. <strong>Anna Tsing</strong> in “The Mushroom at the End of the World” (2015) describes the international networks of gathering matsutake mushrooms, networks in which people, trees, fungi, capital and state borders take part; it is an ethnography of <em>assemblage</em>, where neither human nor mushroom is in charge. <strong>Eduardo Kohn</strong> in “How Forests Think” argues that the forests of Amazonia are themselves a form of thinking, a semiotic process that includes many species.</p>
+    <p>Out of anthropology, the most colonial science of the 19th century, there grows by the 21st perhaps the most radical of the humanities, one ready to revise the very frame of the “human”. <strong>Kim TallBear</strong>, an anthropologist from the Dakota people, raises the point that Indigenous ontologies are not “cultural beliefs” but knowledge that can correct the frame of science. <strong>Elizabeth Povinelli</strong> develops the concept of <em>geontology</em>: how politics governs the very border between the living and the non-living, between bios and geos.</p>
+    <p>What does this anthropology give? It shows that the very question “how should we humans manage nature?” is already wrong. It assumes a division that is not universal. There are other ways of being, other ways of knowing, other ways of living in a world where not everything is either subject or object.</p>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="psychology">
+  <div style="max-width:820px;">
+    <div class="section-num">11</div>
+    <div class="disc-meta">1879 · Wilhelm Wundt, the Leipzig laboratory · later: Freud, Jung, Piaget, Skinner, Gibson</div>
+    <h2>Psychology:<br><em>the soul embraces the world again</em></h2>
+    <p>Psychology as an experimental science was born in 1879, when Wilhelm Wundt opened the first psychological laboratory in Leipzig. Before that, psychological questions were discussed in philosophy, from Aristotle to Hume and Kant. Wundt set himself the task of studying consciousness by the method of introspection. Then come Freud with psychoanalysis, Jung with analytical psychology, Piaget with cognitive development, Skinner with behaviourism, Gibson with the ecological psychology of perception, the cognitive revolution of the 1960s, and today’s neuroscience.</p>
+    <p>Classical 20th-century psychology is mostly individualistic. The mind is the individual’s “inner space”. Even social psychology studied how an individual reacts to the presence of other individuals. Nature, body and place stayed in the background. Mental health was measured by a person’s ability to function in a social and economic environment. The place where they live rarely became an object of analysis.</p>
+    <p>The first exception was <strong>James Gibson</strong>, who in the 1970s developed the <em>ecological psychology of perception</em>. His central concept is <em>affordance</em>: the possibilities the environment offers an organism. A chair is not “represented in consciousness” as a symbol: it affords sitting. A tree affords climbing or shelter. Perception is not a “reflection” of the world in the head but a direct discovery of possibilities for action. The mind exists not “inside” a person but on the border between person and environment.</p>
+    <p>In 1992 the American historian and writer <strong>Theodore Roszak</strong> published “The Voice of the Earth”, the manifesto of <strong>ecopsychology</strong>. His thesis: for a hundred years psychology looked for the causes of suffering in childhood traumas, in the unconscious, in the biochemistry of the brain, but systematically ignored something basic. We live in an environment whose destruction we feel unconsciously, and this feeling does not pass. A healthy mind is impossible in a sick environment: a simple biological statement, but one that psychology could not take in for a hundred years.</p>
+    <p>Further directions are <strong>nature-based therapy</strong>, <strong>forest therapy</strong> (shinrin-yoku in Japan, which has shown a measurable fall in cortisol), <strong>wilderness therapy</strong>, and <strong>the work of Joanna Macy</strong>, the “Work That Reconnects”, which joins Buddhist meditation with ecological grief.</p>
+    <p>New words for the feelings of the Anthropocene have become especially well known. Some were introduced by the Australian environmental philosopher <strong>Glenn Albrecht</strong>, others arose among psychologists and journalists: <em>solastalgia</em> (longing for a native place that is being destroyed while you still live in it), <em>eco-anxiety</em>, <em>eco-grief</em> (ecological grief), <em>ecoparalysis</em>. These are not invented terms: they describe what psychologists and psychotherapists hear from clients more and more often. Clients come not with classic phobias but with grief for species dying out, with anxiety for their children’s future, with the impossibility of enjoying life in a burning world.</p>
+    <p>In 2021 the journal The Lancet Planetary Health published one of the largest studies of eco-anxiety among young people (ten thousand people in ten countries). The result: 59% were very or extremely worried about climate change; 45% said it negatively affected their daily lives; more than half thought that “humanity is doomed”. Psychology cannot ignore this. Ecopsychology stops being a marginal direction and becomes a necessary part of the main discipline.</p>
+    <p style="font-size:0.95rem;color:var(--ink-light);margin-top:1.5rem;font-style:italic;">→ Read more in <a href="section-psychology.html" style="color:var(--moss);">the “Psychology” section</a>.</p>
+  </div>
+</section>
+
+
+<section class="content-section" id="sociology">
+  <div style="max-width:820px;">
+    <div class="section-num">12</div>
+    <div class="disc-meta">1838 · Auguste Comte introduces the term “sociology” · later: Durkheim, Weber, Simmel, Parsons, Bourdieu, Latour</div>
+    <h2>Sociology:<br><em>society inscribed in the biosphere</em></h2>
+    <p>Auguste Comte, in his “Course of Positive Philosophy” (1830–1842), introduced the term “sociology”, the science of society. His ambition was to make society the object of the same positive knowledge that physics had made of nature. Émile Durkheim (“The Rules of Sociological Method”, 1895) then settled the point: a social fact is a special reality that cannot be reduced to psychology or biology. Society must be studied by methods of its own. Max Weber adds understanding, Georg Simmel form, Talcott Parsons system, Pierre Bourdieu habitus and fields.</p>
+    <p>The classical sociology of the 19th and 20th centuries deliberately set apart the “social” as an autonomous layer of reality, independent of nature. Durkheim does this explicitly: biology explains the body, psychology consciousness, sociology the social. It was a useful methodological decision for its time, since it let sociology defend its independence from biologism (racism, social Darwinism, eugenics). But it also left the biosphere outside sociological analysis: society was modelled as a closed system of social relations.</p>
+    <p>In the 1970s the American sociologists <strong>Riley Dunlap</strong> and <strong>William Catton</strong> set out the programme of <strong>environmental sociology</strong>. Their criticism: classical sociology silently assumed a “limitless planet”, that resources and the capacity of the environment do not limit social processes. The time had come to admit that society is part of the biosphere and depends on it for matter and energy.</p>
+    <p>In 1986 the German sociologist <strong>Ulrich Beck</strong> published “Risikogesellschaft”, “Risk Society”. His thesis: classical industrial society struggled over the distribution of goods (who gets more); modern society struggles over the distribution of risks (who suffers less). And the new risks, Chernobyl, the climate, genetics, recognise no borders of countries, classes or generations. They “democratise”, but negatively: the Chernobyl cloud passed over rich and poor alike. This is a fundamentally different type of society, which demands a fundamentally different sociology.</p>
+    <p>The British sociologist <strong>John Urry</strong> develops a sociology of mobility and climate change. His question: how do we analyse sociologically a society whose main processes take place on a planetary level, when the frame of sociology is used to a national scale? Who is the subject of “world climate policy”? What are the social consequences of melting ice?</p>
+    <p>A key role is played by <strong>Bruno Latour</strong> with his <strong>Actor-Network Theory</strong> (ANT). Latour proposes a “symmetrical anthropology”: between humans and non-humans there should be no ontological hierarchy. Pasteur’s microbe, a car, a legal document, the Amazon forest are all actors taking part in the assembling of the social. Classical sociology studied “society” as a separate sphere; Latour says there is no such separate sphere. There are only long chains of associations between heterogeneous participants. Sociology turns into a science of assembling collectives, where a collective is made up of both humans and non-humans.</p>
+    <p>Another important line is <strong>Jason Moore</strong> and the concept of the <em>Capitalocene</em>. His argument against the “Anthropocene”: it was not “the human being as such” that changed the Earth but a specific system, capitalism, from the 16th century on. And it did not act “upon nature” but through a complex “web of life” in which nature and capital are inseparably woven together. This is a radical restatement of sociology’s subject: not society and nature as two things, but historically specific ways in which they are assembled together.</p>
+    <p>Environmental sociology today means studies of climate injustice, of movements against fossil fuel extraction, of ecogovernance, of the relations between production and the biosphere, of disasters. They all share one thing: society can no longer be analysed while forgetting where it materially stands.</p>
+    
+  </div>
+</section>
+
+
+<section class="content-section alt" id="cultural">
+  <div style="max-width:820px;">
+    <div class="section-num">13</div>
+    <div class="disc-meta">1949 · Leslie White, “The Science of Culture” · in the Russian tradition: M. Kagan, Y. Lotman</div>
+    <h2>Cultural studies:<br><em>the many natures of culture</em></h2>
+    <p>Culturology, the study of culture as a whole, is a young integrating discipline that took shape in the mid-20th century. The American anthropologist <strong>Leslie White</strong> in “The Science of Culture” (1949) insists that culture is an independent level of reality and needs a science of its own, a synthesis of anthropology, sociology, history, semiotics and philosophy. In the Soviet and post-Soviet tradition it took its own path, through the works of Moisei Kagan, Yuri Lotman and Dmitry Likhachev.</p>
+    <p>In the 1980s Yuri Lotman developed the concept of the <strong>semiosphere</strong>, the semiotic space in which cultural life takes place, an analogue of the biosphere. This is already a direct biological analogy: culture is structured by the same laws as the living. It has a core and a periphery, a border and translation between the languages of culture, mechanisms of self-regulation. The semiosphere is not above the biosphere but nested in it.</p>
+    <p>The ecological turn in the study of culture shows itself in two ways. The first direction is <strong>cultural ecology</strong>, which goes back to Julian Steward (1955). It studies how cultures co-evolve with ecosystems. Different ways of using nature (hunting and gathering, nomadic herding, irrigated farming, the industrial economy) give rise to different cultural forms: a different relation to the land, to ancestors, to time, to the body. Robert Netting in his book “Balancing on an Alp” (1981) showed how Alpine communities for centuries successfully managed shared resources through subtle cultural mechanisms.</p>
+    <p>The second direction is <strong>Indigenous Knowledge Systems</strong>. For a long time anthropologists and students of culture described the knowledge of Indigenous peoples as “ethnoscience”, “folk beliefs” or “traditional ecological knowledge”, that is, they separated it from the “real” knowledge of science. Since the 2000s the situation has been changing. Works appear by <strong>Robin Wall Kimmerer</strong>, <strong>Vine Deloria Jr.</strong> and <strong>Kim TallBear</strong> which show that Indigenous knowledge is not a “preliminary version” of science but an independent, carefully verified body of knowledge about particular ecosystems, built up over millennia. Botanists and ecologists agree more and more often that on specific questions (how this river behaves, what flowers after this bird arrives, where this species used to be) Indigenous knowledge is often more exact than academic knowledge.</p>
+    <p>From this comes the idea of <strong>two-eyed seeing</strong>, formulated by the Mi’kmaw elders <strong>Albert and Murdena Marshall</strong> and brought into science in 2004 together with the biologist Cheryl Bartlett. To look with one eye through the lens of Western science and with the other through the lens of Indigenous knowledge, and to use both views. This is not eclecticism but a principle of method: different ways of knowing see different things, and a full picture is possible only when we honestly admit that there are many.</p>
+    <p>Ecological cultural studies is not “cultural studies that includes an ecological theme”. It is a study of culture that admits that “nature” and “culture” are not universal, that different cultures produce different natures, that there is no single correct way of knowing. It stands on the shoulders of postcolonial criticism and is ready to learn from those whom no one asked for five centuries.</p>
+    <p>Perhaps the study of culture is the most fitting of all the humanities for the age we are entering. Not because it gives answers, but because it holds the question: how do cultures produce the worlds they live in, and how can we learn to live in a biosphere where many worlds exist at the same time?</p>
+  </div>
+</section>
+
+
+<section class="content-section" id="outro">
+  <div style="max-width:820px;">
+    <div class="section-num">14</div>
+    <h2>What makes this chronology<br><em>a single story</em></h2>
+    <p style="font-size:1.05rem;line-height:1.85;color:var(--ink-light);margin-top:2rem;">Thirteen disciplines, thirteen eras, thirteen different ways of asking questions. What unites them? Not the subject: the subjects are fundamentally different. Not the method. Something more important unites them: <em>each of them at some moment ran into one and the same limit of its own frame, the invisibility of the non-human, and was forced to expand</em>.</p>
+    <p style="font-size:1.05rem;line-height:1.85;color:var(--ink-light);margin-top:1.2rem;">Philosophy began as natural philosophy, then narrowed to a metaphysics of the subject, then widened again to an ecological ontology. History began with events, narrowed to politics, then widened to the history of climate. Law began with the Roman subject, then widened to women, children and corporations, and is now widening to rivers, forests and ecosystems. Literary studies began with aesthetics, then became a history of texts, and now is ecocriticism. Pedagogy began with passing on knowledge and is now becoming a training in how to live in the biosphere.</p>
+    <p style="font-size:1.05rem;line-height:1.85;color:var(--ink-light);margin-top:1.2rem;">It is one common story, of the widening of the subject. The classical humanities were centred on the human being as a white European man. Step by step this subject was widened: women, people who are not white, non-Europeans, children, LGBTQI+ people became recognised subjects of the same knowledge. The ecological widening is the next step: the subject extends to non-humans. And this is not humanism 2.0 but the overcoming of humanism, a move to <em>posthumanism</em>, which admits that the human being is not the centre but a participant.</p>
+    <p style="font-size:1.05rem;line-height:1.85;color:var(--ink-light);margin-top:1.2rem;">It is beautiful that the natural sciences travelled the opposite way. They began as a single natural philosophy, then split ever more narrowly (physics, chemistry, biology, ecology…), but in the second half of the 20th century began to come together again, through systems theory, complexity theory, Earth System Science, community ecology. The humanities widen their subject to include non-humans; the natural sciences, once split apart, are gathering again into a single science of the planetary system. They meet in the middle.</p>
+    <p style="font-size:1.05rem;line-height:1.85;color:var(--ink-light);margin-top:1.2rem;">Where we go next is in <a href="section-natural-sciences.html" style="color:var(--moss);">the section on the natural sciences</a>. There the plot runs in reverse: how the mother of all sciences, astronomy, in time gave birth to physics, physics to chemistry, how biology separated from chemistry, and ecology, microbiology and genetics from biology, and how these disciplines, having reached the micro level, suddenly discovered that life is arranged not individually but symbiotically, that a microbe is a collective and a human being a holobiont.</p>
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--moss);text-align:center;font-size:1.3rem;margin-top:3rem;">The borders of the sciences run not between disciplines but between eras of questions.</p>
+    <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,124,89,0.15);font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-light);text-align:center;font-size:1rem;">
+      — the editors of EcoConsciousness, “Science” section · July 2026
+    </div>
+  </div>
+</section>
+<section class="related"><div class="related-inner"><div class="related-label">Read on</div><div class="related-grid"><a href="section-natural-sciences.html" class="related-card"><img class="card-thumb" src="../assets/img/natural-sciences-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Subsection</div><div class="related-card-title">Natural sciences</div></a><a href="essay-nauchnaya-kartina-mira.html" class="related-card"><img class="card-thumb" src="../assets/img/scientific-worldview-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">How the scientific picture of the world has changed</div></a><a href="essay-sociology-basics.html" class="related-card"><img class="card-thumb" src="../assets/img/sociology-basics-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">Foundations of sociology</div></a><a href="essay-crisis-of-education.html" class="related-card"><img class="card-thumb" src="../assets/img/crisis-of-education-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">The ecological crisis is a crisis of education (David Orr)</div></a><a href="essay-tech-history.html" class="related-card"><img class="card-thumb" src="../assets/img/tech-history-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Essay</div><div class="related-card-title">Technology is our second nature. And our first trouble</div></a><a href="section-psychology-schools.html" class="related-card"><img class="card-thumb" src="../assets/img/psychology-schools-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><div class="related-card-kind">Subsection</div><div class="related-card-title">Schools of psychology</div></a></div></div></section>
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div>
+        <div class="gf-col-title">Sections</div>
+        <div class="gf-sections">
+          <a href="section-philosophy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Philosophy</span></a>
+          <a href="section-psychology.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Psychology</span></a>
+          <a href="section-lifestyle.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Lifestyle</span></a>
+          <a href="section-technologies.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="gf-sec-name">Technologies</span></a>
+          <a href="section-food.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Food</span></a>
+          <a href="section-architecture.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Architecture</span></a>
+          <a href="section-economy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Economy</span></a>
+          <a href="section-education.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="gf-sec-name">Education</span></a>
+          <a href="section-community.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Community</span></a>
+          <a href="section-travel.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="gf-sec-name">Travel</span></a>
+          <a href="section-health.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Health</span></a>
+          <a href="section-science.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="gf-sec-name">Science</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">Navigation</div>
+        <nav class="gf-nav-links">
+          <a href="index.html" class="gf-nav-link">Home</a>
+          <a href="index.html#texts" class="gf-nav-link">Texts</a>
+          <a href="paths.html" class="gf-nav-link">Reading trails</a>
+          <a href="calc.html" class="gf-nav-link">Calculators</a>
+          <a href="bibliography.html" class="gf-nav-link">Bibliography</a>
+          <a href="thinkers.html" class="gf-nav-link">Index of names</a>
+          <a href="search.html" class="gf-nav-link">Search</a>
+          <a href="method.html" class="gf-nav-link">How these texts are made</a>
+          <a href="about.html" class="gf-nav-link">About</a>
+          <a href="glossary.html" class="gf-nav-link">Glossary</a>
+          <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 EcoConsciousness</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">About</a>
+      <a href="glossary.html">Glossary</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

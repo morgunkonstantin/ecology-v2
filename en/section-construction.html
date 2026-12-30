@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../section-construction.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Construction — EcoConsciousness</title>
+  <meta name="description" content="Sustainable building: thermal mass, embodied energy, passive and active design, alternative technologies and materials.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/section-construction.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/section-construction.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/section-construction.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-construction.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/section-construction.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Construction">
+  <meta property="og:description" content="Sustainable building: thermal mass, embodied energy, passive and active design, alternative technologies and materials.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/section-construction.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/construction-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A modern two-storey house with large windows, brick details and planted terraces and roof among trees.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.mat-table{width:100%;margin:2rem 0;border:1px solid rgba(74,124,89,.15);}
+.mat-head{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:0;background:var(--ink);}
+.mat-head-cell{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);padding:.7rem 1rem;}
+.mat-row{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:0;border-bottom:1px solid rgba(74,124,89,.08);background:var(--paper);transition:background .2s;}
+.content-section.alt .mat-row{background:var(--cream);}
+.mat-row:last-child{border-bottom:none;}
+.mat-row:hover{background:var(--warm);}
+.mat-cell{padding:.8rem 1rem;font-size:.85rem;color:var(--ink-light);}
+.mat-cell.name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;}
+.dot.hi{background:var(--rust);}
+.dot.md{background:var(--clay);}
+.dot.lo{background:var(--fern);}
+.tech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.tech-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.content-section.alt .tech-card{background:var(--cream);}
+.tech-card:hover{background:var(--warm);}
+.tech-icon{font-size:1.8rem;margin-bottom:1rem;line-height:1;}
+.tech-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.4rem;}
+.tech-name em{font-style:italic;color:var(--moss);}
+.tech-tag{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.8rem;}
+.tech-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.tech-props{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem;}
+.tech-prop{font-size:.68rem;padding:.2rem .6rem;border:1px solid rgba(74,124,89,.2);border-radius:2px;color:var(--moss);}
+.mass-compare{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.mass-cell{background:var(--paper);padding:2rem 1.5rem;text-align:center;}
+.content-section.alt .mass-cell{background:var(--cream);}
+.mass-label{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.7rem;}
+.mass-icon{width:60px;height:60px;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;}
+.mass-icon svg{width:100%;height:100%;}
+.mass-name{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.4rem;}
+.mass-pros{font-size:.78rem;line-height:1.7;color:var(--ink-light);}
+.mass-tag{display:inline-block;font-size:.65rem;padding:.15rem .5rem;border-radius:2px;margin-top:.6rem;font-weight:400;}
+.mass-tag.hot{background:rgba(184,146,74,.12);color:var(--gold);}
+.mass-tag.cool{background:rgba(74,124,89,.1);color:var(--moss);}
+.emb-list{margin:1.5rem 0;display:flex;flex-direction:column;gap:0;border:1px solid rgba(74,124,89,.15);}
+.emb-row{display:grid;grid-template-columns:160px 1fr 80px;gap:.8rem;align-items:center;padding:.7rem 1rem;border-bottom:1px solid rgba(74,124,89,.07);}
+.emb-row:last-child{border-bottom:none;}
+.emb-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.95rem;color:var(--ink);}
+.emb-bar{height:10px;background:rgba(74,124,89,.08);border-radius:1px;}
+.emb-fill{height:100%;border-radius:1px;}
+.emb-fill.neg{background:var(--fern);}
+.emb-fill.lo{background:var(--fern);}
+.emb-fill.md{background:var(--clay);}
+.emb-fill.hi{background:var(--rust);}
+.emb-val{font-size:.78rem;color:var(--ink-light);text-align:right;}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid,.tech-grid{grid-template-columns:1fr;} .mass-compare{grid-template-columns:1fr;} .mat-head,.mat-row{grid-template-columns:1fr 1fr;gap:0;} .mat-head-cell:nth-child(n+3),.mat-cell:nth-child(n+3){display:none;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} .emb-row{grid-template-columns:120px 1fr 60px;} }
+</style>
+<style>
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase; color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300; margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none; color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase; color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3; color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+<style>
+/* ECO:MANAGED — блок материалов раздела */
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300;
+  margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none;
+  color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3;
+  color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=262e5454">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Construction","headline":"Construction","description":"Sustainable building: thermal mass, embodied energy, passive and active design, alternative technologies and materials.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/section-construction.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/construction-og.jpg","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Construction","item":"https://morgunkonstantin.github.io/ecology-v2/en/section-construction.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          Sections
+          <svg class="g-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="g-dropdown">
+          <a href="section-philosophy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Philosophy</span><span class="g-dd-num">01</span></a>
+          <a href="section-psychology.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-dd-name">Psychology</span><span class="g-dd-num">02</span></a>
+          <a href="section-lifestyle.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="g-dd-name">Lifestyle</span><span class="g-dd-num">03</span></a>
+          <a href="section-technologies.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-dd-name">Technologies</span><span class="g-dd-num">04</span></a>
+          <a href="section-food.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-dd-name">Food</span><span class="g-dd-num">05</span></a>
+          <a href="section-architecture.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-dd-name">Architecture</span><span class="g-dd-num">06</span></a>
+          <a href="section-economy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Economy</span><span class="g-dd-num">07</span></a>
+          <a href="section-education.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-dd-name">Education</span><span class="g-dd-num">08</span></a>
+          <a href="section-community.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Community</span><span class="g-dd-num">09</span></a>
+          <a href="section-travel.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-dd-name">Travel</span><span class="g-dd-num">10</span></a>
+          <a href="section-health.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Health</span><span class="g-dd-num">11</span></a>
+          <a href="section-science.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-dd-name">Science</span><span class="g-dd-num">12</span></a>
+        </div>
+      </li>
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="search.html">Search</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../section-construction.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="section-construction.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/section-construction.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section">
+    <div class="g-ov-label">Sections</div>
+    <div class="g-ov-grid">
+      <a href="section-philosophy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Philosophy</span></a>
+      <a href="section-psychology.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-ov-name">Psychology</span></a>
+      <a href="section-lifestyle.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/></svg></span><span class="g-ov-name">Lifestyle</span></a>
+      <a href="section-technologies.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-ov-name">Technologies</span></a>
+      <a href="section-food.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-ov-name">Food</span></a>
+      <a href="section-architecture.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-ov-name">Architecture</span></a>
+      <a href="section-economy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Economy</span></a>
+      <a href="section-education.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-ov-name">Education</span></a>
+      <a href="section-community.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Community</span></a>
+      <a href="section-travel.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-ov-name">Travel</span></a>
+      <a href="section-health.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Health</span></a>
+      <a href="section-science.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-ov-name">Science</span></a>
+    </div>
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">Navigation</div>
+    <div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="revisions.html" class="g-ov-simple-link">What did not hold up</a>
+    <a href="search.html" class="g-ov-simple-link">Search</a>
+    <a href="paths.html" class="g-ov-simple-link">Reading trails</a>
+    <a href="thinkers.html" class="g-ov-simple-link">Index of names</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+    </div>
+  </div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <a href="section-architecture.html">Architecture</a> <span class="bc-sep">→</span> <span class="bc-current">Construction</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:40%;">
+  <img src="../assets/img/construction-hero-2000.webp"
+       srcset="../assets/img/construction-hero-1200.webp 1200w, ../assets/img/construction-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="A modern two-storey house with large windows, brick details and planted terraces and roof among trees.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Section · Construction</div>
+    <h1>A house:<br><em>physics or values?</em></h1>
+    <p class="hero-lead">Buildings account for 37% of the world’s CO₂ emissions. About a quarter of that comes from materials, produced before the residents have even moved in. Sustainable building is not about “green” certificates but about specific physical solutions: thermal mass, orientation, embodied energy, passive design. This section is about how a building interacts with the climate, and what we choose when we build.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">Key concepts</div><div class="meta-value">Thermal mass · Embodied energy · Passive design · Active design · Thermal lag</div></div>
+    <div><div class="meta-label">Approaches</div><div class="meta-value">Lightweight construction · Heavyweight construction · Hybrid · Alternative · Earthship</div></div>
+    <div><div class="meta-label">Series</div><div class="meta-value">Construction · Material · Project</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#design" class="active">Design</a> <a href="#mass">Thermal mass</a> <a href="#embodied">Embodied energy</a> <a href="#systems">Building systems</a> <a href="#materials">Materials</a> <a href="#alternative">Alternatives</a> <a href="#honest">An honest look</a> <a href="#rubrics">Series</a>
+</div>
+
+
+<section class="content-section" id="design">
+  <div class="section-label"><span class="section-label-num">01</span><span class="section-label-line"></span><span class="section-label-tag">Active and passive design</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>A building does not fight the climate,<br><em>it talks with it</em></h2>
+      <p>Every building solves one task: to keep the temperature inside comfortable whatever the conditions outside. The question is <em>how</em> it does so: by force, or in agreement with the physics of the place.</p>
+      <p><strong style="font-weight:400;color:var(--ink)">Active design</strong> is the building envelope together with the active systems of heating, cooling and ventilation. It is about how well the building isolates its interior from outside conditions: the thickness of the insulation, the quality of the windows, the airtightness of the envelope.</p>
+      <p><strong style="font-weight:400;color:var(--ink)">Passive design</strong> is how far a building can keep itself comfortable <em>by itself</em>, without active systems: catching the low winter sun and reflecting the high summer sun, using thermal mass, natural ventilation and shading. Good passive design can cut the need for heating many times over or remove it altogether.</p>
+      <div class="pull-quote"><p>“The energy you do not have to spend is the cleanest energy”</p></div>
+      <p>The two approaches complement each other: passive design captures the free energy of sun and climate, active design effectively keeps what is already inside. Working together, they radically reduce the operational carbon footprint of a building over its whole life.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="practices-grid">
+        <div class="practice-card">
+          <div class="practice-num">Passive</div>
+          <div class="practice-name">Orientation and <em>sun</em></div>
+          <div class="practice-desc">The main windows face south. The low winter sun heats for free. A roof overhang at the right angle cuts off the high summer sun.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Passive</div>
+          <div class="practice-name">Thermal <em>mass</em></div>
+          <div class="practice-desc">Heavy materials absorb the heat of the day and give it back at night. In winter a storage heater, in summer a refrigerator.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Active</div>
+          <div class="practice-name">Insulating <em>the envelope</em></div>
+          <div class="practice-desc">The thickness and continuity of insulation around the whole outline. No thermal bridges, no losses.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Active</div>
+          <div class="practice-name">Airtightness + <em>heat recovery</em></div>
+          <div class="practice-desc">Controlled air exchange with heat recovery. Up to 90% of the heat in the outgoing air is returned to the incoming air.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="mass">
+  <div class="section-label"><span class="section-label-num">02</span><span class="section-label-line"></span><span class="section-label-tag">Thermal mass</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Why a thick wall<br><em>is smarter than a thin one</em></h2>
+      <p>Thermal mass is a material’s ability to absorb, store and gradually give back heat. Materials with high thermal mass (concrete, brick, stone, clay) work like storage batteries: they absorb heat by day and release it at night. This smooths out the daily swings in temperature without active systems.</p>
+      <p><strong style="font-weight:400;color:var(--ink)">Thermal lag</strong> is the time heat takes to pass through a wall. A brick wall 30 cm thick has a lag of about 8–10 hours: the heat of the day reaches the house late in the evening, when it is needed most.</p>
+      <div class="pull-quote"><p>“The right thermal mass is a free heater in winter and a free air conditioner in summer”</p></div>
+      <p>An important detail: thermal mass works only together with good passive design. A heavy wall in the wrong place can make comfort worse, storing unwanted heat in summer or slowing down warming in winter.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="mass-compare">
+        <div class="mass-cell">
+          <div class="mass-label">Lightweight construction</div>
+          <div class="mass-icon"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="15" width="44" height="32" rx="2"/><line x1="8" y1="31" x2="52" y2="31"/><line x1="30" y1="15" x2="30" y2="47"/></svg></div>
+          <div class="mass-name">Timber, frame</div>
+          <div class="mass-pros">Heats up and cools down quickly. Needs less energy for the first warm-up. Good for a cold climate with constant heating and for a hot humid climate.</div>
+          <span class="mass-tag cool">Cold climate</span> <span class="mass-tag hot">Hot and humid</span>
+        </div>
+        <div class="mass-cell">
+          <div class="mass-label">Heavyweight construction</div>
+          <div class="mass-icon"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="15" width="44" height="32" rx="1"/><line x1="8" y1="24" x2="52" y2="24"/><line x1="8" y1="38" x2="52" y2="38"/><line x1="22" y1="15" x2="22" y2="47"/><line x1="38" y1="15" x2="38" y2="47"/></svg></div>
+          <div class="mass-name">Brick, stone, concrete</div>
+          <div class="mass-pros">Smooths out daily swings. Keeps comfort passively. Ideal for a climate with large differences between day and night: temperate, warm and dry.</div>
+          <span class="mass-tag hot">Temperate climate</span> <span class="mass-tag cool">Warm and dry</span>
+        </div>
+        <div class="mass-cell">
+          <div class="mass-label">Hybrid</div>
+          <div class="mass-icon"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="15" width="44" height="32" rx="2"/><rect x="16" y="23" width="12" height="16" rx="1"/><line x1="38" y1="23" x2="38" y2="47"/><line x1="38" y1="23" x2="52" y2="23"/></svg></div>
+          <div class="mass-name">Combined</div>
+          <div class="mass-pros">Heavy floors and inner walls + a light insulated outer envelope. The best of both worlds for a temperate climate.</div>
+          <span class="mass-tag cool">Temperate climate</span> <span class="mass-tag hot">Variable</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="embodied">
+  <div class="section-label"><span class="section-label-num">03</span><span class="section-label-line"></span><span class="section-label-tag">Embodied energy of materials</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Carbon before<br><em>you have moved in</em></h2>
+      <p>Embodied energy is the total energy and emissions spent on producing a unit of material: extraction + manufacture + transport. It is the “carbon debt” a building builds up before it is ever used.</p>
+      <p>In modern well-insulated buildings materials account for <strong style="font-weight:400;color:var(--ink)">about half of the carbon footprint over the whole life cycle, and in extreme cases for more than 90%</strong>. This changes priorities: the choice of materials becomes as important as the choice of heating system.</p>
+      <div class="pull-quote"><p>“The greenest house is the one already standing. The second greenest is one built of local materials with minimal processing”</p></div>
+    </div>
+    <div class="reveal d1">
+      <div class="emb-list">
+        <div class="emb-row" style="background:var(--cream);"><div style="font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);">Material</div><div style="font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);">Embodied energy</div><div style="font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);text-align:right;">MJ/kg</div></div>
+        <div class="emb-row"><div class="emb-name">Reused materials</div><div class="emb-bar"><div class="emb-fill neg" style="width:3%"></div></div><div class="emb-val" style="color:var(--fern)">≤ 0</div></div>
+        <div class="emb-row"><div class="emb-name">Earth, clay, cob</div><div class="emb-bar"><div class="emb-fill lo" style="width:4%"></div></div><div class="emb-val">0.1–0.5</div></div>
+        <div class="emb-row"><div class="emb-name">Natural stone (local)</div><div class="emb-bar"><div class="emb-fill lo" style="width:7%"></div></div><div class="emb-val">0.5–1</div></div>
+        <div class="emb-row"><div class="emb-name">Timber (ethically sourced)</div><div class="emb-bar"><div class="emb-fill lo" style="width:10%"></div></div><div class="emb-val">2–8</div></div>
+        <div class="emb-row"><div class="emb-name">Brick (fired)</div><div class="emb-bar"><div class="emb-fill md" style="width:25%"></div></div><div class="emb-val">~3</div></div>
+        <div class="emb-row"><div class="emb-name">Concrete</div><div class="emb-bar"><div class="emb-fill md" style="width:30%"></div></div><div class="emb-val">0.7–1.3 (block)</div></div>
+        <div class="emb-row"><div class="emb-name">Glass</div><div class="emb-bar"><div class="emb-fill hi" style="width:55%"></div></div><div class="emb-val">~15</div></div>
+        <div class="emb-row"><div class="emb-name">Steel</div><div class="emb-bar"><div class="emb-fill hi" style="width:80%"></div></div><div class="emb-val">20–35</div></div>
+        <div class="emb-row"><div class="emb-name">Aluminium (primary)</div><div class="emb-bar"><div class="emb-fill hi" style="width:100%"></div></div><div class="emb-val">~170</div></div>
+      </div>
+      <p style="font-size:.78rem;color:var(--sage);margin-top:.8rem;">Data: Hammond & Jones, “Inventory of Carbon & Energy” (ICE), University of Bath</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="systems">
+  <div class="section-label"><span class="section-label-num">04</span><span class="section-label-line"></span><span class="section-label-tag">Building systems</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Light against heavy:<br><em>it is not about weight</em></h2>
+      <p>All building systems can be divided into two types by their main physical principle: <strong style="font-weight:400;color:var(--ink)">heavyweight</strong> ones rely on the thermal mass of the material; <strong style="font-weight:400;color:var(--ink)">lightweight</strong> ones on the quality of the envelope’s insulation. Both can be highly effective, and the choice depends on climate, available materials and way of life.</p>
+      <p>A well-insulated timber-frame house in the harsh Finnish climate may be greener than a stone house without thoughtful passive design. A heavy clay house in Morocco stays noticeably cooler than the street even without air conditioning. Context decides everything.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="mat-table">
+        <div class="mat-head">
+          <div class="mat-head-cell">System</div>
+          <div class="mat-head-cell">Thermal mass</div>
+          <div class="mat-head-cell">Embodied energy</div>
+          <div class="mat-head-cell">Best climate</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Brick / stone</div>
+          <div class="mat-cell"><span class="dot hi"></span>High</div>
+          <div class="mat-cell"><span class="dot md"></span>Medium</div>
+          <div class="mat-cell">Temperate, warm and dry</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Cast concrete</div>
+          <div class="mat-cell"><span class="dot hi"></span>Very high</div>
+          <div class="mat-cell"><span class="dot hi"></span>High</div>
+          <div class="mat-cell">Temperate (with passive design)</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Timber frame</div>
+          <div class="mat-cell"><span class="dot lo"></span>Low</div>
+          <div class="mat-cell"><span class="dot lo"></span>Low</div>
+          <div class="mat-cell">Cold, humid</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Clay / cob</div>
+          <div class="mat-cell"><span class="dot hi"></span>High</div>
+          <div class="mat-cell"><span class="dot lo"></span>Minimal</div>
+          <div class="mat-cell">Dry, temperate</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Compressed earth (CSEB)</div>
+          <div class="mat-cell"><span class="dot hi"></span>High</div>
+          <div class="mat-cell"><span class="dot lo"></span>Very low</div>
+          <div class="mat-cell">Warm and dry, temperate</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Straw (framed)</div>
+          <div class="mat-cell"><span class="dot lo"></span>Low</div>
+          <div class="mat-cell"><span class="dot lo"></span>Very low</div>
+          <div class="mat-cell">Temperate, cold</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Hybrid (heavy core + light envelope)</div>
+          <div class="mat-cell"><span class="dot md"></span>Medium</div>
+          <div class="mat-cell"><span class="dot md"></span>Medium</div>
+          <div class="mat-cell">Temperate, variable</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="materials">
+  <div class="section-label"><span class="section-label-num">05</span><span class="section-label-line"></span><span class="section-label-tag">Sustainable materials</span></div>
+  <h2 class="reveal">What to choose,<br><em>and why it is not obvious</em></h2>
+  <p class="reveal d1" style="font-size:.95rem;line-height:1.85;color:var(--ink-light);max-width:680px;margin-bottom:2rem;">There is no “right” building material. There is a material that suits a particular climate, is available locally and has a clear life cycle. Here are several options that have stood the test of time.</p>
+  <div class="tech-grid reveal d2">
+    <div class="tech-card">
+      <div class="tech-icon">🪨</div>
+      <div class="tech-name">Natural <em>stone</em></div>
+      <div class="tech-tag">Heavyweight construction</div>
+      <div class="tech-desc">One of the oldest building materials. It makes sense locally: transport wipes out the advantage. Very high thermal mass and a practically endless life.</div>
+      <div class="tech-props"><span class="tech-prop">High thermal mass</span><span class="tech-prop">Local resource</span><span class="tech-prop">No processing</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">🏺</div>
+      <div class="tech-name">Clay, <em>cob</em></div>
+      <div class="tech-tag">Heavyweight construction</div>
+      <div class="tech-desc">An old, reliable technique proven over millennia. A pleasant indoor climate: clay regulates humidity. Easy to build with, easy to find. Vulnerable to water, so it needs good protection.</div>
+      <div class="tech-props"><span class="tech-prop">Almost no embodied energy</span><span class="tech-prop">Regulates humidity</span><span class="tech-prop">Breathes</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">🌲</div>
+      <div class="tech-name">Timber <em>(ethical)</em></div>
+      <div class="tech-tag">Lightweight construction</div>
+      <div class="tech-desc">The only widespread building material with a potentially negative carbon footprint: the tree bound CO₂ as it grew. The key words are “ethically sourced”: an FSC certificate or regional forestry.</div>
+      <div class="tech-props"><span class="tech-prop">Binds CO₂</span><span class="tech-prop">Renewable</span><span class="tech-prop">Insulates</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">🧱</div>
+      <div class="tech-name">Compressed <em>earth (CSEB)</em></div>
+      <div class="tech-tag">Heavyweight construction</div>
+      <div class="tech-desc">Local loam + a small amount of lime or cement, pressed into blocks without firing. Very low embodied energy, high thermal mass, an unusual look. Widely used in Africa, Australia and India.</div>
+      <div class="tech-props"><span class="tech-prop">Very low embodied energy</span><span class="tech-prop">High mass</span><span class="tech-prop">Local</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">🌾</div>
+      <div class="tech-name">Straw <em>bales</em></div>
+      <div class="tech-tag">Lightweight construction</div>
+      <div class="tech-desc">Farm waste as a building material: the wall is warm because it is thick (about R-30), and its embodied energy is very low. With proper protection from damp, bales last long. Popular in Europe, the USA and Australia.</div>
+      <div class="tech-props"><span class="tech-prop">Farm waste</span><span class="tech-prop">A warm thick wall</span><span class="tech-prop">Little embodied energy</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">♻️</div>
+      <div class="tech-name">Reclaimed <em>materials</em></div>
+      <div class="tech-tag">Any construction</div>
+      <div class="tech-desc">The energy has already gone into making them, and using them again takes almost no more. Brick, beams, metal structures, tiles: all of this is a resource.</div>
+      <div class="tech-props"><span class="tech-prop">Almost no new energy</span><span class="tech-prop">A look of their own</span></div>
+    </div>
+  </div>
+
+  <div class="featured-strip reveal d1"><a class="block-bg" href="essay-passive-design.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/passive-design-hero-1200.webp" srcset="../assets/img/passive-design-hero-1200.webp 1200w, ../assets/img/passive-design-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label">Essay in the series “Principle” · 16 min</div>
+      <h3>Six principles of passive design</h3>
+      <p>How the physics of heat works at the level of a building: orientation, envelope, heat recovery, thermal mass. With climate adaptation and a table of materials.</p>
+    </div>
+    <a href="essay-passive-design.html" class="featured-btn">Read →</a>
+  </div>
+  <div class="featured-strip reveal d1" style="margin-top:1.5rem;background:rgba(74,124,89,.92);"><a class="block-bg" href="essay-alternative-building.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/alternative-building-hero-1200.webp" srcset="../assets/img/alternative-building-hero-1200.webp 1200w, ../assets/img/alternative-building-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label" style="color:rgba(243,237,227,.7);">An essay in the Construction series · 15 min</div>
+      <h3>Six ways to build a house differently</h3>
+      <p>Earth-sheltered house, earthbag, earthship, A-frame, greenhouse house, modular house. A detailed review of six alternative technologies, with their history, climate and honest limits.</p>
+    </div>
+    <a href="essay-alternative-building.html" class="featured-btn" style="border-color:rgba(243,237,227,.4);color:var(--cream);">Read →</a>
+  </div>
+  <div class="featured-strip reveal d2" style="margin-top:1.5rem;"><a class="block-bg" href="essay-building-technologies.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/building-technologies-hero-1200.webp" srcset="../assets/img/building-technologies-hero-1200.webp 1200w, ../assets/img/building-technologies-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label">Guide and catalogue · 20 entries</div>
+      <h3>What to build from and how: technologies, materials and types of house</h3>
+      <p>A broad review: building techniques, materials with a biography and small forms of housing, from earthbag and straw to CLT, hemp and the yurt. Each card will become a page of its own.</p>
+    </div>
+    <a href="essay-building-technologies.html" class="featured-btn">Read →</a>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="alternative">
+  <div class="section-label"><span class="section-label-num">06</span><span class="section-label-line"></span><span class="section-label-tag">Alternative technologies</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Beyond<br>brick and concrete:<br><em>six approaches</em></h2>
+      <p>Besides mass construction there are alternative technologies, each solving the task in its own way. One thing unites them: they look for the smallest carbon footprint with the greatest comfort, using available local materials or unusual structural solutions.</p>
+      <p>None of these technologies is universal. Each is best in its own context: climate, terrain, available resources, the builders’ skills and the way of life of those who will live there.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="practices-grid">
+        <div class="practice-card">
+          <div class="practice-num">Approach 01</div>
+          <div class="practice-name">Earth-sheltered <em>house</em></div>
+          <div class="practice-desc">Sinking a house into the ground or banking earth against it is one of the oldest ways to use the thermal mass of the earth itself. At depth the ground is warmer than the air in winter and cooler in summer, and the house uses this as natural air conditioning. Popular in the Scandinavian tradition.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Approach 02</div>
+          <div class="practice-name">A-frame, <em>the tent-shaped house</em></div>
+          <div class="practice-desc">The roof serves as the walls, so the structure is as simple and quick as can be and saves materials. The steep roof sheds snow without extra structural load. Good for mountain and forest plots with heavy snow.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Approach 03</div>
+          <div class="practice-name">Earthbag, <em>bags of earth</em></div>
+          <div class="practice-desc">Polypropylene bags filled with local soil or sand are laid in rows like brickwork. High earthquake resistance, very low embodied energy, the possibility of domes and unusual shapes. Few tools and skills are needed.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Approach 04</div>
+          <div class="practice-name">Earthship, <em>a ship of earth</em></div>
+          <div class="practice-desc">A complete concept: load-bearing walls of used car tyres packed with earth, plus wide use of bottles and cans, rainwater and solar energy. Developed by Michael Reynolds in New Mexico. High thermal mass; meant to be self-sufficient, though in a cold climate it needs backup heating.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Approach 05</div>
+          <div class="practice-name">Greenhouse <em>house</em></div>
+          <div class="practice-desc">A glass conservatory right against the south wall of the house. It creates a warmer buffer zone and actively captures solar energy in winter. An added effect: a winter garden all year round. Especially effective in cold and temperate climates.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Approach 06</div>
+          <div class="practice-name">Modular <em>house</em></div>
+          <div class="practice-desc">Made in a factory, transported and assembled on site within days. Precise manufacture means less waste and fewer thermal bridges than in traditional building. It is easily extended with more modules. It can be moved to a new place.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section dark" id="lifestyle-alt">
+  <div style="max-width:1020px;margin:0 auto;">
+    <div class="section-label"><span class="section-label-num" style="color:rgba(168,197,160,.5)">06b</span><span class="section-label-line" style="background:rgba(255,255,255,.08)"></span><span class="section-label-tag" style="color:var(--fern)">An alternative way of life</span></div>
+    <div class="article-layout wide reveal">
+      <div class="article-body">
+        <h2 class="light">A small house,<br><em>a big choice</em></h2>
+        <p class="light">Reducing the floor area is the most direct way to lower both the embodied and the operational energy of a house. A small house needs fewer materials, is built faster, costs less to run and encourages a more conscious attitude to things.</p>
+        <p class="light">This does not mean giving up comfort. With a carefully thought-out layout 40–60 m² can be enough for a small family and far more comfortable than a badly designed 200 m².</p>
+        <div class="pull-quote light"><p>“A small house encourages a more minimalist and conscious way of life, and pleases with its price”</p></div>
+      </div>
+      <div class="reveal d1">
+        <div style="display:grid;grid-template-columns:1fr;gap:1px;background:rgba(255,255,255,.06);">
+          <div style="background:rgba(255,255,255,.04);padding:1.5rem 1.6rem;">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fern);margin-bottom:.5rem;">Tiny house</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--cream);margin-bottom:.5rem;">Tiny house on wheels</div>
+            <div style="font-size:.82rem;line-height:1.7;color:rgba(211,230,208,.65);">In Russia road limits set the size: 7.5×4×2.5 m. Full mobility. Life without a mortgage. A special way of life with a constantly changing view from the window.</div>
+          </div>
+          <div style="background:rgba(255,255,255,.04);padding:1.5rem 1.6rem;">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fern);margin-bottom:.5rem;">Van-life</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--cream);margin-bottom:.5rem;">Van home</div>
+            <div style="font-size:.82rem;line-height:1.7;color:rgba(211,230,208,.65);">In 14 m² you can create a full home. Solar panels, a store of water. Complete freedom to move, and the need to think about every square centimetre.</div>
+          </div>
+          <div style="background:rgba(255,255,255,.04);padding:1.5rem 1.6rem;">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fern);margin-bottom:.5rem;">Yurt</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--cream);margin-bottom:.5rem;">Nomadic home</div>
+            <div style="font-size:.82rem;line-height:1.7;color:rgba(211,230,208,.65);">A structure tested over millennia. The domed shape works very well in the wind and creates natural ventilation. It is taken down in an hour. Very low embodied energy.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="honest">
+  <div class="section-label"><span class="section-label-num">07</span><span class="section-label-line"></span><span class="section-label-tag">An honest look</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>What does not work in<br><em>“green building”</em></h2>
+      <p>LEED and BREEAM certificates long measured operational efficiency and took almost no account of the embodied energy of materials; the newer versions are only beginning to put this right. The result is “green” buildings of glass and steel with a record carbon debt from construction.</p>
+      <p>“Knock down the old and build something energy-efficient” is not an ecological solution. A building that already stands holds decades of embodied energy. Even an efficient new building takes 10 to 80 years to make up for the emissions of its own construction.</p>
+      <div class="pull-quote"><p>“‘Green’ building often means less harmful, not ecological. They are not the same thing”</p></div>
+    </div>
+    <div class="reveal d1">
+      <div class="practices-grid">
+        <div class="practice-card">
+          <div class="practice-num">Trap 01</div>
+          <div class="practice-name">Embodied energy <em>is ignored</em></div>
+          <div class="practice-desc">Certification focuses on operation. But a passive house of steel and glass can carry a huge construction debt. Materials matter no less than systems.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Trap 02</div>
+          <div class="practice-name">Demolition for the sake of <em>“ecology”</em></div>
+          <div class="practice-desc">Destroying a working building to put up a “green” one is almost never justified by the arithmetic. Deep renovation is almost always greener than new construction.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Trap 03</div>
+          <div class="practice-name">“Alternative” as <em>a synonym for cheap</em></div>
+          <div class="practice-desc">Earth and straw houses demand far more skill than it seems. Badly made ones are short-lived and uncomfortable. The technology does not forgive mistakes in waterproofing and planning.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Trap 04</div>
+          <div class="practice-name">Size <em>is not counted</em></div>
+          <div class="practice-desc">An energy-efficient mansion of 600 m² still uses more than an ordinary house of 80 m². The most efficient building is one that is small enough. This often drops out of the conversation about “green” building.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="rubrics">
+  <div class="section-label"><span class="section-label-num">08</span><span class="section-label-line"></span><span class="section-label-tag">Series of the section</span></div>
+  <h2 class="reveal">Formats <em>of the pieces</em></h2>
+  <div class="rubrics-grid reveal d1">
+    <div class="rubric-card">
+      <div class="rubric-icon">⌂</div>
+      <div class="rubric-name">Construction</div>
+      <div class="rubric-desc">An analysis of one particular building system or technology: physics, uses, limits, examples. No marketing, only principles.</div>
+      <div class="rubric-example">“Earthbag: how bags of earth work and where they make sense”</div>
+    </div>
+    <div class="rubric-card dark-card">
+      <div class="rubric-icon">◰</div>
+      <div class="rubric-name">Material</div>
+      <div class="rubric-desc">One building material in detail: where it comes from, how much energy it holds, how it behaves in a building, what its life cycle is. With figures and sources.</div>
+      <div class="rubric-example">“Clinker brick: fired at 1200 °C, in service for 100 years”</div>
+    </div>
+    <div class="rubric-card">
+      <div class="rubric-icon">◎</div>
+      <div class="rubric-name">Project</div>
+      <div class="rubric-desc">One particular building, built or conceptual. What is clever about it and what is debatable. A conversation with those who built it or live in it.</div>
+      <div class="rubric-example">“A compressed-earth house in Tula region: three winters later”</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="new">
+  <div class="section-label"><span class="section-label-num">09</span><span class="section-label-line"></span><span class="section-label-tag">New in this section</span></div>
+  <h2>What to read <em>next</em></h2>
+    <div class="featured-strip"><a class="block-bg" href="essay-design-climate.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/design-climate-hero-1200.webp" srcset="../assets/img/design-climate-hero-1200.webp 1200w, ../assets/img/design-climate-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">New · the series “A house for its climate”, part 1 · 5 infographics</div>
+        <h3>Designing for the climate: from Sochi to Yakutsk</h3>
+        <p>Degree days, the five climates of Russia, six levers of passive design, sun, wind, snow and permafrost, the microclimate of a plot and a checklist before design begins.</p>
+      </div>
+      <a href="essay-design-climate.html" class="featured-btn">Read →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-passive-heating.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/passive-heating-hero-1200.webp" srcset="../assets/img/passive-heating-hero-1200.webp 1200w, ../assets/img/passive-heating-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">New · the series “A house for its climate”, part 2 · 6 infographics</div>
+        <h3>Passive heating: sun, mass and a warm envelope</h3>
+        <p>How the sun heats a house: five tasks, how much winter sun different cities get, thermal mass and the Russian stove, windows, overhangs, layout and insulation.</p>
+      </div>
+      <a href="essay-passive-heating.html" class="featured-btn">Read →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-passive-cooling.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/passive-cooling-hero-1200.webp" srcset="../assets/img/passive-cooling-hero-1200.webp 1200w, ../assets/img/passive-cooling-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">New · the series “A house for its climate”, part 3 · 5 infographics</div>
+        <h3>Passive cooling: coolness without an air conditioner</h3>
+        <p>Shade on the windows, airing at night, cross-draught and stack effect, fans, sensible air conditioning and coolness in an ordinary flat.</p>
+      </div>
+      <a href="essay-passive-cooling.html" class="featured-btn">Read →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-construction-waste.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/construction-waste-hero-1200.webp" srcset="../assets/img/construction-waste-hero-1200.webp 1200w, ../assets/img/construction-waste-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">New · the series “A house for its climate”, part 10 · 4 infographics</div>
+        <h3>Building without a mountain of rubbish: how to cut construction waste</h3>
+        <p>What construction waste consists of, the rule “reduce, reuse, recycle”, decisions at the design stage, in the contract and on site, hazardous waste.</p>
+      </div>
+      <a href="essay-construction-waste.html" class="featured-btn">Read →</a>
+    </div>
+</section>
+
+<div class="g-next-section"><a class="block-bg" href="section-economy.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/economy-hero-1200.webp" srcset="../assets/img/economy-hero-1200.webp 1200w, ../assets/img/economy-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+  <div>
+    <div class="g-next-label">Next section</div>
+    <a href="section-economy.html" class="g-next-link"> <span class="g-next-name">Economy</span> <span class="g-next-arrow">→</span> </a>
+  </div>
+  <span class="g-next-num">07</span>
+</div>
+
+<!-- ECO:MANAGED:seclist -->
+<section class="sec-mat">
+  <div class="sec-mat-label">In this section</div>
+  <h2>Read <em>on the subject</em></h2>
+  <div class="sec-mat-grid">
+    <a class="sec-mat-card" href="essay-a-frame.html"><img class="card-thumb" src="../assets/img/a-frame-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">A-frame house: a roof instead of walls</div>
+      <div class="sec-mat-desc">An A-frame is a triangular house in which the pitched roof also serves as the walls: identical load-bearing frames, snow slides off by itself, wind…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-alternative-building.html"><img class="card-thumb" src="../assets/img/alternative-building-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Six ways to build a house differently</div>
+      <div class="sec-mat-desc">Earth-sheltered house, earthbag, earthship, A-frame, greenhouse house, modular house: six alternative approaches to building, each with its own…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-building-technologies.html"><img class="card-thumb" src="../assets/img/building-technologies-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">What to build from and how: technologies, materials and types of house</div>
+      <div class="sec-mat-desc">Twenty ways to build a house that continues its place instead of fighting it: earth, straw, stone, wood, hemp, prefab, earth-sheltered houses, the…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-clay-earth.html"><img class="card-thumb" src="../assets/img/clay-earth-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Clay and earth as a building material</div>
+      <div class="sec-mat-desc">Clay and earth are among the oldest and most widespread building materials on the planet: 650–700 million people live in houses made of them. The…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-cob.html"><img class="card-thumb" src="../assets/img/cob-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Cob and light clay: a house shaped by hand</div>
+      <div class="sec-mat-desc">Cob is clay, sand and straw shaped by hand without formwork or bricks: freedom of form, the lowest entry threshold, a healthy indoor climate. How…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-construction-waste.html"><img class="card-thumb" src="../assets/img/construction-waste-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Building without a mountain of rubbish</div>
+      <div class="sec-mat-desc">How to cut waste when building and renovating a house: what construction waste is made of, the rule “reduce, reuse, recycle”, solutions at the design…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-design-climate.html"><img class="card-thumb" src="../assets/img/design-climate-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Designing for the climate</div>
+      <div class="sec-mat-desc">How to design a house for your climate: degree days, Russia’s five climates, six levers of passive design, sun, wind, snow and permafrost, the…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-earth-shelter.html"><img class="card-thumb" src="../assets/img/earth-shelter-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Earth-sheltered house: the planet as insulation</div>
+      <div class="sec-mat-desc">An earth-sheltered house is set into a slope or banked with earth, with its south front open to the sun. Why the temperature of the soil at depth is…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-earthbag.html"><img class="card-thumb" src="../assets/img/earthbag-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Earthbag: a house of bags filled with earth</div>
+      <div class="sec-mat-desc">Earthbag is a wall made of the soil dug out for the foundation: bags of local loam, barbed wire, a dome without formwork. Nader Khalili’s superadobe…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-earthship.html"><img class="card-thumb" src="../assets/img/earthship-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Earthship: a house that needs no networks</div>
+      <div class="sec-mat-desc">The Earthship is Michael Reynolds’s self-sufficient house of tyres packed with earth, with bottle partitions, a glass south front, a closed cycle of…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-greenhouse-home.html"><img class="card-thumb" src="../assets/img/greenhouse-home-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Greenhouse house (an attached sunspace): the sun in place of a boiler</div>
+      <div class="sec-mat-desc">A greenhouse house is a glazed sunspace at the south wall or a glass shell over the whole house: by day it catches the sun and warms the rooms, by…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-hempcrete.html"><img class="card-thumb" src="../assets/img/hempcrete-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Hempcrete (hemp and lime): a wall that absorbs carbon</div>
+      <div class="sec-mat-desc">Hempcrete is hemp shiv with lime and water around a timber frame: a rare combination of insulation and thermal mass in one layer, a breathing wall…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-modular-prefab.html"><img class="card-thumb" src="../assets/img/modular-prefab-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Modular and prefab house: the precision of a workshop instead of a building site</div>
+      <div class="sec-mat-desc">The modular and prefab house means assembly in a workshop instead of construction on site: panels or volumetric modules, precision and dryness…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-passive-cooling.html"><img class="card-thumb" src="../assets/img/passive-cooling-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Passive cooling</div>
+      <div class="sec-mat-desc">How to keep a home cool in the heat with almost no electricity: shade on the windows, the roof, night ventilation, through breeze and stack effect…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-passive-design.html"><img class="card-thumb" src="../assets/img/passive-design-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Six principles of passive design</div>
+      <div class="sec-mat-desc">Orientation, envelope, airtightness, heat recovery, thermal mass: architecture without active systems.</div>
+    </a>
+    <a class="sec-mat-card" href="essay-passive-heating.html"><img class="card-thumb" src="../assets/img/passive-heating-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Passive heating</div>
+      <div class="sec-mat-desc">How a house can be warmed by the sun: five tasks of passive heating, how much sun there is in winter in different Russian cities, thermal mass and…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-rammed-earth.html"><img class="card-thumb" src="../assets/img/rammed-earth-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Rammed earth: a striped wall</div>
+      <div class="sec-mat-desc">Rammed earth (pisé) is soil tamped in formwork layer by layer, giving a striped wall without finishing. The physics of thermal mass and humidity…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-reclaimed.html"><img class="card-thumb" src="../assets/img/reclaimed-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Reused materials: the energy is already spent</div>
+      <div class="sec-mat-desc">Reused materials: beams, bricks, windows and doors from dismantled buildings, used again with almost negative embodied energy. How reuse differs from…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-small-house.html"><img class="card-thumb" src="../assets/img/small-house-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">The small house: forty square metres designed like a hundred</div>
+      <div class="sec-mat-desc">A small house is the strongest ecological lever in building: floor area acts on embodied and operational energy at once. Why the unbuilt metre is…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-stone.html"><img class="card-thumb" src="../assets/img/stone-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Natural stone: a wall that will outlive its builders</div>
+      <div class="sec-mat-desc">Natural stone is the most durable of materials: it is not manufactured but quarried, and a stone wall gives a very large thermal mass and stands for…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-straw-bale.html"><img class="card-thumb" src="../assets/img/straw-bale-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Straw bales: waste that keeps you warm</div>
+      <div class="sec-mat-desc">Straw-bale building means pressed bales of straw used like enormous bricks and plastered on both sides: outstanding insulation, noticeably lower…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-tiny-house-wheels.html"><img class="card-thumb" src="../assets/img/tiny-house-wheels-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">A tiny house on wheels: a home without a foundation</div>
+      <div class="sec-mat-desc">A tiny house on wheels is a full home on a trailer, built to road dimensions: freedom from a plot and a mortgage, a minimal footprint, inventive…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-van-boat.html"><img class="card-thumb" src="../assets/img/van-boat-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Van and boat (van life): housing on the move</div>
+      <div class="sec-mat-desc">A van home and life on a boat are housing taken to the limit: water in litres, energy in watt-hours, a solar panel as the only source. Why such a…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-wood-clt.html"><img class="card-thumb" src="../assets/img/wood-clt-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Wood and massive panels (CLT): a material that grows</div>
+      <div class="sec-mat-desc">Wood is the only load-bearing material that grows by itself and absorbs carbon as it grows. The forms, from log house and frame to the…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-yurt.html"><img class="card-thumb" src="../assets/img/yurt-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">The yurt: three thousand years of aerodynamics</div>
+      <div class="sec-mat-desc">The portable dwelling of Central Asian nomads: lattice walls, roof poles, felt and rope, put up in half a day with no foundation. Why a round shape…</div>
+    </a>
+    <a class="sec-mat-card" href="number-embodied.html"><img class="card-thumb" src="../assets/img/embodied-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">One number</div>
+      <div class="sec-mat-name">The embodied energy of a house: a number that changes the order of things</div>
+      <div class="sec-mat-desc">The more efficient a building is, the more its construction matters. The carbon spike of demolition, the process emissions of cement, and the order…</div>
+    </a>
+  </div>
+</section>
+<!-- /ECO:MANAGED:seclist -->
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div>
+        <div class="gf-col-title">Sections</div>
+        <div class="gf-sections">
+          <a href="section-philosophy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Philosophy</span></a>
+          <a href="section-psychology.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Psychology</span></a>
+          <a href="section-lifestyle.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Lifestyle</span></a>
+          <a href="section-technologies.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="gf-sec-name">Technologies</span></a>
+          <a href="section-food.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Food</span></a>
+          <a href="section-architecture.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Architecture</span></a>
+          <a href="section-economy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Economy</span></a>
+          <a href="section-education.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="gf-sec-name">Education</span></a>
+          <a href="section-community.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Community</span></a>
+          <a href="section-travel.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="gf-sec-name">Travel</span></a>
+          <a href="section-health.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Health</span></a>
+          <a href="section-science.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="gf-sec-name">Science</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">Navigation</div>
+        <nav class="gf-nav-links">
+          <a href="index.html" class="gf-nav-link">Home</a>
+          <a href="index.html#texts" class="gf-nav-link">Texts</a>
+          <a href="paths.html" class="gf-nav-link">Reading trails</a>
+          <a href="calc.html" class="gf-nav-link">Calculators</a>
+          <a href="bibliography.html" class="gf-nav-link">Bibliography</a>
+          <a href="thinkers.html" class="gf-nav-link">Index of names</a>
+          <a href="search.html" class="gf-nav-link">Search</a>
+          <a href="method.html" class="gf-nav-link">How these texts are made</a>
+          <a href="about.html" class="gf-nav-link">About</a>
+          <a href="glossary.html" class="gf-nav-link">Glossary</a>
+          <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 EcoConsciousness</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">About</a>
+      <a href="glossary.html">Glossary</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>
