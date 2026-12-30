@@ -369,14 +369,14 @@ function food(){
 }
 
 /* 3. Солнечные панели */
-function MOSof(){return $('s_city').value.split('|')[1].split(',').map(Number)}
 function solar(){
-  var d=parseFloat($('s_city').value),kw=num('s_kw'),yr=d*365*kw,MOS=MOSof(),k=yr/((MOS.reduce(function(a,b){return a+b},0)*kw)||1);
-  var mon=MOS.map(function(m){return m*kw*k}),mx=Math.max.apply(null,mon);
+  var c=$('s_city').value.split('|'),d=parseFloat(c[0]),prof=c[1].split(',').map(Number),kw=num('s_kw'),yr=d*365*kw;
+  var k=yr/prof.reduce(function(a,b){return a+b},0);
+  var mon=prof.map(function(m){return m*k}),r=prof[5]/prof[11],mx=Math.max.apply(null,mon);
   $('sMonths').innerHTML=mon.map(function(m){return '<i style="height:'+(100*m/mx)+'%" title="'+fmt(m)+' kWh"></i>'}).join('');
   $('sYield').textContent=fmt(yr);
   var use=num('s_use')*12,self=Math.min(yr*num('s_self')/100,use),exp=yr-self;
-  $('sShare').textContent='This is '+fmt(100*yr/Math.max(use,1))+'% of the house’s annual consumption; June gives about '+fmt(mon[5]/mon[11])+' times as much as December.';
+  $('sShare').textContent='This is '+fmt(100*yr/Math.max(use,1))+'% of the house’s annual consumption; '+(r<1.5?'June and December give almost the same.':'June gives about '+(r<10?fmt(r,1)+' times':fmt(r)+' times')+' as much as December.');
   var cost=num('s_price')*kw,tar=num('s_tariff'),sell=num('s_sell');
   var save1=self*tar+exp*sell, cum=-cost, pay=null, sum25=0;
   for(var y=1;y<=30;y++){var deg=Math.pow(0.995,y-1);var s=save1*deg;cum+=s;if(y===12)cum-=0.15*cost;if(y<=25)sum25+=s;if(pay===null&&cum>=0)pay=y}
@@ -385,7 +385,7 @@ function solar(){
   var t=[];
   if(!pay||pay>15)t.push('<li>With a cheap grid tariff the installation takes long to pay for itself. It is quickest where electricity is expensive or absent: an off-grid cottage, frequent outages, a diesel generator.</li>');
   if(num('s_self')<50)t.push('<li>Every per cent used at once is worth '+fmt(tar/Math.max(sell,0.1),0)+' times as much as one sold: daytime timers for washing, dishes and the water heater, a heat pump or an electric car raise the share.</li>');
-  t.push('<li>In winter output drops sharply, and the further north, the more so; without the grid, or a battery and a generator, a house cannot live on panels alone.</li>');
+  t.push('<li>'+(r<1.5?'Output here is almost even all year: winters are clear, and in summer monsoon clouds cover the sun.':'In winter output drops several times over, and a snow-covered panel hardly works: without the grid, or a battery and a generator, a house cannot live on panels alone.')+'</li>');
   $('sTips').innerHTML='<b>What to look at</b><ul>'+t.join('')+'</ul>';
 }
 

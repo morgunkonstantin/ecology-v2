@@ -295,9 +295,6 @@ def localize_solar(lang, body):
         swap(r'<input id="s_%s"[^>]*>' % key,
              '<input id="s_%s" type="number" min="%s" max="%s" step="%s" value="%s">' % (
                  key, d[key][1], d[key][2], d[key][3], d[key][0]))
-    swap(r"var MOS=\[[^\]]*\];", "function MOSof(){return $('s_city').value.split('|')[1].split(',').map(Number)}")
-    swap(r"yr=d\*365\*kw,k=yr/\(950\*kw\|\|1\);",
-         "yr=d*365*kw,MOS=MOSof(),k=yr/((MOS.reduce(function(a,b){return a+b},0)*kw)||1);")
     swap(r"co2=yr\*0\.4/1000", "co2=yr*%s/1000" % d["co2"])
     if lang == "en":  # в английском знак валюты стоит перед числом
         body, n = re.subn(r"(fmt\([^()]*\))\+' ₽'", r"'₽'+\1", body)
