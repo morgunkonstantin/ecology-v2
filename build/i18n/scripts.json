@@ -218,8 +218,8 @@
     "What this means"
    ],
    [
-    "'Это '+fmt(100*yr/Math.max(use,1))+'% годового потребления дома; июнь даёт в 10–12 раз больше декабря.'",
-    "'This is '+fmt(100*yr/Math.max(use,1))+'% of the house’s annual consumption; June gives about '+fmt(mon[5]/mon[11])+' times as much as December.'"
+    "'Это '+fmt(100*yr/Math.max(use,1))+'% годового потребления дома; '+(r<1.5?'июнь и декабрь дают почти поровну.':'июнь даёт примерно в '+(r<10?fmt(r,1)+' раза':fmt(r)+' раз')+' больше декабря.')",
+    "'This is '+fmt(100*yr/Math.max(use,1))+'% of the house’s annual consumption; '+(r<1.5?'June and December give almost the same.':'June gives about '+(r<10?fmt(r,1)+' times':fmt(r)+' times')+' as much as December.')"
    ],
    [
     "'Станция стоит'",
@@ -270,8 +270,12 @@
     "Every per cent used at once is worth '+fmt(tar/Math.max(sell,0.1),0)+' times as much as one sold: daytime timers for washing, dishes and the water heater, a heat pump or an electric car raise the share."
    ],
    [
-    "Зимой в средней полосе выработка почти исчезает — без сети или аккумулятора и генератора дом на одних панелях не проживёт.",
-    "In winter output drops sharply, and the further north, the more so; without the grid, or a battery and a generator, a house cannot live on panels alone."
+    "Выработка здесь почти ровная весь год: зимы ясные, а летом солнце закрывают муссонные облака.",
+    "Output here is almost even all year: winters are clear, and in summer monsoon clouds cover the sun."
+   ],
+   [
+    "Зимой выработка падает в разы, а под снегом панель почти не работает: без сети или аккумулятора и генератора дом на одних панелях не проживёт.",
+    "In winter output drops several times over, and a snow-covered panel hardly works: without the grid, or a battery and a generator, a house cannot live on panels alone."
    ],
    [
     "На что смотреть",
@@ -4039,8 +4043,8 @@
     "Šta to znači"
    ],
    [
-    "'Это '+fmt(100*yr/Math.max(use,1))+'% годового потребления дома; июнь даёт в 10–12 раз больше декабря.'",
-    "'To je '+fmt(100*yr/Math.max(use,1))+'% godišnje potrošnje kuće; jun daje oko '+fmt(mon[5]/mon[11],1)+' puta više od decembra.'"
+    "'Это '+fmt(100*yr/Math.max(use,1))+'% годового потребления дома; '+(r<1.5?'июнь и декабрь дают почти поровну.':'июнь даёт примерно в '+(r<10?fmt(r,1)+' раза':fmt(r)+' раз')+' больше декабря.')",
+    "'To je '+fmt(100*yr/Math.max(use,1))+'% godišnje potrošnje kuće; '+(r<1.5?'jun i decembar daju skoro isto.':'jun daje oko '+(r<10?fmt(r,1)+' puta':fmt(r)+' puta')+' više od decembra.')"
    ],
    [
     "'Станция стоит'",
@@ -4091,8 +4095,12 @@
     "Svaki procenat potrošen odmah vredi '+fmt(tar/Math.max(sell,0.1),0)+' puta više od prodatog: tajmeri za pranje veša, sudova i bojler danju, toplotna pumpa i električni automobil povećavaju taj deo."
    ],
    [
-    "Зимой в средней полосе выработка почти исчезает — без сети или аккумулятора и генератора дом на одних панелях не проживёт.",
-    "Zimi proizvodnja pada na oko trećinu letnje: bez mreže, ili baterije i agregata, kuća ne može da živi samo od panela."
+    "Выработка здесь почти ровная весь год: зимы ясные, а летом солнце закрывают муссонные облака.",
+    "Proizvodnja je ovde skoro ravnomerna tokom cele godine: zime su vedre, a leti sunce zaklanjaju monsunski oblaci."
+   ],
+   [
+    "Зимой выработка падает в разы, а под снегом панель почти не работает: без сети или аккумулятора и генератора дом на одних панелях не проживёт.",
+    "Zimi proizvodnja višestruko pada, a panel pod snegom gotovo ne radi: bez mreže, ili baterije i agregata, kuća ne može da živi samo od panela."
    ],
    [
     "На что смотреть",
