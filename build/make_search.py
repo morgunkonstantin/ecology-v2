@@ -90,7 +90,7 @@ def translated(lang, ui, stop):
         docs.append({
             "u": page,
             "t": tr[META[page]["title"]],
-            "r": next((v for k, v in ui["kinds"].items() if page.startswith(k)), ui["about"]),
+            "r": ui["section_kind"] if page.startswith("section-") else next((v for k, v in ui["kinds"].items() if page.startswith(k)), ui["about"]),
             "s": group.get(page, ""),
             "d": tr[META[page]["description"]],
             "w": " ".join(dict.fromkeys(words)),

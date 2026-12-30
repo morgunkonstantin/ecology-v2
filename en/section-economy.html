@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../section-economy.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Economy — EcoConsciousness</title>
+  <meta name="description" content="An economy within the limits of the planet. Kate Raworth’s Doughnut Economics, degrowth, the commons, ecosystem services.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/section-economy.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/section-economy.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/section-economy.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-economy.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/section-economy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Economy">
+  <meta property="og:description" content="An economy within the limits of the planet. Kate Raworth’s Doughnut Economics, degrowth, the commons, ecosystem services.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/section-economy.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/economy-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Two people talk in a meadow in front of a globe set in rings and wrapped in a web of links.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.article-body p.light{color:rgba(211,230,208,.72);}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid{grid-template-columns:1fr;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} }
+</style>
+<style>
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase; color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300; margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none; color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase; color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3; color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+<style>
+/* ECO:MANAGED — блок материалов раздела */
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300;
+  margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none;
+  color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3;
+  color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=262e5454">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Economy","headline":"Economy","description":"An economy within the limits of the planet. Kate Raworth’s Doughnut Economics, degrowth, the commons, ecosystem services.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/section-economy.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/economy-og.jpg","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Economy","item":"https://morgunkonstantin.github.io/ecology-v2/en/section-economy.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          Sections
+          <svg class="g-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="g-dropdown">
+          <a href="section-philosophy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Philosophy</span><span class="g-dd-num">01</span></a>
+          <a href="section-psychology.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-dd-name">Psychology</span><span class="g-dd-num">02</span></a>
+          <a href="section-lifestyle.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="g-dd-name">Lifestyle</span><span class="g-dd-num">03</span></a>
+          <a href="section-technologies.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-dd-name">Technologies</span><span class="g-dd-num">04</span></a>
+          <a href="section-food.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-dd-name">Food</span><span class="g-dd-num">05</span></a>
+          <a href="section-architecture.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-dd-name">Architecture</span><span class="g-dd-num">06</span></a>
+          <a href="section-economy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Economy</span><span class="g-dd-num">07</span></a>
+          <a href="section-education.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-dd-name">Education</span><span class="g-dd-num">08</span></a>
+          <a href="section-community.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Community</span><span class="g-dd-num">09</span></a>
+          <a href="section-travel.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-dd-name">Travel</span><span class="g-dd-num">10</span></a>
+          <a href="section-health.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Health</span><span class="g-dd-num">11</span></a>
+          <a href="section-science.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-dd-name">Science</span><span class="g-dd-num">12</span></a>
+        </div>
+      </li>
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="search.html">Search</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../section-economy.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="section-economy.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/section-economy.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section">
+    <div class="g-ov-label">Sections</div>
+    <div class="g-ov-grid">
+      <a href="section-philosophy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Philosophy</span></a>
+      <a href="section-psychology.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-ov-name">Psychology</span></a>
+      <a href="section-lifestyle.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/></svg></span><span class="g-ov-name">Lifestyle</span></a>
+      <a href="section-technologies.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-ov-name">Technologies</span></a>
+      <a href="section-food.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-ov-name">Food</span></a>
+      <a href="section-architecture.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-ov-name">Architecture</span></a>
+      <a href="section-economy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Economy</span></a>
+      <a href="section-education.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-ov-name">Education</span></a>
+      <a href="section-community.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Community</span></a>
+      <a href="section-travel.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-ov-name">Travel</span></a>
+      <a href="section-health.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Health</span></a>
+      <a href="section-science.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-ov-name">Science</span></a>
+    </div>
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">Navigation</div>
+    <div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="revisions.html" class="g-ov-simple-link">What did not hold up</a>
+    <a href="search.html" class="g-ov-simple-link">Search</a>
+    <a href="paths.html" class="g-ov-simple-link">Reading trails</a>
+    <a href="thinkers.html" class="g-ov-simple-link">Index of names</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+    </div>
+  </div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">Economy</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:22%;">
+  <img src="../assets/img/economy-hero-2000.webp"
+       srcset="../assets/img/economy-hero-1200.webp 1200w, ../assets/img/economy-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="Two people talk in a meadow in front of a globe set in rings and wrapped in a web of links.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Section · Economy</div>
+    <h1>An economy<br><em>within the limits of the planet</em></h1>
+    <p class="hero-lead">The modern economy is built on the assumption that growth must be endless. The planet does not confirm this. This section is about models that work differently, and about why a conversation on climate is impossible without a conversation on economics.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">Key concepts</div><div class="meta-value">Doughnut Economics · <a class="term" href="glossary.html#degrowth">Degrowth</a> · <a class="term" href="glossary.html#commons">Commons</a> · Ecosystem services · The circular economy</div></div>
+    <div><div class="meta-label">Key thinkers</div><div class="meta-value">Kate Raworth · Serge Latouche · Elinor Ostrom · Tim Jackson · Herman Daly</div></div>
+    <div><div class="meta-label">Series</div><div class="meta-value">Model · Case · Figure</div></div>
+  </div>
+</section>
+<div class="toc-bar">
+  <a href="#question" class="active">The main question</a> <a href="#doughnut">The doughnut</a> <a href="#commons">The commons</a> <a href="#honest">An honest look</a> <a href="#rubrics">Series</a>
+</div>
+
+<section class="content-section" id="question">
+  <div class="section-label"><span class="section-label-num">01</span><span class="section-label-line"></span><span class="section-label-tag">The main question</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Economics has forgotten<br><em>which world it works in</em></h2>
+      <p>GDP grows: an accident on an oil platform raises it, a mother’s care for her child does not. External costs are not included: a coal power station does not pay for the damage to health. The future is discounted: a catastrophe in 2100 is worth almost nothing in the calculations.</p>
+      <div class="pull-quote"><p>“We have built an economy in which nature has no price. That is why its destruction does not appear in any balance sheet”</p><cite>A paraphrase of Tim Jackson, “Prosperity without Growth”</cite></div>
+    </div>
+    <div class="reveal d1">
+      <div class="practices-grid">
+        <div class="practice-card"><div class="practice-num">~×48</div><div class="practice-name">economic growth <em>since 1820</em></div><div class="practice-desc">By 1998: population grew 5.6 times and income per person 8.5 times. Meanwhile monitored populations of wild vertebrates have shrunk by 73% on average since 1970.</div></div>
+        <div class="practice-card"><div class="practice-num">2.8</div><div class="practice-name">planets <em>needed</em></div><div class="practice-desc">If the whole world lived like the average EU resident. If like the USA, 5 planets. We have one.</div></div>
+        <div class="practice-card"><div class="practice-num">26%</div><div class="practice-name">of emissions come <em>from food</em></div><div class="practice-desc">The food system does not include the loss of soil, water and biodiversity in the price of the product.</div></div>
+        <div class="practice-card"><div class="practice-num">$0</div><div class="practice-name">the price of clean <em>air</em></div><div class="practice-desc">Ecosystem services are worth $33 trillion a year according to Costanza. In national accounts they are worth zero.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="doughnut">
+  <div class="section-label"><span class="section-label-num">02</span><span class="section-label-line"></span><span class="section-label-tag">Doughnut economics</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Twelve foundations,<br>nine boundaries,<br><em>one ring</em></h2>
+      <p>Kate Raworth in 2012: the inner circle is the social foundation (food, water, health, education), below which life is unjust. The outer one is the ecological ceiling (climate, biodiversity, water), above which life is unstable. The goal is to live in the ring between them.</p>
+      <p>Amsterdam, Copenhagen and Portland have taken up the model as a real municipal strategy. The first question for any decision: how does it affect both circles?</p>
+    </div>
+    <div class="reveal d1">
+      <div class="featured-strip"><a class="block-bg" href="essay-doughnut.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/doughnut-hero-1200.webp" srcset="../assets/img/doughnut-hero-1200.webp 1200w, ../assets/img/doughnut-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+        <div>
+          <div class="featured-label">Essay in the series “Model” · 13 min</div>
+          <h3>GDP measures speed. We need an instrument that measures direction</h3>
+          <p>Degrowth, the Doughnut, Amsterdam as a laboratory. What an economy within the limits of the planet means in practice.</p>
+        </div>
+        <a href="essay-doughnut.html" class="featured-btn">Read →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="commons">
+  <div class="section-label"><span class="section-label-num">03</span><span class="section-label-line"></span><span class="section-label-tag">The commons as a form of governance</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Not the state,<br>not the market:<br><em>the commons</em></h2>
+      <p>Elinor Ostrom, Nobel Prize 2009: thousands of communities manage shared resources sustainably, for centuries, without the state and without privatisation. Swiss pastures, Japanese fisheries, Spanish irrigation systems. Eight principles of lasting commons.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="practices-grid">
+        <div class="practice-card"><div class="practice-num">01</div><div class="practice-name">Clear <em>boundaries</em></div><div class="practice-desc">It is clear who the users are and what the resource includes.</div></div>
+        <div class="practice-card"><div class="practice-num">02</div><div class="practice-name">Collective <em>choice</em></div><div class="practice-desc">Those affected by the rules take part in making them.</div></div>
+        <div class="practice-card"><div class="practice-num">03</div><div class="practice-name">Monitoring</div><div class="practice-desc">The users themselves keep watch over the use of the resource.</div></div>
+        <div class="practice-card"><div class="practice-num">04</div><div class="practice-name">The right <em>to self-organise</em></div><div class="practice-desc">External authorities recognise the community’s right to govern itself.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt" id="honest">
+  <div class="section-label"><span class="section-label-num">04</span><span class="section-label-line"></span><span class="section-label-tag">An honest look</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>What is wrong<br><em>with the “green economy”</em></h2>
+      <p>“Green growth” often turns out to be marketing: many “green” promises have no clear plan. Degrowth without rethinking social protection leads to recession and unemployment. Climate injustice: the rich have accumulated emissions and tell the poor “do not repeat this”. The “personal carbon footprint” was made popular by the advertising of the oil company BP, which launched a footprint calculator in 2004.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="practices-grid">
+        <div class="practice-card"><div class="practice-num">Works</div><div class="practice-name">Support <em>local people</em></div><div class="practice-desc">Every purchase from a local seller is a vote for a different structure of the economy. The money stays in the neighbourhood.</div></div>
+        <div class="practice-card"><div class="practice-num">Works</div><div class="practice-name">Political <em>participation</em></div><div class="practice-desc">Lobbying for cycling infrastructure or municipal energy: the biggest shifts happen at the level of regulation.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="rubrics">
+  <div class="section-label"><span class="section-label-num">05</span><span class="section-label-line"></span><span class="section-label-tag">Series of the section</span></div>
+  <h2 class="reveal">Formats <em>of the pieces</em></h2>
+  <div class="rubrics-grid reveal d1">
+    <div class="rubric-card"><div class="rubric-icon">◐</div><div class="rubric-name">Model</div><div class="rubric-desc">A close look at one economic model: history, foundations, limits, cases.</div><div class="rubric-example">→ “Raworth’s Doughnut ten years on: what works”</div></div>
+    <div class="rubric-card dark-card"><div class="rubric-icon">⌖</div><div class="rubric-name">Case</div><div class="rubric-desc">A particular story of a city, a cooperative or a company. With details and mistakes.</div><div class="rubric-example">→ “The Mondragon cooperative: 65 years in an experiment”</div></div>
+    <div class="rubric-card"><div class="rubric-icon">№</div><div class="rubric-name">Figure</div><div class="rubric-desc">One important figure examined in detail.</div><div class="rubric-example">→ “71%: what ‘100 corporations are responsible for emissions’ means”</div></div>
+  </div>
+</section>
+
+<section class="content-section" id="new">
+  <div class="section-label"><span class="section-label-num">06</span><span class="section-label-line"></span><span class="section-label-tag">New in this section</span></div>
+  <h2>What to read <em>next</em></h2>
+    <div class="featured-strip"><a class="block-bg" href="essay-emissions-map.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/emissions-map-hero-1200.webp" srcset="../assets/img/emissions-map-hero-1200.webp 1200w, ../assets/img/emissions-map-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Essay in the series “Model” · 8 min · with an infographic</div>
+        <h3>The map of emissions: where the carbon actually is</h3>
+        <p>Carbon is born in large systems: energy, industry, transport, buildings, food; waste is only ~3%. A clear map of emissions and the end of the false choice between “personal” and “systemic”.</p>
+      </div>
+      <a href="essay-emissions-map.html" class="featured-btn">Read →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-network-states.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/network-states-hero-1200.webp" srcset="../assets/img/network-states-hero-1200.webp 1200w, ../assets/img/network-states-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">From the section “Community” · 25 min</div>
+        <h3>Network states: uniting people by something other than fear</h3>
+        <p>Trust as an economic force, mutual aid funds and mutual insurance, competition between countries for the mobile and the rich, and why cooperatives and common funds may matter more than private islands with their own laws.</p>
+      </div>
+      <a href="essay-network-states.html" class="featured-btn">Read →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-esg.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/esg-hero-1200.webp" srcset="../assets/img/esg-hero-1200.webp 1200w, ../assets/img/esg-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">New · long essay · 25 min · 9 infographics</div>
+        <h3>ESG and sustainable development: an instrument or a signboard?</h3>
+        <p>What ESG is and how it differs from sustainable development. All 17 UN Sustainable Development Goals with key figures, why the world is behind schedule for 2030, why ratings disagree, and seven questions for any ESG report.</p>
+      </div>
+      <a href="essay-esg.html" class="featured-btn">Read →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-carbon-offsets.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/carbon-offsets-hero-1200.webp" srcset="../assets/img/carbon-offsets-hero-1200.webp 1200w, ../assets/img/carbon-offsets-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">New · essay · 15 min · 5 infographics</div>
+        <h3>How to tell an honest carbon offset from selling air</h3>
+        <p>Carbon credits promise to “erase” emissions. Five traps of offsets, what independent checks have shown, why tree planting works poorly as “compensation”, and a checklist of ten questions for any credit.</p>
+      </div>
+      <a href="essay-carbon-offsets.html" class="featured-btn">Read →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-carbon-budget.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/carbon-budget-hero-1200.webp" srcset="../assets/img/carbon-budget-hero-1200.webp 1200w, ../assets/img/carbon-budget-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">From the section “Lifestyle” · 14 min</div>
+        <h3>One and a half tonnes: the carbon budget of one person</h3>
+        <p>The world’s carbon budget, a fair share per person, why the personal footprint of Russians is lower than territorial emissions, and why the goal cannot be reached without common decisions.</p>
+      </div>
+      <a href="essay-carbon-budget.html" class="featured-btn">Read →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-sociology-basics.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/sociology-basics-hero-1200.webp" srcset="../assets/img/sociology-basics-hero-1200.webp 1200w, ../assets/img/sociology-basics-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">From the section “Community” · 35 min</div>
+        <h3>Foundations of sociology: from Comte to Giddens</h3>
+        <p>Marx’s base and superstructure, Weber’s Protestant ethic, elite theory and the culture industry: the economy through the eyes of sociology.</p>
+      </div>
+      <a href="essay-sociology-basics.html" class="featured-btn">Read →</a>
+    </div>
+</section>
+
+<div class="g-next-section"><a class="block-bg" href="section-education.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/education-hero-1200.webp" srcset="../assets/img/education-hero-1200.webp 1200w, ../assets/img/education-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a><div><div class="g-next-label">Next section</div><a href="section-education.html" class="g-next-link"><span class="g-next-name">Education</span><span class="g-next-arrow">→</span></a></div><span class="g-next-num">08</span></div>
+
+<!-- ECO:MANAGED:seclist -->
+<section class="sec-mat">
+  <div class="sec-mat-label">In this section</div>
+  <h2>Read <em>on the subject</em></h2>
+  <div class="sec-mat-grid">
+    <a class="sec-mat-card" href="essay-carbon-markets.html"><img class="card-thumb" src="../assets/img/carbon-markets-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Carbon markets: why a mechanism that should have worked mostly did not</div>
+      <div class="sec-mat-desc">Pigou, Coase and the four conditions under which sulphur trading worked. Why carbon meets none of them fully, and what to do instead.</div>
+    </a>
+    <a class="sec-mat-card" href="essay-carbon-offsets.html"><img class="card-thumb" src="../assets/img/carbon-offsets-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">How to tell an honest carbon offset from selling air</div>
+      <div class="sec-mat-desc">How carbon credits work, five traps (additionality, baseline, permanence, leakage, double counting), what independent checks have shown, why tree…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-critical-minerals.html"><img class="card-thumb" src="../assets/img/critical-minerals-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Lithium, cobalt and the price of a clean transition</div>
+      <div class="sec-mat-desc">Artisanal mining in Congo, water in the Atacama, nickel smelted with coal, and the comparison of scale that makes two opposing claims true at the…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-doughnut.html"><img class="card-thumb" src="../assets/img/doughnut-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">GDP measures speed. We need an instrument that measures direction</div>
+      <div class="sec-mat-desc">Kate Raworth’s doughnut economics: two rings instead of an arrow of growth, planetary boundaries, the dispute about decoupling and Amsterdam as the…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-emissions-map.html"><img class="card-thumb" src="../assets/img/emissions-map-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">The map of emissions: where the carbon actually is</div>
+      <div class="sec-mat-desc">Where emissions actually come from: a map by sector (Our World in Data). More than two thirds is energy (industry, transport, buildings), about a…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-esg.html"><img class="card-thumb" src="../assets/img/esg-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">ESG and sustainable development: an instrument or a signboard?</div>
+      <div class="sec-mat-desc">What ESG is and how it relates to sustainable development: all 17 UN Sustainable Development Goals with key figures, why the world is behind on most…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-greenwashing.html"><img class="card-thumb" src="../assets/img/greenwashing-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Greenwashing: not a deception but an industry</div>
+      <div class="sec-mat-desc">Six working devices, the economics of asymmetric information, and why consumer vigilance does not work. Plus why cynicism is another way to fail.</div>
+    </a>
+    <a class="sec-mat-card" href="essay-imperial-ecology.html"><img class="card-thumb" src="../assets/img/imperial-ecology-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Where the dirt went. Ecological imperialism and the arithmetic of clean air</div>
+      <div class="sec-mat-desc">The Summers memo of 1991, two columns of emissions accounting, China’s National Sword and the carbon border mechanism. And the argument “you were…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-right-to-repair.html"><img class="card-thumb" src="../assets/img/right-to-repair-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">The right to repair: a dispute about who owns a thing after it is bought</div>
+      <div class="sec-mat-desc">The Phoebus cartel, parts pairing, the French repairability index, and why “repair, don’t throw away” is a good slogan and a poor rule.</div>
+    </a>
+    <a class="sec-mat-card" href="lab-degrowth-ecomodern.html"><img class="card-thumb" src="../assets/img/degrowth-ecomodern-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratory No. 12</div>
+      <div class="sec-mat-name">A dispute about decoupling in which both sides are half right</div>
+      <div class="sec-mat-desc">Degrowth against ecomodernism, placed in a room where a person sits with a twenty-year plan. What remains when you look for solutions that hold…</div>
+    </a>
+    <a class="sec-mat-card" href="lab-morton-raworth.html"><img class="card-thumb" src="../assets/img/morton-raworth-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratory No. 10</div>
+      <div class="sec-mat-name">The ring that is not there: Morton versus Raworth</div>
+      <div class="sec-mat-desc">A dispute over whether a hyperobject can be drawn as a diagram. Raworth admits that precision has been traded for the possibility of a decision…</div>
+    </a>
+    <a class="sec-mat-card" href="lab-raworth-chinovnik.html"><img class="card-thumb" src="../assets/img/raworth-chinovnik-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratory No. 06</div>
+      <div class="sec-mat-name">Raworth against the language of economics: Laboratory No. 06</div>
+      <div class="sec-mat-desc">Kate Raworth and the Russian language of economics. An imagined dialogue about GDP, growth and planetary boundaries, at the level of a press conference.</div>
+    </a>
+    <a class="sec-mat-card" href="map-growth.html"><img class="card-thumb" src="../assets/img/growth-map-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Interactive map</div>
+      <div class="sec-mat-name">The growth dispute</div>
+      <div class="sec-mat-desc">An interactive map of the growth dispute: 39 economists and thinkers from Adam Smith and Malthus to Raworth, Hickel and Smil, their key theses on…</div>
+    </a>
+  </div>
+</section>
+<!-- /ECO:MANAGED:seclist -->
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div>
+        <div class="gf-col-title">Sections</div>
+        <div class="gf-sections">
+          <a href="section-philosophy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Philosophy</span></a>
+          <a href="section-psychology.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Psychology</span></a>
+          <a href="section-lifestyle.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Lifestyle</span></a>
+          <a href="section-technologies.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="gf-sec-name">Technologies</span></a>
+          <a href="section-food.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Food</span></a>
+          <a href="section-architecture.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Architecture</span></a>
+          <a href="section-economy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Economy</span></a>
+          <a href="section-education.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="gf-sec-name">Education</span></a>
+          <a href="section-community.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Community</span></a>
+          <a href="section-travel.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="gf-sec-name">Travel</span></a>
+          <a href="section-health.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Health</span></a>
+          <a href="section-science.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="gf-sec-name">Science</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">Navigation</div>
+        <nav class="gf-nav-links">
+          <a href="index.html" class="gf-nav-link">Home</a>
+          <a href="index.html#texts" class="gf-nav-link">Texts</a>
+          <a href="paths.html" class="gf-nav-link">Reading trails</a>
+          <a href="calc.html" class="gf-nav-link">Calculators</a>
+          <a href="bibliography.html" class="gf-nav-link">Bibliography</a>
+          <a href="thinkers.html" class="gf-nav-link">Index of names</a>
+          <a href="search.html" class="gf-nav-link">Search</a>
+          <a href="method.html" class="gf-nav-link">How these texts are made</a>
+          <a href="about.html" class="gf-nav-link">About</a>
+          <a href="glossary.html" class="gf-nav-link">Glossary</a>
+          <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 EcoConsciousness</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">About</a>
+      <a href="glossary.html">Glossary</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

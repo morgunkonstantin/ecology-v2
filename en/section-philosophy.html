@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../section-philosophy.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philosophy — EcoConsciousness</title>
+  <meta name="description" content="The ecological crisis as a crisis of perception. Heidegger, Timothy Morton, aletheia and hyperobjects.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/section-philosophy.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/section-philosophy.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/section-philosophy.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-philosophy.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/section-philosophy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Philosophy">
+  <meta property="og:description" content="The ecological crisis as a crisis of perception. Heidegger, Timothy Morton, aletheia and hyperobjects.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/section-philosophy.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/philosophy-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Young people sit in a meadow under a tree discussing drawings in their books: a head with a brain beside a heart, an hourglass and a sprout, a cloud of thought.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --ink: #1c2b1e; --ink-light: #3d5240; --moss: #4a7c59; --fern: #6ea87e; --sage: #a8c5a0; --mist: #d4e6d0; --cream: #f3ede3; --warm: #ece5d6; --paper: #faf6ef; --gold: #b8924a; --amber: #d4a852; --clay: #c4956a; --rust: #7a4f2e; }
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); font-family: 'Jost', sans-serif; font-weight: 300; overflow-x: hidden; }
+.breadcrumb a { color: var(--moss); text-decoration: none; }
+.hero { padding: 10rem 4rem 5rem; display: grid; grid-template-columns: 1fr 380px; gap: 4rem; align-items: end; border-bottom: 1px solid rgba(74,124,89,0.15); position: relative; overflow: hidden; }
+.hero::before { content: '01'; position: absolute; right: 3rem; top: 5rem; font-family: 'Cormorant Garamond', serif; font-size: clamp(8rem, 18vw, 16rem); font-weight: 300; color: rgba(74,124,89,0.06); line-height: 1; pointer-events: none; user-select: none; }
+.hero-tag { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); margin-bottom: 1.5rem; }
+.hero-tag::before { content: ''; display: block; width: 24px; height: 1px; background: var(--fern); }
+h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 6vw, 5rem); font-weight: 300; line-height: 1.05; color: var(--ink); margin-bottom: 1.8rem; }
+h1 em { font-style: italic; color: var(--moss); display: block; }
+.hero-lead { font-size: 1rem; line-height: 1.85; color: var(--ink-light); max-width: 580px; }
+.hero-meta { display: flex; flex-direction: column; gap: 1.5rem; padding-left: 2rem; border-left: 1px solid rgba(74,124,89,0.2); }
+.meta-label { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.4rem; }
+.meta-value { font-size: 0.9rem; color: var(--ink-light); line-height: 1.6; }
+.toc-bar { background: var(--ink); padding: 0 4rem; display: flex; align-items: stretch; overflow-x: auto; }
+.toc-bar a { color: rgba(211,230,208,0.6); text-decoration: none; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; padding: 1rem 1.5rem; border-right: 1px solid rgba(255,255,255,0.06); white-space: nowrap; transition: color 0.2s, background 0.2s; }
+.toc-bar a:hover { color: var(--mist); background: rgba(255,255,255,0.04); }
+.toc-bar a.active { color: var(--fern); }
+.content-section { padding: 5rem 4rem; border-bottom: 1px solid rgba(74,124,89,0.1); }
+.content-section.alt { background: var(--cream); }
+.content-section.dark { background: var(--ink); }
+.section-label { display: flex; align-items: center; gap: 1rem; margin-bottom: 3rem; }
+.section-label-num { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); }
+.section-label-line { flex: 1; height: 1px; background: rgba(74,124,89,0.15); }
+.section-label-tag { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); }
+h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 300; color: var(--ink); line-height: 1.15; margin-bottom: 1.5rem; }
+h2 em { font-style: italic; color: var(--moss); }
+h2.light { color: var(--cream); }
+h2.light em { color: var(--fern); }
+.article-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+.article-layout.wide { grid-template-columns: 3fr 2fr; }
+.article-body p { font-size: 0.95rem; line-height: 1.9; color: var(--ink-light); margin-bottom: 1.1rem; }
+.article-body p.light { color: rgba(211,230,208,0.72); }
+.article-body p:last-child { margin-bottom: 0; }
+.pull-quote { border-left: 3px solid var(--moss); padding: 1.2rem 1.5rem; margin: 2rem 0; background: rgba(74,124,89,0.05); }
+.pull-quote p { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-style: italic; font-weight: 400; color: var(--ink); line-height: 1.5; margin: 0 !important; }
+.pull-quote.light { background: rgba(255,255,255,0.06); border-color: var(--fern); }
+.pull-quote.light p { color: var(--cream); }
+.pull-quote cite { display: block; margin-top: 0.6rem !important; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage); font-style: normal; font-family: 'Jost', sans-serif !important; }
+.thinker { padding: 2rem 2rem 2rem 2.5rem; border-left: 2px solid var(--fern); margin: 1.5rem 0; background: rgba(168,197,160,0.05); position: relative; }
+.content-section.alt .thinker { background: rgba(255,255,255,0.5); }
+.thinker-name { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--ink); margin-bottom: 0.2rem; }
+.thinker-meta { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--moss); margin-bottom: 1rem; }
+.thinker-key { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; color: var(--moss); margin-bottom: 0.8rem; line-height: 1.4; }
+.thinker p { font-size: 0.88rem; line-height: 1.85; color: var(--ink-light); margin-bottom: 0.7rem; }
+.thinker p:last-child { margin-bottom: 0; }
+.timeline { display: flex; flex-direction: column; gap: 0; border-left: 1px solid rgba(74,124,89,0.2); padding-left: 0; margin-top: 2rem; }
+.timeline-item { display: grid; grid-template-columns: 110px 1fr; gap: 1.5rem; padding: 1.2rem 0 1.2rem 2rem; position: relative; border-bottom: 1px solid rgba(74,124,89,0.08); transition: padding-left 0.25s; }
+.timeline-item:hover { padding-left: 2.4rem; background: rgba(168,197,160,0.04); }
+.timeline-item::before { content: ''; position: absolute; left: -5px; top: 1.7rem; width: 9px; height: 9px; border-radius: 50%; background: var(--paper); border: 1px solid var(--moss); }
+.timeline-era { font-family: 'Cormorant Garamond', serif; font-size: 0.95rem; font-style: italic; color: var(--clay); padding-top: 0.1rem; }
+.timeline-name { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; color: var(--ink); margin-bottom: 0.3rem; }
+.timeline-idea { font-size: 0.83rem; line-height: 1.7; color: var(--ink-light); }
+.sources-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; background: rgba(74,124,89,0.12); margin-top: 2rem; }
+.source-item { background: var(--paper); padding: 1.6rem 1.4rem; transition: background 0.25s; }
+.content-section.alt .source-item { background: var(--cream); }
+.source-item:hover { background: var(--warm); }
+.source-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-style: italic; color: var(--moss); margin-bottom: 0.5rem; }
+.source-desc { font-size: 0.8rem; line-height: 1.7; color: var(--ink-light); }
+.hyperobject-stat { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: rgba(255,255,255,0.08); margin: 2rem 0; }
+.hyper-cell { background: rgba(255,255,255,0.03); padding: 2rem 1.6rem; }
+.hyper-num { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 300; color: var(--fern); line-height: 1; margin-bottom: 0.6rem; }
+.hyper-label { font-size: 0.83rem; line-height: 1.65; color: rgba(211,230,208,0.7); }
+.reason-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(74,124,89,0.12); margin-top: 2rem; }
+.reason-card { background: var(--paper); padding: 1.8rem 1.5rem; }
+.content-section.alt .reason-card { background: var(--cream); }
+.reason-num { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 300; color: rgba(74,124,89,0.25); line-height: 1; margin-bottom: 0.7rem; }
+.reason-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--ink); margin-bottom: 0.5rem; }
+.reason-desc { font-size: 0.83rem; line-height: 1.75; color: var(--ink-light); }
+.rubrics-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(74,124,89,0.12); margin-top: 3rem; }
+.rubric-card { background: var(--paper); padding: 2rem 1.6rem; transition: background 0.25s; }
+.rubric-card:hover { background: var(--warm); }
+.rubric-icon { font-size: 1.4rem; margin-bottom: 1rem; }
+.rubric-name { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--ink); margin-bottom: 0.6rem; }
+.rubric-desc { font-size: 0.82rem; line-height: 1.75; color: var(--ink-light); }
+.rubric-example { margin-top: 1rem; font-size: 0.78rem; font-style: italic; color: var(--moss); line-height: 1.6; }
+.rubric-card.dark-card { background: var(--ink); }
+.rubric-card.dark-card .rubric-name { color: var(--cream); }
+.rubric-card.dark-card .rubric-desc { color: rgba(211,230,208,0.65); }
+.rubric-card.dark-card .rubric-example { color: var(--fern); }
+.featured-strip { background: var(--ink); padding: 3rem 3.5rem; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; margin-top: 3rem; }
+.featured-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); margin-bottom: 1rem; }
+.featured-strip h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; font-style: italic; color: var(--cream); margin-bottom: 0.8rem; line-height: 1.2; }
+.featured-strip p { font-size: 0.87rem; line-height: 1.8; color: rgba(211,230,208,0.68); }
+.featured-btn { background: transparent; color: var(--fern); border: 1px solid rgba(110,168,126,0.4); padding: 0.8rem 1.6rem; text-decoration: none; font-family: 'Jost', sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; display: inline-block; transition: background 0.25s, color 0.25s; }
+.featured-btn:hover { background: var(--fern); color: var(--ink); }
+.source-note { border: 1px solid rgba(74,124,89,0.2); padding: 1.6rem 2rem; margin: 2.5rem 0; background: rgba(168,197,160,0.06); }
+.source-note-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); margin-bottom: 0.6rem; }
+.source-note p { font-size: 0.85rem; line-height: 1.75; color: var(--ink-light); margin: 0; }
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.65s ease, transform 0.65s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+.d1 { transition-delay: 0.1s; }
+.d2 { transition-delay: 0.2s; }
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero{position:relative;overflow:hidden;}
+@media(max-width:800px){.hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;}}
+</style>
+<style>
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase; color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300; margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none; color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase; color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3; color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+<style>
+/* ECO:MANAGED — блок материалов раздела */
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300;
+  margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none;
+  color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3;
+  color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=262e5454">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Philosophy","headline":"Philosophy","description":"The ecological crisis as a crisis of perception. Heidegger, Timothy Morton, aletheia and hyperobjects.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/section-philosophy.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/philosophy-og.jpg","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Philosophy","item":"https://morgunkonstantin.github.io/ecology-v2/en/section-philosophy.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          Sections
+          <svg class="g-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="g-dropdown">
+          <a href="section-philosophy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Philosophy</span><span class="g-dd-num">01</span></a>
+          <a href="section-psychology.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-dd-name">Psychology</span><span class="g-dd-num">02</span></a>
+          <a href="section-lifestyle.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="g-dd-name">Lifestyle</span><span class="g-dd-num">03</span></a>
+          <a href="section-technologies.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-dd-name">Technologies</span><span class="g-dd-num">04</span></a>
+          <a href="section-food.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-dd-name">Food</span><span class="g-dd-num">05</span></a>
+          <a href="section-architecture.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-dd-name">Architecture</span><span class="g-dd-num">06</span></a>
+          <a href="section-economy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Economy</span><span class="g-dd-num">07</span></a>
+          <a href="section-education.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-dd-name">Education</span><span class="g-dd-num">08</span></a>
+          <a href="section-community.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Community</span><span class="g-dd-num">09</span></a>
+          <a href="section-travel.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-dd-name">Travel</span><span class="g-dd-num">10</span></a>
+          <a href="section-health.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Health</span><span class="g-dd-num">11</span></a>
+          <a href="section-science.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-dd-name">Science</span><span class="g-dd-num">12</span></a>
+        </div>
+      </li>
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="search.html">Search</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../section-philosophy.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="section-philosophy.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/section-philosophy.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section">
+    <div class="g-ov-label">Sections</div>
+    <div class="g-ov-grid">
+      <a href="section-philosophy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Philosophy</span></a>
+      <a href="section-psychology.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-ov-name">Psychology</span></a>
+      <a href="section-lifestyle.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/></svg></span><span class="g-ov-name">Lifestyle</span></a>
+      <a href="section-technologies.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-ov-name">Technologies</span></a>
+      <a href="section-food.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-ov-name">Food</span></a>
+      <a href="section-architecture.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-ov-name">Architecture</span></a>
+      <a href="section-economy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Economy</span></a>
+      <a href="section-education.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-ov-name">Education</span></a>
+      <a href="section-community.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Community</span></a>
+      <a href="section-travel.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-ov-name">Travel</span></a>
+      <a href="section-health.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Health</span></a>
+      <a href="section-science.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-ov-name">Science</span></a>
+    </div>
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">Navigation</div>
+    <div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="revisions.html" class="g-ov-simple-link">What did not hold up</a>
+    <a href="search.html" class="g-ov-simple-link">Search</a>
+    <a href="paths.html" class="g-ov-simple-link">Reading trails</a>
+    <a href="thinkers.html" class="g-ov-simple-link">Index of names</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+    </div>
+  </div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">Philosophy</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:30%;">
+  <img src="../assets/img/philosophy-hero-2000.webp"
+       srcset="../assets/img/philosophy-hero-1200.webp 1200w, ../assets/img/philosophy-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="Young people sit in a meadow under a tree discussing drawings in their books: a head with a brain beside a heart, an hourglass and a sprout, a cloud of thought.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Section · Philosophy</div>
+    <h1>Truth<br><em>as an encounter</em></h1>
+    <p class="hero-lead">
+      What is truth? It is the oldest question and the most current one. Today, in an age of post-truth and climate crisis, it stops being an academic topic: without a shared concept of truth there can be no science, no democracy and no collective action. This section follows the history of the concept of truth from Parmenides to the present, to show that ecological thinking is impossible without working on truth.
+    </p>
+  </div>
+  <div class="hero-meta">
+    <div>
+      <div class="meta-label">The connecting thread</div>
+      <div class="meta-value">Truth as correspondence, as event, as encounter. Its nature changes from age to age, but the question stays central.</div>
+    </div>
+    <div>
+      <div class="meta-label">Key thinkers</div>
+      <div class="meta-value">Parmenides · Plato · Aristotle · Aquinas · Descartes · Kant · Nietzsche · Husserl · Heidegger · Badiou · Morton</div>
+    </div>
+    <div>
+      <div class="meta-label">Series</div>
+      <div class="meta-value">Concept · Dialogue across centuries · A question without an answer</div>
+    </div>
+  </div>
+</section>
+
+
+<div class="toc-bar">
+  <a href="#main-question" class="active">The main question</a> <a href="#ancient">Antiquity</a> <a href="#modern">The modern age</a> <a href="#xx">The 20th century</a> <a href="#hyperobject">The hyperobject</a> <a href="#collective">Collective mind</a> <a href="#rubrics">Series</a>
+</div>
+
+
+<section class="content-section" id="main-question">
+  <div class="section-label">
+    <span class="section-label-num">01</span> <span class="section-label-line"></span> <span class="section-label-tag">The main question</span>
+  </div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Truth is the main question<br><em>of philosophy, science and life itself</em></h2>
+      <p>We know many truths: facts, regularities of experience, practical maxims. They seem so well tested by generations that we use them without thinking. Yet the word “truth” itself sounds lofty to the modern ear: on most questions different people hold different views, and the liberal tradition teaches us to respect other people’s truths as each person’s private affair.</p>
+      <p>And still, without some common footing in reality we risk losing the ground under our feet and drifting along with a sense of unreality and aimlessness. The present crisis of post-truth has shown the limits of pure scepticism: when even empirical facts such as global warming or pollution become a matter of debate, the very possibility of common action is under threat.</p>
+      <div class="pull-quote">
+        <p>“If everyone has a truth of their own, post-truth begins, and with it a lack of respect for facts”</p>
+      </div>
+      <p>That is why an ecological site begins with the philosophy of truth. The climate crisis is not only a technical or political problem. It is a problem of knowledge: <em>how do we agree on the reality in which we all live?</em> Without a concept of truth, without procedures for establishing it, without authorities, without collective discussion, ecological consciousness is impossible.</p>
+    </div>
+    <div class="article-visual reveal d1">
+      <div class="thinker">
+        <div class="thinker-name">Scepticism</div>
+        <div class="thinker-meta">Antiquity → the present</div>
+        <div class="thinker-key">“Suspension of judgement”: the epoché</div>
+        <p>Ancient scepticism, that of the Pyrrhonists and the Platonists, taught that our experience is limited and cannot be the key to truth. The best we can do is describe phenomena while “suspending” judgement on whether they are true.</p>
+        <p>Modern liberalism grew out of this tradition. But scepticism made absolute leads to a paradox: “if you are a sceptic, set a high standard of truth, or else the only truth left will be your own whim”.</p>
+      </div>
+      <div class="thinker">
+        <div class="thinker-name">Post-truth</div>
+        <div class="thinker-meta">The 21st century</div>
+        <div class="thinker-key">The crisis of a shared reality</div>
+        <p>When the media turn into ideological machines, politicians abandon the procedures of objectivity and the authority of scientists is displaced by that of pop stars, even facts are left hanging for lack of agreement. This is a new and particularly acute crisis of truth.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="source-note reveal d2">
+    <div class="source-note-label">Source of the material</div>
+    <p>The section is built on the author’s series of essays on the history of the concept of truth, from antiquity to the present, and on the essay “Reason and Communication”. The author’s texts provided the structure and the wording; additional context and the links to ecological issues were added by the editors.</p>
+  </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">4th century BC</div>
+        <div>
+          <div class="timeline-name">Plato</div>
+          <div class="timeline-idea">Truths are eternal ideas or forms, grasped by intuition. The world around us corresponds to a system of incorporeal forms.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">4th century BC</div>
+        <div>
+          <div class="timeline-name">Aristotle</div>
+          <div class="timeline-idea">Truth is a property of judgement. Subject and predicate must match the way things are connected. The syllogism and logic.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">13th century</div>
+        <div>
+          <div class="timeline-name">Thomas Aquinas</div>
+          <div class="timeline-idea">Truth is the correspondence of mind and thing (the correspondence theory). Truth is also a transcendental property of being itself.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">17th century</div>
+        <div>
+          <div class="timeline-name">Descartes</div>
+          <div class="timeline-idea">Cogito ergo sum. The only absolute truth is that we think. From it he builds method as a way of putting ideas in order.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">18th century</div>
+        <div>
+          <div class="timeline-name">Kant</div>
+          <div class="timeline-idea">Things in themselves remain outside us. We lay a priori logical forms over reality, and truth is produced by positing.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">19th century</div>
+        <div>
+          <div class="timeline-name">Nietzsche</div>
+          <div class="timeline-idea">Truth is “a mobile army of metaphors and anthropomorphisms”, the form of illusion most convenient for life. Why do philosophers need truth?</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">20th century</div>
+        <div>
+          <div class="timeline-name">Husserl</div>
+          <div class="timeline-idea">Phenomenology. The epoché sets aside the question of existence in order to clarify the impressions themselves. The lifeworld as objective reality.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">20th century</div>
+        <div>
+          <div class="timeline-name">Heidegger</div>
+          <div class="timeline-idea"><em style="color:var(--clay);">Aletheia</em>: the “un-concealed”. Truth is an event of disclosure. Truth is a question, not an answer. In hiding the truth we disclose ourselves.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">20th century</div>
+        <div>
+          <div class="timeline-name">Badiou / Lacan</div>
+          <div class="timeline-idea">Truth is an event to which the subject stays faithful. Lacan’s “full speech” is truth as action, distinct from knowledge.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">The 21st century</div>
+        <div>
+          <div class="timeline-name">Timothy Morton</div>
+          <div class="timeline-idea">A hyperobject is a phenomenon so spread out in time and space that thought cannot cope with it by traditional means. The climate is a hyperobject.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">The 21st century</div>
+        <div>
+          <div class="timeline-name">Mercier · Sperber</div>
+          <div class="timeline-idea">A social theory of reasoning: reason developed not for an individual search for truth but for collective discussion. Truth is the product of a group.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="ancient">
+  <div class="section-label">
+    <span class="section-label-num">03</span> <span class="section-label-line"></span> <span class="section-label-tag">Antiquity and the Middle Ages</span>
+  </div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Truth as<br><em>the revelation of being</em></h2>
+      <p>Philosophy was born in ancient Greece in the 6th century BC, and from the start it was a conversation about truth. Parmenides connects truth with the goddess Dike, justice and right, who leads a young man to knowledge. The Greeks had two words for truth: <em>dike</em>, justice or right, and <em>aletheia</em>, literally the “un-concealed”. The two meanings are linked: truth is not simply a fact but an opening, the appearing of what had been hidden.</p>
+      <p>Plato, the heir of Parmenides, holds that truths are eternal forms grasped by intuition. Unlike the single being of Parmenides, Plato’s forms are not closed in on themselves: they are <em>qualities</em> that attach to things. The world around us corresponds to a complex system of incorporeal forms. A human being, Plato says, strives for truth as if recalling it from the past of the soul.</p>
+
+      <div class="thinker">
+        <div class="thinker-name">Aristotle</div>
+        <div class="thinker-meta">The correspondence theory</div>
+        <div class="thinker-key">Truth is the correspondence of a judgement to a thing</div>
+        <p>Aristotle shifts the perspective: truth is more a property of our judgement. The link between subject and predicate must match the link between a thing and its quality. He also introduces the syllogism: “All men are mortal. Aristotle is a man. Therefore Aristotle is mortal”.</p>
+        <p>This makes it possible to derive new truths from known ones without turning directly to experience. That is how knowledge works: a system of judgements, theories and experiments that widens and refines a definition.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Thomas Aquinas</div>
+        <div class="thinker-meta">13th century · scholasticism</div>
+        <div class="thinker-key">Truth is a transcendental property of being</div>
+        <p>Aquinas gives the classic definition: truth is the correspondence of mind and thing. But he adds a second, more radical theory: truth is a quality of things themselves, a predicate of everything that is.</p>
+        <p>If we meet a falsehood, it is not a being in its own right but a lack of truth. A lie has no ground of its own; it is secondary. This means that things strive to disclose themselves through us, that they possess a <em>power of manifestation</em>. It is not we who choose objects to know; reality itself draws our attention.</p>
+      </div>
+    </div>
+    <div class="article-visual reveal d1">
+      <div class="thinker">
+        <div class="thinker-name">Parmenides</div>
+        <div class="thinker-meta">6th century BC</div>
+        <div class="thinker-key">“Aletheia”: truth in the sense of knowledge</div>
+        <p>“Maidens guided the way of my horses and chariot. And the Goddess received me kindly… Right and Justice pointed the way. Learn then, as is fitting, both the well-rounded Truth with its unshaken heart and the opinions of mortals, in which there is no true belief”.</p>
+        <p>Although people’s opinion is not truth, Parmenides holds that it too should be studied. The duality is already here: truth and seeming as two levels of reality.</p>
+      </div>
+
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.3rem; font-weight:400; color:var(--ink); margin:2.5rem 0 1rem;">Four sources of truth <em style="color:var(--moss);">according to the scholastics</em></h3>
+      <div class="sources-grid">
+        <div class="source-item">
+          <div class="source-name">Experience</div>
+          <div class="source-desc">Lets us know a limited range of phenomena. Experience alone is not enough.</div>
+        </div>
+        <div class="source-item">
+          <div class="source-name">Authority</div>
+          <div class="source-desc">80–90% of everything we know comes from authorities. Without them we know almost nothing.</div>
+        </div>
+        <div class="source-item">
+          <div class="source-name">Revelation</div>
+          <div class="source-desc">Truth given beyond experience and logic. A source that cannot be reduced to the others.</div>
+        </div>
+        <div class="source-item">
+          <div class="source-name">Logic</div>
+          <div class="source-desc">Self-evident consequences. Knowledge <em>a priori</em>, without reference to experience.</div>
+        </div>
+      </div>
+
+      <div class="pull-quote" style="margin-top:2rem;">
+        <p>“Truth is a quality and a power of things, which strive to disclose themselves through us”</p>
+        <cite>The scholastic tradition</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="modern">
+  <div class="section-label">
+    <span class="section-label-num">04</span> <span class="section-label-line"></span> <span class="section-label-tag">The modern age</span>
+  </div>
+  <div class="article-layout reveal">
+    <div class="article-body">
+      <h2>Truth as<br><em>method</em></h2>
+      <p>In the 15th and 16th centuries, in the Renaissance, the question of truth becomes central. Ancient scepticism, geographical discoveries, curiosity freed from the stigma of sin: all this gives birth to a new science. Knowledge from experience joins with mathematics. The makers of the new science decide that the world is built mathematically and that this can be proved by experiment.</p>
+      <p>Authority no longer plays the main part. Truth is confirmed by experiment, a controlled experience that puts things into an artificial situation where they “speak the language of mathematics”. In the 17th century Robert Boyle performs his experiments in public, before many witnesses: a show in which a fact becomes the result of a procedure.</p>
+
+      <div class="thinker">
+        <div class="thinker-name">Descartes</div>
+        <div class="thinker-meta">17th century</div>
+        <div class="thinker-key">Cogito ergo sum</div>
+        <p>Descartes starts from a sceptical assumption: perhaps everything is a delusion, hypnosis, a matrix. But we are certain of one thing: that at this moment we are thinking. The act of thought is an immediate certainty.</p>
+        <p>From this point Descartes builds his method: a path of tested ideas by which we find our way in the world. Without method there is chaos all around, born of our imperfect perception.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Kant</div>
+        <div class="thinker-meta">18th century</div>
+        <div class="thinker-key">Things in themselves</div>
+        <p>Kant returns to a sceptical understanding of science: we lay a priori logical representations over a reality about which it is hard to say anything. Reality, the “things in themselves”, is separate from us and forms a matrix over which we lay the logical system of science.</p>
+        <p>Truth is produced by <em>positing</em>. If we did not use logical forms, we would face chaos, or something not on a human scale at all.</p>
+      </div>
+    </div>
+    <div class="article-visual reveal d1">
+      <div class="thinker">
+        <div class="thinker-name">Locke · Newton</div>
+        <div class="thinker-meta">17th–18th century · empiricism</div>
+        <div class="thinker-key">Reality as structured experience</div>
+        <p>In England truth is derived in a more realist way, from experience. For Locke reality is already highly rational and structured: rationality is carried over into things themselves.</p>
+        <p>For Newton the time and space on which his theory rests are direct attributes of God. It is not we who bring them into knowledge; they are God himself, one of his hypostases. Newton needs the theory in order to assert that science depends on experience.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Nietzsche</div>
+        <div class="thinker-meta">19th century</div>
+        <div class="thinker-key">“Why do philosophers need truth?”</div>
+        <p>Nietzsche calls truth “a mobile army of metaphors and anthropomorphisms”: a rhetorical construct made by language to rhetorical, not logical, standards. Later he adds that truth is the form of illusion most convenient for life.</p>
+        <p>His main question is not <em>what is truth</em> but <em>where does the will to truth come from?</em> People need a mind not in order to match reality but in order to pretend. And yet Nietzsche hints: “we have art in order not to perish of the truth”.</p>
+      </div>
+
+      <div class="pull-quote" style="margin-top:1rem;">
+        <p>“We have abolished the true world: what world is left? The apparent one, perhaps? But no: together with the true world we have abolished the apparent one as well”</p>
+        <cite>Nietzsche · “How the ‘True World’ Became a Fable”</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="xx">
+  <div class="section-label">
+    <span class="section-label-num">05</span> <span class="section-label-line"></span> <span class="section-label-tag">The 20th century</span>
+  </div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Truth as<br><em>an event of encounter</em></h2>
+      <p>The 20th century returns to truth by way of its denial. After Kant and Nietzsche the naive correspondence theory seemed dead. But Husserl’s phenomenology and Heidegger’s ontology offered a new path: truth is not a property of judgement and not a property of a thing but an <em>event</em> in which each of them discovers itself.</p>
+
+      <div class="thinker">
+        <div class="thinker-name">Edmund Husserl</div>
+        <div class="thinker-meta">Phenomenology</div>
+        <div class="thinker-key">The epoché and the lifeworld</div>
+        <p>Husserl proposes to set aside the question whether things exist and first to analyse our representations of them, not as subjective but as objective forms. If we reach a clear and complete clarification of an impression, that is truth, and truth of a logical kind.</p>
+        <p>His intuition: the uplift we feel at the sight of a blue sky is not a “subjective emotion” but part of <em>what the sky is</em>. The atmosphere and the stratosphere are not the sky. The sky is what gives us a mood. The lifeworld is that very truth, evacuated by science into psychology.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Martin Heidegger</div>
+        <div class="thinker-meta">The ontology of truth</div>
+        <div class="thinker-key">Aletheia: the “un-concealed”</div>
+        <p>Heidegger revises the correspondence theory: it does not account for the truth of things themselves, of the events in which a thing opens up. He goes back to the ancient Greek sense of <em>aletheia</em>, the un-concealed. Truth is an event of disclosure. If there is disclosure, there is also concealment, and that matters too.</p>
+        <p>“Truth is first of all a question, not an answer”. The question itself refers to a possible answer. The verb <em>is</em>, standing between subject and predicate, is an event of disclosure. And we ourselves are things that are disclosed: in hiding the truth we disclose ourselves.</p>
+      </div>
+    </div>
+    <div class="article-visual reveal d1">
+      <div class="thinker">
+        <div class="thinker-name">Hannah Arendt</div>
+        <div class="thinker-meta">Political philosophy</div>
+        <div class="thinker-key">Politics as self-disclosure</div>
+        <p>Heidegger’s student carries his concept of truth over into politics. Human society rests not only on rational knowledge but also on people’s mutual self-disclosure in public space through political action. What they say is not so important; what matters is that they disclose themselves.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Benjamin · Deleuze</div>
+        <div class="thinker-meta">Truth as a combination</div>
+        <div class="thinker-key">The constellation and the machine</div>
+        <p>Benjamin: truth is neither a model nor a prototype but a <em>constellation</em>, different things that have come together in a particular way and suit one another.</p>
+        <p>Deleuze: truth is a relatively chance combination of objects that forms a “working machine”. Desire in love is such a machine: it begins with a chance meeting, feeds on the resonance between two people and works as long as the combination works.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Alain Badiou · Jacques Lacan</div>
+        <div class="thinker-meta">Truth and fidelity</div>
+        <div class="thinker-key">Truth exists only when it is sustained</div>
+        <p>Badiou: an event of truth does not exist by itself; the subject must keep faith with it religiously, with constant effort. Truth exists only on condition of this fidelity. It is neither wholly objective nor wholly subjective: it lies where the two meet.</p>
+        <p>Lacan: “full speech” is a formula-like utterance that works at a particular moment. For Lacan truth is an action, the opposite of knowledge. Knowledge is what we passively establish about external reality. Truth is what we understand about ourselves.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pull-quote reveal d2" style="max-width:780px; margin: 3rem auto 0;">
+    <p>“Truth is an encounter in which each phenomenon discovers itself in another. Without a two-way encounter in which self-recognition takes place there is no truth”</p>
+    <cite>A 20th-century synthesis</cite>
+  </div>
+
+  <div class="featured-strip reveal d2"><a class="block-bg" href="map-philosophy.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/philosophy-map-hero-1200.webp" srcset="../assets/img/philosophy-map-hero-1200.webp 1200w, ../assets/img/philosophy-map-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label">Interactive map</div>
+      <h3>Map of philosophical disputes</h3>
+      <p>Twenty-five centuries of argument about truth and more: 90 thinkers from the Upanishads and Heraclitus to Heidegger, Arendt and Næss, their main theses and 250 arcs of agreement and dispute. Click a thesis to see who agreed with it and who objected.</p>
+    </div>
+    <a href="map-philosophy.html" class="featured-btn">Open the map →</a>
+  </div>
+</section>
+
+
+<section class="content-section dark" id="hyperobject">
+  <div class="section-label">
+    <span class="section-label-num">06</span> <span class="section-label-line"></span> <span class="section-label-tag" style="color:var(--fern)">The turn to ecology</span>
+  </div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2 class="light">The climate is<br><em>a hyperobject</em></h2>
+      <p class="light">Timothy Morton, a contemporary ecological philosopher, proposed the term <em>hyperobject</em> for phenomena so widely spread in time and space, so viscous and sticky, that they cling to everything they touch. The climate is a hyperobject. Radiation is a hyperobject. Plastic pollution is a hyperobject.</p>
+      <p class="light">The hyperobject changes the rules for working with truth. It cannot be seen whole, touched or located. Experiment in Descartes’ sense does not apply to it. The correspondence theory breaks down: what should our judgement correspond to if the object is spread over thousands of years ahead and covers the whole planet?</p>
+
+      <div class="pull-quote light">
+        <p>“Any civilisation that develops at the speed of reason sooner or later runs into hyperobjects. Perhaps the ability to recognise them is the Great Filter”</p>
+        <cite style="color:var(--sage);">After Robin Hanson’s idea of the “Great Filter”</cite>
+      </div>
+
+      <p class="light">The climate crisis is not just bad weather. It is a slow worldwide catastrophe: more deaths, more damage, more droughts and floods, more people in need of shelter and, as a result, still more use of the very things that caused the problem in the first place. A chain reaction, a snowball, a process of cosmic scale that is hard to imagine within a single human life.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="hyperobject-stat">
+        <div class="hyper-cell">
+          <div class="hyper-num">50+ bn</div>
+          <div class="hyper-label">tonnes of greenhouse gases are emitted by humanity every year. The goal is zero.</div>
+        </div>
+        <div class="hyper-cell">
+          <div class="hyper-num">∞</div>
+          <div class="hyper-label">the time horizon of the consequences: thousands of years for atmospheric CO₂ to break down.</div>
+        </div>
+        <div class="hyper-cell">
+          <div class="hyper-num">8 bn</div>
+          <div class="hyper-label">people have to reach agreement, but the problem is not obvious to the senses.</div>
+        </div>
+        <div class="hyper-cell">
+          <div class="hyper-num">1</div>
+          <div class="hyper-label">A Great Filter? Getting through it probably takes a widening of empathy and reason.</div>
+        </div>
+      </div>
+
+      <div class="thinker" style="background:rgba(255,255,255,0.04); border-color:var(--fern); margin-top:2rem;">
+        <div class="thinker-name" style="color:var(--cream);">Behavioural inertia</div>
+        <div class="thinker-meta" style="color:var(--sage);">An evolutionary trap</div>
+        <div class="thinker-key" style="color:var(--fern);">The cognitive bias towards the status quo</div>
+        <p style="color:rgba(211,230,208,0.7);">If an organism survived, the state of its world was good enough for its genes. That is all evolution needs. Behavioural inertia helped us survive, but now it slows our adaptation: emissions are invisible, the consequences are neither immediate nor local, they affect future generations and distant people. Stepping on the brake of inertia is too tempting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="collective">
+  <div class="section-label">
+    <span class="section-label-num">07</span> <span class="section-label-line"></span> <span class="section-label-tag">Collective mind</span>
+  </div>
+  <div class="article-layout reveal">
+    <div class="article-body">
+      <h2>Reason did not develop<br><em>for loners</em></h2>
+      <p>If an individual mind cannot work with hyperobjects, whose can? Modern cognitive science gives an unexpected answer. Reason, it turns out, was never meant for an individual search for truth.</p>
+      <p>In <em>The Enigma of Reason</em> Hugo Mercier and Dan Sperber show that reasoning developed not for making the right decisions alone but for social discussion. Humans occupy a cognitive niche: we are not strong, not fast, not venomous. Our advantage is thinking and cooperation. Arguments let us justify ourselves to one another, coordinate our actions and test ideas in a group.</p>
+
+      <div class="thinker">
+        <div class="thinker-name">The paradox of confirmation bias</div>
+        <div class="thinker-meta">A social theory of reasoning</div>
+        <div class="thinker-key">What looks like a bug turns out to be a feature</div>
+        <p>When people do their “own research”, they often reach the conclusions they wanted in the first place. It looks like a weakness of reason. But if reasoning is group work, it is not a bug: one person defends one position, another defends the other, and together they do half the work they would do if each of them considered both.</p>
+      </div>
+
+      <div class="pull-quote">
+        <p>“A group of people processes information into conclusions better than an individual does. That is why we do not entrust important decisions to one person: we ask a group to discuss them”</p>
+      </div>
+
+      <p>This explains why democracy and science are alike in their procedures: in both, truth is established not by a single mind but in the clash of arguments. And both need a real dispute, not an echo chamber. The trouble today is that such spaces are growing fewer: the internet lets us find only those who agree and never run into those who do not.</p>
+    </div>
+    <div class="article-visual reveal d1">
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.3rem; font-weight:400; color:var(--ink); margin-bottom:1rem;">Three abilities<br><em style="color:var(--moss);">a hyperobject requires</em></h3>
+      <div class="reason-grid">
+        <div class="reason-card">
+          <div class="reason-num">01</div>
+          <div class="reason-name">Extended empathy</div>
+          <div class="reason-desc">The ability to feel compassion for those you will never meet: future generations, people in distant countries, species that will disappear. Without it the hyperobject stays an abstraction.</div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">02</div>
+          <div class="reason-name">Collective discussion</div>
+          <div class="reason-desc">Arenas where opinions clash rather than confirm one another. Small groups with different perspectives discussing specific questions give a more accurate result than a lone expert.</div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">03</div>
+          <div class="reason-name">The extended mind</div>
+          <div class="reason-desc">The understanding that thought is not “in the head” but distributed among people, tools and traditions. Knowing together is the only way to work with a hyperobject.</div>
+        </div>
+      </div>
+
+      <div class="thinker" style="margin-top:2.5rem;">
+        <div class="thinker-name">Demarchy</div>
+        <div class="thinker-meta">Lottocracy · a radical proposal</div>
+        <div class="thinker-key">Decisions are made by randomly chosen citizens</div>
+        <p>Aristotle: “The appointment of magistrates by lot should be considered democratic, and their election oligarchic”. In ancient Athens the lot was used to fill political offices. Modern researchers propose a return to this practice: “deliberation days”, random groups that study expert opinion and decide on key questions, climate among them.</p>
+        <p>The advantage: someone chosen at random has no motive to preserve themselves in power. Interested parties cannot cosy up to them, because anyone at all may end up in that seat.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="featured-strip reveal d2"><a class="block-bg" href="essay-demarchy.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/demarchy-hero-1200.webp" srcset="../assets/img/demarchy-hero-1200.webp 1200w, ../assets/img/demarchy-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label">Essay in the series “Concept” · 9 min</div>
+      <h3>Demarchy: what if decisions were made by lot?</h3>
+      <p>Ancient Greece worked differently: key offices were filled by lottery. Today the idea returns as an answer to the climate crisis: the collective mind of random citizens against an age of post-truth and captured interests.</p>
+    </div>
+    <a href="essay-demarchy.html" class="featured-btn">Read →</a>
+  </div>
+</section>
+
+
+<section class="content-section" id="rubrics">
+  <div class="section-label">
+    <span class="section-label-num">08</span> <span class="section-label-line"></span> <span class="section-label-tag">Series of the section</span>
+  </div>
+  <h2 class="reveal">Formats<br><em>of the pieces</em></h2>
+  <div class="rubrics-grid reveal d1">
+    <div class="rubric-card">
+      <div class="rubric-icon">📖</div>
+      <div class="rubric-name">Concept</div>
+      <div class="rubric-desc">A close reading of one philosophical term: how it arose, how it changed, what it means today. Without academic fog, but without simplification either.</div>
+      <div class="rubric-example">→ “Aletheia: what the true meant for the Greeks”</div>
+    </div>
+    <div class="rubric-card dark-card">
+      <div class="rubric-icon">↔️</div>
+      <div class="rubric-name">Dialogue across centuries</div>
+      <div class="rubric-desc">Two thinkers from different ages on one subject. Parmenides and Heidegger on truth. Aristotle and Mercier on reason. Kant and Morton on the limits of knowledge.</div>
+      <div class="rubric-example">→ “Bateson versus Descartes: where are your thoughts?”</div>
+    </div>
+    <div class="rubric-card">
+      <div class="rubric-icon">❓</div>
+      <div class="rubric-name">A question without an answer</div>
+      <div class="rubric-desc">Essays on open philosophical problems that have no final answer, and should not have one. Being unresolved as a form of thought.</div>
+      <div class="rubric-example">→ “Does a stone have interests? And how are we to live with that question?”</div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="content-section" id="new">
+  <div class="section-label"><span class="section-label-num">09</span><span class="section-label-line"></span><span class="section-label-tag">New in this section</span></div>
+  <h2>What to read <em>next</em></h2>
+    <div class="featured-strip"><a class="block-bg" href="essay-consciousness-evolution.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/consciousness-evolution-hero-1200.webp" srcset="../assets/img/consciousness-evolution-hero-1200.webp 1200w, ../assets/img/consciousness-evolution-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">From the section “Psychology” · 20 min</div>
+        <h3>The evolution of consciousness: the missing link of sustainability</h3>
+        <p>From Leopold’s “land ethic” and Næss’s “ecological self” to Singer’s expanding circle of concern: what really stands behind the words “evolution of consciousness”, and why sustainability does not hold without it.</p>
+      </div>
+      <a href="essay-consciousness-evolution.html" class="featured-btn">Read →</a>
+    </div>
+</section>
+
+<!-- ECO:MANAGED:seclist -->
+<section class="sec-mat">
+  <div class="sec-mat-label">In this section</div>
+  <h2>Read <em>on the subject</em></h2>
+  <div class="sec-mat-grid">
+    <a class="sec-mat-card" href="essay-demarchy.html"><img class="card-thumb" src="../assets/img/demarchy-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Demarchy: what if decisions were made by lot?</div>
+      <div class="sec-mat-desc">Demarchy means appointing decision-makers not by election but by lot. From ancient Athens, where the lot was considered democracy and elections…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-truth-and-climate.html"><img class="card-thumb" src="../assets/img/truth-and-climate-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Truth is the main question of ecology</div>
+      <div class="sec-mat-desc">The ecological crisis as a crisis of perception and language. Aletheia, post-truth, citizens’ assemblies.</div>
+    </a>
+    <a class="sec-mat-card" href="essay-zapovednik.html"><img class="card-thumb" src="../assets/img/zapovednik-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Essay</div>
+      <div class="sec-mat-name">Zapovednik: the one conservation idea that is not about us</div>
+      <div class="sec-mat-desc">Kozhevnikov, 1908: land set aside not for people but from people. The reference site as a defence against shifting baselines, two purges of the…</div>
+    </a>
+    <a class="sec-mat-card" href="lab-heidegger-plastic.html"><img class="card-thumb" src="../assets/img/heidegger-plastic-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratory No. 01</div>
+      <div class="sec-mat-name">The aletheia of plastic: Laboratory No. 01</div>
+      <div class="sec-mat-desc">Applying Heidegger’s aletheia to an everyday plastic object. A philosophical laboratory.</div>
+    </a>
+    <a class="sec-mat-card" href="lab-hyperobject-room.html"><img class="card-thumb" src="../assets/img/hyperobject-room-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratory No. 02</div>
+      <div class="sec-mat-name">A hyperobject in one room: Laboratory No. 02</div>
+      <div class="sec-mat-desc">20 objects on a kitchen table as traces of climatic hyperobjects. A field inventory.</div>
+    </a>
+    <a class="sec-mat-card" href="map-ecology.html"><img class="card-thumb" src="../assets/img/ecology-map-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Interactive map</div>
+      <div class="sec-mat-name">Map of ecological thought</div>
+      <div class="sec-mat-desc">An interactive map of ecological thought: 47 philosophers, scientists, economists and activists from Heraclitus to Raworth, their key theses and 116…</div>
+    </a>
+    <a class="sec-mat-card" href="map-philosophy.html"><img class="card-thumb" src="../assets/img/philosophy-map-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Interactive map</div>
+      <div class="sec-mat-name">Map of philosophical disputes</div>
+      <div class="sec-mat-desc">An interactive map of philosophical disputes: 90 thinkers of Europe, India, China and Japan from the Upanishads to environmental ethics, their key…</div>
+    </a>
+  </div>
+</section>
+<!-- /ECO:MANAGED:seclist -->
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div>
+        <div class="gf-col-title">Sections</div>
+        <div class="gf-sections">
+          <a href="section-philosophy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Philosophy</span></a>
+          <a href="section-psychology.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Psychology</span></a>
+          <a href="section-lifestyle.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Lifestyle</span></a>
+          <a href="section-technologies.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="gf-sec-name">Technologies</span></a>
+          <a href="section-food.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Food</span></a>
+          <a href="section-architecture.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Architecture</span></a>
+          <a href="section-economy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Economy</span></a>
+          <a href="section-education.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="gf-sec-name">Education</span></a>
+          <a href="section-community.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Community</span></a>
+          <a href="section-travel.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="gf-sec-name">Travel</span></a>
+          <a href="section-health.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Health</span></a>
+          <a href="section-science.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="gf-sec-name">Science</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">Navigation</div>
+        <nav class="gf-nav-links">
+          <a href="index.html" class="gf-nav-link">Home</a>
+          <a href="index.html#texts" class="gf-nav-link">Texts</a>
+          <a href="paths.html" class="gf-nav-link">Reading trails</a>
+          <a href="calc.html" class="gf-nav-link">Calculators</a>
+          <a href="bibliography.html" class="gf-nav-link">Bibliography</a>
+          <a href="thinkers.html" class="gf-nav-link">Index of names</a>
+          <a href="search.html" class="gf-nav-link">Search</a>
+          <a href="method.html" class="gf-nav-link">How these texts are made</a>
+          <a href="about.html" class="gf-nav-link">About</a>
+          <a href="glossary.html" class="gf-nav-link">Glossary</a>
+          <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 EcoConsciousness</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">About</a>
+      <a href="glossary.html">Glossary</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>
