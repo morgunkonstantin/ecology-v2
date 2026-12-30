@@ -43,6 +43,9 @@ def text_of(path):
     if i < 0:
         i, j = s.find("<main"), s.rfind("</main>")
     body = s[i:j] if j > i else s
+    m = re.search(r"window\.ARGMAP=\{.*?\nL:", s, re.S)
+    if m:  # имена и тезисы карт идей лежат в скрипте
+        body += " " + " ".join(re.findall(r"'([^'\n]{3,})'", m.group(0)))
     body = re.sub(r"<(style|script)[^>]*>.*?</\1>", " ", body, flags=re.S)
     body = re.sub(r'<section class="sources">.*?</section>', " ", body, flags=re.S)
     body = re.sub(r"<[^>]+>", " ", body)
@@ -65,7 +68,7 @@ def build():
                                      else "Эссе" if f.startswith("essay-") else "Страница"),
             "s": m.get("section_title", ""),
             "d": m.get("description", "")[:180],
-            "w": " ".join(dict.fromkeys(words))[:2000],
+            "w": " ".join(dict.fromkeys(words)),
         })
     save("assets/search-index.json", docs)
     ui = json.load(open("build/i18n/ui.json", encoding="utf-8"))
@@ -83,9 +86,6 @@ def translated(lang, ui, stop):
             continue
         tr = json.load(open("build/i18n/%s/%s.json" % (lang, page[:-5]), encoding="utf-8"))
         text = text_of(f)
-        m = re.search(r"window\.ARGMAP=\{.*?\nL:", open(f, encoding="utf-8").read(), re.S)
-        if m:  # имена и тезисы карт идей лежат в скрипте
-            text += " " + " ".join(re.findall(r"'([^'\n]{3,})'", m.group(0)))
         words = [w for w in re.findall(r"[^\W_][\w-]{2,}", unescape(text).lower()) if w not in stop]
         docs.append({
             "u": page,

@@ -2,6 +2,10 @@
  "en": {
   "calc.html": [
    [
+    " кВт·ч\"></i>",
+    " kWh\"></i>"
+   ],
+   [
     "Сыр — неожиданно тяжёлая строка: 21 кг CO₂ на килограмм, втрое больше курицы.",
     "Cheese is an unexpectedly heavy line: 21 kg CO₂ per kilogram, more than three times as much as chicken."
    ],
@@ -215,7 +219,7 @@
    ],
    [
     "'Это '+fmt(100*yr/Math.max(use,1))+'% годового потребления дома; июнь даёт в 10–12 раз больше декабря.'",
-    "'This is '+fmt(100*yr/Math.max(use,1))+'% of the house’s annual consumption; June gives 10–12 times more than December.'"
+    "'This is '+fmt(100*yr/Math.max(use,1))+'% of the house’s annual consumption; June gives about '+fmt(mon[5]/mon[11])+' times as much as December.'"
    ],
    [
     "'Станция стоит'",
@@ -267,7 +271,7 @@
    ],
    [
     "Зимой в средней полосе выработка почти исчезает — без сети или аккумулятора и генератора дом на одних панелях не проживёт.",
-    "In winter in central Russia output almost disappears; without the grid, or a battery and a generator, a house cannot live on panels alone."
+    "In winter output drops sharply, and the further north, the more so; without the grid, or a battery and a generator, a house cannot live on panels alone."
    ],
    [
     "На что смотреть",
@@ -3819,6 +3823,10 @@
  "sr": {
   "calc.html": [
    [
+    " кВт·ч\"></i>",
+    " kWh\"></i>"
+   ],
+   [
     "Сыр — неожиданно тяжёлая строка: 21 кг CO₂ на килограмм, втрое больше курицы.",
     "Sir je neočekivano teška stavka: 21 kg CO₂ po kilogramu, više nego trostruko od piletine."
    ],
@@ -4032,7 +4040,7 @@
    ],
    [
     "'Это '+fmt(100*yr/Math.max(use,1))+'% годового потребления дома; июнь даёт в 10–12 раз больше декабря.'",
-    "'To je '+fmt(100*yr/Math.max(use,1))+'% godišnje potrošnje kuće; jun daje 10–12 puta više od decembra.'"
+    "'To je '+fmt(100*yr/Math.max(use,1))+'% godišnje potrošnje kuće; jun daje oko '+fmt(mon[5]/mon[11],1)+' puta više od decembra.'"
    ],
    [
     "'Станция стоит'",
@@ -4084,7 +4092,7 @@
    ],
    [
     "Зимой в средней полосе выработка почти исчезает — без сети или аккумулятора и генератора дом на одних панелях не проживёт.",
-    "Zimi u srednjoj Rusiji proizvodnja skoro nestaje: bez mreže, ili baterije i agregata, kuća ne može da živi samo od panela."
+    "Zimi proizvodnja pada na oko trećinu letnje: bez mreže, ili baterije i agregata, kuća ne može da živi samo od panela."
    ],
    [
     "На что смотреть",
