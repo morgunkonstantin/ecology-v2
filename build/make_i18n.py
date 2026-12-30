@@ -131,8 +131,16 @@ def head(lang, page, title, desc, og_alt, styles):
            fonts=FONTS, styles=styles, css=CSS_V, ld=dump(ld), extra=extra)
 
 
+GROUP_ICONS = ("travel", "philosophy", "economy", "science", "architecture",
+               "lifestyle", "food", "health", "education", "community")
+
+
+def group_id(n):
+    return "texts" if n == 0 else "texts-%d" % (n + 1)
+
+
 def chrome(lang, page, ru_src):
-    """Шапка и подвал: знак и значки — из русской страницы, состав — короче."""
+    """Шапка и подвал: знак и значки — из русской страницы, шапка короче, подвал такой же."""
     ui = UI[lang]
     logo = re.search(r'(?s)<a href="index\.html" class="g-logo">\s*(<svg.*?</svg>)', ru_src).group(1)
     flogo = re.search(r'(?s)class="gf-logo">\s*(<svg.*?</svg>)', ru_src).group(1)
@@ -169,6 +177,18 @@ def chrome(lang, page, ru_src):
 """.format(skip=ui["skip"], menu=ui["menu"], logo=logo, text=text, texts=ui["texts"], about=ui["about"],
            switch=core.switcher(lang, page, ui["language"]), theme=theme, burger=ui["burger"], home=ui["home"],
            search=ui["search"])
+    ru_foot = ru_src[ru_src.rfind('<footer class="gf">'):]
+    # разделов на других языках нет: на их месте группы текстов с главной, значки — от близких разделов
+    icons = dict(re.findall(r'(?s)<a href="section-([a-z-]+)\.html" class="gf-sec-link">(<span class="gf-sec-icon">.*?</svg></span>)',
+                            ru_foot))
+    sections = "".join('\n          <a href="index.html#%s" class="gf-sec-link">%s<span class="gf-sec-name">%s</span></a>'
+                       % (group_id(n), icons[GROUP_ICONS[n]], g["title"]) for n, g in enumerate(ui["groups"]))
+    nav = "".join('\n          <a href="%s" class="gf-nav-link">%s</a>' % (p, e(label)) for p, label in (
+        [("index.html", ui["home"])]
+        + [(p, short(lang, p)) for p in ("paths.html", "calc.html")]
+        + [("bibliography.html", ui["biblio"]["title"]), ("thinkers.html", short(lang, "thinkers.html")),
+           ("search.html", ui["search"]), ("method.html", short(lang, "method.html")), ("about.html", ui["about"]),
+           ("glossary.html", short(lang, "glossary.html"))]))
     foot = """
 <footer class="gf">
   <div class="gf-top">
@@ -177,24 +197,33 @@ def chrome(lang, page, ru_src):
       <p class="gf-tagline">{tagline}</p>
     </div>
     <div class="gf-cols">
-      <div><div class="gf-col-title">{texts}</div><div class="gf-sections">{links}</div></div>
-      <div><div class="gf-col-title">{nav}</div><nav class="gf-nav-links">
-        <a href="index.html" class="gf-nav-link">{home}</a>
-        <a href="about.html" class="gf-nav-link">{about}</a>
-        <a href="search.html" class="gf-nav-link">{search}</a>
-        <a href="../index.html" class="gf-nav-link" hreflang="ru">{full_ru}</a>
-      </nav></div>
+      <div>
+        <div class="gf-col-title">{texts}</div>
+        <div class="gf-sections">{sections}
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">{nav_title}</div>
+        <nav class="gf-nav-links">{nav}
+          <a href="../index.html" class="gf-nav-link" hreflang="ru">{full_ru}</a>
+        </nav>
+      </div>
     </div>
   </div>
-  <div class="gf-bottom"><span class="gf-copy">© 2026 {site}</span></div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 {site}</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">{about}</a>
+      <a href="glossary.html">{glossary}</a>
+    </div>
+  </div>
 </footer>
 <script src="../assets/global.js?v={js}" defer></script>
 </body>
 </html>
-""".format(flogo=flogo, text=text, tagline=ui["tagline"], texts=ui["texts"], nav=ui["nav"], home=ui["home"],
-           about=ui["about"], search=ui["search"], full_ru=ui["full_ru"], site=ui["site"], js=JS_V,
-           links="".join('<a href="%s" class="gf-nav-link">%s</a>' % (p, e(short(lang, p)))
-                         for p in pages_of(lang)))
+""".format(flogo=flogo, text=text, tagline=ui["tagline"], texts=ui["texts"], sections=sections,
+           nav_title=ui["nav"], nav=nav, full_ru=ui["full_ru"], site=ui["site"], about=ui["about"],
+           glossary=e(short(lang, "glossary.html")), js=JS_V)
     return top, foot
 
 
@@ -424,7 +453,7 @@ def build_biblio(lang):
 
 
 HOME_STYLE = """<style>
-.tr-block{padding:4.5rem 4rem 0;}
+.tr-block{padding:4.5rem 4rem 0;scroll-margin-top:24px;}
 .tr-block h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:300;color:var(--ink);margin-bottom:.5rem;}
 .tr-block .tr-sub{font-size:.95rem;line-height:1.7;color:var(--ink-light);max-width:620px;margin-bottom:1.8rem;}
 .tr-card-desc{font-size:.86rem;line-height:1.65;color:var(--ink-light);margin-top:.6rem;}
@@ -448,7 +477,7 @@ def build_home(lang):
         cards = [card(lang, p, True) for p in g["pages"] if lang in core.langs_for(p)]
         blocks.append('<section class="tr-block"%s><div class="related-inner"><h2>%s</h2><p class="tr-sub">%s</p>'
                       '<div class="related-grid">%s</div></div></section>'
-                      % (' id="texts"' if n == 0 else "", g["title"], g["sub"], "".join(cards)))
+                      % (' id="%s"' % group_id(n), g["title"], g["sub"], "".join(cards)))
     top, foot = chrome(lang, "index.html", src)
     out = (head(lang, "index.html", UI[lang]["site"], h["desc"], h["alt"], styles_of(lang, src) + "\n" + HOME_STYLE)
            + top + '<main id="content" tabindex="-1">\n' + relink(hero, lang, "index.html") + "\n"
