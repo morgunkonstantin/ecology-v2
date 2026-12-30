@@ -3822,6 +3822,28 @@
     "[a-zеи]",
     "[a-z]"
    ]
+  ],
+  "section-psychology.html": [
+   [
+    "data-author=\"Э. О. Уилсон",
+    "data-author=\"E. O. Wilson"
+   ],
+   [
+    "data-author=\"Теодор Розак",
+    "data-author=\"Theodore Roszak"
+   ],
+   [
+    "data-author=\"Грегори Бейтсон",
+    "data-author=\"Gregory Bateson"
+   ],
+   [
+    "data-author=\"Рейчел и Стефан Каплан",
+    "data-author=\"Rachel and Stephen Kaplan"
+   ],
+   [
+    "data-author=\"Роджер Ульрих",
+    "data-author=\"Roger Ulrich"
+   ]
   ]
  },
  "sr": {
@@ -7646,6 +7668,28 @@
    [
     "[a-zеи]",
     "[a-z]"
+   ]
+  ],
+  "section-psychology.html": [
+   [
+    "data-author=\"Э. О. Уилсон",
+    "data-author=\"E. O. Vilson"
+   ],
+   [
+    "data-author=\"Теодор Розак",
+    "data-author=\"Teodor Rozak"
+   ],
+   [
+    "data-author=\"Грегори Бейтсон",
+    "data-author=\"Gregori Bejtson"
+   ],
+   [
+    "data-author=\"Рейчел и Стефан Каплан",
+    "data-author=\"Rejčel i Stiven Kaplan"
+   ],
+   [
+    "data-author=\"Роджер Ульрих",
+    "data-author=\"Rodžer Ulrih"
    ]
   ]
  }

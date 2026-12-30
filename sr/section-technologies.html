@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../section-technologies.html — руками не править -->
+<html lang="sr-Latn" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tehnologije — EkoSvest</title>
+  <meta name="description" content="Biomimikrija, regenerativne tehnologije, kružnost kao načelo projektovanja sistema.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-technologies.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/section-technologies.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/section-technologies.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-technologies.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/section-technologies.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tehnologije">
+  <meta property="og:description" content="Biomimikrija, regenerativne tehnologije, kružnost kao načelo projektovanja sistema.">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/sr/section-technologies.html">
+  <meta property="og:site_name" content="EkoSvest">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/technologies-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Četvoro ljudi održava lokalnu energetsku mrežu: peru solarne panele i proveravaju ormar s baterijama; na brdima su vetrenjače i kuće s panelima na krovovima.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --ink: #1c2b1e; --ink-light: #3d5240; --moss: #4a7c59; --fern: #6ea87e; --sage: #a8c5a0; --mist: #d4e6d0; --cream: #f3ede3; --warm: #ece5d6; --gold: #b8924a; --amber: #d4a852; --paper: #faf6ef; --rust: #7a4f2e; }
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); font-family: 'Jost', sans-serif; font-weight: 300; overflow-x: hidden; }
+.breadcrumb a { color: var(--moss); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.hero { padding: 10rem 4rem 5rem; display: grid; grid-template-columns: 1fr 380px; gap: 4rem; align-items: end; border-bottom: 1px solid rgba(74,124,89,0.15); position: relative; overflow: hidden; }
+.hero::before { content: '04'; position: absolute; right: 3rem; top: 5rem; font-family: 'Cormorant Garamond', serif; font-size: clamp(8rem, 18vw, 16rem); font-weight: 300; color: rgba(74,124,89,0.06); line-height: 1; pointer-events: none; user-select: none; }
+.hero-tag { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); margin-bottom: 1.5rem; }
+.hero-tag::before { content: ''; display: block; width: 24px; height: 1px; background: var(--fern); }
+h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 6vw, 5rem); font-weight: 300; line-height: 1.05; color: var(--ink); margin-bottom: 1.8rem; }
+h1 em { font-style: italic; color: var(--moss); display: block; }
+.hero-lead { font-size: 1rem; line-height: 1.85; color: var(--ink-light); max-width: 580px; }
+.hero-meta { display: flex; flex-direction: column; gap: 1.5rem; padding-left: 2rem; border-left: 1px solid rgba(74,124,89,0.2); }
+.meta-item { }
+.meta-label { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.4rem; }
+.meta-value { font-size: 0.9rem; color: var(--ink-light); line-height: 1.5; }
+.meta-value a { color: var(--moss); text-decoration: none; border-bottom: 1px solid rgba(74,124,89,0.3); }
+.meta-value a:hover { border-color: var(--moss); }
+.toc-bar { background: var(--ink); padding: 0 4rem; display: flex; align-items: stretch; overflow-x: auto; gap: 0; }
+.toc-bar a { color: rgba(211,230,208,0.6); text-decoration: none; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; padding: 1rem 1.5rem; border-right: 1px solid rgba(255,255,255,0.06); white-space: nowrap; transition: color 0.2s, background 0.2s; }
+.toc-bar a:hover { color: var(--mist); background: rgba(255,255,255,0.04); }
+.toc-bar a.active { color: var(--fern); }
+.content-section { padding: 5rem 4rem; border-bottom: 1px solid rgba(74,124,89,0.1); }
+.content-section:nth-child(even) { background: var(--cream); }
+.section-label { display: flex; align-items: center; gap: 1rem; margin-bottom: 3rem; }
+.section-label-num { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); }
+.section-label-line { flex: 1; height: 1px; background: rgba(74,124,89,0.15); }
+.section-label-tag { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); }
+h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 300; color: var(--ink); line-height: 1.15; margin-bottom: 1.5rem; }
+h2 em { font-style: italic; color: var(--moss); }
+.article-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+.article-layout.reverse { direction: rtl; }
+.article-layout.reverse > * { direction: ltr; }
+.article-body p { font-size: 0.95rem; line-height: 1.9; color: var(--ink-light); margin-bottom: 1.1rem; }
+.article-body p:last-child { margin-bottom: 0; }
+.article-visual { }
+.pull-quote { border-left: 3px solid var(--moss); padding: 1.2rem 1.5rem; margin: 2rem 0; background: rgba(74,124,89,0.05); }
+.pull-quote p { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-style: italic; font-weight: 400; color: var(--ink); line-height: 1.5; margin: 0 !important; }
+.rubrics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(74,124,89,0.12); margin-top: 3rem; }
+.rubric-card { background: var(--paper); padding: 2rem 1.6rem; transition: background 0.25s; position: relative; }
+.rubric-card:hover { background: var(--warm); }
+.rubric-icon { font-size: 1.4rem; margin-bottom: 1rem; }
+.rubric-name { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 400; color: var(--ink); margin-bottom: 0.6rem; }
+.rubric-desc { font-size: 0.82rem; line-height: 1.7; color: var(--ink-light); }
+.rubric-card.dark { background: var(--ink); }
+.rubric-card.dark:hover { background: var(--ink-light); }
+.rubric-card.dark .rubric-name { color: var(--cream); }
+.rubric-card.dark .rubric-desc { color: rgba(211,230,208,0.65); }
+.topics-list { display: flex; flex-direction: column; gap: 0; }
+.topic-item { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 1.5rem; padding: 1.4rem 0; border-bottom: 1px solid rgba(74,124,89,0.1); cursor: pointer; transition: padding-left 0.25s; }
+.topic-item:hover { padding-left: 0.5rem; }
+.topic-item:first-child { border-top: 1px solid rgba(74,124,89,0.1); }
+.topic-num { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--sage); }
+.topic-name { font-size: 0.95rem; color: var(--ink); }
+.topic-tag { font-size: 0.65rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--moss); background: rgba(74,124,89,0.08); padding: 0.25rem 0.7rem; white-space: nowrap; }
+.source-block { border: 1px solid rgba(74,124,89,0.25); padding: 2rem 2rem 2rem 2.5rem; position: relative; background: rgba(168,197,160,0.06); margin: 2.5rem 0; }
+.source-block::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--fern); }
+.source-block-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--fern); margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem; }
+.source-block-label::after { content: none; }
+.source-block h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 400; color: var(--ink); margin-bottom: 0.6rem; }
+.source-block p { font-size: 0.85rem; line-height: 1.75; color: var(--ink-light); margin-bottom: 1rem; }
+.source-block-links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.source-link { font-size: 0.75rem; letter-spacing: 0.08em; color: var(--moss); text-decoration: none; border: 1px solid rgba(74,124,89,0.3); padding: 0.3rem 0.8rem; transition: background 0.2s, color 0.2s; }
+.source-link:hover { background: var(--moss); color: white; }
+.info-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
+.info-panel { padding: 1.5rem; border: 1px solid rgba(74,124,89,0.15); }
+.info-panel-head { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--moss); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+.info-panel-head::before { content: ''; display: block; width: 16px; height: 1px; background: var(--fern); }
+.info-panel ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.info-panel li { font-size: 0.85rem; line-height: 1.6; color: var(--ink-light); padding-left: 1rem; position: relative; }
+.info-panel li::before { content: '—'; position: absolute; left: 0; color: var(--sage); }
+.paradox { background: var(--ink); padding: 3rem; margin: 3rem 0; }
+.paradox-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); margin-bottom: 1.2rem; }
+.paradox h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 300; color: var(--cream); margin-bottom: 1rem; line-height: 1.3; }
+.paradox p { font-size: 0.88rem; line-height: 1.8; color: rgba(211,230,208,0.7); }
+.material-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; }
+.material-table th { font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--moss); text-align: left; padding: 0.6rem 1rem; border-bottom: 1px solid rgba(74,124,89,0.2); }
+.material-table td { font-size: 0.85rem; color: var(--ink-light); padding: 0.85rem 1rem; border-bottom: 1px solid rgba(74,124,89,0.07); vertical-align: top; }
+.material-table tr:hover td { background: rgba(74,124,89,0.03); }
+.energy-bar { height: 4px; background: var(--mist); position: relative; margin-top: 4px; }
+.energy-fill { height: 100%; background: var(--moss); }
+.featured-article { background: var(--ink); padding: 3.5rem; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; margin-top: 3rem; }
+.featured-article-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); margin-bottom: 1rem; }
+.featured-article h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; font-style: italic; color: var(--cream); margin-bottom: 1rem; line-height: 1.2; }
+.featured-article p { font-size: 0.88rem; line-height: 1.8; color: rgba(211,230,208,0.7); }
+.featured-btn { background: transparent; color: var(--fern); border: 1px solid rgba(110,168,126,0.4); padding: 0.8rem 1.6rem; cursor: pointer; font-family: 'Jost', sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; text-decoration: none; display: inline-block; transition: background 0.25s, color 0.25s; }
+.featured-btn:hover { background: var(--fern); color: var(--ink); }
+/* плашки-анонсы статей (были без стилей) */
+.featured-strip { background: var(--ink); padding: 3rem 3.5rem; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; margin-top: 3rem; }
+.featured-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); margin-bottom: 1rem; }
+.featured-strip h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; font-style: italic; color: var(--cream); margin-bottom: 0.8rem; line-height: 1.2; }
+.featured-strip p { font-size: 0.87rem; line-height: 1.8; color: rgba(211,230,208,0.68); }
+.featured-strip .featured-btn { background: transparent; color: var(--fern); border: 1px solid rgba(110,168,126,0.4); padding: 0.8rem 1.6rem; text-decoration: none; font-family: 'Jost', sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; display: inline-block; transition: background 0.25s, color 0.25s; }
+.featured-btn:hover { background: var(--fern); color: var(--ink); }
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.65s ease, transform 0.65s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero{position:relative;overflow:hidden;}
+@media(max-width:800px){.hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;}}
+</style>
+<style>
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase; color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300; margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none; color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase; color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3; color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+<style>
+/* ECO:MANAGED — блок материалов раздела */
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300;
+  margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none;
+  color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3;
+  color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=262e5454">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Tehnologije","headline":"Tehnologije","description":"Biomimikrija, regenerativne tehnologije, kružnost kao načelo projektovanja sistema.","inLanguage":"sr-Latn","url":"https://morgunkonstantin.github.io/ecology-v2/sr/section-technologies.html","publisher":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/technologies-og.jpg","isPartOf":{"@type":"WebSite","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Početna","item":"https://morgunkonstantin.github.io/ecology-v2/sr/"},{"@type":"ListItem","position":2,"name":"Tehnologije","item":"https://morgunkonstantin.github.io/ecology-v2/sr/section-technologies.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Pređi na sadržaj</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Glavni meni">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eko<em>Svest</em></span>
+    </a>
+    <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          Odeljci
+          <svg class="g-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="g-dropdown">
+          <a href="section-philosophy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Filozofija</span><span class="g-dd-num">01</span></a>
+          <a href="section-psychology.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-dd-name">Psihologija</span><span class="g-dd-num">02</span></a>
+          <a href="section-lifestyle.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="g-dd-name">Način života</span><span class="g-dd-num">03</span></a>
+          <a href="section-technologies.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-dd-name">Tehnologije</span><span class="g-dd-num">04</span></a>
+          <a href="section-food.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-dd-name">Ishrana</span><span class="g-dd-num">05</span></a>
+          <a href="section-architecture.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-dd-name">Arhitektura</span><span class="g-dd-num">06</span></a>
+          <a href="section-economy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Ekonomija</span><span class="g-dd-num">07</span></a>
+          <a href="section-education.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-dd-name">Obrazovanje</span><span class="g-dd-num">08</span></a>
+          <a href="section-community.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Zajednica</span><span class="g-dd-num">09</span></a>
+          <a href="section-travel.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-dd-name">Putovanja</span><span class="g-dd-num">10</span></a>
+          <a href="section-health.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Zdravlje</span><span class="g-dd-num">11</span></a>
+          <a href="section-science.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-dd-name">Nauka</span><span class="g-dd-num">12</span></a>
+        </div>
+      </li>
+      <li><a href="index.html#texts">Tekstovi</a></li>
+      <li><a href="about.html">O projektu</a></li>
+      <li><a href="search.html">Pretraga</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Jezik sajta"><a href="../section-technologies.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="../en/section-technologies.html" lang="en" hreflang="en" title="English">EN</a><a href="section-technologies.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski" aria-current="true">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Tamna tema" title="Tamna tema">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section">
+    <div class="g-ov-label">Odeljci</div>
+    <div class="g-ov-grid">
+      <a href="section-philosophy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Filozofija</span></a>
+      <a href="section-psychology.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-ov-name">Psihologija</span></a>
+      <a href="section-lifestyle.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/></svg></span><span class="g-ov-name">Način života</span></a>
+      <a href="section-technologies.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-ov-name">Tehnologije</span></a>
+      <a href="section-food.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-ov-name">Ishrana</span></a>
+      <a href="section-architecture.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-ov-name">Arhitektura</span></a>
+      <a href="section-economy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Ekonomija</span></a>
+      <a href="section-education.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-ov-name">Obrazovanje</span></a>
+      <a href="section-community.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Zajednica</span></a>
+      <a href="section-travel.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-ov-name">Putovanja</span></a>
+      <a href="section-health.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Zdravlje</span></a>
+      <a href="section-science.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-ov-name">Nauka</span></a>
+    </div>
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">Navigacija</div>
+    <div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Početna</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Tekstovi</a>
+    <a href="revisions.html" class="g-ov-simple-link">Šta se nije potvrdilo</a>
+    <a href="search.html" class="g-ov-simple-link">Pretraga</a>
+    <a href="paths.html" class="g-ov-simple-link">Čitalačke staze</a>
+    <a href="thinkers.html" class="g-ov-simple-link">Registar imena</a>
+    <a href="about.html" class="g-ov-simple-link">O projektu</a>
+    </div>
+  </div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Putanja"><a href="index.html">Početna</a> <span class="bc-sep">→</span> <span class="bc-current">Tehnologije</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:15%;">
+  <img src="../assets/img/technologies-hero-2000.webp"
+       srcset="../assets/img/technologies-hero-1200.webp 1200w, ../assets/img/technologies-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="Četvoro ljudi održava lokalnu energetsku mrežu: peru solarne panele i proveravaju ormar s baterijama; na brdima su vetrenjače i kuće s panelima na krovovima.">
+</figure>
+
+<section class="hero" id="top">
+  <div class="hero-left">
+    <div class="hero-tag">Odeljak · Tehnologije</div>
+    <h1>Kad tehnologija<br><em>misli kao priroda</em></h1>
+    <p class="hero-lead">
+      Tehnologija postaje zaista ekološka kad radi kao prirodni sistem: kad koristi lokalne resurse, pravi najmanje otpada i uklapa se u prirodne cikluse umesto da ih kida. Krećemo se od biomimikrije do uređenja vašeg doma.
+    </p>
+  </div>
+  <div class="hero-meta">
+    <div class="meta-item">
+      <div class="meta-label">Tema broja</div>
+      <div class="meta-value">Ugrađena energija materijala</div>
+    </div>
+    <div class="meta-item">
+      <div class="meta-label">Ciklus tekstova</div>
+      <div class="meta-value">
+        <a href="essay-design-climate.html">„Kuća po meri klime“</a><br> Deset tekstova o održivom stanovanju za rusku klimu
+      </div>
+    </div>
+    <div class="meta-item">
+      <div class="meta-label">Rubrike</div>
+      <div class="meta-value">Biomimikrija · Analiza kuće · Ugrađeni život · Paradoks · Klima i dom</div>
+    </div>
+  </div>
+</section>
+
+
+<div class="toc-bar">
+  <a href="#biomimicry" class="active">Biomimikrija</a> <a href="#passive">Pasivna kuća</a> <a href="#energy">Energija</a> <a href="#materials">Materijali</a> <a href="#water">Voda</a> <a href="#paradox">Paradoksi</a> <a href="#rubrics">Rubrike</a>
+</div>
+
+
+<section class="content-section" id="biomimicry">
+  <div class="section-label">
+    <span class="section-label-num">01</span> <span class="section-label-line"></span> <span class="section-label-tag">Biomimikrija</span>
+  </div>
+  <div class="article-layout reveal">
+    <div class="article-body">
+      <h2>Priroda je najbolji<br><em>inženjer</em></h2>
+      <p>3,8 milijardi godina evolucije najveći je istraživački program u istoriji Zemlje. Biomimikrija je disciplina koja proučava prirodna rešenja inženjerskih zadataka i njihova načela prenosi u tehnologije.</p>
+      <p>Termitnjaci su arhitektama dali ideju za pasivnu ventilaciju zgrada, mada su sami, ispostavilo se, složeniji od običnog dimnjaka. Paukova svila je čvršća od čelika iste težine. Struktura lotosovog lista sama se čisti vodom. Koža ajkule smanjuje turbulenciju. Svako od tih načela našlo je primenu u arhitekturi, nauci o materijalima i inženjerstvu.</p>
+      <div class="pull-quote">
+        <p>„Ekologija je proučavanje međusobnih veza. Biomimikrija je njihovo ponavljanje“</p>
+      </div>
+      <p>Ključno pitanje odeljka: koje tehnologije rade <em>zajedno</em> s prirodnim sistemima, a koje protiv njih? To nije prosto efikasnost. To je usklađenost.</p>
+    </div>
+    <div class="article-visual">
+      <div class="topics-list reveal reveal-delay-1">
+        <div class="topic-item">
+          <span class="topic-num">001</span> <span class="topic-name">Ventilacija termitnjaka i pasivno hlađenje zgrada</span> <span class="topic-tag">Arhitektura</span>
+        </div>
+        <div class="topic-item">
+          <span class="topic-num">002</span> <span class="topic-name">Paukova svila: nit žilavija od kevlara</span> <span class="topic-tag">Materijali</span>
+        </div>
+        <div class="topic-item">
+          <span class="topic-num">003</span> <span class="topic-name">Efekat lotosa u samočistećim premazima</span> <span class="topic-tag">Površine</span>
+        </div>
+        <div class="topic-item">
+          <span class="topic-num">004</span> <span class="topic-name">Skelet morskog ježa i saćaste strukture</span> <span class="topic-tag">Konstrukcije</span>
+        </div>
+        <div class="topic-item">
+          <span class="topic-num">005</span> <span class="topic-name">Fotosinteza kao model za solarne panele</span> <span class="topic-tag">Energetika</span>
+        </div>
+        <div class="topic-item">
+          <span class="topic-num">006</span> <span class="topic-name">Koža ajkule i manji otpor vode</span> <span class="topic-tag">Hidrodinamika</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="passive">
+  <div class="section-label">
+    <span class="section-label-num">02</span> <span class="section-label-line"></span> <span class="section-label-tag">Pasivna kuća</span>
+  </div>
+  <div class="article-layout reveal">
+    <div class="article-body">
+      <h2>Tehnologija<br>bez mašine</h2>
+      <p>Pasivna kuća je tehnološki stav: umesto da se opremom bori protiv klime, kuća koristi klimu kao resurs. Pravilna orijentacija, toplotna masa, izolacija, zasenčenje, zastakljenje: sve to radi bez ijednog dodatnog kilovata.</p>
+      <p>To i jeste biomimikrija u arhitekturi: kuća se ponaša kao organizam, čuva toplotu, diše, odgovara na godišnje doba.</p>
+
+      <div class="source-block">
+        <div class="source-block-label">Ciklus „Kuća po meri klime“ · delovi 1–3</div>
+        <h3>Projektovanje prema klimi</h3>
+        <p>Odakle počinje kuća koja radi s klimom, a ne protiv nje: stepen-dani i pet klima Rusije, sunce, vetar, sneg i večiti led, pasivno grejanje suncem i toplotnom masom, svežina bez klima-uređaja.</p>
+        <div class="source-block-links">
+          <a href="essay-design-climate.html" class="source-link">Projektovanje prema klimi</a> <a href="essay-passive-heating.html" class="source-link">Pasivno grejanje</a> <a href="essay-passive-cooling.html" class="source-link">Pasivno hlađenje</a> <a href="essay-passive-design.html" class="source-link">Šest načela pasivnog dizajna</a>
+        </div>
+      </div>
+    </div>
+    <div class="article-visual reveal reveal-delay-1">
+      <div class="info-panels">
+        <div class="info-panel">
+          <div class="info-panel-head">Načela</div>
+          <ul>
+            <li>Pravilna orijentacija prema stranama sveta</li>
+            <li>Toplotna masa (čuvanje i odavanje toplote)</li>
+            <li>Izolacija omotača zgrade</li>
+            <li>Strateško zasenčenje</li>
+            <li>Prirodna ventilacija i promaja</li>
+          </ul>
+        </div>
+        <div class="info-panel">
+          <div class="info-panel-head">Rezultat</div>
+          <ul>
+            <li>Potrošnja energije manja za 60–80%</li>
+            <li>Stabilna toplotna udobnost cele godine</li>
+            <li>Nezavisnost od prekida u mreži</li>
+            <li>Bez mehaničkih sistema = manje održavanja</li>
+            <li>Kuća ostaje pogodna za život i kad se klima menja</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="energy">
+  <div class="section-label">
+    <span class="section-label-num">03</span> <span class="section-label-line"></span> <span class="section-label-tag">Obnovljiva energija</span>
+  </div>
+  <div class="article-layout reverse reveal">
+    <div class="article-body">
+      <h2>Sunce, vetar,<br><em>zemlja pod nogama</em></h2>
+      <p>Obnovljiva energija u stambenim kućama odavno nije egzotika. Pitanje više nije „vredi li preći“, nego „kako projektovati sistem za određeni način života i klimu“.</p>
+      <p>Među aktuelnim pravcima je ugradnja solarnih ćelija pravo u građevinske materijale: crep, fasadne panele, prozorsko staklo. Granica između zgrade i elektrane se briše. To nije prosto efikasnost, nego novo razumevanje toga šta je dom.</p>
+
+      <div class="source-block">
+        <div class="source-block-label">Ciklus „Kuća po meri klime“ · delovi 4–6</div>
+        <h3>Obnovljiva energija u kućnim uslovima</h3>
+        <p>Zašto je u hladnoj zemlji glavni obnovljivi uređaj toplotna pumpa, koliko daju solarni paneli u Moskvi i Čiti, šta dozvoljava ruski zakon o mikroproizvodnji i kako vodu grejati štedljivije i čistije.</p>
+        <div class="source-block-links">
+          <a href="essay-renewable-energy.html" class="source-link">Obnovljiva energija kuće</a> <a href="essay-rooftop-solar.html" class="source-link">Solarni paneli na krovu</a> <a href="essay-hot-water.html" class="source-link">Topla voda</a>
+        </div>
+      </div>
+    </div>
+    <div class="article-visual reveal reveal-delay-1">
+      <div class="featured-article"><a class="block-bg" href="essay-biomimicry.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/biomimicry-hero-1200.webp" srcset="../assets/img/biomimicry-hero-1200.webp 1200w, ../assets/img/biomimicry-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+        <div>
+          <div class="featured-article-label">Tekst odeljka</div>
+          <h3>Kuća kao elektrana: kad zidovi počnu da proizvode energiju</h3>
+          <p>O tome kako solarne ćelije ugrađene u materijale menjaju predstavu o tome šta je zgrada i kakva je uloga arhitekture u energetskoj tranziciji.</p>
+        </div>
+        <a href="essay-biomimicry.html" class="featured-btn">Čitajte →</a>
+      </div>
+    </div>
+
+  <div class="featured-article" style="background:rgba(74,124,89,0.92);margin-top:1.5rem;"><a class="block-bg" href="essay-tech-history.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/tech-history-hero-1200.webp" srcset="../assets/img/tech-history-hero-1200.webp 1200w, ../assets/img/tech-history-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-article-label" style="color:rgba(243,237,227,0.7);">Esej iz rubrike „Tehnologije“ · 20 min</div>
+      <h3>Tehnologija je naša druga priroda. I prva nevolja</h3>
+      <p>Istorija tehnologije i njen ekološki trag, od vatre do veštačke inteligencije. Mamford, Haber–Boš, Veliko ubrzanje, Dževonsov paradoks, Ilič.</p>
+    </div>
+    <a href="essay-tech-history.html" class="featured-btn" style="border-color:rgba(243,237,227,0.4);color:var(--cream);">Čitajte →</a>
+  </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="materials">
+  <div class="section-label">
+    <span class="section-label-num">04</span> <span class="section-label-line"></span> <span class="section-label-tag">Materijali i ugrađena energija</span>
+  </div>
+  <div class="reveal">
+    <h2>Koliko energije košta<br><em>vaša kuća</em> još pre useljenja</h2>
+    <div class="article-layout" style="margin-top: 2rem;">
+      <div class="article-body">
+        <p>Ugrađena energija je sva energija potrošena na vađenje, proizvodnju i prevoz materijala. Većina ljudi misli o tome koliko energije kuća troši tokom života. Ali kuća je već „potrošila“ ogromnu količinu energije pre nego što je u njoj upaljeno prvo svetlo.</p>
+        <p>Važna nijansa: materijal s malom ugrađenom energijom može tražiti više energije u upotrebi, na primer zato što slabo čuva toplotu. Ekološki promišljen izbor traži ravnotežu oba pokazatelja.</p>
+        <div class="source-block">
+          <div class="source-block-label">Ciklus „Kuća po meri klime“ · deo 10</div>
+          <h3>Ugrađena energija i građevinski otpad</h3>
+          <p>Koliko je energije „skriveno“ u materijalima još pre useljenja, kako smanjiti građevinski otpad u fazi projekta i na gradilištu, i zašto je najzeleniji materijal onaj koji je već bio u upotrebi.</p>
+          <div class="source-block-links">
+            <a href="number-embodied.html" class="source-link">Ugrađena energija kuće</a> <a href="essay-construction-waste.html" class="source-link">Gradnja bez planine otpada</a> <a href="essay-reclaimed.html" class="source-link">Ponovo upotrebljeni materijali</a>
+          </div>
+        </div>
+        <div class="source-block" style="margin-top:1.5rem;">
+          <div class="source-block-label" style="color:var(--moss);">Vodič kroz odeljak</div>
+          <h3>Od čega i kako graditi: tehnologije, materijali i tipovi kuće</h3>
+          <p>Dvadeset načina da se izgradi kuća koja nastavlja mesto umesto da se s njim bori. Zemlja u vrećama i nabijena zemlja, kob i slama, kamen, drvo i konoplja, ukopane kuće, earthship, prefab, jurta i mali oblici stanovanja: svaka stavka sa osobinama, prednostima i klimom kojoj odgovara. Sadržaj buduće serije detaljnih stranica.</p>
+          <div class="source-block-links">
+            <a href="essay-building-technologies.html" class="source-link">Otvorite vodič</a>
+          </div>
+        </div>
+      </div>
+      <div class="article-visual reveal reveal-delay-1">
+        <table class="material-table">
+          <thead>
+            <tr>
+              <th>Materijal</th>
+              <th>MJ/kg</th>
+              <th>Nivo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Drvo (rezana građa)</td>
+              <td>2,5</td>
+              <td><div class="energy-bar"><div class="energy-fill" style="width:8%"></div></div></td>
+            </tr>
+            <tr>
+              <td>Cigla</td>
+              <td>3,0</td>
+              <td><div class="energy-bar"><div class="energy-fill" style="width:10%"></div></div></td>
+            </tr>
+            <tr>
+              <td>Beton</td>
+              <td>5,6</td>
+              <td><div class="energy-bar"><div class="energy-fill" style="width:18%"></div></div></td>
+            </tr>
+            <tr>
+              <td>Staklo</td>
+              <td>15,9</td>
+              <td><div class="energy-bar"><div class="energy-fill" style="width:52%"></div></div></td>
+            </tr>
+            <tr>
+              <td>Čelik</td>
+              <td>32,0</td>
+              <td><div class="energy-bar"><div class="energy-fill" style="width:100%"></div></div></td>
+            </tr>
+            <tr>
+              <td>Aluminijum</td>
+              <td>170</td>
+              <td><div class="energy-bar"><div class="energy-fill" style="width:100%; background: var(--rust);"></div></div></td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="font-size:0.72rem; color: var(--sage); margin-top: 0.8rem;">Orijentacioni podaci. Tačne vrednosti zavise od zemlje proizvodnje i udela recikliranih sirovina. Izvor: vodič Your Home (Vlada Australije)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="water">
+  <div class="section-label">
+    <span class="section-label-num">05</span> <span class="section-label-line"></span> <span class="section-label-tag">Voda</span>
+  </div>
+  <div class="article-layout reveal">
+    <div class="article-body">
+      <h2>Voda je<br><em>zatvoren ciklus</em></h2>
+      <p>Upravljanje vodom u kući jedna je od tehnološki najbogatijih tema. Ovde se susreću načela permakulture (usporiti, rasporediti, sačuvati), inženjerska rešenja (sakupljanje kiše, siva voda, pametno navodnjavanje) i politička ekonomija (ko poseduje vodu i ko je plaća).</p>
+      <p>Tehnologija vode nisu samo cevi i filteri. To je razumevanje da je voda u kući deo vodnog ciklusa čitavog kraja. Način na koji s njom postupamo vraća se u reke i jezera, u zemljište, u atmosferu.</p>
+      <div class="source-block">
+        <div class="source-block-label">Ciklus „Kuća po meri klime“ · delovi 7–9</div>
+        <h3>Upravljanje vodom u kući i vrtu</h3>
+        <p>Koliko vode daje krov i kako je sakupiti, kuda odlazi voda u stanu i kako potrošnju smanjiti za trećinu, kako urediti vrt kojem treba malo zalivanja.</p>
+        <div class="source-block-links">
+          <a href="essay-rainwater.html" class="source-link">Kišnica</a> <a href="essay-water-saving.html" class="source-link">Ušteda vode</a> <a href="essay-water-wise-garden.html" class="source-link">Vrt bez viška vode</a>
+        </div>
+      </div>
+    </div>
+    <div class="article-visual reveal reveal-delay-1">
+      <div class="info-panels">
+        <div class="info-panel">
+          <div class="info-panel-head">U kući</div>
+          <ul>
+            <li>Slavine s aeratorima (−50% protoka)</li>
+            <li>Tuševi s ograničenim protokom</li>
+            <li>Vodokotlići s dvostrukim ispiranjem</li>
+            <li>Prerada sive vode za ispiranje</li>
+          </ul>
+        </div>
+        <div class="info-panel">
+          <div class="info-panel-head">Napolju</div>
+          <ul>
+            <li>Sakupljanje kišnice s krova</li>
+            <li>Navodnjavanje kap po kap umesto prskanja</li>
+            <li>Malčiranje (−70% isparavanja)</li>
+            <li>Domaćim biljkama ne treba zalivanje</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="paradox">
+  <div class="section-label">
+    <span class="section-label-num">06</span> <span class="section-label-line"></span> <span class="section-label-tag">Paradoksi zelenih tehnologija</span>
+  </div>
+  <div class="reveal">
+    <h2>Kad se „zeleno“<br><em>pokaže složenijim</em></h2>
+    <div class="paradox">
+      <div class="paradox-label">Dževonsov paradoks · Rebound effect</div>
+      <h3>Efikasnost troši više</h3>
+      <p>Ekonomista Vilijam Dževons primetio je 1865. godine: kad su parne mašine počele efikasnije da troše ugalj, ukupna potrošnja uglja je porasla. Efikasnija tehnologija snižava cenu jedinice dobra, i ljudi troše više. Ta pojava prati zelene tehnologije do danas: štedljiv automobil podstiče da se više vozi, energetski efikasni stanovi grade se veći.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(74,124,89,0.12); margin-top: 1px;">
+      <div class="rubric-card dark">
+        <div class="rubric-icon">⚡</div>
+        <div class="rubric-name">Digitalni trag</div>
+        <div class="rubric-desc">Data-centri troše oko 1,5% svetske električne energije i taj udeo raste. Obuka jednog velikog jezičkog modela već znači hiljade tona CO₂.</div>
+      </div>
+      <div class="rubric-card dark">
+        <div class="rubric-icon">🔋</div>
+        <div class="rubric-name">Retki metali</div>
+        <div class="rubric-desc">Litijum, kobalt i neodijum za „zelene“ tehnologije vade se na načine koji razaraju ekosisteme. Električni automobil počinje od rudnika.</div>
+      </div>
+      <div class="rubric-card dark">
+        <div class="rubric-icon">🏠</div>
+        <div class="rubric-name">Dug život kuće</div>
+        <div class="rubric-desc">Odluke donete pri gradnji danas radiće 50–100 godina. Greška u izboru materijala ili tehnologije nije jedan život, nego nekoliko pokolenja.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="rubrics">
+  <div class="section-label">
+    <span class="section-label-num">07</span> <span class="section-label-line"></span> <span class="section-label-tag">Rubrike odeljka</span>
+  </div>
+  <h2 class="reveal">Formati<br><em>tekstova</em></h2>
+  <div class="rubrics-grid reveal">
+    <div class="rubric-card">
+      <div class="rubric-icon">🌿</div>
+      <div class="rubric-name">Biomimikrija</div>
+      <div class="rubric-desc">Prirodno rešenje → tehnološko ostvarenje. U svakom nastavku: jedan organizam, jedno načelo, jedna tehnologija. Čita se kao priča o otkriću.</div>
+    </div>
+    <div class="rubric-card">
+      <div class="rubric-icon">🏠</div>
+      <div class="rubric-name">Analiza kuće</div>
+      <div class="rubric-desc">Konkretna kuća ili projekat s detaljnom analizom rešenja: orijentacija, materijali, energetski sistem, voda.</div>
+    </div>
+    <div class="rubric-card">
+      <div class="rubric-icon">♻️</div>
+      <div class="rubric-name">Ugrađeni život</div>
+      <div class="rubric-desc">Potpuna biografija materijala: od ležišta do deponije ili prerade. Cigla, staklo, metal: svako ima svoju energetsku priču.</div>
+    </div>
+    <div class="rubric-card">
+      <div class="rubric-icon">⚡</div>
+      <div class="rubric-name">Paradoks</div>
+      <div class="rubric-desc">Pošten razgovor o protivrečnostima: kad se „zeleno“ rešenje pokaže složenijim nego što tvrdi proizvođač ili aktivista.</div>
+    </div>
+    <div class="rubric-card">
+      <div class="rubric-icon">🌡️</div>
+      <div class="rubric-name">Klima i dom</div>
+      <div class="rubric-desc">Kako projektovati za klimu kroz 20–50 godina? Kako prilagoditi postojeće stanove? Praksa oslonjena na naučne projekcije.</div>
+    </div>
+    <div class="rubric-card">
+      <div class="rubric-icon">🔬</div>
+      <div class="rubric-name">Laboratorija</div>
+      <div class="rubric-desc">Intervjui s naučnicima, arhitektama i inženjerima. Ne popularizacija, nego dijalog: složeno ostaje složeno, protivrečno ostaje protivrečno.</div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="content-section" id="new">
+  <div class="section-label"><span class="section-label-num">08</span><span class="section-label-line"></span><span class="section-label-tag">Novo u odeljku</span></div>
+  <h2>Šta čitati <em>dalje</em></h2>
+    <div class="featured-strip"><a class="block-bg" href="essay-clean-electricity.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/clean-electricity-hero-1200.webp" srcset="../assets/img/clean-electricity-hero-1200.webp 1200w, ../assets/img/clean-electricity-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Energetika · 8 min · s infografikom</div>
+        <h3>Koja je struja zaista čista?</h3>
+        <p>Ugalj je desetinama puta prljaviji od sunca, vetra, vode i atoma, i to već s uračunatom proizvodnjom. Dijagram ugljenične intenzivnosti i kraj mita „i obnovljivi zagađuju“.</p>
+      </div>
+      <a href="essay-clean-electricity.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-renewable-energy.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/renewable-energy-hero-1200.webp" srcset="../assets/img/renewable-energy-hero-1200.webp 1200w, ../assets/img/renewable-energy-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 4 · 5 infografika</div>
+        <h3>Obnovljiva energija kuće: šta je realno u Rusiji</h3>
+        <p>Zašto je u hladnoj zemlji glavni obnovljivi uređaj toplotna pumpa, šta daju sunce, drva, vetar i mikrohidroelektrane i šta dozvoljava zakon o mikroproizvodnji.</p>
+      </div>
+      <a href="essay-renewable-energy.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-rooftop-solar.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/rooftop-solar-hero-1200.webp" srcset="../assets/img/rooftop-solar-hero-1200.webp 1200w, ../assets/img/rooftop-solar-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 5 · 5 infografika</div>
+        <h3>Solarni paneli na krovu: koliko sunca ima u Rusiji</h3>
+        <p>Koliko daju paneli u Moskvi, Čiti i Krasnodaru, leto i zima, veličina, nagib, sneg i mraz, isplativost, garancije i održavanje.</p>
+      </div>
+      <a href="essay-rooftop-solar.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-hot-water.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/hot-water-hero-1200.webp" srcset="../assets/img/hot-water-hero-1200.webp 1200w, ../assets/img/hot-water-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 6 · 4 infografike</div>
+        <h3>Topla voda: bojler, gasni grejač, sunce i toplotna pumpa</h3>
+        <p>Toplotne pumpe za vodu i solarni kolektori, bojleri i gasni grejači, topla voda u stanu, bezbedna temperatura i navike koje štede najviše.</p>
+      </div>
+      <a href="essay-hot-water.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-rainwater.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/rainwater-hero-1200.webp" srcset="../assets/img/rainwater-hero-1200.webp 1200w, ../assets/img/rainwater-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 7 · 5 infografika</div>
+        <h3>Kišnica: od bureta do sistema za celu kuću</h3>
+        <p>Koliko vode daje krov u raznim gradovima Rusije, kako je uređen sistem za sakupljanje kiše, koji rezervoar izabrati, šta raditi zimi i kad se ta voda može piti.</p>
+      </div>
+      <a href="essay-rainwater.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-water-saving.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/water-saving-hero-1200.webp" srcset="../assets/img/water-saving-hero-1200.webp 1200w, ../assets/img/water-saving-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 8 · 4 infografike</div>
+        <h3>Ušteda vode: slavine, tuševi, WC šolje i curenja</h3>
+        <p>Kuda odlazi voda u stanu, tuševi i vodokotlići koji potrošnju prepolovljuju, kako za petnaest minuta naći curenje i osam besplatnih navika.</p>
+      </div>
+      <a href="essay-water-saving.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-water-wise-garden.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/water-wise-garden-hero-1200.webp" srcset="../assets/img/water-wise-garden-hero-1200.webp 1200w, ../assets/img/water-wise-garden-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 9 · 5 infografika</div>
+        <h3>Vrt bez viška vode: travnjak, malč i navodnjavanje kap po kap</h3>
+        <p>Zone zalivanja, biljke prema klimi, livada umesto travnjaka, malč, živo zemljište i navodnjavanje kap po kap: vrt kojem treba malo vode.</p>
+      </div>
+      <a href="essay-water-wise-garden.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-knowledge-web.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/knowledge-web-hero-1200.webp" srcset="../assets/img/knowledge-web-hero-1200.webp 1200w, ../assets/img/knowledge-web-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Iz odeljka „Obrazovanje“ · 22 min</div>
+        <h3>Mreža znanja: kako internet menja znanje, školu i društvo</h3>
+        <p>Šta je internet učinio sa znanjem i društvom: kultura obilja, nestanak posrednika, filteri i agenti, i tabela „prognoze iz 2001. naspram stvarnosti iz 2026.“</p>
+      </div>
+      <a href="essay-knowledge-web.html" class="featured-btn">Čitajte →</a>
+    </div>
+</section>
+
+<!-- ECO:MANAGED:seclist -->
+<section class="sec-mat">
+  <div class="sec-mat-label">Tekstovi ovog odeljka</div>
+  <h2>Čitajte <em>na temu</em></h2>
+  <div class="sec-mat-grid">
+    <a class="sec-mat-card" href="essay-biomimicry.html"><img class="card-thumb" src="../assets/img/biomimicry-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Biomimikrija: kako priroda rešava zadatke koje smo mi tek postavili</div>
+      <div class="sec-mat-desc">Tri nivoa podražavanja prema Džanin Benjus, revizija kanonskih primera, šta je potvrđeno, a šta nije, i strukturna primedba Džulijana Vinsenta.</div>
+    </a>
+    <a class="sec-mat-card" href="essay-clean-electricity.html"><img class="card-thumb" src="../assets/img/clean-electricity-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Koja je struja zaista čista?</div>
+      <div class="sec-mat-desc">Ugljenični trag izvora struje u celom životnom ciklusu (procene IPCC): ugalj ~820, gas ~490, sunce ~48, hidro ~24, nuklearna ~12, vetar ~11 g…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-eco-technologies.html"><img class="card-thumb" src="../assets/img/eco-technologies-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Ekotehnologije: veličina jedinice predviđa više nego ideja</div>
+      <div class="sec-mat-desc">Zašto neke „zelene“ tehnologije pojeftinjuju, a druge ne. Granularnost prema Vilsonu i Grubleru, razdvajanje učenja od razmera i od iskustva…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-hot-water.html"><img class="card-thumb" src="../assets/img/hot-water-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Topla voda</div>
+      <div class="sec-mat-desc">Kako grejati vodu štedljivije i čistije: toplotne pumpe, solarni kolektori, električni bojleri i gas, topla voda u stanu, ugradnja, bezbedna…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-rainwater.html"><img class="card-thumb" src="../assets/img/rainwater-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Kišnica</div>
+      <div class="sec-mat-desc">Kako skupljati i koristiti kišnicu: koliko je daje krov u različitim gradovima Rusije, uređenje sistema, rezervoari, odbacivanje prve vode, zima i…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-renewable-energy.html"><img class="card-thumb" src="../assets/img/renewable-energy-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Obnovljiva energija kuće</div>
+      <div class="sec-mat-desc">Koje kućne tehnologije obnovljive energije imaju smisla u ruskoj klimi: toplotne pumpe, sunce, drva, vetar i mikrohidroelektrane, mikrogeneracija…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-rooftop-solar.html"><img class="card-thumb" src="../assets/img/rooftop-solar-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Solarni paneli na krovu</div>
+      <div class="sec-mat-desc">Koliko energije daju solarni paneli u različitim gradovima Rusije, leto i zima, mrežni i autonomni sistemi, veličina, orijentacija i nagib, sneg i…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-tech-history.html"><img class="card-thumb" src="../assets/img/tech-history-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Tehnologija je naša druga priroda. I prva nevolja</div>
+      <div class="sec-mat-desc">Istorija tehnologije i njen ekološki trag, od vatre do veštačke inteligencije. Mamford, Haber–Boš, Veliko ubrzanje, Dževonsov paradoks, Ilič.</div>
+    </a>
+    <a class="sec-mat-card" href="essay-water-saving.html"><img class="card-thumb" src="../assets/img/water-saving-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Ušteda vode</div>
+      <div class="sec-mat-desc">Kuda odlazi voda u kući i kako smanjiti potrošnju za trećinu bez gubitka udobnosti: tuš-ručice i perlatori, toaleti s dvostrukim ispiranjem…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-water-wise-garden.html"><img class="card-thumb" src="../assets/img/water-wise-garden-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Vrt bez viška vode</div>
+      <div class="sec-mat-desc">Kako urediti baštu i povrtnjak kojima treba malo zalivanja: zoniranje, biljke prema klimi, manje travnjaka, malč, zemljište, pravilno zalivanje i…</div>
+    </a>
+    <a class="sec-mat-card" href="lab-benyus-engineer.html"><img class="card-thumb" src="../assets/img/benyus-engineer-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratorija br. 08</div>
+      <div class="sec-mat-name">Benjus i inženjer naftne i gasne kompanije: Laboratorija br. 08</div>
+      <div class="sec-mat-desc">Dženin Benjus i inženjer naftne i gasne kompanije. Dijalog o biomimikriji i o tome kako kompanija koja vadi naftu može da uči od prirode, a da se ne…</div>
+    </a>
+    <a class="sec-mat-card" href="lab-illich-benyus.html"><img class="card-thumb" src="../assets/img/illich-benyus-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratorija br. 11</div>
+      <div class="sec-mat-name">Ilič i Benjus: ko to može da uzgaji</div>
+      <div class="sec-mat-desc">Materijal od micelijuma kao povod. Benjus priznaje da se trideset godina bavila hemijom, a nijedan dan vlasništvom; Iliču se zamera što nema prag.</div>
+    </a>
+    <a class="sec-mat-card" href="lab-illich-social.html"><img class="card-thumb" src="../assets/img/illich-social-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratorija br. 09</div>
+      <div class="sec-mat-name">Ilič i programer društvene mreže: Laboratorija br. 09</div>
+      <div class="sec-mat-desc">Ivan Ilič susreće mladog programera društvene mreže. Dijalog o konvivijalnim alatima, radikalnom monopolu i o tome kako digitalna infrastruktura…</div>
+    </a>
+    <a class="sec-mat-card" href="map-energy.html"><img class="card-thumb" src="../assets/img/energy-map-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Interaktivna mapa</div>
+      <div class="sec-mat-name">Spor o energiji</div>
+      <div class="sec-mat-desc">Interaktivna mapa spora o energiji: 38 naučnika, inženjera i političara od Dževonsa i Edisona, preko Vernadskog, Kurčatova i Lovinsa, do Hansena…</div>
+    </a>
+    <a class="sec-mat-card" href="thing-battery.html"><img class="card-thumb" src="../assets/img/battery-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Biografija stvari</div>
+      <div class="sec-mat-name">Biografija jedne baterije AA</div>
+      <div class="sec-mat-desc">Cink, mangan i grafit s tri kontinenta radi 2,8 vat-časova. Zašto je baterija najgori način da se čuva struja i zašto je školski mit o zatrovanim…</div>
+    </a>
+    <a class="sec-mat-card" href="thing-server.html"><img class="card-thumb" src="../assets/img/server-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Biografija stvari</div>
+      <div class="sec-mat-name">Biografija jednog serverskog ormana</div>
+      <div class="sec-mat-desc">Ultračista voda, neon za litografiju, petina potrošnje struje u Irskoj i decenija u kojoj je računanja bilo šest puta više, a energije gotovo isto.</div>
+    </a>
+  </div>
+</section>
+<!-- /ECO:MANAGED:seclist -->
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eko<em>Svest</em></span></a>
+      <p class="gf-tagline">Ekološki pogled kao sočivo za svaku oblast života</p>
+    </div>
+    <div class="gf-cols">
+      <div>
+        <div class="gf-col-title">Odeljci</div>
+        <div class="gf-sections">
+          <a href="section-philosophy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Filozofija</span></a>
+          <a href="section-psychology.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Psihologija</span></a>
+          <a href="section-lifestyle.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Način života</span></a>
+          <a href="section-technologies.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="gf-sec-name">Tehnologije</span></a>
+          <a href="section-food.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Ishrana</span></a>
+          <a href="section-architecture.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Arhitektura</span></a>
+          <a href="section-economy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Ekonomija</span></a>
+          <a href="section-education.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="gf-sec-name">Obrazovanje</span></a>
+          <a href="section-community.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Zajednica</span></a>
+          <a href="section-travel.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="gf-sec-name">Putovanja</span></a>
+          <a href="section-health.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Zdravlje</span></a>
+          <a href="section-science.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="gf-sec-name">Nauka</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">Navigacija</div>
+        <nav class="gf-nav-links">
+          <a href="index.html" class="gf-nav-link">Početna</a>
+          <a href="index.html#texts" class="gf-nav-link">Tekstovi</a>
+          <a href="paths.html" class="gf-nav-link">Čitalačke staze</a>
+          <a href="calc.html" class="gf-nav-link">Kalkulatori</a>
+          <a href="bibliography.html" class="gf-nav-link">Bibliografija</a>
+          <a href="thinkers.html" class="gf-nav-link">Registar imena</a>
+          <a href="search.html" class="gf-nav-link">Pretraga</a>
+          <a href="method.html" class="gf-nav-link">Kako nastaju ovi tekstovi</a>
+          <a href="about.html" class="gf-nav-link">O projektu</a>
+          <a href="glossary.html" class="gf-nav-link">Pojmovnik</a>
+          <a href="../index.html" class="gf-nav-link" hreflang="ru">Ceo sajt na ruskom</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 EkoSvest</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">O projektu</a>
+      <a href="glossary.html">Pojmovnik</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

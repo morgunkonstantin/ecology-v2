@@ -42,10 +42,15 @@ def dump(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
+def own_pages(lang):
+    """Страницы вне групп текстов: разделы, «О проекте», поиск."""
+    return ["section-%s.html" % n for n in UI[lang]["sections"]] + ["about.html", "search.html"]
+
+
 def pages_of(lang):
     order = [p for g in UI[lang]["groups"] for p in g["pages"]]
     have = [os.path.basename(p)[:-5] + ".html" for p in glob.glob("build/i18n/%s/*.json" % lang)]
-    missing = sorted(set(have) - set(order) - {"about.html", "search.html"})
+    missing = sorted(set(have) - set(order) - set(own_pages(lang)))
     if missing:
         print("  ! %s: нет ни в одной группе ui.json: %s" % (lang, ", ".join(missing)))
     return [p for p in order if p in have] + missing
@@ -131,22 +136,29 @@ def head(lang, page, title, desc, og_alt, styles):
            fonts=FONTS, styles=styles, css=CSS_V, ld=dump(ld), extra=extra)
 
 
-GROUP_ICONS = ("travel", "philosophy", "economy", "science", "architecture",
-               "lifestyle", "food", "health", "education", "community")
-
-
 def group_id(n):
     return "texts" if n == 0 else "texts-%d" % (n + 1)
 
 
 def chrome(lang, page, ru_src):
-    """Шапка и подвал: знак и значки — из русской страницы, шапка короче, подвал такой же."""
+    """Шапка и подвал: знак, меню «Разделы» и значки — из русской страницы."""
     ui = UI[lang]
     logo = re.search(r'(?s)<a href="index\.html" class="g-logo">\s*(<svg.*?</svg>)', ru_src).group(1)
     flogo = re.search(r'(?s)class="gf-logo">\s*(<svg.*?</svg>)', ru_src).group(1)
     theme = re.search(r'(?s)<button class="g-theme".*?</button>', ru_src).group(0)
     theme = theme.replace("Тёмная тема", ui["dark"])
     text = "%s<em>%s</em>" % tuple(ui["logo"])
+
+    def named(rx):
+        """Кусок русской страницы со ссылками на разделы, подписи — на языке страницы."""
+        block = re.search(rx, ru_src).group(1)
+        block = re.sub(r'(?s)(<a href="section-([a-z-]+)\.html".*?-name">)[^<]*',
+                       lambda m: m.group(1) + e(ui["sections"][m.group(2)]), block)
+        assert not core.CYR.search(block), "русский текст в меню: " + rx
+        return block
+    dropdown = named(r'(?s)(<div class="g-dropdown">.*?</a>\s*</div>)')
+    chevron = re.search(r'(?s)<svg class="g-chevron".*?</svg>', ru_src).group(0)
+    grid = named(r'(?s)(<div class="g-ov-grid">.*?</a>\s*</div>)')
     top = """<body>
 <a class="skip-link" href="#content">{skip}</a>
 <div class="g-nav-wrap" id="gNavWrap" role="banner">
@@ -157,6 +169,13 @@ def chrome(lang, page, ru_src):
       <span class="g-logo-text">{text}</span>
     </a>
     <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          {sections}
+          {chevron}
+        </button>
+        {dropdown}
+      </li>
       <li><a href="index.html#texts">{texts}</a></li>
       <li><a href="about.html">{about}</a></li>
       <li><a href="search.html">{search}</a></li>
@@ -167,24 +186,29 @@ def chrome(lang, page, ru_src):
   </div>
 </div>
 <div class="g-overlay" id="gOverlay">
-  <div class="g-ov-section"><div class="g-ov-simple-links">
+  <div class="g-ov-section">
+    <div class="g-ov-label">{sections}</div>
+    {grid}
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">{nav}</div>
+    <div class="g-ov-simple-links">
     <a href="index.html" class="g-ov-simple-link">{home}</a>
     <a href="index.html#texts" class="g-ov-simple-link">{texts}</a>
+{links}
     <a href="about.html" class="g-ov-simple-link">{about}</a>
-    <a href="search.html" class="g-ov-simple-link">{search}</a>
-  </div></div>
+    </div>
+  </div>
 </div>
 """.format(skip=ui["skip"], menu=ui["menu"], logo=logo, text=text, texts=ui["texts"], about=ui["about"],
            switch=core.switcher(lang, page, ui["language"]), theme=theme, burger=ui["burger"], home=ui["home"],
-           search=ui["search"])
-    ru_foot = ru_src[ru_src.rfind('<footer class="gf">'):]
-    # разделов на других языках нет: на их месте группы текстов с главной, значки — от близких разделов
-    icons = dict(re.findall(r'(?s)<a href="section-([a-z-]+)\.html" class="gf-sec-link">(<span class="gf-sec-icon">.*?</svg></span>)',
-                            ru_foot))
-    sections = "".join('\n          <a href="index.html#%s" class="gf-sec-link">%s<span class="gf-sec-name">%s</span></a>'
-                       % (group_id(n), icons[GROUP_ICONS[n]], g["title"]) for n, g in enumerate(ui["groups"]))
+           search=ui["search"], sections=ui["sections_title"], chevron=chevron, dropdown=dropdown, grid=grid, nav=ui["nav"],
+           links="\n".join('    <a href="%s" class="g-ov-simple-link">%s</a>' % (p, e(label)) for p, label in (
+               ("revisions.html", short(lang, "revisions.html")), ("search.html", ui["search"]),
+               ("paths.html", short(lang, "paths.html")), ("thinkers.html", short(lang, "thinkers.html")))))
+    sections = named(r'(?s)<div class="gf-sections">(.*?</a>)\s*</div>')
     nav = "".join('\n          <a href="%s" class="gf-nav-link">%s</a>' % (p, e(label)) for p, label in (
-        [("index.html", ui["home"])]
+        [("index.html", ui["home"]), ("index.html#texts", ui["texts"])]
         + [(p, short(lang, p)) for p in ("paths.html", "calc.html")]
         + [("bibliography.html", ui["biblio"]["title"]), ("thinkers.html", short(lang, "thinkers.html")),
            ("search.html", ui["search"]), ("method.html", short(lang, "method.html")), ("about.html", ui["about"]),
@@ -198,7 +222,7 @@ def chrome(lang, page, ru_src):
     </div>
     <div class="gf-cols">
       <div>
-        <div class="gf-col-title">{texts}</div>
+        <div class="gf-col-title">{sections_title}</div>
         <div class="gf-sections">{sections}
         </div>
       </div>
@@ -221,7 +245,7 @@ def chrome(lang, page, ru_src):
 <script src="../assets/global.js?v={js}" defer></script>
 </body>
 </html>
-""".format(flogo=flogo, text=text, tagline=ui["tagline"], texts=ui["texts"], sections=sections,
+""".format(flogo=flogo, text=text, tagline=ui["tagline"], sections_title=ui["sections_title"], sections=sections,
            nav_title=ui["nav"], nav=nav, full_ru=ui["full_ru"], site=ui["site"], about=ui["about"],
            glossary=e(short(lang, "glossary.html")), js=JS_V)
     return top, foot
@@ -268,7 +292,7 @@ def styles_of(lang, src):
     # подпись врезки задана прямо в стилях: content:'Идея'
     css = css.replace("content:'Идея'", "content:'%s'" % UI[lang]["idea"])
     for ru, tr in UI[lang]["css"].items():
-        css = css.replace("content: '%s'" % ru, "content: '%s'" % tr)
+        css = re.sub(r"(content: ?)'%s'" % ru, lambda m: "%s'%s'" % (m.group(1), tr), css)
     return css
 
 
@@ -457,10 +481,54 @@ HOME_STYLE = """<style>
 .tr-block h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:300;color:var(--ink);margin-bottom:.5rem;}
 .tr-block .tr-sub{font-size:.95rem;line-height:1.7;color:var(--ink-light);max-width:620px;margin-bottom:1.8rem;}
 .tr-card-desc{font-size:.86rem;line-height:1.65;color:var(--ink-light);margin-top:.6rem;}
-.tr-foot{padding:3rem 4rem 5rem;}
+.tr-groups{padding-bottom:5rem;}
 .tr-block .related-grid{background:none;gap:1.2rem;}
-@media(max-width:860px){.tr-block{padding:3.5rem 1.5rem 0;}.tr-foot{padding:2.5rem 1.5rem 4rem;}}
+@media(max-width:860px){.tr-block{padding:3.5rem 1.5rem 0;}.tr-groups{padding-bottom:4rem;}}
 </style>"""
+
+
+def cut_text(t, n):
+    t = re.sub(r"\s+", " ", t).strip()
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:—–.") + "…"
+
+
+def kind_label(lang, text):
+    """«Эссе · Здоровье · 15 мин», «Лаборатория №12 · 8 мин» → на языке страницы."""
+    words = {**UI[lang]["index"], **UI[lang]["labels"]}
+
+    def one(x):
+        m = re.fullmatch(r"(\d+) мин", x)
+        if m:
+            return "%s %s" % (m.group(1), words["мин"])
+        m = re.fullmatch(r"Лаборатория №(\d+)", x)
+        if m:
+            return words["Лаборатория №"] + m.group(1)
+        return words[x]
+    return " · ".join(one(x) for x in text.strip().split(" · "))
+
+
+def home_cards(lang, block):
+    """Карточки «Свежего» и сезонной подборки: заголовок и описание — из перевода самой страницы."""
+    def one(m):
+        a, page = m.group(0), m.group(1)
+        tr, info, pre = load(lang, page), META[page], m.group(2)
+        a = re.sub(r'(?s)(class="%s-kind">)(.*?)(</)' % pre, lambda x: x.group(1) + e(kind_label(lang, x.group(2))) + x.group(3), a)
+        a = re.sub(r'(?s)(class="%s-name">).*?(</div>)' % pre, lambda x: x.group(1) + e(tr[info["title"]]) + x.group(2), a)
+        a = re.sub(r'(?s)(class="%s-desc">).*?(</p>)' % pre,
+                   lambda x: x.group(1) + e(cut_text(tr[info["description"]], 150)) + x.group(2), a)
+        return re.sub(r'(class="fc-read">)([^<]*)', lambda x: x.group(1) + UI[lang]["index"][x.group(2).strip()], a)
+    return re.sub(r'(?s)<a href="([\w-]+\.html)" class="(fc|ss)\b.*?</a>', one, block)
+
+
+def home_block(lang, src, start):
+    """Блок русской главной на другом языке."""
+    i = src.index(start)
+    block = home_cards(lang, src[i:core.close_tag(src, i, "section")])
+    words = UI[lang]["index"]
+    # в сетке разделов строчная ссылка «Читать →» склеивается с соседней карточкой: переводим по словам
+    block = re.sub(r">([^<>]*[А-Яа-яЁё][^<>]*)<(?!/?em)",
+                   lambda m: ">%s<" % words[m.group(1).strip()] if m.group(1).strip() in words else m.group(0), block)
+    return core.walk(block, lambda x: words[x])
 
 
 def build_home(lang):
@@ -470,8 +538,16 @@ def build_home(lang):
     hero = re.sub(r' alt="[^"]*"', ' alt="%s"' % e(h["alt"]), hero)
     hero = re.sub(r'(?s)<div class="hero-content">.*</div>\s*</section>', lambda m: (
         '<div class="hero-content">\n    <div class="hero-sup">%s</div>\n    <h1>%s</h1>\n'
-        '    <p class="hero-lead">%s</p>\n    <a href="#texts" class="hero-cta">%s →</a>\n  </div>\n</section>'
+        '    <p class="hero-lead">%s</p>\n    <a href="#sections" class="hero-cta">%s →</a>\n  </div>\n</section>'
         % (h["sup"], h["h1"], h["lead"], h["cta"])), hero)
+    season = re.search(r"(?s)<!-- ECO:MANAGED:season -->\s*(<style>.*?</style>).*?(<script>.*?</script>)", src)
+    try:
+        sections, latest, now, motto = (home_block(lang, src, x) for x in (
+            '<section class="sections-block"', '<section class="fresh-block"',
+            '<section class="ss-block"', '<section class="manifesto"'))
+    except KeyError as x:
+        print("  ! %s/index.html не пересобрана, нет перевода в ui.json: %s" % (lang, x))
+        return False
     blocks = []
     for n, g in enumerate(UI[lang]["groups"]):
         cards = [card(lang, p, True) for p in g["pages"] if lang in core.langs_for(p)]
@@ -479,11 +555,12 @@ def build_home(lang):
                       '<div class="related-grid">%s</div></div></section>'
                       % (' id="%s"' % group_id(n), g["title"], g["sub"], "".join(cards)))
     top, foot = chrome(lang, "index.html", src)
+    body = "\n\n".join([hero, sections, latest, season.group(1), now, season.group(2)]
+                       + ['<div class="tr-groups">\n%s\n</div>' % "\n".join(blocks), motto])
     out = (head(lang, "index.html", UI[lang]["site"], h["desc"], h["alt"], styles_of(lang, src) + "\n" + HOME_STYLE)
-           + top + '<main id="content" tabindex="-1">\n' + relink(hero, lang, "index.html") + "\n"
-           + "\n".join(blocks) + '\n<section class="tr-foot"><p class="tr-note">%s</p></section>\n</main>' % UI[lang]["note"]
-           + foot)
+           + top + '<main id="content" tabindex="-1">\n' + relink(body, lang, "index.html") + "\n</main>" + foot)
     write("%s/index.html" % lang, out)
+    return True
 
 
 def write(path, s):
@@ -510,10 +587,9 @@ if __name__ == "__main__":
     ok = True
     for lang in core.LANGS:
         biblio_stub(lang)
-        build_home(lang)
-        done = [build_page(lang, p) for p in pages_of(lang) + ["about.html", "search.html"] if p != "bibliography.html"]
+        done = [build_home(lang)] + [build_page(lang, p) for p in pages_of(lang) + own_pages(lang) if p != "bibliography.html"]
         done.append(build_biblio(lang))
         ok = ok and all(done)
-        print("%s/: %d страниц" % (lang, sum(done) + 1))
+        print("%s/: %d страниц" % (lang, sum(done)))
     print("переключатель языков на русских страницах: %d" % switch_ru())
     sys.exit(0 if ok else 1)

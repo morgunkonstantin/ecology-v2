@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../section-philosophy.html — руками не править -->
+<html lang="sr-Latn" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filozofija — EkoSvest</title>
+  <meta name="description" content="Ekološka kriza kao kriza opažanja. Hajdeger, Timoti Morton, aletheia i hiperobjekti.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-philosophy.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/section-philosophy.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/section-philosophy.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-philosophy.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/section-philosophy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Filozofija">
+  <meta property="og:description" content="Ekološka kriza kao kriza opažanja. Hajdeger, Timoti Morton, aletheia i hiperobjekti.">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/sr/section-philosophy.html">
+  <meta property="og:site_name" content="EkoSvest">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/philosophy-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mladi ljudi sede na livadi pod drvetom i razgovaraju o crtežima u knjigama: glava s mozgom pored srca, peščani sat i klica, oblačić misli.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --ink: #1c2b1e; --ink-light: #3d5240; --moss: #4a7c59; --fern: #6ea87e; --sage: #a8c5a0; --mist: #d4e6d0; --cream: #f3ede3; --warm: #ece5d6; --paper: #faf6ef; --gold: #b8924a; --amber: #d4a852; --clay: #c4956a; --rust: #7a4f2e; }
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); font-family: 'Jost', sans-serif; font-weight: 300; overflow-x: hidden; }
+.breadcrumb a { color: var(--moss); text-decoration: none; }
+.hero { padding: 10rem 4rem 5rem; display: grid; grid-template-columns: 1fr 380px; gap: 4rem; align-items: end; border-bottom: 1px solid rgba(74,124,89,0.15); position: relative; overflow: hidden; }
+.hero::before { content: '01'; position: absolute; right: 3rem; top: 5rem; font-family: 'Cormorant Garamond', serif; font-size: clamp(8rem, 18vw, 16rem); font-weight: 300; color: rgba(74,124,89,0.06); line-height: 1; pointer-events: none; user-select: none; }
+.hero-tag { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); margin-bottom: 1.5rem; }
+.hero-tag::before { content: ''; display: block; width: 24px; height: 1px; background: var(--fern); }
+h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 6vw, 5rem); font-weight: 300; line-height: 1.05; color: var(--ink); margin-bottom: 1.8rem; }
+h1 em { font-style: italic; color: var(--moss); display: block; }
+.hero-lead { font-size: 1rem; line-height: 1.85; color: var(--ink-light); max-width: 580px; }
+.hero-meta { display: flex; flex-direction: column; gap: 1.5rem; padding-left: 2rem; border-left: 1px solid rgba(74,124,89,0.2); }
+.meta-label { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.4rem; }
+.meta-value { font-size: 0.9rem; color: var(--ink-light); line-height: 1.6; }
+.toc-bar { background: var(--ink); padding: 0 4rem; display: flex; align-items: stretch; overflow-x: auto; }
+.toc-bar a { color: rgba(211,230,208,0.6); text-decoration: none; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; padding: 1rem 1.5rem; border-right: 1px solid rgba(255,255,255,0.06); white-space: nowrap; transition: color 0.2s, background 0.2s; }
+.toc-bar a:hover { color: var(--mist); background: rgba(255,255,255,0.04); }
+.toc-bar a.active { color: var(--fern); }
+.content-section { padding: 5rem 4rem; border-bottom: 1px solid rgba(74,124,89,0.1); }
+.content-section.alt { background: var(--cream); }
+.content-section.dark { background: var(--ink); }
+.section-label { display: flex; align-items: center; gap: 1rem; margin-bottom: 3rem; }
+.section-label-num { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); }
+.section-label-line { flex: 1; height: 1px; background: rgba(74,124,89,0.15); }
+.section-label-tag { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); }
+h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 300; color: var(--ink); line-height: 1.15; margin-bottom: 1.5rem; }
+h2 em { font-style: italic; color: var(--moss); }
+h2.light { color: var(--cream); }
+h2.light em { color: var(--fern); }
+.article-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+.article-layout.wide { grid-template-columns: 3fr 2fr; }
+.article-body p { font-size: 0.95rem; line-height: 1.9; color: var(--ink-light); margin-bottom: 1.1rem; }
+.article-body p.light { color: rgba(211,230,208,0.72); }
+.article-body p:last-child { margin-bottom: 0; }
+.pull-quote { border-left: 3px solid var(--moss); padding: 1.2rem 1.5rem; margin: 2rem 0; background: rgba(74,124,89,0.05); }
+.pull-quote p { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-style: italic; font-weight: 400; color: var(--ink); line-height: 1.5; margin: 0 !important; }
+.pull-quote.light { background: rgba(255,255,255,0.06); border-color: var(--fern); }
+.pull-quote.light p { color: var(--cream); }
+.pull-quote cite { display: block; margin-top: 0.6rem !important; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage); font-style: normal; font-family: 'Jost', sans-serif !important; }
+.thinker { padding: 2rem 2rem 2rem 2.5rem; border-left: 2px solid var(--fern); margin: 1.5rem 0; background: rgba(168,197,160,0.05); position: relative; }
+.content-section.alt .thinker { background: rgba(255,255,255,0.5); }
+.thinker-name { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--ink); margin-bottom: 0.2rem; }
+.thinker-meta { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--moss); margin-bottom: 1rem; }
+.thinker-key { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; color: var(--moss); margin-bottom: 0.8rem; line-height: 1.4; }
+.thinker p { font-size: 0.88rem; line-height: 1.85; color: var(--ink-light); margin-bottom: 0.7rem; }
+.thinker p:last-child { margin-bottom: 0; }
+.timeline { display: flex; flex-direction: column; gap: 0; border-left: 1px solid rgba(74,124,89,0.2); padding-left: 0; margin-top: 2rem; }
+.timeline-item { display: grid; grid-template-columns: 110px 1fr; gap: 1.5rem; padding: 1.2rem 0 1.2rem 2rem; position: relative; border-bottom: 1px solid rgba(74,124,89,0.08); transition: padding-left 0.25s; }
+.timeline-item:hover { padding-left: 2.4rem; background: rgba(168,197,160,0.04); }
+.timeline-item::before { content: ''; position: absolute; left: -5px; top: 1.7rem; width: 9px; height: 9px; border-radius: 50%; background: var(--paper); border: 1px solid var(--moss); }
+.timeline-era { font-family: 'Cormorant Garamond', serif; font-size: 0.95rem; font-style: italic; color: var(--clay); padding-top: 0.1rem; }
+.timeline-name { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; color: var(--ink); margin-bottom: 0.3rem; }
+.timeline-idea { font-size: 0.83rem; line-height: 1.7; color: var(--ink-light); }
+.sources-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; background: rgba(74,124,89,0.12); margin-top: 2rem; }
+.source-item { background: var(--paper); padding: 1.6rem 1.4rem; transition: background 0.25s; }
+.content-section.alt .source-item { background: var(--cream); }
+.source-item:hover { background: var(--warm); }
+.source-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-style: italic; color: var(--moss); margin-bottom: 0.5rem; }
+.source-desc { font-size: 0.8rem; line-height: 1.7; color: var(--ink-light); }
+.hyperobject-stat { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: rgba(255,255,255,0.08); margin: 2rem 0; }
+.hyper-cell { background: rgba(255,255,255,0.03); padding: 2rem 1.6rem; }
+.hyper-num { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 300; color: var(--fern); line-height: 1; margin-bottom: 0.6rem; }
+.hyper-label { font-size: 0.83rem; line-height: 1.65; color: rgba(211,230,208,0.7); }
+.reason-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(74,124,89,0.12); margin-top: 2rem; }
+.reason-card { background: var(--paper); padding: 1.8rem 1.5rem; }
+.content-section.alt .reason-card { background: var(--cream); }
+.reason-num { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 300; color: rgba(74,124,89,0.25); line-height: 1; margin-bottom: 0.7rem; }
+.reason-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--ink); margin-bottom: 0.5rem; }
+.reason-desc { font-size: 0.83rem; line-height: 1.75; color: var(--ink-light); }
+.rubrics-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(74,124,89,0.12); margin-top: 3rem; }
+.rubric-card { background: var(--paper); padding: 2rem 1.6rem; transition: background 0.25s; }
+.rubric-card:hover { background: var(--warm); }
+.rubric-icon { font-size: 1.4rem; margin-bottom: 1rem; }
+.rubric-name { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--ink); margin-bottom: 0.6rem; }
+.rubric-desc { font-size: 0.82rem; line-height: 1.75; color: var(--ink-light); }
+.rubric-example { margin-top: 1rem; font-size: 0.78rem; font-style: italic; color: var(--moss); line-height: 1.6; }
+.rubric-card.dark-card { background: var(--ink); }
+.rubric-card.dark-card .rubric-name { color: var(--cream); }
+.rubric-card.dark-card .rubric-desc { color: rgba(211,230,208,0.65); }
+.rubric-card.dark-card .rubric-example { color: var(--fern); }
+.featured-strip { background: var(--ink); padding: 3rem 3.5rem; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; margin-top: 3rem; }
+.featured-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); margin-bottom: 1rem; }
+.featured-strip h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; font-style: italic; color: var(--cream); margin-bottom: 0.8rem; line-height: 1.2; }
+.featured-strip p { font-size: 0.87rem; line-height: 1.8; color: rgba(211,230,208,0.68); }
+.featured-btn { background: transparent; color: var(--fern); border: 1px solid rgba(110,168,126,0.4); padding: 0.8rem 1.6rem; text-decoration: none; font-family: 'Jost', sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; display: inline-block; transition: background 0.25s, color 0.25s; }
+.featured-btn:hover { background: var(--fern); color: var(--ink); }
+.source-note { border: 1px solid rgba(74,124,89,0.2); padding: 1.6rem 2rem; margin: 2.5rem 0; background: rgba(168,197,160,0.06); }
+.source-note-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--moss); margin-bottom: 0.6rem; }
+.source-note p { font-size: 0.85rem; line-height: 1.75; color: var(--ink-light); margin: 0; }
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.65s ease, transform 0.65s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+.d1 { transition-delay: 0.1s; }
+.d2 { transition-delay: 0.2s; }
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero{position:relative;overflow:hidden;}
+@media(max-width:800px){.hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;}}
+</style>
+<style>
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase; color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300; margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none; color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase; color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3; color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+<style>
+/* ECO:MANAGED — блок материалов раздела */
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300;
+  margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none;
+  color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3;
+  color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=262e5454">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Filozofija","headline":"Filozofija","description":"Ekološka kriza kao kriza opažanja. Hajdeger, Timoti Morton, aletheia i hiperobjekti.","inLanguage":"sr-Latn","url":"https://morgunkonstantin.github.io/ecology-v2/sr/section-philosophy.html","publisher":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/philosophy-og.jpg","isPartOf":{"@type":"WebSite","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Početna","item":"https://morgunkonstantin.github.io/ecology-v2/sr/"},{"@type":"ListItem","position":2,"name":"Filozofija","item":"https://morgunkonstantin.github.io/ecology-v2/sr/section-philosophy.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Pređi na sadržaj</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Glavni meni">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eko<em>Svest</em></span>
+    </a>
+    <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          Odeljci
+          <svg class="g-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="g-dropdown">
+          <a href="section-philosophy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Filozofija</span><span class="g-dd-num">01</span></a>
+          <a href="section-psychology.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-dd-name">Psihologija</span><span class="g-dd-num">02</span></a>
+          <a href="section-lifestyle.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="g-dd-name">Način života</span><span class="g-dd-num">03</span></a>
+          <a href="section-technologies.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-dd-name">Tehnologije</span><span class="g-dd-num">04</span></a>
+          <a href="section-food.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-dd-name">Ishrana</span><span class="g-dd-num">05</span></a>
+          <a href="section-architecture.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-dd-name">Arhitektura</span><span class="g-dd-num">06</span></a>
+          <a href="section-economy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Ekonomija</span><span class="g-dd-num">07</span></a>
+          <a href="section-education.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-dd-name">Obrazovanje</span><span class="g-dd-num">08</span></a>
+          <a href="section-community.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Zajednica</span><span class="g-dd-num">09</span></a>
+          <a href="section-travel.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-dd-name">Putovanja</span><span class="g-dd-num">10</span></a>
+          <a href="section-health.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Zdravlje</span><span class="g-dd-num">11</span></a>
+          <a href="section-science.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-dd-name">Nauka</span><span class="g-dd-num">12</span></a>
+        </div>
+      </li>
+      <li><a href="index.html#texts">Tekstovi</a></li>
+      <li><a href="about.html">O projektu</a></li>
+      <li><a href="search.html">Pretraga</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Jezik sajta"><a href="../section-philosophy.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="../en/section-philosophy.html" lang="en" hreflang="en" title="English">EN</a><a href="section-philosophy.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski" aria-current="true">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Tamna tema" title="Tamna tema">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section">
+    <div class="g-ov-label">Odeljci</div>
+    <div class="g-ov-grid">
+      <a href="section-philosophy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Filozofija</span></a>
+      <a href="section-psychology.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-ov-name">Psihologija</span></a>
+      <a href="section-lifestyle.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/></svg></span><span class="g-ov-name">Način života</span></a>
+      <a href="section-technologies.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-ov-name">Tehnologije</span></a>
+      <a href="section-food.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-ov-name">Ishrana</span></a>
+      <a href="section-architecture.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-ov-name">Arhitektura</span></a>
+      <a href="section-economy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Ekonomija</span></a>
+      <a href="section-education.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-ov-name">Obrazovanje</span></a>
+      <a href="section-community.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Zajednica</span></a>
+      <a href="section-travel.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-ov-name">Putovanja</span></a>
+      <a href="section-health.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Zdravlje</span></a>
+      <a href="section-science.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-ov-name">Nauka</span></a>
+    </div>
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">Navigacija</div>
+    <div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Početna</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Tekstovi</a>
+    <a href="revisions.html" class="g-ov-simple-link">Šta se nije potvrdilo</a>
+    <a href="search.html" class="g-ov-simple-link">Pretraga</a>
+    <a href="paths.html" class="g-ov-simple-link">Čitalačke staze</a>
+    <a href="thinkers.html" class="g-ov-simple-link">Registar imena</a>
+    <a href="about.html" class="g-ov-simple-link">O projektu</a>
+    </div>
+  </div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Putanja"><a href="index.html">Početna</a> <span class="bc-sep">→</span> <span class="bc-current">Filozofija</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:30%;">
+  <img src="../assets/img/philosophy-hero-2000.webp"
+       srcset="../assets/img/philosophy-hero-1200.webp 1200w, ../assets/img/philosophy-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="Mladi ljudi sede na livadi pod drvetom i razgovaraju o crtežima u knjigama: glava s mozgom pored srca, peščani sat i klica, oblačić misli.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Odeljak · Filozofija</div>
+    <h1>Istina<br><em>kao susret</em></h1>
+    <p class="hero-lead">
+      Šta je istina? To je najstarije i najaktuelnije pitanje. Danas, u doba postistine i klimatske krize, ono prestaje da bude akademska tema: bez zajedničkog pojma istine nisu mogući ni nauka, ni demokratija, ni kolektivno delovanje. Ovaj odeljak prati istoriju pojma istine, od Parmenida do danas, da bi pokazao da ekološko mišljenje nije moguće bez rada na istini.
+    </p>
+  </div>
+  <div class="hero-meta">
+    <div>
+      <div class="meta-label">Nit koja povezuje</div>
+      <div class="meta-value">Istina kao podudaranje, kao događaj, kao susret. Njena priroda se menja iz epohe u epohu, ali pitanje ostaje središnje.</div>
+    </div>
+    <div>
+      <div class="meta-label">Ključni mislioci</div>
+      <div class="meta-value">Parmenid · Platon · Aristotel · Toma Akvinski · Dekart · Kant · Niče · Huserl · Hajdeger · Badju · Morton</div>
+    </div>
+    <div>
+      <div class="meta-label">Rubrike</div>
+      <div class="meta-value">Pojam · Dijalog kroz vekove · Pitanje bez odgovora</div>
+    </div>
+  </div>
+</section>
+
+
+<div class="toc-bar">
+  <a href="#main-question" class="active">Glavno pitanje</a> <a href="#ancient">Antika</a> <a href="#modern">Novi vek</a> <a href="#xx">XX vek</a> <a href="#hyperobject">Hiperobjekat</a> <a href="#collective">Kolektivni um</a> <a href="#rubrics">Rubrike</a>
+</div>
+
+
+<section class="content-section" id="main-question">
+  <div class="section-label">
+    <span class="section-label-num">01</span> <span class="section-label-line"></span> <span class="section-label-tag">Glavno pitanje</span>
+  </div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Istina je glavno pitanje<br><em>filozofije, nauke i samog života</em></h2>
+      <p>Znamo mnogo istina: činjenica, iskustvenih pravilnosti, praktičnih maksima. Čine nam se toliko proverenim kroz pokolenja da ih koristimo bez razmišljanja. Ali sama reč „istina“ savremenom uhu zvuči uzvišeno: o većini pitanja različiti ljudi imaju različite poglede, a liberalna tradicija uči da tuđe istine poštujemo kao privatnu stvar svakoga od nas.</p>
+      <p>Pa ipak, bez nekog zajedničkog oslonca u stvarnosti rizikujemo da izgubimo tlo pod nogama i da živimo s osećajem nestvarnosti i besciljnosti. Savremena kriza postistine pokazala je granice čistog skepticizma: kad čak i empirijske činjenice, poput globalnog zagrevanja ili zagađenja, postanu predmet rasprave, ugrožena je sama mogućnost zajedničkog delovanja.</p>
+      <div class="pull-quote">
+        <p>„Ako svako bude imao svoju istinu, počeće postistina i nepoštovanje činjenica“</p>
+      </div>
+      <p>Upravo zato ekološki sajt počinje od filozofije istine. Klimatska kriza nije samo tehnički ili politički problem. To je problem saznanja: <em>kako da se dogovorimo o stvarnosti u kojoj svi živimo?</em> Bez pojma istine, bez postupaka za njeno utvrđivanje, bez autoriteta, bez zajedničke rasprave, ekološka svest nije moguća.</p>
+    </div>
+    <div class="article-visual reveal d1">
+      <div class="thinker">
+        <div class="thinker-name">Skepticizam</div>
+        <div class="thinker-meta">Antika → savremenost</div>
+        <div class="thinker-key">„Uzdržavanje od suda“: epohe</div>
+        <p>Drevni skepticizam, pironovaca i platonovaca, učio je da je naše iskustvo ograničeno i da ne može biti ključ istine. Najbolje što možemo jeste da opisujemo pojave, a sud o njihovoj istinitosti da „obustavimo“.</p>
+        <p>Savremeni liberalizam izrastao je iz te tradicije. Ali apsolutizovani skepticizam vodi u paradoks: „ako si skeptik, postavi visok standard istinitosti, inače će jedina istina postati tvoja sopstvena samovolja“.</p>
+      </div>
+      <div class="thinker">
+        <div class="thinker-name">Postistina</div>
+        <div class="thinker-meta">XXI vek</div>
+        <div class="thinker-key">Kriza zajedničke stvarnosti</div>
+        <p>Kad mediji postanu ideološke mašine, kad se političari odreknu postupaka objektivnosti, a autoritet naučnika potisne autoritet pop zvezda, čak i činjenice ostaju da vise bez dogovora. To je nova, posebno oštra kriza istine.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="source-note reveal d2">
+    <div class="source-note-label">Izvor materijala</div>
+    <p>Sadržaj odeljka zasnovan je na autorskom ciklusu eseja o istoriji pojma istine, od antike do danas, i na eseju „Razum i komunikacija“. Autorovi tekstovi poslužili su kao osnova strukture i formulacija; dodatni kontekst i veze s ekološkim temama dodala je redakcija.</p>
+  </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">IV vek pre n. e.</div>
+        <div>
+          <div class="timeline-name">Platon</div>
+          <div class="timeline-idea">Istine su večne ideje, forme koje se shvataju intuicijom. Svet oko nas odgovara sistemu bestelesnih formi.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">IV vek pre n. e.</div>
+        <div>
+          <div class="timeline-name">Aristotel</div>
+          <div class="timeline-idea">Istina je svojstvo suda. Subjekat i predikat moraju odgovarati vezi među stvarima. Silogizam i logika.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">XIII vek</div>
+        <div>
+          <div class="timeline-name">Toma Akvinski</div>
+          <div class="timeline-idea">Istina je podudaranje uma i stvari (teorija korespondencije). Istina je i transcendentalno svojstvo samog bića.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">XVII vek</div>
+        <div>
+          <div class="timeline-name">Dekart</div>
+          <div class="timeline-idea">Cogito ergo sum. Jedina apsolutna istina jeste da mislimo. Od nje se gradi metod kao put uređivanja ideja.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">XVIII vek</div>
+        <div>
+          <div class="timeline-name">Kant</div>
+          <div class="timeline-idea">Stvari po sebi ostaju izvan nas. Na stvarnost stavljamo apriorne logičke forme, pa se istina proizvodi postavljanjem.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">XIX vek</div>
+        <div>
+          <div class="timeline-name">Niče</div>
+          <div class="timeline-idea">Istina je „pokretna vojska metafora i antropomorfizama“, oblik iluzije najpogodniji za život. Zašto je filozofima potrebna istina?</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">XX vek</div>
+        <div>
+          <div class="timeline-name">Huserl</div>
+          <div class="timeline-idea">Fenomenologija. Epohe je odustajanje od pitanja o postojanju, da bi se razjasnili sami utisci. Svet života kao objektivna stvarnost.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">XX vek</div>
+        <div>
+          <div class="timeline-name">Hajdeger</div>
+          <div class="timeline-idea"><em style="color:var(--clay);">Aletheia</em>: ono „neskriveno“. Istina je događaj otkrivanja. Istina nije odgovor, nego pitanje. Skrivajući istinu, otkrivamo sebe.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">XX vek</div>
+        <div>
+          <div class="timeline-name">Badju / Lakan</div>
+          <div class="timeline-idea">Istina je događaj kojem subjekat ostaje veran. Lakanov „puni govor“ je istina kao čin, različita od znanja.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">XXI vek</div>
+        <div>
+          <div class="timeline-name">Timoti Morton</div>
+          <div class="timeline-idea">Hiperobjekat je pojava toliko raspoređena u vremenu i prostoru da mišljenje s njom ne može da izađe na kraj uobičajenim sredstvima. Klima je hiperobjekat.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-era">XXI vek</div>
+        <div>
+          <div class="timeline-name">Mersije · Sperber</div>
+          <div class="timeline-idea">Socijalna teorija mišljenja: razum se nije razvijao za individualno traganje za istinom, nego za zajedničku raspravu. Istina je proizvod grupe.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="ancient">
+  <div class="section-label">
+    <span class="section-label-num">03</span> <span class="section-label-line"></span> <span class="section-label-tag">Antika i srednji vek</span>
+  </div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Istina kao<br><em>otkrovenje bića</em></h2>
+      <p>Filozofija nastaje u staroj Grčkoj u VI veku pre n. e. i od samog početka je razgovor o istini. Parmenid je povezuje s boginjom Dike, pravdom, koja mladića vodi ka saznanju. Grci su za istinu imali dve reči: <em>dike</em>, pravda, i <em>aletheia</em>, doslovno „neskriveno“. Ta dva značenja su povezana: istina nije prosto činjenica, nego otkrivanje, pojavljivanje onoga što je bilo skriveno.</p>
+      <p>Platon, Parmenidov naslednik, tvrdi da su istine večne forme koje se shvataju intuicijom. Za razliku od Parmenidovog jedinstvenog bića, Platonove forme nisu zatvorene u sebe: one su <em>kvaliteti</em> koji se priključuju predmetima. Svet oko nas odgovara složenom sistemu bestelesnih formi. Čovek, kaže Platon, teži istini kao da je se priseća iz prošlosti svoje duše.</p>
+
+      <div class="thinker">
+        <div class="thinker-name">Aristotel</div>
+        <div class="thinker-meta">Teorija korespondencije</div>
+        <div class="thinker-key">Istina je podudaranje suda sa stvari</div>
+        <p>Aristotel menja perspektivu: istina je pre svojstvo našeg suda. Veza subjekta i predikata mora odgovarati vezi stvari i njenog kvaliteta. On uvodi i silogizam: „Svi ljudi su smrtni. Aristotel je čovek. Dakle, Aristotel je smrtan“.</p>
+        <p>To omogućava da se iz poznatih istina izvode nove, bez neposrednog obraćanja iskustvu. Tako radi saznanje: sistem sudova, teorija i ogleda koji proširuju i preciziraju određenje.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Toma Akvinski</div>
+        <div class="thinker-meta">XIII vek · sholastika</div>
+        <div class="thinker-key">Istina je transcendentalno svojstvo bića</div>
+        <p>Toma daje klasičnu definiciju: istina je podudaranje uma i stvari. Ali dodaje i drugu, radikalniju teoriju: istina je kvalitet samih stvari, predikat svega što jeste.</p>
+        <p>Ako naiđemo na laž, ona nije samostalno biće, nego nedostatak istine. Laž nema sopstveni osnov, ona je drugostepena. To znači da stvari teže da se kroz nas same razotkriju, da imaju <em>snagu manifestacije</em>. Ne biramo mi predmete saznanja, nego sama stvarnost skreće našu pažnju na sebe.</p>
+      </div>
+    </div>
+    <div class="article-visual reveal d1">
+      <div class="thinker">
+        <div class="thinker-name">Parmenid</div>
+        <div class="thinker-meta">VI vek pre n. e.</div>
+        <div class="thinker-key">„Aletheia“: istina u saznajnom smislu</div>
+        <p>„Devojke su upravljale put mojih konja s kočijom. I blagonaklono me je primila Boginja… Pokazali su mi put Pravda i Pravo. Saznaj, kako dolikuje, i zaobljenu Istinu nepokolebljivog srca, i mnenja smrtnika, u kojima nema istinske vere“.</p>
+        <p>Iako ljudsko mnenje nije istina, prema Parmenidu treba i njega proučiti. Dvojnost je već tu: istina i privid kao dva nivoa stvarnosti.</p>
+      </div>
+
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.3rem; font-weight:400; color:var(--ink); margin:2.5rem 0 1rem;">Četiri izvora istine <em style="color:var(--moss);">prema sholastici</em></h3>
+      <div class="sources-grid">
+        <div class="source-item">
+          <div class="source-name">Iskustvo</div>
+          <div class="source-desc">Omogućava da upoznamo ograničen krug pojava. Samo iskustvo nije dovoljno.</div>
+        </div>
+        <div class="source-item">
+          <div class="source-name">Autoritet</div>
+          <div class="source-desc">80–90% svega što znamo potiče od autoriteta. Bez njih ne znamo gotovo ništa.</div>
+        </div>
+        <div class="source-item">
+          <div class="source-name">Otkrovenje</div>
+          <div class="source-desc">Istina data mimo iskustva i logike. Izvor koji se ne može svesti na ostale.</div>
+        </div>
+        <div class="source-item">
+          <div class="source-name">Logika</div>
+          <div class="source-desc">Samoočigledne posledice. Znanje <em>a priori</em>, bez pozivanja na iskustvo.</div>
+        </div>
+      </div>
+
+      <div class="pull-quote" style="margin-top:2rem;">
+        <p>„Istina je kvalitet i snaga stvari koje teže da se kroz nas same razotkriju“</p>
+        <cite>Sholastička tradicija</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="modern">
+  <div class="section-label">
+    <span class="section-label-num">04</span> <span class="section-label-line"></span> <span class="section-label-tag">Novi vek</span>
+  </div>
+  <div class="article-layout reveal">
+    <div class="article-body">
+      <h2>Istina kao<br><em>metod</em></h2>
+      <p>U XV i XVI veku, u doba renesanse, pitanje istine postaje središnje. Antički skepticizam, geografska otkrića, radoznalost oslobođena žiga greha: iz svega toga rađa se nova nauka. Iskustveno znanje spaja se s matematičkim. Tvorci nove nauke zaključuju da je svet uređen matematički i da se to može dokazati ogledom.</p>
+      <p>Autoritet više nema glavnu ulogu. Istinitost se potvrđuje eksperimentom, upravljanim iskustvom koje stvari stavlja u veštačku situaciju u kojoj „govore jezikom matematike“. U XVII veku Robert Bojl izvodi oglede javno, pred mnogo svedoka: to je predstava u kojoj činjenica postaje rezultat postupka.</p>
+
+      <div class="thinker">
+        <div class="thinker-name">Dekart</div>
+        <div class="thinker-meta">XVII vek</div>
+        <div class="thinker-key">Cogito ergo sum</div>
+        <p>Dekart polazi od skeptičke pretpostavke: možda je sve opsena, hipnoza, matriks. Ali u jedno smo sigurni: da u ovom trenutku mislimo. Čin mišljenja je neposredna izvesnost.</p>
+        <p>Od te tačke Dekart gradi metod: put proverenih ideja pomoću kojih se snalazimo u svetu. Bez metoda je oko nas haos, rođen iz nesavršenosti našeg opažanja.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Kant</div>
+        <div class="thinker-meta">XVIII vek</div>
+        <div class="thinker-key">Stvari po sebi</div>
+        <p>Kant se vraća skeptičkom shvatanju nauke: apriorne logičke predstave stavljamo na stvarnost o kojoj je teško bilo šta reći. Stvarnost, „stvari po sebi“, odvojena je od nas i čini matricu na koju stavljamo logički sistem nauke.</p>
+        <p>Istina se proizvodi <em>postavljanjem</em>. Da ne koristimo logičke forme, pred nama bi bio haos, ili nešto što uopšte nije po ljudskoj meri.</p>
+      </div>
+    </div>
+    <div class="article-visual reveal d1">
+      <div class="thinker">
+        <div class="thinker-name">Lok · Njutn</div>
+        <div class="thinker-meta">XVII–XVIII vek · empirizam</div>
+        <div class="thinker-key">Stvarnost kao strukturisano iskustvo</div>
+        <p>U Engleskoj se istina izvodi realističnije, iz iskustva. Kod Loka je stvarnost već visoko racionalna i strukturisana: racionalnost se prenosi u same stvari.</p>
+        <p>Za Njutna su vreme i prostor, na kojima je izgrađena njegova teorija, neposredni atributi Boga. Ne unosimo ih mi u saznanje: to je sam Bog, jedna od Njegovih ipostasi. Teorija je Njutnu potrebna da bi tvrdio da nauka zavisi od iskustva.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Niče</div>
+        <div class="thinker-meta">XIX vek</div>
+        <div class="thinker-key">„Zašto je filozofima potrebna istina?“</div>
+        <p>Niče istinu naziva „pokretnom vojskom metafora i antropomorfizama“: retoričkom tvorevinom koju jezik gradi po retoričkim, a ne po logičkim merilima. Kasnije precizira: istina je oblik iluzije najpogodniji za život.</p>
+        <p>Njegovo glavno pitanje nije <em>šta je istina</em>, nego <em>odakle volja za istinom?</em> Um čoveku ne treba da bi odgovarao stvarnosti, nego da bi se pretvarao. Pa ipak, Niče nagoveštava: „umetnost nam je potrebna da ne bismo propali od istine“.</p>
+      </div>
+
+      <div class="pull-quote" style="margin-top:1rem;">
+        <p>„Ukinuli smo istinski svet: koji je svet ostao? Možda prividni? Ali ne: zajedno s istinskim ukinuli smo i prividni“</p>
+        <cite>Niče · „Kako je ’istinski svet‘ postao bajka“</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="xx">
+  <div class="section-label">
+    <span class="section-label-num">05</span> <span class="section-label-line"></span> <span class="section-label-tag">XX vek</span>
+  </div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Istina kao<br><em>događaj susreta</em></h2>
+      <p>XX vek je vek povratka istini kroz njeno poricanje. Posle Kanta i Ničea činilo se da je naivna teorija korespondencije mrtva. Ali Huserlova fenomenologija i Hajdegerova ontologija ponudile su nov put: istina nije svojstvo suda ni svojstvo stvari, nego <em>događaj</em> u kojem svako od njih otkriva sebe.</p>
+
+      <div class="thinker">
+        <div class="thinker-name">Edmund Huserl</div>
+        <div class="thinker-meta">Fenomenologija</div>
+        <div class="thinker-key">Epohe i svet života</div>
+        <p>Huserl predlaže da odbacimo pitanje o postojanju stvari i da najpre analiziramo naše predstave o njima, ne kao subjektivne, nego kao objektivne forme. Ako postignemo jasno i celovito razjašnjenje utiska, to je istina, i to logičke prirode.</p>
+        <p>Njegova intuicija: ushićenje pri pogledu na plavo nebo nije „subjektivna emocija“, nego deo onoga <em>što nebo jeste</em>. Atmosfera i stratosfera nisu nebo. Nebo je ono što nam daje raspoloženje. Svet života i jeste istina koju je nauka evakuisala u psihologiju.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Martin Hajdeger</div>
+        <div class="thinker-meta">Ontologija istine</div>
+        <div class="thinker-key">Aletheia: ono „neskriveno“</div>
+        <p>Hajdeger preispituje teoriju korespondencije: ona ne uzima u obzir istinitost samih stvari, događaja u kojima se stvar otkriva. On se vraća starogrčkom smislu reči <em>aletheia</em>, neskriveno. Istina je događaj otkrivanja. Ako postoji otkrivanje, postoji i skrivanje, koje je takođe značajno.</p>
+        <p>„Istina je pre svega pitanje, a ne odgovor“. Samo pitanje upućuje na mogući odgovor. Glagol <em>jeste</em>, koji stoji između subjekta i predikata, događaj je otkrivanja. I mi sami smo stvari koje se otkrivaju: skrivajući istinu, otkrivamo sebe.</p>
+      </div>
+    </div>
+    <div class="article-visual reveal d1">
+      <div class="thinker">
+        <div class="thinker-name">Hana Arent</div>
+        <div class="thinker-meta">Politička filozofija</div>
+        <div class="thinker-key">Politika kao samootkrivanje</div>
+        <p>Hajdegerova učenica prenosi njegov pojam istine u politiku. Ljudsko društvo ne počiva samo na racionalnom znanju, nego i na uzajamnom samootkrivanju ljudi u javnom prostoru, kroz političko delovanje. Nije toliko važno šta govore, važno je da se otkrivaju.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Benjamin · Delez</div>
+        <div class="thinker-meta">Istina kao spoj</div>
+        <div class="thinker-key">Sazvežđe i mašina</div>
+        <p>Benjamin: istina nije ni model ni praslika, nego <em>sazvežđe</em>, raznorodni predmeti koji su se na određen način složili i pristaju jedni drugima.</p>
+        <p>Delez: istina je relativno slučajan spoj objekata koji čine „mašinu koja radi“. Ljubavna želja je takva mašina: počinje slučajnim susretom, hrani se rezonancom dvoje ljudi i radi dok radi spoj.</p>
+      </div>
+
+      <div class="thinker">
+        <div class="thinker-name">Alen Badju · Žak Lakan</div>
+        <div class="thinker-meta">Istina i vernost</div>
+        <div class="thinker-key">Istina postoji samo dok je održavamo</div>
+        <p>Badju: događaj istine ne postoji sam po sebi; subjekat mora religiozno, stalnim naporom, da mu ostane veran. Istina postoji samo pod uslovom te vernosti. Nije sasvim objektivna ni sasvim subjektivna: ona je na spoju.</p>
+        <p>Lakan: „puni govor“ je formulaičan iskaz koji deluje u određenom trenutku. Kod Lakana je istina čin, suprotan znanju. Znanje je ono što pasivno utvrđujemo o spoljnoj stvarnosti. Istina je ono što shvatamo o sebi.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pull-quote reveal d2" style="max-width:780px; margin: 3rem auto 0;">
+    <p>„Istina je susret u kojem se svaka pojava otkriva u drugoj. Bez dvosmernog susreta u kojem dolazi do samoprepoznavanja nema istine“</p>
+    <cite>Sinteza XX veka</cite>
+  </div>
+
+  <div class="featured-strip reveal d2"><a class="block-bg" href="map-philosophy.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/philosophy-map-hero-1200.webp" srcset="../assets/img/philosophy-map-hero-1200.webp 1200w, ../assets/img/philosophy-map-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label">Interaktivna mapa</div>
+      <h3>Mapa filozofskih sporova</h3>
+      <p>Dvadeset pet vekova spora o istini i ne samo o njoj: 90 mislilaca, od Upanišada i Heraklita do Hajdegera, Hane Arent i Nesa, njihove glavne teze i 250 lukova slaganja i spora. Kliknite na tezu da vidite ko se s njom slagao, a ko joj je prigovarao.</p>
+    </div>
+    <a href="map-philosophy.html" class="featured-btn">Otvorite mapu →</a>
+  </div>
+</section>
+
+
+<section class="content-section dark" id="hyperobject">
+  <div class="section-label">
+    <span class="section-label-num">06</span> <span class="section-label-line"></span> <span class="section-label-tag" style="color:var(--fern)">Zaokret ka ekologiji</span>
+  </div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2 class="light">Klima je<br><em>hiperobjekat</em></h2>
+      <p class="light">Timoti Morton, savremeni ekološki filozof, predložio je termin <em>hiperobjekat</em> za pojave toliko široko raspoređene u vremenu i prostoru, toliko viskozne i lepljive, da se lepe za sve što dotaknu. Klima je hiperobjekat. Radijacija je hiperobjekat. Zagađenje plastikom je hiperobjekat.</p>
+      <p class="light">Hiperobjekat menja pravila rada s istinom. Ne može se videti ceo, dodirnuti ni locirati. Eksperiment u Dekartovom smislu na njega nije primenljiv. Teorija korespondencije puca: čemu treba da odgovara naš sud ako je objekat raspoređen hiljadama godina unapred i obuhvata čitavu planetu?</p>
+
+      <div class="pull-quote light">
+        <p>„Svaka civilizacija koja se razvija brzinom razuma pre ili kasnije nailazi na hiperobjekte. Možda je upravo sposobnost da ih prepozna Veliki filter“</p>
+        <cite style="color:var(--sage);">Po ideji „Velikog filtera“ Robina Hansona</cite>
+      </div>
+
+      <p class="light">Klimatska kriza nije samo loše vreme. To je spora katastrofa celog sveta: više smrti, više štete, više suša i poplava, više ljudi kojima je potrebno utočište i, kao posledica, još veća upotreba onih stvari koje su problem i izazvale. Lančana reakcija, grudva snega, proces kosmičkih razmera koji je teško zamisliti u granicama jednog ljudskog života.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="hyperobject-stat">
+        <div class="hyper-cell">
+          <div class="hyper-num">50+ mlrd</div>
+          <div class="hyper-label">tona gasova staklene bašte čovečanstvo ispušta svake godine. Cilj je nula.</div>
+        </div>
+        <div class="hyper-cell">
+          <div class="hyper-num">∞</div>
+          <div class="hyper-label">vremenski horizont posledica: hiljade godina da se atmosferski CO₂ razgradi.</div>
+        </div>
+        <div class="hyper-cell">
+          <div class="hyper-num">8 mlrd</div>
+          <div class="hyper-label">ljudi treba da postigne saglasnost, ali problem nije očigledan na nivou čula.</div>
+        </div>
+        <div class="hyper-cell">
+          <div class="hyper-num">1</div>
+          <div class="hyper-label">Veliki filter? Da bismo prošli kroz njega, verovatno moramo proširiti empatiju i razum.</div>
+        </div>
+      </div>
+
+      <div class="thinker" style="background:rgba(255,255,255,0.04); border-color:var(--fern); margin-top:2rem;">
+        <div class="thinker-name" style="color:var(--cream);">Inercija ponašanja</div>
+        <div class="thinker-meta" style="color:var(--sage);">Evoluciona zamka</div>
+        <div class="thinker-key" style="color:var(--fern);">Kognitivna pristrasnost ka zatečenom stanju</div>
+        <p style="color:rgba(211,230,208,0.7);">Ako je organizam preživeo, stanje njegovog sveta bilo je dovoljno za gene. To je sve što evoluciji treba. Inercija ponašanja pomogla nam je da preživimo, ali sada usporava prilagođavanje: emisije su nevidljive, posledice nisu trenutne ni lokalne, pogađaju buduća pokolenja i daleke ljude. Odveć je primamljivo pritiskati kočnicu inercije.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="collective">
+  <div class="section-label">
+    <span class="section-label-num">07</span> <span class="section-label-line"></span> <span class="section-label-tag">Kolektivni um</span>
+  </div>
+  <div class="article-layout reveal">
+    <div class="article-body">
+      <h2>Razum se nije razvijao<br><em>za samca</em></h2>
+      <p>Ako rad s hiperobjektima nije moguć pojedinačnim razumom, čijim jeste? Savremena kognitivna nauka daje neočekivan odgovor. Razum, ispostavilo se, nikada i nije bio namenjen individualnom traganju za istinom.</p>
+      <p>Igo Mersije i Den Sperber u knjizi <em>„Zagonetka razuma“</em> pokazuju da se rasuđivanje nije razvilo za pojedinačno donošenje ispravnih odluka, nego za društvenu raspravu. Ljudi zauzimaju saznajnu nišu: nismo snažni, ni brzi, ni otrovni. Naša prednost su mišljenje i saradnja. Argumenti nam omogućavaju da se pravdamo jedni drugima, usklađujemo delovanje i proveravamo ideje u grupi.</p>
+
+      <div class="thinker">
+        <div class="thinker-name">Paradoks sklonosti ka potvrđivanju</div>
+        <div class="thinker-meta">Socijalna teorija mišljenja</div>
+        <div class="thinker-key">Što izgleda kao greška, ispada prednost</div>
+        <p>Kad čovek sprovodi „sopstveno istraživanje“, često dolazi do zaključaka koje je od početka želeo. Čini se da je to slabost razuma. Ali ako je rasuđivanje grupni rad, onda to nije greška: jedan brani svoj stav, drugi svoj, i zajedno obave upola manje posla nego da je svako razmatrao oba.</p>
+      </div>
+
+      <div class="pull-quote">
+        <p>„Grupa ljudi prerađuje informacije u zaključke bolje nego pojedinac. Zato važne odluke ne poveravamo jednom čoveku, nego tražimo da ih grupa razmotri“</p>
+      </div>
+
+      <p>To objašnjava zašto su demokratija i nauka slične po svojim postupcima: i ovde i tamo istinu ne utvrđuje jedan um, nego sudar argumenata. I ovde i tamo potreban je pravi spor, a ne eho-komora. Savremeni problem je u tome što je takvih prostora sve manje: internet omogućava da nalazimo samo istomišljenike i da se ne susrećemo s onima koji se ne slažu.</p>
+    </div>
+    <div class="article-visual reveal d1">
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.3rem; font-weight:400; color:var(--ink); margin-bottom:1rem;">Tri sposobnosti<br><em style="color:var(--moss);">neophodne za hiperobjekat</em></h3>
+      <div class="reason-grid">
+        <div class="reason-card">
+          <div class="reason-num">01</div>
+          <div class="reason-name">Proširena empatija</div>
+          <div class="reason-desc">Sposobnost da saosećamo s onima koje nikad nećemo sresti: s budućim pokolenjima, ljudima u dalekim zemljama, vrstama koje će nestati. Bez nje hiperobjekat ostaje apstrakcija.</div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">02</div>
+          <div class="reason-name">Zajednička rasprava</div>
+          <div class="reason-desc">Arene u kojima se mišljenja sudaraju, a ne potvrđuju. Male grupe s različitim perspektivama koje raspravljaju o konkretnim pitanjima daju tačniji rezultat nego usamljeni stručnjak.</div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-num">03</div>
+          <div class="reason-name">Prošireni razum</div>
+          <div class="reason-desc">Razumevanje da misao nije „u glavi“, nego raspoređena među ljudima, alatima i tradicijama. Znati zajedno jedini je način da se radi s hiperobjektom.</div>
+        </div>
+      </div>
+
+      <div class="thinker" style="margin-top:2.5rem;">
+        <div class="thinker-name">Demarhija</div>
+        <div class="thinker-meta">Lottocracy · radikalan predlog</div>
+        <div class="thinker-key">Odluke donose nasumično izabrani građani</div>
+        <p>Aristotel: „Postavljanje magistrata žrebom treba smatrati demokratskim, a izbore oligarhijskim“. U staroj Atini žreb se koristio za političke položaje. Savremeni istraživači predlažu povratak toj praksi: „dani rasprave“, nasumične grupe koje proučavaju mišljenja stručnjaka i donose odluke o ključnim pitanjima, na primer klimatskim.</p>
+        <p>Prednost: nasumično izabran čovek nema motiv da se održi na vlasti. Zainteresovane strane ne mogu mu se prikloniti, jer se na tom mestu može naći bilo ko.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="featured-strip reveal d2"><a class="block-bg" href="essay-demarchy.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/demarchy-hero-1200.webp" srcset="../assets/img/demarchy-hero-1200.webp 1200w, ../assets/img/demarchy-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label">Esej iz rubrike „Pojam“ · 9 min</div>
+      <h3>Demarhija: šta ako se odluke donose žrebom?</h3>
+      <p>Stara Grčka radila je drugačije: ključni položaji dodeljivani su žrebom. Danas se ta ideja vraća kao odgovor na klimatsku krizu: kolektivni um nasumičnih građana protiv doba postistine i zarobljenih interesa.</p>
+    </div>
+    <a href="essay-demarchy.html" class="featured-btn">Čitajte →</a>
+  </div>
+</section>
+
+
+<section class="content-section" id="rubrics">
+  <div class="section-label">
+    <span class="section-label-num">08</span> <span class="section-label-line"></span> <span class="section-label-tag">Rubrike odeljka</span>
+  </div>
+  <h2 class="reveal">Formati<br><em>tekstova</em></h2>
+  <div class="rubrics-grid reveal d1">
+    <div class="rubric-card">
+      <div class="rubric-icon">📖</div>
+      <div class="rubric-name">Pojam</div>
+      <div class="rubric-desc">Dubinska analiza jednog filozofskog termina: kako je nastao, kako se menjao, šta znači danas. Bez akademske magle, ali i bez pojednostavljivanja.</div>
+      <div class="rubric-example">→ „Aletheia: šta je Grcima značilo istinito“</div>
+    </div>
+    <div class="rubric-card dark-card">
+      <div class="rubric-icon">↔️</div>
+      <div class="rubric-name">Dijalog kroz vekove</div>
+      <div class="rubric-desc">Dvoje mislilaca iz različitih epoha o istoj temi. Parmenid i Hajdeger o istini. Aristotel i Mersije o razumu. Kant i Morton o granicama saznanja.</div>
+      <div class="rubric-example">→ „Bejtson protiv Dekarta: gde se nalaze vaše misli“</div>
+    </div>
+    <div class="rubric-card">
+      <div class="rubric-icon">❓</div>
+      <div class="rubric-name">Pitanje bez odgovora</div>
+      <div class="rubric-desc">Eseji o otvorenim filozofskim problemima koji nemaju konačan odgovor, a i ne treba da ga imaju. Nerešenost kao oblik mišljenja.</div>
+      <div class="rubric-example">→ „Ima li kamen interese? I kako da živimo s tim pitanjem“</div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="content-section" id="new">
+  <div class="section-label"><span class="section-label-num">09</span><span class="section-label-line"></span><span class="section-label-tag">Novo u odeljku</span></div>
+  <h2>Šta čitati <em>dalje</em></h2>
+    <div class="featured-strip"><a class="block-bg" href="essay-consciousness-evolution.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/consciousness-evolution-hero-1200.webp" srcset="../assets/img/consciousness-evolution-hero-1200.webp 1200w, ../assets/img/consciousness-evolution-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Iz odeljka „Psihologija“ · 20 min</div>
+        <h3>Evolucija svesti: karika koja nedostaje održivosti</h3>
+        <p>Od Leopoldove „etike zemlje“ i Nesovog „ekološkog ja“ do Singerovog kruga brige koji se širi: šta zaista stoji iza reči „evolucija svesti“ i zašto bez nje održivost ne opstaje.</p>
+      </div>
+      <a href="essay-consciousness-evolution.html" class="featured-btn">Čitajte →</a>
+    </div>
+</section>
+
+<!-- ECO:MANAGED:seclist -->
+<section class="sec-mat">
+  <div class="sec-mat-label">Tekstovi ovog odeljka</div>
+  <h2>Čitajte <em>na temu</em></h2>
+  <div class="sec-mat-grid">
+    <a class="sec-mat-card" href="essay-demarchy.html"><img class="card-thumb" src="../assets/img/demarchy-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Demarhija: šta ako se odluke donose žrebom?</div>
+      <div class="sec-mat-desc">Demarhija znači da se oni koji odlučuju ne postavljaju izborima, nego žrebom. Od antičke Atine, gde se žreb smatrao demokratijom, a izbori…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-truth-and-climate.html"><img class="card-thumb" src="../assets/img/truth-and-climate-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Istina je glavno pitanje ekologije</div>
+      <div class="sec-mat-desc">Ekološka kriza kao kriza opažanja i jezika. Aletheia, postistina, građanske skupštine.</div>
+    </a>
+    <a class="sec-mat-card" href="essay-zapovednik.html"><img class="card-thumb" src="../assets/img/zapovednik-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Zapovednik: jedina ideja zaštite prirode koja se ne tiče nas</div>
+      <div class="sec-mat-desc">Koževnikov, 1908: teritorija izdvojena ne za ljude, nego od ljudi. Etalon kao zaštita od pomeranja polazne tačke, dva razbijanja sistema i prigovori…</div>
+    </a>
+    <a class="sec-mat-card" href="lab-heidegger-plastic.html"><img class="card-thumb" src="../assets/img/heidegger-plastic-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratorija br. 01</div>
+      <div class="sec-mat-name">Aletheia plastike: Laboratorija br. 01</div>
+      <div class="sec-mat-desc">Primena Hajdegerove aletheie na svakodnevni plastični predmet. Filozofska laboratorija.</div>
+    </a>
+    <a class="sec-mat-card" href="lab-hyperobject-room.html"><img class="card-thumb" src="../assets/img/hyperobject-room-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Laboratorija br. 02</div>
+      <div class="sec-mat-name">Hiperobjekat u jednoj sobi: Laboratorija br. 02</div>
+      <div class="sec-mat-desc">20 predmeta na kuhinjskom stolu kao tragovi klimatskih hiperobjekata. Terenski popis.</div>
+    </a>
+    <a class="sec-mat-card" href="map-ecology.html"><img class="card-thumb" src="../assets/img/ecology-map-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Interaktivna mapa</div>
+      <div class="sec-mat-name">Mapa ekološke misli</div>
+      <div class="sec-mat-desc">Interaktivna mapa ekološke misli: 47 filozofa, naučnika, ekonomista i aktivista od Heraklita do Ravort, njihove ključne teze i 116 veza saglasnosti i…</div>
+    </a>
+    <a class="sec-mat-card" href="map-philosophy.html"><img class="card-thumb" src="../assets/img/philosophy-map-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Interaktivna mapa</div>
+      <div class="sec-mat-name">Mapa filozofskih sporova</div>
+      <div class="sec-mat-desc">Interaktivna mapa filozofskih sporova: 90 mislilaca Evrope, Indije, Kine i Japana od Upanišada do ekološke etike, njihove ključne teze i 250 veza…</div>
+    </a>
+  </div>
+</section>
+<!-- /ECO:MANAGED:seclist -->
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eko<em>Svest</em></span></a>
+      <p class="gf-tagline">Ekološki pogled kao sočivo za svaku oblast života</p>
+    </div>
+    <div class="gf-cols">
+      <div>
+        <div class="gf-col-title">Odeljci</div>
+        <div class="gf-sections">
+          <a href="section-philosophy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Filozofija</span></a>
+          <a href="section-psychology.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Psihologija</span></a>
+          <a href="section-lifestyle.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Način života</span></a>
+          <a href="section-technologies.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="gf-sec-name">Tehnologije</span></a>
+          <a href="section-food.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Ishrana</span></a>
+          <a href="section-architecture.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Arhitektura</span></a>
+          <a href="section-economy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Ekonomija</span></a>
+          <a href="section-education.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="gf-sec-name">Obrazovanje</span></a>
+          <a href="section-community.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Zajednica</span></a>
+          <a href="section-travel.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="gf-sec-name">Putovanja</span></a>
+          <a href="section-health.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Zdravlje</span></a>
+          <a href="section-science.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="gf-sec-name">Nauka</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">Navigacija</div>
+        <nav class="gf-nav-links">
+          <a href="index.html" class="gf-nav-link">Početna</a>
+          <a href="index.html#texts" class="gf-nav-link">Tekstovi</a>
+          <a href="paths.html" class="gf-nav-link">Čitalačke staze</a>
+          <a href="calc.html" class="gf-nav-link">Kalkulatori</a>
+          <a href="bibliography.html" class="gf-nav-link">Bibliografija</a>
+          <a href="thinkers.html" class="gf-nav-link">Registar imena</a>
+          <a href="search.html" class="gf-nav-link">Pretraga</a>
+          <a href="method.html" class="gf-nav-link">Kako nastaju ovi tekstovi</a>
+          <a href="about.html" class="gf-nav-link">O projektu</a>
+          <a href="glossary.html" class="gf-nav-link">Pojmovnik</a>
+          <a href="../index.html" class="gf-nav-link" hreflang="ru">Ceo sajt na ruskom</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 EkoSvest</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">O projektu</a>
+      <a href="glossary.html">Pojmovnik</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>
