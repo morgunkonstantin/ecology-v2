@@ -33,6 +33,9 @@ def kind_of(ui, page):
     return next((v for k, v in ui["kinds"].items() if page.startswith(k)), ui["about"])
 
 
+LISTS = ("contents.html", "tree.html")  # переводы этих страниц собираются сами из готовых
+
+
 def url(lang, page):
     return "%s/%s%s" % (SITE, "" if lang == "ru" else lang + "/", "" if page == "index.html" else page)
 
@@ -92,7 +95,7 @@ def main_part(src):
     i = src.index("<main")
     s = src[src.index(">", i) + 1:src.index("</main>")]
     for name in ("breadcrumb", "date", "biblink", "related-extra", "related", "placelink",
-                 "mapref", "aboutmap", "secnav", "quiz", "fixnote"):
+                 "mapref", "aboutmap", "secnav", "quiz"):
         s = drop_block(s, name)
     s = cut(s, r'<(section|div)\b[^>]*class="(?:related|rel|related-block)"')
     s = cut(s, r'<(p)\b[^>]*class="see-also"')

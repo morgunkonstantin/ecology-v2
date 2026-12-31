@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../map.html — руками не править -->
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Map of connections between the sections — EcoConsciousness</title>
+  <meta name="description" content="An interactive map of the links between the fourteen sections of EcoConsciousness. Food connects with compost, psychology with architecture, the economy with technologies.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/en/map.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/map.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/map.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/map.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/map.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Map of connections between the sections">
+  <meta property="og:description" content="An interactive map of the links between the fourteen sections of EcoConsciousness. Food connects with compost, psychology with architecture, the economy with technologies.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/en/map.html">
+  <meta property="og:site_name" content="EcoConsciousness">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EcoConsciousness — ecology as a way of seeing">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.map-hero{padding:9rem 4rem 4rem;max-width:1200px;margin:0 auto;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:2rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,5vw,4rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;max-width:800px;}
+h1 em{font-style:italic;color:var(--moss);}
+.lead{font-size:1.05rem;line-height:1.85;color:var(--ink-light);max-width:700px;margin-bottom:1.5rem;}
+.lead em{font-style:italic;color:var(--moss);}
+.map-frame{max-width:1200px;margin:0 auto;padding:0 4rem 4rem;}
+.map-container{position:relative;background:var(--cream);border:1px solid rgba(74,124,89,.15);aspect-ratio:1.2/1;width:100%;overflow:hidden;}
+.connections-map{display:block;width:100%;height:100%;}
+.node-circle{cursor:pointer;transition:fill .25s,stroke .25s,stroke-width .25s,opacity .25s;}
+.node-label{cursor:pointer;font-family:'Cormorant Garamond',serif;font-style:italic;text-anchor:middle;pointer-events:none;transition:fill .25s,opacity .25s;}
+.node-num{font-family:'Jost',sans-serif;text-anchor:middle;pointer-events:none;transition:fill .25s,opacity .25s;letter-spacing:.05em;}
+.connection-line{transition:stroke .25s,stroke-width .25s,opacity .25s;pointer-events:none;}
+.node-circle{fill:var(--paper);stroke:var(--fern);stroke-width:2;}
+.node-label{fill:var(--ink);font-size:13px;}
+.node-num{fill:var(--sage);font-size:9px;}
+.connection-line{stroke:rgba(74,124,89,.18);stroke-width:1;}
+.node-group.active .node-circle{fill:var(--moss);stroke:var(--moss);stroke-width:3;}
+.node-group.active .node-label{fill:var(--ink);font-weight:500;}
+.node-group.active .node-num{fill:var(--cream);}
+.node-group.dim .node-circle{opacity:.25;}
+.node-group.dim .node-label,.node-group.dim .node-num{opacity:.25;}
+.node-group.linked .node-circle{fill:var(--sage);stroke:var(--moss);stroke-width:2.5;}
+.node-group.linked .node-label{fill:var(--ink);}
+.connection-line.active{stroke:var(--moss);stroke-width:2;opacity:1;}
+.connection-line.dim{opacity:.05;}
+.detail-panel{padding:5rem 4rem;background:var(--paper);border-top:1px solid rgba(74,124,89,.1);}
+.detail-inner{max-width:1100px;margin:0 auto;}
+.panel-label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.panel-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:rgba(74,124,89,.12);}
+.panel-card{text-decoration:none;color:inherit;background:var(--paper);padding:1.8rem 1.6rem;transition:background .25s;cursor:pointer;}
+.panel-card:hover{background:var(--warm);}
+.panel-card .pc-from{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:.5rem;}
+.panel-card h4{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:400;color:var(--ink);margin-bottom:.6rem;line-height:1.3;}
+.panel-card h4 em{font-style:italic;color:var(--moss);}
+.panel-card p{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.legend{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:center;margin-top:3rem;padding-top:2.5rem;border-top:1px solid rgba(74,124,89,.15);}
+.legend-item{display:flex;align-items:center;gap:.7rem;font-size:.78rem;color:var(--ink-light);}
+.legend-dot{width:14px;height:14px;border-radius:50%;}
+.legend-dot.default{background:var(--paper);border:2px solid var(--fern);}
+.legend-dot.active{background:var(--moss);}
+.legend-dot.linked{background:var(--sage);border:2px solid var(--moss);}
+.legend-line{width:30px;height:2px;background:var(--moss);}
+.legend-line.dim{background:rgba(74,124,89,.3);}
+@media(max-width:800px){ .map-hero,.map-frame,.detail-panel{padding-left:1.5rem;padding-right:1.5rem;} .map-container{aspect-ratio:1/1.2;} .node-label{font-size:11px;} .node-num{font-size:8px;} .panel-grid{grid-template-columns:1fr;} .legend{gap:1rem 1.5rem;} }
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=3b3b66c9">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Map of connections between the sections","headline":"Map of connections between the sections","description":"An interactive map of the links between the fourteen sections of EcoConsciousness. Food connects with compost, psychology with architecture, the economy with technologies.","inLanguage":"en","url":"https://morgunkonstantin.github.io/ecology-v2/en/map.html","publisher":{"@type":"Organization","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/og-image.png","isPartOf":{"@type":"WebSite","name":"EcoConsciousness","url":"https://morgunkonstantin.github.io/ecology-v2/en/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://morgunkonstantin.github.io/ecology-v2/en/"},{"@type":"ListItem","position":2,"name":"Map of connections between the sections","item":"https://morgunkonstantin.github.io/ecology-v2/en/map.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Main menu">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eco<em>Consciousness</em></span>
+    </a>
+    <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          Sections
+          <svg class="g-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="g-dropdown">
+          <a href="section-philosophy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Philosophy</span><span class="g-dd-num">01</span></a>
+          <a href="section-psychology.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-dd-name">Psychology</span><span class="g-dd-num">02</span></a>
+          <a href="section-lifestyle.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="g-dd-name">Lifestyle</span><span class="g-dd-num">03</span></a>
+          <a href="section-technologies.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-dd-name">Technologies</span><span class="g-dd-num">04</span></a>
+          <a href="section-food.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-dd-name">Food</span><span class="g-dd-num">05</span></a>
+          <a href="section-architecture.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-dd-name">Architecture</span><span class="g-dd-num">06</span></a>
+          <a href="section-economy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Economy</span><span class="g-dd-num">07</span></a>
+          <a href="section-education.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-dd-name">Education</span><span class="g-dd-num">08</span></a>
+          <a href="section-community.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Community</span><span class="g-dd-num">09</span></a>
+          <a href="section-travel.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-dd-name">Travel</span><span class="g-dd-num">10</span></a>
+          <a href="section-health.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Health</span><span class="g-dd-num">11</span></a>
+          <a href="section-science.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-dd-name">Science</span><span class="g-dd-num">12</span></a>
+        </div>
+      </li>
+      <li><a href="index.html#texts">Texts</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="search.html">Search</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Site language"><a href="../map.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="map.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../sr/map.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Dark theme" title="Dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section">
+    <div class="g-ov-label">Sections</div>
+    <div class="g-ov-grid">
+      <a href="section-philosophy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Philosophy</span></a>
+      <a href="section-psychology.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-ov-name">Psychology</span></a>
+      <a href="section-lifestyle.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/></svg></span><span class="g-ov-name">Lifestyle</span></a>
+      <a href="section-technologies.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-ov-name">Technologies</span></a>
+      <a href="section-food.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-ov-name">Food</span></a>
+      <a href="section-architecture.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-ov-name">Architecture</span></a>
+      <a href="section-economy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Economy</span></a>
+      <a href="section-education.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-ov-name">Education</span></a>
+      <a href="section-community.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Community</span></a>
+      <a href="section-travel.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-ov-name">Travel</span></a>
+      <a href="section-health.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Health</span></a>
+      <a href="section-science.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-ov-name">Science</span></a>
+    </div>
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">Navigation</div>
+    <div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Home</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Texts</a>
+    <a href="revisions.html" class="g-ov-simple-link">What did not hold up</a>
+    <a href="search.html" class="g-ov-simple-link">Search</a>
+    <a href="map.html" class="g-ov-simple-link">Map of connections</a>
+    <a href="contents.html" class="g-ov-simple-link">All the texts</a>
+    <a href="tree.html" class="g-ov-simple-link">Tree of texts</a>
+    <a href="paths.html" class="g-ov-simple-link">Reading trails</a>
+    <a href="thinkers.html" class="g-ov-simple-link">Index of names</a>
+    <a href="about.html" class="g-ov-simple-link">About</a>
+    </div>
+  </div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumbs"><a href="index.html">Home</a> <span class="bc-sep">→</span> <span class="bc-current">Map of connections between the sections</span></nav>
+
+<section class="map-hero">
+  <div class="hero-tag">Structure · Map of connections</div>
+  <h1>Fourteen sections,<br><em>one fabric</em></h1>
+  <p class="lead">Ecological thinking does not divide into disciplines. Food cannot be separated from compost, psychology from architecture, the economy from technology. This map shows the links that exist between the sections of EcoConsciousness in the texts themselves but usually hide behind the table of contents.</p>
+</section>
+
+<div class="map-frame">
+  <div class="map-container">
+    <svg class="connections-map" viewBox="0 0 1000 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+<line class="connection-line" data-from="philosophy" data-to="psychology" data-theme="Aletheia of perception" x1="500.0" y1="120.0" x2="613.9" y2="144.2"/>
+<line class="connection-line" data-from="philosophy" data-to="community" data-theme="The ethics of the commons" x1="500.0" y1="120.0" x2="221.5" y2="429.3"/>
+<line class="connection-line" data-from="psychology" data-to="health" data-theme="Biophilia and the microbiome" x1="613.9" y1="144.2" x2="291.9" y2="212.6"/>
+<line class="connection-line" data-from="psychology" data-to="education" data-theme="The hidden curriculum" x1="613.9" y1="144.2" x2="257.5" y2="540.0"/>
+<line class="connection-line" data-from="psychology" data-to="lifestyle" data-theme="Active hope and slow living" x1="613.9" y1="144.2" x2="708.1" y2="212.6"/>
+<line class="connection-line" data-from="lifestyle" data-to="food" data-theme="Slow Food" x1="708.1" y1="212.6" x2="778.5" y2="429.3"/>
+<line class="connection-line" data-from="lifestyle" data-to="community" data-theme="Mottainai and the commons" x1="708.1" y1="212.6" x2="221.5" y2="429.3"/>
+<line class="connection-line" data-from="lifestyle" data-to="travel" data-theme="Slow Travel" x1="708.1" y1="212.6" x2="233.7" y2="313.5"/>
+<line class="connection-line" data-from="technologies" data-to="architecture" data-theme="Biomimicry in design" x1="766.3" y1="313.5" x2="664.6" y2="626.5"/>
+<line class="connection-line" data-from="technologies" data-to="food" data-theme="Haber–Bosch and the soil" x1="766.3" y1="313.5" x2="778.5" y2="429.3"/>
+<line class="connection-line" data-from="technologies" data-to="economy" data-theme="The Jevons paradox" x1="766.3" y1="313.5" x2="441.8" y2="673.9"/>
+<line class="connection-line" data-from="lifestyle" data-to="compost" data-theme="Subsection: slow living and the return of matter" x1="708.1" y1="212.6" x2="742.5" y2="540.0"/>
+<line class="connection-line" data-from="food" data-to="compost" data-theme="The cycle of organic matter" x1="778.5" y1="429.3" x2="742.5" y2="540.0"/>
+<line class="connection-line" data-from="food" data-to="health" data-theme="The microbiome and food" x1="778.5" y1="429.3" x2="291.9" y2="212.6"/>
+<line class="connection-line" data-from="food" data-to="community" data-theme="Local food" x1="778.5" y1="429.3" x2="221.5" y2="429.3"/>
+<line class="connection-line" data-from="compost" data-to="community" data-theme="Community composting" x1="742.5" y1="540.0" x2="221.5" y2="429.3"/>
+<line class="connection-line" data-from="compost" data-to="architecture" data-theme="The bioregional" x1="742.5" y1="540.0" x2="664.6" y2="626.5"/>
+<line class="connection-line" data-from="architecture" data-to="construction" data-theme="A building as a treaty with the climate" x1="664.6" y1="626.5" x2="558.2" y2="673.9"/>
+<line class="connection-line" data-from="architecture" data-to="community" data-theme="The 15-minute city" x1="664.6" y1="626.5" x2="221.5" y2="429.3"/>
+<line class="connection-line" data-from="architecture" data-to="health" data-theme="Morning light in the design" x1="664.6" y1="626.5" x2="291.9" y2="212.6"/>
+<line class="connection-line" data-from="construction" data-to="economy" data-theme="Embodied energy" x1="558.2" y1="673.9" x2="441.8" y2="673.9"/>
+<line class="connection-line" data-from="economy" data-to="community" data-theme="The commons and the Doughnut" x1="441.8" y1="673.9" x2="221.5" y2="429.3"/>
+<line class="connection-line" data-from="economy" data-to="travel" data-theme="Tourism and carbon" x1="441.8" y1="673.9" x2="233.7" y2="313.5"/>
+<line class="connection-line" data-from="education" data-to="community" data-theme="Place-based education" x1="257.5" y1="540.0" x2="221.5" y2="429.3"/>
+<line class="connection-line" data-from="travel" data-to="health" data-theme="Nature as medicine" x1="233.7" y1="313.5" x2="291.9" y2="212.6"/>
+<line class="connection-line" data-from="health" data-to="community" data-theme="One Health" x1="291.9" y1="212.6" x2="221.5" y2="429.3"/>
+<line class="connection-line" data-from="philosophy" data-to="science" data-theme="Truth as a method" x1="500.0" y1="120.0" x2="386.1" y2="144.2"/>
+<line class="connection-line" data-from="technologies" data-to="science" data-theme="Technology as second nature" x1="766.3" y1="313.5" x2="386.1" y2="144.2"/>
+<line class="connection-line" data-from="education" data-to="science" data-theme="The history of disciplines" x1="257.5" y1="540.0" x2="386.1" y2="144.2"/>
+<line class="connection-line" data-from="science" data-to="health" data-theme="Planetary health" x1="386.1" y1="144.2" x2="291.9" y2="212.6"/>
+<g class="node-group" data-id="philosophy">
+<a href="section-philosophy.html">
+<circle class="node-circle" cx="500.0" cy="120.0" r="22"/>
+<text class="node-num" x="500.0" y="123.0">01</text>
+<text class="node-label" x="500.0" y="62.0">Philosophy</text>
+</a>
+</g>
+<g class="node-group" data-id="psychology">
+<a href="section-psychology.html">
+<circle class="node-circle" cx="613.9" cy="144.2" r="22"/>
+<text class="node-num" x="613.9" y="147.2">02</text>
+<text class="node-label" x="634.2" y="90.5">Psychology</text>
+</a>
+</g>
+<g class="node-group" data-id="lifestyle">
+<a href="section-lifestyle.html">
+<circle class="node-circle" cx="708.1" cy="212.6" r="22"/>
+<text class="node-num" x="708.1" y="215.6">03</text>
+<text class="node-label" x="745.3" y="171.1">Lifestyle</text>
+</a>
+</g>
+<g class="node-group" data-id="technologies">
+<a href="section-technologies.html">
+<circle class="node-circle" cx="766.3" cy="313.5" r="22"/>
+<text class="node-num" x="766.3" y="316.5">04</text>
+<text class="node-label" x="813.9" y="290.0">Technologies</text>
+</a>
+</g>
+<g class="node-group" data-id="food">
+<a href="section-food.html">
+<circle class="node-circle" cx="778.5" cy="429.3" r="22"/>
+<text class="node-num" x="778.5" y="432.3">05</text>
+<text class="node-label" x="828.2" y="434.5">Food</text>
+</a>
+</g>
+<g class="node-group" data-id="compost">
+<a href="section-compost.html">
+<circle class="node-circle" cx="742.5" cy="540.0" r="22"/>
+<text class="node-num" x="742.5" y="543.0">03b</text>
+<text class="node-label" x="785.8" y="573.0">Compost</text>
+</a>
+</g>
+<g class="node-group" data-id="architecture">
+<a href="section-architecture.html">
+<circle class="node-circle" cx="664.6" cy="626.5" r="22"/>
+<text class="node-num" x="664.6" y="629.5">06</text>
+<text class="node-label" x="694.0" y="675.0">Architecture</text>
+</a>
+</g>
+<g class="node-group" data-id="construction">
+<a href="section-construction.html">
+<circle class="node-circle" cx="558.2" cy="673.9" r="22"/>
+<text class="node-num" x="558.2" y="676.9">06b</text>
+<text class="node-label" x="568.6" y="730.8">Construction</text>
+</a>
+</g>
+<g class="node-group" data-id="economy">
+<a href="section-economy.html">
+<circle class="node-circle" cx="441.8" cy="673.9" r="22"/>
+<text class="node-num" x="441.8" y="676.9">07</text>
+<text class="node-label" x="431.4" y="730.8">Economy</text>
+</a>
+</g>
+<g class="node-group" data-id="education">
+<a href="section-education.html">
+<circle class="node-circle" cx="257.5" cy="540.0" r="22"/>
+<text class="node-num" x="257.5" y="543.0">08</text>
+<text class="node-label" x="214.2" y="573.0">Education</text>
+</a>
+</g>
+<g class="node-group" data-id="community">
+<a href="section-community.html">
+<circle class="node-circle" cx="221.5" cy="429.3" r="22"/>
+<text class="node-num" x="221.5" y="432.3">09</text>
+<text class="node-label" x="171.8" y="434.5">Community</text>
+</a>
+</g>
+<g class="node-group" data-id="travel">
+<a href="section-travel.html">
+<circle class="node-circle" cx="233.7" cy="313.5" r="22"/>
+<text class="node-num" x="233.7" y="316.5">10</text>
+<text class="node-label" x="186.1" y="290.0">Travel</text>
+</a>
+</g>
+<g class="node-group" data-id="health">
+<a href="section-health.html">
+<circle class="node-circle" cx="291.9" cy="212.6" r="22"/>
+<text class="node-num" x="291.9" y="215.6">11</text>
+<text class="node-label" x="254.7" y="171.1">Health</text>
+</a>
+</g>
+<g class="node-group" data-id="science">
+<a href="section-science.html">
+<circle class="node-circle" cx="386.1" cy="144.2" r="22"/>
+<text class="node-num" x="386.1" y="147.2">12</text>
+<text class="node-label" x="365.8" y="90.5">Science</text>
+</a>
+</g>
+</svg>
+  </div>
+</div>
+
+<section class="detail-panel">
+  <div class="detail-inner">
+    <div class="panel-label" id="panel-label">Point at a section to see its links</div>
+    <div id="panel-content">
+      <p class="lead" style="margin-bottom:2rem;">The map shows how the fourteen sections of EcoConsciousness cross one another. Every line is a link of substance, described in one of the texts on the site. Psychology connects with Architecture through morning light and circadian rhythms. Food with Compost, through the cycle of organic matter. Technologies with the Economy, through the Jevons paradox. These links exist in the texts but are usually invisible. The map makes them plain.</p>
+      <p class="lead">Point at any section to see which others it is linked with and through which themes. Click to go to the section.</p>
+    </div>
+    
+    <div class="legend">
+      <div class="legend-item"><span class="legend-dot default"></span>Section</div>
+      <div class="legend-item"><span class="legend-dot linked"></span>Linked with the selected one</div>
+      <div class="legend-item"><span class="legend-dot active"></span>Selected now</div>
+      <div class="legend-item"><span class="legend-line"></span>Active link</div>
+      <div class="legend-item"><span class="legend-line dim"></span>Link not highlighted now</div>
+    </div>
+  </div>
+</section>
+
+<script>
+const connections = [{"from": "philosophy", "to": "psychology", "theme": "Aletheia of perception"}, {"from": "philosophy", "to": "community", "theme": "The ethics of the commons"}, {"from": "psychology", "to": "health", "theme": "Biophilia and the microbiome"}, {"from": "psychology", "to": "education", "theme": "The hidden curriculum"}, {"from": "psychology", "to": "lifestyle", "theme": "Active hope and slow living"}, {"from": "lifestyle", "to": "food", "theme": "Slow Food"}, {"from": "lifestyle", "to": "community", "theme": "Mottainai and the commons"}, {"from": "lifestyle", "to": "travel", "theme": "Slow Travel"}, {"from": "technologies", "to": "architecture", "theme": "Biomimicry in design"}, {"from": "technologies", "to": "food", "theme": "Haber–Bosch and the soil"}, {"from": "technologies", "to": "economy", "theme": "The Jevons paradox"}, {"from": "lifestyle", "to": "compost", "theme": "Subsection: slow living and the return of matter"}, {"from": "food", "to": "compost", "theme": "The cycle of organic matter"}, {"from": "food", "to": "health", "theme": "The microbiome and food"}, {"from": "food", "to": "community", "theme": "Local food"}, {"from": "compost", "to": "community", "theme": "Community composting"}, {"from": "compost", "to": "architecture", "theme": "The bioregional"}, {"from": "architecture", "to": "construction", "theme": "A building as a treaty with the climate"}, {"from": "architecture", "to": "community", "theme": "The 15-minute city"}, {"from": "architecture", "to": "health", "theme": "Morning light in the design"}, {"from": "construction", "to": "economy", "theme": "Embodied energy"}, {"from": "economy", "to": "community", "theme": "The commons and the Doughnut"}, {"from": "economy", "to": "travel", "theme": "Tourism and carbon"}, {"from": "education", "to": "community", "theme": "Place-based education"}, {"from": "travel", "to": "health", "theme": "Nature as medicine"}, {"from": "health", "to": "community", "theme": "One Health"}, {"from": "philosophy", "to": "science", "theme": "Truth as a method"}, {"from": "technologies", "to": "science", "theme": "Technology as second nature"}, {"from": "education", "to": "science", "theme": "The history of disciplines"}, {"from": "science", "to": "health", "theme": "Planetary health"}];
+
+const sections = {
+  'philosophy': { name: 'Philosophy', num: '01' },
+  'psychology': { name: 'Psychology', num: '02' },
+  'lifestyle': { name: 'Lifestyle', num: '03' },
+  'technologies': { name: 'Technologies', num: '04' },
+  'food': { name: 'Food', num: '05' },
+  'compost': { name: 'Compost', num: '03b', sub: 'Lifestyle' },
+  'architecture': { name: 'Architecture', num: '06' },
+  'construction': { name: 'Construction', num: '06b' },
+  'economy': { name: 'Economy', num: '07' },
+  'education': { name: 'Education', num: '08' },
+  'community': { name: 'Community', num: '09' },
+  'travel': { name: 'Travel', num: '10' },
+  'health': { name: 'Health', num: '11' },
+  'science': { name: 'Science', num: '12' },
+};
+
+const groups = document.querySelectorAll('.node-group');
+const lines = document.querySelectorAll('.connection-line');
+const panelLabel = document.getElementById('panel-label');
+const panelContent = document.getElementById('panel-content');
+
+function clearHighlight() {
+  groups.forEach(g => { g.classList.remove('active','linked','dim'); });
+  lines.forEach(l => { l.classList.remove('active','dim'); });
+}
+
+function highlight(activeId) {
+  const related = new Set();
+  const linkInfo = [];
+  
+  lines.forEach(line => {
+    const from = line.dataset.from;
+    const to = line.dataset.to;
+    if (from === activeId || to === activeId) {
+      line.classList.add('active');
+      line.classList.remove('dim');
+      const other = from === activeId ? to : from;
+      related.add(other);
+      linkInfo.push({ other, theme: line.dataset.theme });
+    } else {
+      line.classList.remove('active');
+      line.classList.add('dim');
+    }
+  });
+  
+  groups.forEach(g => {
+    g.classList.remove('active','linked','dim');
+    if (g.dataset.id === activeId) g.classList.add('active');
+    else if (related.has(g.dataset.id)) g.classList.add('linked');
+    else g.classList.add('dim');
+  });
+  
+  // Update panel
+  const sec = sections[activeId];
+  panelLabel.textContent = `Section ${sec.num} · ${sec.name}: linked with ${related.size} sections`;
+  
+  const cardsHtml = linkInfo.map(({ other, theme }) => {
+    const otherSec = sections[other];
+    return `<a href="section-${other}.html" class="panel-card">
+      <div class="pc-from">Through the theme</div>
+      <h4>${otherSec.name}: <em>${theme}</em></h4>
+      <p>Go to section ${otherSec.num}</p>
+    </a>`;
+  }).join('');
+  
+  panelContent.innerHTML = `<div class="panel-grid">${cardsHtml}</div>`;
+}
+
+groups.forEach(g => {
+  g.addEventListener('mouseenter', () => highlight(g.dataset.id));
+  g.addEventListener('focus', () => highlight(g.dataset.id), true);
+});
+</script>
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eco<em>Consciousness</em></span></a>
+      <p class="gf-tagline">An ecological view as a lens for any area of life</p>
+    </div>
+    <div class="gf-cols">
+      <div>
+        <div class="gf-col-title">Sections</div>
+        <div class="gf-sections">
+          <a href="section-philosophy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Philosophy</span></a>
+          <a href="section-psychology.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Psychology</span></a>
+          <a href="section-lifestyle.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Lifestyle</span></a>
+          <a href="section-technologies.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="gf-sec-name">Technologies</span></a>
+          <a href="section-food.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Food</span></a>
+          <a href="section-architecture.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Architecture</span></a>
+          <a href="section-economy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Economy</span></a>
+          <a href="section-education.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="gf-sec-name">Education</span></a>
+          <a href="section-community.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Community</span></a>
+          <a href="section-travel.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="gf-sec-name">Travel</span></a>
+          <a href="section-health.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Health</span></a>
+          <a href="section-science.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="gf-sec-name">Science</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">Navigation</div>
+        <nav class="gf-nav-links">
+          <a href="index.html" class="gf-nav-link">Home</a>
+          <a href="index.html#texts" class="gf-nav-link">Texts</a>
+          <a href="paths.html" class="gf-nav-link">Reading trails</a>
+          <a href="calc.html" class="gf-nav-link">Calculators</a>
+          <a href="bibliography.html" class="gf-nav-link">Bibliography</a>
+          <a href="tree.html" class="gf-nav-link">Tree of texts</a>
+          <a href="thinkers.html" class="gf-nav-link">Index of names</a>
+          <a href="search.html" class="gf-nav-link">Search</a>
+          <a href="method.html" class="gf-nav-link">How these texts are made</a>
+          <a href="about.html" class="gf-nav-link">About</a>
+          <a href="glossary.html" class="gf-nav-link">Glossary</a>
+          <a href="../index.html" class="gf-nav-link" hreflang="ru">Full site in Russian</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 EcoConsciousness</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">About</a>
+      <a href="glossary.html">Glossary</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

@@ -3844,6 +3844,190 @@
     "data-author=\"Роджер Ульрих",
     "data-author=\"Roger Ulrich"
    ]
+  ],
+  "map.html": [
+   [
+    "\"Алетейя восприятия\"",
+    "\"Aletheia of perception\""
+   ],
+   [
+    "\"Этика общего\"",
+    "\"The ethics of the commons\""
+   ],
+   [
+    "\"Биофилия и микробиом\"",
+    "\"Biophilia and the microbiome\""
+   ],
+   [
+    "\"Скрытый учебный план\"",
+    "\"The hidden curriculum\""
+   ],
+   [
+    "\"Активная надежда и медленная жизнь\"",
+    "\"Active hope and slow living\""
+   ],
+   [
+    "\"Моттаинаи и общее\"",
+    "\"Mottainai and the commons\""
+   ],
+   [
+    "\"Биомимикрия в дизайне\"",
+    "\"Biomimicry in design\""
+   ],
+   [
+    "\"Хабер-Бош и почва\"",
+    "\"Haber–Bosch and the soil\""
+   ],
+   [
+    "\"Парадокс Джевонса\"",
+    "\"The Jevons paradox\""
+   ],
+   [
+    "\"Подраздел: медленная жизнь и возврат вещества\"",
+    "\"Subsection: slow living and the return of matter\""
+   ],
+   [
+    "\"Цикл органики\"",
+    "\"The cycle of organic matter\""
+   ],
+   [
+    "\"Микробиом и питание\"",
+    "\"The microbiome and food\""
+   ],
+   [
+    "\"Локальная еда\"",
+    "\"Local food\""
+   ],
+   [
+    "\"Совместное компостирование\"",
+    "\"Community composting\""
+   ],
+   [
+    "\"Биорегиональное\"",
+    "\"The bioregional\""
+   ],
+   [
+    "\"Здание как договор с климатом\"",
+    "\"A building as a treaty with the climate\""
+   ],
+   [
+    "\"15-минутный город\"",
+    "\"The 15-minute city\""
+   ],
+   [
+    "\"Утренний свет в проекте\"",
+    "\"Morning light in the design\""
+   ],
+   [
+    "\"Воплощённая энергия\"",
+    "\"Embodied energy\""
+   ],
+   [
+    "\"Commons и Doughnut\"",
+    "\"The commons and the Doughnut\""
+   ],
+   [
+    "\"Туризм и углерод\"",
+    "\"Tourism and carbon\""
+   ],
+   [
+    "\"Природа как медицина\"",
+    "\"Nature as medicine\""
+   ],
+   [
+    "\"Истина как метод\"",
+    "\"Truth as a method\""
+   ],
+   [
+    "\"Техника как вторая природа\"",
+    "\"Technology as second nature\""
+   ],
+   [
+    "\"История дисциплин\"",
+    "\"The history of disciplines\""
+   ],
+   [
+    "\"Планетарное здоровье\"",
+    "\"Planetary health\""
+   ],
+   [
+    "'Философия'",
+    "'Philosophy'"
+   ],
+   [
+    "'Психология'",
+    "'Psychology'"
+   ],
+   [
+    "'Стиль жизни'",
+    "'Lifestyle'"
+   ],
+   [
+    "'Технологии'",
+    "'Technologies'"
+   ],
+   [
+    "'Питание'",
+    "'Food'"
+   ],
+   [
+    "'Архитектура'",
+    "'Architecture'"
+   ],
+   [
+    "'Экономика'",
+    "'Economy'"
+   ],
+   [
+    "'Образование'",
+    "'Education'"
+   ],
+   [
+    "'Сообщество'",
+    "'Community'"
+   ],
+   [
+    "'Путешествия'",
+    "'Travel'"
+   ],
+   [
+    "'Здоровье'",
+    "'Health'"
+   ],
+   [
+    "'Наука'",
+    "'Science'"
+   ],
+   [
+    "'Компост'",
+    "'Compost'"
+   ],
+   [
+    "'Строительство'",
+    "'Construction'"
+   ],
+   [
+    "Раздел ${sec.num} · ${sec.name} — связан с ${related.size} разделами",
+    "Section ${sec.num} · ${sec.name}: linked with ${related.size} sections"
+   ],
+   [
+    "Через тему",
+    "Through the theme"
+   ],
+   [
+    "${otherSec.name} — <em>",
+    "${otherSec.name}: <em>"
+   ],
+   [
+    "Перейти в раздел",
+    "Go to section"
+   ]
+  ],
+  "tree.html": [
+   [
+    "ЭкоСознание</text>",
+    "EcoConsciousness</text>"
+   ]
   ]
  },
  "sr": {
@@ -7690,6 +7874,198 @@
    [
     "data-author=\"Роджер Ульрих",
     "data-author=\"Rodžer Ulrih"
+   ]
+  ],
+  "map.html": [
+   [
+    "\"Алетейя восприятия\"",
+    "\"Aletheia opažanja\""
+   ],
+   [
+    "\"Этика общего\"",
+    "\"Etika zajedničkog\""
+   ],
+   [
+    "\"Биофилия и микробиом\"",
+    "\"Biofilija i mikrobiom\""
+   ],
+   [
+    "\"Скрытый учебный план\"",
+    "\"Skriveni nastavni plan\""
+   ],
+   [
+    "\"Активная надежда и медленная жизнь\"",
+    "\"Aktivna nada i spor život\""
+   ],
+   [
+    "\"Моттаинаи и общее\"",
+    "\"Motainai i zajedničko\""
+   ],
+   [
+    "\"Slow Travel\"",
+    "\"Sporo putovanje\""
+   ],
+   [
+    "\"Биомимикрия в дизайне\"",
+    "\"Biomimikrija u dizajnu\""
+   ],
+   [
+    "\"Хабер-Бош и почва\"",
+    "\"Haber-Boš i zemljište\""
+   ],
+   [
+    "\"Парадокс Джевонса\"",
+    "\"Dževonsov paradoks\""
+   ],
+   [
+    "\"Подраздел: медленная жизнь и возврат вещества\"",
+    "\"Pododeljak: spor život i povratak materije\""
+   ],
+   [
+    "\"Цикл органики\"",
+    "\"Ciklus organske materije\""
+   ],
+   [
+    "\"Микробиом и питание\"",
+    "\"Mikrobiom i ishrana\""
+   ],
+   [
+    "\"Локальная еда\"",
+    "\"Lokalna hrana\""
+   ],
+   [
+    "\"Совместное компостирование\"",
+    "\"Zajedničko kompostiranje\""
+   ],
+   [
+    "\"Биорегиональное\"",
+    "\"Bioregionalno\""
+   ],
+   [
+    "\"Здание как договор с климатом\"",
+    "\"Zgrada kao ugovor s klimom\""
+   ],
+   [
+    "\"15-минутный город\"",
+    "\"Petnaestominutni grad\""
+   ],
+   [
+    "\"Утренний свет в проекте\"",
+    "\"Jutarnja svetlost u projektu\""
+   ],
+   [
+    "\"Воплощённая энергия\"",
+    "\"Ugrađena energija\""
+   ],
+   [
+    "\"Commons и Doughnut\"",
+    "\"Zajednička dobra i krofna\""
+   ],
+   [
+    "\"Туризм и углерод\"",
+    "\"Turizam i ugljenik\""
+   ],
+   [
+    "\"Place-based education\"",
+    "\"Učenje iz mesta\""
+   ],
+   [
+    "\"Природа как медицина\"",
+    "\"Priroda kao medicina\""
+   ],
+   [
+    "\"Истина как метод\"",
+    "\"Istina kao metod\""
+   ],
+   [
+    "\"Техника как вторая природа\"",
+    "\"Tehnika kao druga priroda\""
+   ],
+   [
+    "\"История дисциплин\"",
+    "\"Istorija disciplina\""
+   ],
+   [
+    "\"Планетарное здоровье\"",
+    "\"Planetarno zdravlje\""
+   ],
+   [
+    "'Философия'",
+    "'Filozofija'"
+   ],
+   [
+    "'Психология'",
+    "'Psihologija'"
+   ],
+   [
+    "'Стиль жизни'",
+    "'Način života'"
+   ],
+   [
+    "'Технологии'",
+    "'Tehnologije'"
+   ],
+   [
+    "'Питание'",
+    "'Ishrana'"
+   ],
+   [
+    "'Архитектура'",
+    "'Arhitektura'"
+   ],
+   [
+    "'Экономика'",
+    "'Ekonomija'"
+   ],
+   [
+    "'Образование'",
+    "'Obrazovanje'"
+   ],
+   [
+    "'Сообщество'",
+    "'Zajednica'"
+   ],
+   [
+    "'Путешествия'",
+    "'Putovanja'"
+   ],
+   [
+    "'Здоровье'",
+    "'Zdravlje'"
+   ],
+   [
+    "'Наука'",
+    "'Nauka'"
+   ],
+   [
+    "'Компост'",
+    "'Kompost'"
+   ],
+   [
+    "'Строительство'",
+    "'Gradnja'"
+   ],
+   [
+    "Раздел ${sec.num} · ${sec.name} — связан с ${related.size} разделами",
+    "Odeljak ${sec.num} · ${sec.name}, broj povezanih odeljaka: ${related.size}"
+   ],
+   [
+    "Через тему",
+    "Preko teme"
+   ],
+   [
+    "${otherSec.name} — <em>",
+    "${otherSec.name}: <em>"
+   ],
+   [
+    "Перейти в раздел",
+    "Idi na odeljak"
+   ]
+  ],
+  "tree.html": [
+   [
+    "ЭкоСознание</text>",
+    "EkoSvest</text>"
    ]
   ]
  }

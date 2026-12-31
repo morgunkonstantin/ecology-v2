@@ -18,7 +18,7 @@ import os
 import re
 import sys
 import unicodedata
-from html import escape
+from html import escape, unescape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -43,8 +43,9 @@ def dump(obj):
 
 
 def own_pages(lang):
-    """Страницы вне групп текстов: разделы, подразделы, «О проекте», поиск."""
-    return ["section-%s.html" % n for n in [*UI[lang]["sections"], *UI[lang]["subsections"]]] + ["about.html", "search.html"]
+    """Страницы вне групп текстов: разделы, подразделы, «О проекте», поиск, указатель, дерево, карта связей."""
+    return ["section-%s.html" % n for n in [*UI[lang]["sections"], *UI[lang]["subsections"]]] + [
+        "about.html", "search.html", "map.html", *core.LISTS]
 
 
 def pages_of(lang):
@@ -205,12 +206,13 @@ def chrome(lang, page, ru_src):
            search=ui["search"], sections=ui["sections_title"], chevron=chevron, dropdown=dropdown, grid=grid, nav=ui["nav"],
            links="\n".join('    <a href="%s" class="g-ov-simple-link">%s</a>' % (p, e(label)) for p, label in (
                ("revisions.html", short(lang, "revisions.html")), ("search.html", ui["search"]),
+               ("map.html", ui["lists"]["map"]), ("contents.html", ui["lists"]["contents"]), ("tree.html", ui["lists"]["tree"]),
                ("paths.html", short(lang, "paths.html")), ("thinkers.html", short(lang, "thinkers.html")))))
     sections = named(r'(?s)<div class="gf-sections">(.*?</a>)\s*</div>')
     nav = "".join('\n          <a href="%s" class="gf-nav-link">%s</a>' % (p, e(label)) for p, label in (
         [("index.html", ui["home"]), ("index.html#texts", ui["texts"])]
         + [(p, short(lang, p)) for p in ("paths.html", "calc.html")]
-        + [("bibliography.html", ui["biblio"]["title"]), ("thinkers.html", short(lang, "thinkers.html")),
+        + [("bibliography.html", ui["biblio"]["title"]), ("tree.html", ui["lists"]["tree"]), ("thinkers.html", short(lang, "thinkers.html")),
            ("search.html", ui["search"]), ("method.html", short(lang, "method.html")), ("about.html", ui["about"]),
            ("glossary.html", short(lang, "glossary.html"))]))
     foot = """
@@ -363,8 +365,104 @@ def localize_solar(lang, body):
     return body.replace("₽", d["currency"])
 
 
+def count_of(lang, n):
+    """«9 texts», «2 teksta»: форма слова по числу."""
+    k = 2 if 11 <= n % 100 <= 14 else 0 if n % 10 == 1 else 1 if 2 <= n % 10 <= 4 else 2
+    return UI[lang]["lists"]["count"][(0 if n == 1 else 2) if lang == "en" else k] % n
+
+
+def cut_desc(d, n=147):
+    return d if len(d) <= n + 3 else d[:n].rsplit(" ", 1)[0] + "…"
+
+
+def name_desc(lang, page):
+    """(название, описание) на языке; у самих списков — из ui.json, их переводы ещё собираются."""
+    info = META[page]
+    if page in core.LISTS:
+        lists = UI[lang]["lists"]
+        return lists[page[:-5]], next(v for k, v in lists["text"].items() if info["description"].startswith(k))
+    t = load(lang, page)
+    return t[info["title"]], t[info["description"]]
+
+
+def contents_src(lang, src):
+    """Указатель: без страниц, которых нет на этом языке; порядок — по алфавиту языка."""
+    def grid(m):
+        items = [(p, x) for x, p in re.findall(r'(?s)(\s*<a class="idx-item" href="([\w-]+\.html)">.*?</a>)', m.group(2))
+                 if lang in core.langs_for(p)]
+        if not any(p == "about.html" for p, _ in items):  # подразделы и служебные страницы — в своём порядке
+            items.sort(key=lambda i: (not i[0].startswith(("section-", "revisions")), alpha(lang, name_desc(lang, i[0])[0])[1]))
+        return m.group(1) + "".join(x for _, x in items) + m.group(3)
+    src = re.sub(r'(?s)(<div class="idx-list">)(.*?)(\s*</div>\s*(?=</section>|</div>|<div class="idx-sub">))', grid, src)
+
+    def recount(m):
+        return re.sub(r'(<div class="idx-count">)[^<]*', lambda c: "%s%d" % (c.group(1), m.group(0).count('class="idx-item"')), m.group(0))
+    return re.sub(r'(?s)<section class="idx-group">.*?</section>', recount, src)
+
+
+def tree_src(lang, src):
+    """Дерево: данные ветвей с названиями и описаниями из готовых переводов."""
+    ui = UI[lang]
+    sec = {META["section-%s.html" % k]["title"]: v for k, v in ui["sections"].items()}
+    sec.update({"Вне разделов": ui["lists"]["outside"], "": ""})
+    sec.update({k: ui["labels"][k] for k in ("Компост", "Строительство", "Ревизия")})
+    kinds = ui["kinds"]
+    rub = {"Эссе": kinds["essay-"], "Лаборатория": kinds["lab-"], "Биография вещи": kinds["thing-"],
+           "Одно число": kinds["number-"], "Одно место во времени": kinds["place-"], "Понятие": kinds["term-"],
+           "Что не подтвердилось": kinds["revision-"], "Раздел": ui["section_kind"], "Служебное": ui["about"]}
+    m = re.search(r"var DATA = (\{.*?\});\n", src)
+    data = json.loads(m.group(1))
+
+    def leaves(items):
+        out = []
+        for i in items:
+            if lang not in core.langs_for(i["u"]):
+                continue
+            title, desc = name_desc(lang, i["u"])
+            out.append(dict(i, t=title, d=cut_desc(desc), s=sec[i["s"]],
+                            r=ui["subsection_kind"] if i["u"][8:-5] in ui["subsections"] else rub[i["r"]]))
+        return out
+    for mode, names in (("sec", sec), ("rub", rub)):
+        for g in data[mode]:
+            for x in [g] + g.get("sub", []):
+                x["n"], x["c"] = names[x["n"]], leaves(x["c"])
+    data["total"] = len({i["u"] for g in data["rub"] for i in g["c"]})
+    src = src[:m.start(1)] + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + src[m.end(1):]
+    return re.sub(r'(<span class="tr-note">)[^<]*', lambda c: "%s%d" % (c.group(1), data["total"]), src)
+
+
+LIST_SRC = {"contents.html": contents_src, "tree.html": tree_src}
+
+
+def list_stub(lang, page):
+    """Перевод указателя и дерева: названия и описания берутся из переводов самих страниц."""
+    ui, tr, known = UI[lang], {}, {}
+    for p, info in META.items():
+        if lang in core.langs_for(p) and p != "index.html":
+            known[info["title"]], desc = name_desc(lang, p)
+            known[cut_desc(info["description"])] = known[info["description"]] = cut_desc(desc)
+    names = {META["section-%s.html" % k]["title"]: v for k, v in ui["sections"].items()}
+    names.update({k: ui["labels"][k] for k in ("Компост", "Строительство")})
+    static = ui["lists"]["text"]
+    for x in core.segments(LIST_SRC[page](lang, open(page, encoding="utf-8").read()), META[page]):
+        bare = re.sub(r"<[^>]+>", "", x)
+        head = re.match(r"<1>(.*?)</1> <em>раздел</em>$", x)
+        new = (static.get(x) or known.get(unescape(x)) or next((v for k, v in static.items() if x.startswith(k)), None)
+               or (head and "<1>%s</1> <em>%s</em>" % (names[head.group(1)], ui["lists"]["section"])))
+        if not new and bare.lstrip("↳ ") in names:
+            new = x.replace(bare.lstrip("↳ "), names[bare.lstrip("↳ ")])
+        if new:
+            tr[x] = new
+        else:
+            print("  ! %s/%s: нет перевода для «%s»" % (lang, page, x[:80]))
+    write("build/i18n/%s/%s.json" % (lang, page[:-5]), json.dumps(tr, ensure_ascii=False, indent=1) + "\n")
+
+
 def build_page(lang, page):
     src = open(page, encoding="utf-8").read()
+    if page in LIST_SRC:
+        src = LIST_SRC[page](lang, src)
+        src = re.sub(r'(<(?:div class="idx-count"|span class="tr-note")>)(\d+)', lambda m: m.group(1) + count_of(lang, int(m.group(2))), src)
     tr, ui, info = load(lang, page), UI[lang], META[page]
     missing = [x for x in core.segments(src, info) if x not in tr]
     if missing:
@@ -597,6 +695,11 @@ if __name__ == "__main__":
     ok = True
     for lang in core.LANGS:
         biblio_stub(lang)
+        for page in core.LISTS:
+            if lang not in core.langs_for(page):
+                write("build/i18n/%s/%s.json" % (lang, page[:-5]), "{}\n")
+        for page in core.LISTS:
+            list_stub(lang, page)
         done = [build_home(lang)] + [build_page(lang, p) for p in pages_of(lang) + own_pages(lang) if p != "bibliography.html"]
         done.append(build_biblio(lang))
         ok = ok and all(done)
