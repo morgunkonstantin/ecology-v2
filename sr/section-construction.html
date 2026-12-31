@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<!-- Собрано build/make_i18n.py из ../section-construction.html — руками не править -->
+<html lang="sr-Latn" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gradnja — EkoSvest</title>
+  <meta name="description" content="Održiva gradnja: toplotna masa, ugrađena energija, pasivni i aktivni dizajn, alternativne tehnologije i materijali.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-construction.html">
+  <link rel="alternate" hreflang="ru" href="https://morgunkonstantin.github.io/ecology-v2/section-construction.html">
+  <link rel="alternate" hreflang="en" href="https://morgunkonstantin.github.io/ecology-v2/en/section-construction.html">
+  <link rel="alternate" hreflang="sr-Latn" href="https://morgunkonstantin.github.io/ecology-v2/sr/section-construction.html">
+  <link rel="alternate" hreflang="x-default" href="https://morgunkonstantin.github.io/ecology-v2/en/section-construction.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gradnja">
+  <meta property="og:description" content="Održiva gradnja: toplotna masa, ugrađena energija, pasivni i aktivni dizajn, alternativne tehnologije i materijali.">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:url" content="https://morgunkonstantin.github.io/ecology-v2/sr/section-construction.html">
+  <meta property="og:site_name" content="EkoSvest">
+  <meta property="og:image" content="https://morgunkonstantin.github.io/ecology-v2/assets/img/construction-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Moderna dvospratna kuća s velikim prozorima, detaljima od cigle i ozelenjenim terasama i krovom među drvećem.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/base.css">
+<style>
+.hero{padding:10rem 4rem 5rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:end;border-bottom:1px solid rgba(74,124,89,.15);position:relative;overflow:hidden;}
+.hero-mark-svg{position:absolute;right:4rem;top:11rem;width:90px;height:90px;color:rgba(74,124,89,.18);pointer-events:none;}
+.hero-mark-svg svg{width:100%;height:100%;display:block;}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);margin-bottom:1.5rem;}
+.hero-tag::before{content:'';display:block;width:24px;height:1px;background:var(--fern);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.8rem;}
+h1 em{font-style:italic;color:var(--moss);display:block;}
+.hero-lead{font-size:1rem;line-height:1.85;color:var(--ink-light);max-width:580px;}
+.hero-meta{display:flex;flex-direction:column;gap:1.5rem;padding-left:2rem;border-left:1px solid rgba(74,124,89,.2);}
+.meta-label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.4rem;}
+.meta-value{font-size:.9rem;color:var(--ink-light);line-height:1.6;}
+.toc-bar{background:var(--ink);padding:0 4rem;display:flex;align-items:stretch;overflow-x:auto;}
+.toc-bar a{color:rgba(211,230,208,.6);text-decoration:none;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.5rem;border-right:1px solid rgba(255,255,255,.06);white-space:nowrap;transition:color .2s,background .2s;}
+.toc-bar a:hover{color:var(--mist);}
+.toc-bar a.active{color:var(--fern);}
+.content-section{padding:5rem 4rem;border-bottom:1px solid rgba(74,124,89,.1);}
+.content-section.alt{background:var(--cream);}
+.content-section.dark{background:var(--ink);}
+.section-label{display:flex;align-items:center;gap:1rem;margin-bottom:3rem;}
+.section-label-num{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+.section-label-line{flex:1;height:1px;background:rgba(74,124,89,.15);}
+.section-label-tag{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--moss);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;color:var(--ink);line-height:1.15;margin-bottom:1.5rem;}
+h2 em{font-style:italic;color:var(--moss);}
+h2.light{color:var(--cream);}
+h2.light em{color:var(--fern);}
+.article-layout{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.article-layout.wide{grid-template-columns:3fr 2fr;}
+.article-body p{font-size:.95rem;line-height:1.9;color:var(--ink-light);margin-bottom:1.1rem;}
+.article-body p:last-child{margin-bottom:0;}
+.pull-quote{border-left:3px solid var(--moss);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(74,124,89,.05);}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--ink);line-height:1.5;margin:0!important;}
+.pull-quote.light{background:rgba(255,255,255,.06);border-color:var(--fern);}
+.pull-quote.light p{color:var(--cream);}
+.pull-quote cite{display:block;margin-top:.6rem!important;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal;}
+.practices-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.practice-card{background:var(--paper);padding:2rem 1.8rem;transition:background .25s;}
+.content-section.alt .practice-card{background:var(--cream);}
+.practice-card:hover{background:var(--warm);}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin-bottom:.6rem;}
+.practice-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ink);margin-bottom:.6rem;}
+.practice-name em{font-style:italic;color:var(--moss);}
+.practice-desc{font-size:.85rem;line-height:1.75;color:var(--ink-light);}
+.mat-table{width:100%;margin:2rem 0;border:1px solid rgba(74,124,89,.15);}
+.mat-head{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:0;background:var(--ink);}
+.mat-head-cell{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);padding:.7rem 1rem;}
+.mat-row{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:0;border-bottom:1px solid rgba(74,124,89,.08);background:var(--paper);transition:background .2s;}
+.content-section.alt .mat-row{background:var(--cream);}
+.mat-row:last-child{border-bottom:none;}
+.mat-row:hover{background:var(--warm);}
+.mat-cell{padding:.8rem 1rem;font-size:.85rem;color:var(--ink-light);}
+.mat-cell.name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--ink);}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;}
+.dot.hi{background:var(--rust);}
+.dot.md{background:var(--clay);}
+.dot.lo{background:var(--fern);}
+.tech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:2rem;}
+.tech-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.content-section.alt .tech-card{background:var(--cream);}
+.tech-card:hover{background:var(--warm);}
+.tech-icon{font-size:1.8rem;margin-bottom:1rem;line-height:1;}
+.tech-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.4rem;}
+.tech-name em{font-style:italic;color:var(--moss);}
+.tech-tag{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:.8rem;}
+.tech-desc{font-size:.82rem;line-height:1.7;color:var(--ink-light);}
+.tech-props{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem;}
+.tech-prop{font-size:.68rem;padding:.2rem .6rem;border:1px solid rgba(74,124,89,.2);border-radius:2px;color:var(--moss);}
+.mass-compare{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:rgba(74,124,89,.15);margin:2rem 0;}
+.mass-cell{background:var(--paper);padding:2rem 1.5rem;text-align:center;}
+.content-section.alt .mass-cell{background:var(--cream);}
+.mass-label{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:.7rem;}
+.mass-icon{width:60px;height:60px;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;}
+.mass-icon svg{width:100%;height:100%;}
+.mass-name{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.4rem;}
+.mass-pros{font-size:.78rem;line-height:1.7;color:var(--ink-light);}
+.mass-tag{display:inline-block;font-size:.65rem;padding:.15rem .5rem;border-radius:2px;margin-top:.6rem;font-weight:400;}
+.mass-tag.hot{background:rgba(184,146,74,.12);color:var(--gold);}
+.mass-tag.cool{background:rgba(74,124,89,.1);color:var(--moss);}
+.emb-list{margin:1.5rem 0;display:flex;flex-direction:column;gap:0;border:1px solid rgba(74,124,89,.15);}
+.emb-row{display:grid;grid-template-columns:160px 1fr 80px;gap:.8rem;align-items:center;padding:.7rem 1rem;border-bottom:1px solid rgba(74,124,89,.07);}
+.emb-row:last-child{border-bottom:none;}
+.emb-name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.95rem;color:var(--ink);}
+.emb-bar{height:10px;background:rgba(74,124,89,.08);border-radius:1px;}
+.emb-fill{height:100%;border-radius:1px;}
+.emb-fill.neg{background:var(--fern);}
+.emb-fill.lo{background:var(--fern);}
+.emb-fill.md{background:var(--clay);}
+.emb-fill.hi{background:var(--rust);}
+.emb-val{font-size:.78rem;color:var(--ink-light);text-align:right;}
+.featured-strip{background:var(--ink);padding:3rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;margin-top:3rem;}
+.featured-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;}
+.featured-strip h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;font-style:italic;color:var(--cream);margin-bottom:.8rem;line-height:1.2;}
+.featured-strip p{font-size:.87rem;line-height:1.8;color:rgba(211,230,208,.68);}
+.featured-btn{background:transparent;color:var(--fern);border:1px solid rgba(110,168,126,.4);padding:.8rem 1.6rem;text-decoration:none;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;display:inline-block;transition:background .25s,color .25s;}
+.featured-btn:hover{background:var(--fern);color:var(--ink);}
+.rubrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(74,124,89,.12);margin-top:3rem;}
+.rubric-card{background:var(--paper);padding:2rem 1.6rem;transition:background .25s;}
+.rubric-card:hover{background:var(--warm);}
+.rubric-icon{font-size:1.4rem;margin-bottom:1rem;}
+.rubric-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;}
+.rubric-desc{font-size:.82rem;line-height:1.75;color:var(--ink-light);}
+.rubric-example{margin-top:1rem;font-size:.78rem;font-style:italic;color:var(--moss);line-height:1.6;}
+.rubric-card.dark-card{background:var(--ink);}
+.rubric-card.dark-card .rubric-name{color:var(--cream);}
+.rubric-card.dark-card .rubric-desc{color:rgba(211,230,208,.65);}
+.rubric-card.dark-card .rubric-example{color:var(--fern);}
+.g-next-section{background:var(--ink);padding:2.5rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.g-next-label{font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(168,197,160,.45);margin-bottom:.5rem;}
+.g-next-link{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;}
+.g-next-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--cream);font-style:italic;transition:color .2s;}
+.g-next-link:hover .g-next-name{color:var(--fern);}
+.g-next-arrow{font-family:'Cormorant Garamond',serif;font-size:2rem;color:rgba(110,168,126,.5);transition:transform .2s,color .2s;}
+.g-next-link:hover .g-next-arrow{transform:translateX(6px);color:var(--fern);}
+.g-next-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(255,255,255,.06);line-height:1;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}
+.d2{transition-delay:.2s;}
+@media(max-width:800px){ .hero,.toc-bar,.content-section,.g-next-section{padding-left:1.5rem;padding-right:1.5rem;} .hero{grid-template-columns:1fr;} .hero-meta{padding-left:0;border-left:none;border-top:1px solid rgba(74,124,89,.2);padding-top:1.5rem;} .hero-mark-svg{right:1.5rem;top:9rem;width:60px;height:60px;} .article-layout,.article-layout.wide{grid-template-columns:1fr;gap:2rem;} .practices-grid,.rubrics-grid,.tech-grid{grid-template-columns:1fr;} .mass-compare{grid-template-columns:1fr;} .mat-head,.mat-row{grid-template-columns:1fr 1fr;gap:0;} .mat-head-cell:nth-child(n+3),.mat-cell:nth-child(n+3){display:none;} .featured-strip{grid-template-columns:1fr;gap:1.5rem;} .emb-row{grid-template-columns:120px 1fr 60px;} }
+</style>
+<style>
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase; color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300; margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none; color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase; color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3; color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+<style>
+/* ECO:MANAGED — блок материалов раздела */
+.sec-mat{padding:5rem 4rem 6rem;max-width:1100px;margin:0 auto;}
+.sec-mat-label{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--moss);margin-bottom:.8rem;}
+.sec-mat h2{font-family:'Cormorant Garamond',serif;font-size:2.1rem;font-weight:300;
+  margin-bottom:2rem;}
+.sec-mat h2 em{font-style:italic;color:var(--moss);}
+.sec-mat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:1px;background:rgba(74,124,89,.15);border:1px solid rgba(74,124,89,.15);}
+.sec-mat-card{background:var(--paper);padding:1.4rem 1.5rem;text-decoration:none;
+  color:inherit;display:block;transition:background .2s;}
+.sec-mat-card:hover{background:var(--warm);}
+.sec-mat-kind{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--clay-text);margin-bottom:.6rem;}
+.sec-mat-name{font-family:'Cormorant Garamond',serif;font-size:1.18rem;line-height:1.3;
+  color:var(--ink);margin-bottom:.5rem;}
+.sec-mat-desc{font-size:.79rem;line-height:1.65;color:var(--ink-light);}
+@media(max-width:720px){.sec-mat{padding:3rem 1.5rem 4rem;}}
+</style>
+  <link rel="stylesheet" href="../assets/site.css?v=262e5454">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Gradnja","headline":"Gradnja","description":"Održiva gradnja: toplotna masa, ugrađena energija, pasivni i aktivni dizajn, alternativne tehnologije i materijali.","inLanguage":"sr-Latn","url":"https://morgunkonstantin.github.io/ecology-v2/sr/section-construction.html","publisher":{"@type":"Organization","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"},"image":"https://morgunkonstantin.github.io/ecology-v2/assets/img/construction-og.jpg","isPartOf":{"@type":"WebSite","name":"EkoSvest","url":"https://morgunkonstantin.github.io/ecology-v2/sr/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Početna","item":"https://morgunkonstantin.github.io/ecology-v2/sr/"},{"@type":"ListItem","position":2,"name":"Gradnja","item":"https://morgunkonstantin.github.io/ecology-v2/sr/section-construction.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Pređi na sadržaj</a>
+<div class="g-nav-wrap" id="gNavWrap" role="banner">
+  <script>try{if(localStorage.getItem("eco-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <div class="g-nav" role="navigation" aria-label="Glavni meni">
+    <a href="index.html" class="g-logo">
+      <svg viewBox="0 0 100 100" fill="none" class="logo-svg"><circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#4a7c59"/></svg>
+      <span class="g-logo-text">Eko<em>Svest</em></span>
+    </a>
+    <ul class="g-links">
+      <li>
+        <button class="g-drop-btn" aria-expanded="false">
+          Odeljci
+          <svg class="g-chevron" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="g-dropdown">
+          <a href="section-philosophy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Filozofija</span><span class="g-dd-num">01</span></a>
+          <a href="section-psychology.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-dd-name">Psihologija</span><span class="g-dd-num">02</span></a>
+          <a href="section-lifestyle.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="g-dd-name">Način života</span><span class="g-dd-num">03</span></a>
+          <a href="section-technologies.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-dd-name">Tehnologije</span><span class="g-dd-num">04</span></a>
+          <a href="section-food.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-dd-name">Ishrana</span><span class="g-dd-num">05</span></a>
+          <a href="section-architecture.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-dd-name">Arhitektura</span><span class="g-dd-num">06</span></a>
+          <a href="section-economy.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Ekonomija</span><span class="g-dd-num">07</span></a>
+          <a href="section-education.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-dd-name">Obrazovanje</span><span class="g-dd-num">08</span></a>
+          <a href="section-community.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-dd-name">Zajednica</span><span class="g-dd-num">09</span></a>
+          <a href="section-travel.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-dd-name">Putovanja</span><span class="g-dd-num">10</span></a>
+          <a href="section-health.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-dd-name">Zdravlje</span><span class="g-dd-num">11</span></a>
+          <a href="section-science.html" class="g-dd-link"><span class="g-dd-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-dd-name">Nauka</span><span class="g-dd-num">12</span></a>
+        </div>
+      </li>
+      <li><a href="index.html#texts">Tekstovi</a></li>
+      <li><a href="about.html">O projektu</a></li>
+      <li><a href="search.html">Pretraga</a></li>
+    </ul>
+    <!-- ECO:MANAGED:lang --><div class="g-lang" role="group" aria-label="Jezik sajta"><a href="../section-construction.html" lang="ru" hreflang="ru" title="Русский">RU</a><a href="../en/section-construction.html" lang="en" hreflang="en" title="English">EN</a><a href="section-construction.html" lang="sr-Latn" hreflang="sr-Latn" title="Srpski" aria-current="true">SR</a></div><!-- /ECO:MANAGED:lang -->
+    <button class="g-theme" id="gTheme" type="button" aria-pressed="false" aria-label="Tamna tema" title="Tamna tema">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button class="g-burger" id="gBurger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="g-overlay" id="gOverlay">
+  <div class="g-ov-section">
+    <div class="g-ov-label">Odeljci</div>
+    <div class="g-ov-grid">
+      <a href="section-philosophy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Filozofija</span></a>
+      <a href="section-psychology.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="g-ov-name">Psihologija</span></a>
+      <a href="section-lifestyle.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/></svg></span><span class="g-ov-name">Način života</span></a>
+      <a href="section-technologies.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="g-ov-name">Tehnologije</span></a>
+      <a href="section-food.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="g-ov-name">Ishrana</span></a>
+      <a href="section-architecture.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="g-ov-name">Arhitektura</span></a>
+      <a href="section-economy.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Ekonomija</span></a>
+      <a href="section-education.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="g-ov-name">Obrazovanje</span></a>
+      <a href="section-community.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="g-ov-name">Zajednica</span></a>
+      <a href="section-travel.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="g-ov-name">Putovanja</span></a>
+      <a href="section-health.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="g-ov-name">Zdravlje</span></a>
+      <a href="section-science.html" class="g-ov-link"><span class="g-ov-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="g-ov-name">Nauka</span></a>
+    </div>
+  </div>
+  <div class="g-ov-section">
+    <div class="g-ov-label">Navigacija</div>
+    <div class="g-ov-simple-links">
+    <a href="index.html" class="g-ov-simple-link">Početna</a>
+    <a href="index.html#texts" class="g-ov-simple-link">Tekstovi</a>
+    <a href="revisions.html" class="g-ov-simple-link">Šta se nije potvrdilo</a>
+    <a href="search.html" class="g-ov-simple-link">Pretraga</a>
+    <a href="paths.html" class="g-ov-simple-link">Čitalačke staze</a>
+    <a href="thinkers.html" class="g-ov-simple-link">Registar imena</a>
+    <a href="about.html" class="g-ov-simple-link">O projektu</a>
+    </div>
+  </div>
+</div>
+<main id="content" tabindex="-1">
+<nav class="breadcrumb" aria-label="Putanja"><a href="index.html">Početna</a> <span class="bc-sep">→</span> <a href="section-architecture.html">Arhitektura</a> <span class="bc-sep">→</span> <span class="bc-current">Gradnja</span></nav>
+
+<figure class="hero-cover" style="--cover-x-mobile:40%;">
+  <img src="../assets/img/construction-hero-2000.webp"
+       srcset="../assets/img/construction-hero-1200.webp 1200w, ../assets/img/construction-hero-2000.webp 2000w"
+       sizes="100vw" width="2000" height="666" fetchpriority="high" decoding="async"
+       alt="Moderna dvospratna kuća s velikim prozorima, detaljima od cigle i ozelenjenim terasama i krovom među drvećem.">
+</figure>
+
+<section class="hero" id="top">
+  <div>
+    <div class="hero-tag">Odeljak · Gradnja</div>
+    <h1>Kuća:<br><em>fizika ili vrednosti?</em></h1>
+    <p class="hero-lead">Na zgrade otpada 37% svetskih emisija CO₂. Oko četvrtine toga čine materijali, proizvedeni i pre nego što se stanari usele. Održiva gradnja nisu „zeleni“ sertifikati, već konkretna fizička rešenja: toplotna masa, orijentacija, ugrađena energija, pasivni dizajn. Ovo je odeljak o tome kako zgrada razgovara s klimom i šta biramo kada gradimo.</p>
+  </div>
+  <div class="hero-meta">
+    <div><div class="meta-label">Ključni pojmovi</div><div class="meta-value">Toplotna masa · Ugrađena energija · Pasivni dizajn · Aktivni dizajn · Toplotno kašnjenje</div></div>
+    <div><div class="meta-label">Pristupi</div><div class="meta-value">Laka konstrukcija · Teška konstrukcija · Hibridna · Alternativna · Earthship</div></div>
+    <div><div class="meta-label">Rubrike</div><div class="meta-value">Konstrukcija · Materijal · Projekat</div></div>
+  </div>
+</section>
+
+<div class="toc-bar">
+  <a href="#design" class="active">Dizajn</a> <a href="#mass">Toplotna masa</a> <a href="#embodied">Ugrađena energija</a> <a href="#systems">Građevinski sistemi</a> <a href="#materials">Materijali</a> <a href="#alternative">Alternative</a> <a href="#honest">Iskren pogled</a> <a href="#rubrics">Rubrike</a>
+</div>
+
+
+<section class="content-section" id="design">
+  <div class="section-label"><span class="section-label-num">01</span><span class="section-label-line"></span><span class="section-label-tag">Aktivni i pasivni dizajn</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Zgrada se ne bori s klimom,<br><em>ona s njom razgovara</em></h2>
+      <p>Svaka zgrada rešava jedan zadatak: da unutra održava prijatnu temperaturu bez obzira na uslove napolju. Pitanje je <em>kako</em> to čini: silom ili u skladu s fizikom mesta.</p>
+      <p><strong style="font-weight:400;color:var(--ink)">Aktivni dizajn</strong> je omotač zgrade zajedno s aktivnim sistemima grejanja, hlađenja i ventilacije. Reč je o tome koliko dobro zgrada odvaja unutrašnji prostor od spoljnih uslova: o debljini izolacije, kvalitetu prozora, zaptivenosti omotača.</p>
+      <p><strong style="font-weight:400;color:var(--ink)">Pasivni dizajn</strong> jeste mera u kojoj zgrada <em>sama</em> održava udobnost, bez aktivnih sistema: hvata nisko zimsko sunce i odbija visoko letnje, koristi toplotnu masu, prirodnu ventilaciju i senku. Dobar pasivni dizajn može višestruko da smanji potrebu za grejanjem ili da je potpuno ukloni.</p>
+      <div class="pull-quote"><p>„Energija koju ne moramo da potrošimo jeste najčistija energija“</p></div>
+      <p>Dva pristupa se dopunjuju: pasivni dizajn hvata besplatnu energiju sunca i klime, a aktivni delotvorno čuva ono što je već unutra. Zajedno korenito smanjuju operativni ugljenični trag zgrade tokom celog njenog veka.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="practices-grid">
+        <div class="practice-card">
+          <div class="practice-num">Pasivno</div>
+          <div class="practice-name">Orijentacija i <em>sunce</em></div>
+          <div class="practice-desc">Glavni prozori gledaju na jug. Nisko zimsko sunce greje besplatno. Streha pod pravim uglom zaklanja visoko letnje.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Pasivno</div>
+          <div class="practice-name">Toplotna <em>masa</em></div>
+          <div class="practice-desc">Teški materijali upijaju dnevnu toplotu i vraćaju je noću. Zimi su akumulator, leti hladnjak.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Aktivno</div>
+          <div class="practice-name">Izolacija <em>omotača</em></div>
+          <div class="practice-desc">Debljina i neprekidnost izolacije po celom obimu. Nema toplotnih mostova, nema gubitaka.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Aktivno</div>
+          <div class="practice-name">Zaptivenost + <em>rekuperacija</em></div>
+          <div class="practice-desc">Kontrolisana razmena vazduha s povratom toplote. Do 90% toplote izlaznog vazduha vraća se ulaznom.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="mass">
+  <div class="section-label"><span class="section-label-num">02</span><span class="section-label-line"></span><span class="section-label-tag">Toplotna masa</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Zašto je debeo zid<br><em>pametniji od tankog</em></h2>
+      <p>Toplotna masa je sposobnost materijala da upija, skladišti i postepeno otpušta toplotu. Materijali velike toplotne mase (beton, cigla, kamen, glina) rade kao akumulatori: danju upijaju toplotu, noću je vraćaju. Tako se dnevna kolebanja temperature ublažavaju bez aktivnih sistema.</p>
+      <p><strong style="font-weight:400;color:var(--ink)">Toplotno kašnjenje</strong> je vreme za koje toplota prođe kroz zid. Zid od cigle debljine 30 cm ima kašnjenje od oko 8–10 sati: dnevna toplota stiže u kuću kasno uveče, kada je najpotrebnija.</p>
+      <div class="pull-quote"><p>„Prava toplotna masa je besplatna grejalica zimi i besplatan klima-uređaj leti“</p></div>
+      <p>Važna pojedinost: toplotna masa radi samo uz dobar pasivni dizajn. Pogrešno postavljen težak zid može da pogorša udobnost, jer leti skuplja višak toplote ili zimi usporava zagrevanje.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="mass-compare">
+        <div class="mass-cell">
+          <div class="mass-label">Laka konstrukcija</div>
+          <div class="mass-icon"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="15" width="44" height="32" rx="2"/><line x1="8" y1="31" x2="52" y2="31"/><line x1="30" y1="15" x2="30" y2="47"/></svg></div>
+          <div class="mass-name">Drvo, skelet</div>
+          <div class="mass-pros">Brzo se greje i hladi. Za početno zagrevanje treba manje energije. Dobra je za hladnu klimu sa stalnim grejanjem i za vruću vlažnu klimu.</div>
+          <span class="mass-tag cool">Hladna klima</span> <span class="mass-tag hot">Vruća i vlažna</span>
+        </div>
+        <div class="mass-cell">
+          <div class="mass-label">Teška konstrukcija</div>
+          <div class="mass-icon"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="15" width="44" height="32" rx="1"/><line x1="8" y1="24" x2="52" y2="24"/><line x1="8" y1="38" x2="52" y2="38"/><line x1="22" y1="15" x2="22" y2="47"/><line x1="38" y1="15" x2="38" y2="47"/></svg></div>
+          <div class="mass-name">Cigla, kamen, beton</div>
+          <div class="mass-pros">Ublažava dnevna kolebanja. Pasivno čuva udobnost. Idealna je za klimu s velikom razlikom između dana i noći: umerenu, toplu i suvu.</div>
+          <span class="mass-tag hot">Umerena klima</span> <span class="mass-tag cool">Topla i suva</span>
+        </div>
+        <div class="mass-cell">
+          <div class="mass-label">Hibridna</div>
+          <div class="mass-icon"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="15" width="44" height="32" rx="2"/><rect x="16" y="23" width="12" height="16" rx="1"/><line x1="38" y1="23" x2="38" y2="47"/><line x1="38" y1="23" x2="52" y2="23"/></svg></div>
+          <div class="mass-name">Kombinovana</div>
+          <div class="mass-pros">Teški podovi i unutrašnji zidovi + lak izolovan spoljni omotač. Najbolje od oba sveta za umerenu klimu.</div>
+          <span class="mass-tag cool">Umerena klima</span> <span class="mass-tag hot">Promenljiva</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="embodied">
+  <div class="section-label"><span class="section-label-num">03</span><span class="section-label-line"></span><span class="section-label-tag">Ugrađena energija materijala</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Ugljenik pre nego što<br><em>ste se uselili</em></h2>
+      <p>Ugrađena energija je ukupna količina energije i emisija utrošenih na proizvodnju jedinice materijala: vađenje sirovina + proizvodnja + transport. To je „ugljenični dug“ koji zgrada nagomila još pre upotrebe.</p>
+      <p>Kod savremenih dobro izolovanih zgrada na materijale otpada <strong style="font-weight:400;color:var(--ink)">oko polovine ugljeničnog traga za ceo životni ciklus, a u krajnjim slučajevima i više od 90%</strong>. To menja prioritete: izbor materijala postaje jednako važan kao izbor sistema grejanja.</p>
+      <div class="pull-quote"><p>„Najekološkija kuća je ona koja već stoji. Druga po redu je ona sagrađena od lokalnih materijala uz najmanju obradu“</p></div>
+    </div>
+    <div class="reveal d1">
+      <div class="emb-list">
+        <div class="emb-row" style="background:var(--cream);"><div style="font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);">Materijal</div><div style="font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);">Ugrađena energija</div><div style="font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);text-align:right;">MJ/kg</div></div>
+        <div class="emb-row"><div class="emb-name">Ponovo upotrebljeni materijali</div><div class="emb-bar"><div class="emb-fill neg" style="width:3%"></div></div><div class="emb-val" style="color:var(--fern)">≤ 0</div></div>
+        <div class="emb-row"><div class="emb-name">Zemlja, glina, ćerpič</div><div class="emb-bar"><div class="emb-fill lo" style="width:4%"></div></div><div class="emb-val">0.1–0.5</div></div>
+        <div class="emb-row"><div class="emb-name">Prirodni kamen (lokalni)</div><div class="emb-bar"><div class="emb-fill lo" style="width:7%"></div></div><div class="emb-val">0.5–1</div></div>
+        <div class="emb-row"><div class="emb-name">Drvo (etički dobijeno)</div><div class="emb-bar"><div class="emb-fill lo" style="width:10%"></div></div><div class="emb-val">2–8</div></div>
+        <div class="emb-row"><div class="emb-name">Cigla (pečena)</div><div class="emb-bar"><div class="emb-fill md" style="width:25%"></div></div><div class="emb-val">~3</div></div>
+        <div class="emb-row"><div class="emb-name">Beton</div><div class="emb-bar"><div class="emb-fill md" style="width:30%"></div></div><div class="emb-val">0.7–1.3 (blok)</div></div>
+        <div class="emb-row"><div class="emb-name">Staklo</div><div class="emb-bar"><div class="emb-fill hi" style="width:55%"></div></div><div class="emb-val">~15</div></div>
+        <div class="emb-row"><div class="emb-name">Čelik</div><div class="emb-bar"><div class="emb-fill hi" style="width:80%"></div></div><div class="emb-val">20–35</div></div>
+        <div class="emb-row"><div class="emb-name">Aluminijum (primarni)</div><div class="emb-bar"><div class="emb-fill hi" style="width:100%"></div></div><div class="emb-val">~170</div></div>
+      </div>
+      <p style="font-size:.78rem;color:var(--sage);margin-top:.8rem;">Podaci: Hammond & Jones, „Inventory of Carbon & Energy“ (ICE), University of Bath</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="systems">
+  <div class="section-label"><span class="section-label-num">04</span><span class="section-label-line"></span><span class="section-label-tag">Građevinski sistemi</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Lako protiv teškog:<br><em>nije reč o težini</em></h2>
+      <p>Svi građevinski sistemi mogu se podeliti na dva tipa prema glavnom fizičkom principu: <strong style="font-weight:400;color:var(--ink)">teški</strong> se oslanjaju na toplotnu masu materijala, a <strong style="font-weight:400;color:var(--ink)">laki</strong> na kvalitet izolacije omotača. Oba pristupa mogu biti veoma efikasna; izbor zavisi od klime, dostupnih materijala i načina života.</p>
+      <p>Dobro izolovana drvena skeletna kuća u surovoj finskoj klimi može biti ekološkija od kamene kuće bez promišljenog pasivnog dizajna. Teška glinena kuća u Maroku i bez klima-uređaja ostaje primetno svežija od ulice. Kontekst odlučuje o svemu.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="mat-table">
+        <div class="mat-head">
+          <div class="mat-head-cell">Sistem</div>
+          <div class="mat-head-cell">Toplotna masa</div>
+          <div class="mat-head-cell">Ugrađ. energija</div>
+          <div class="mat-head-cell">Najbolja klima</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Cigla / kamen</div>
+          <div class="mat-cell"><span class="dot hi"></span>Velika</div>
+          <div class="mat-cell"><span class="dot md"></span>Srednja</div>
+          <div class="mat-cell">Umerena, topla i suva</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Liveni beton</div>
+          <div class="mat-cell"><span class="dot hi"></span>Veoma velika</div>
+          <div class="mat-cell"><span class="dot hi"></span>Velika</div>
+          <div class="mat-cell">Umerena (uz pasivni dizajn)</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Drveni skelet</div>
+          <div class="mat-cell"><span class="dot lo"></span>Mala</div>
+          <div class="mat-cell"><span class="dot lo"></span>Mala</div>
+          <div class="mat-cell">Hladna, vlažna</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Glina / ćerpič</div>
+          <div class="mat-cell"><span class="dot hi"></span>Velika</div>
+          <div class="mat-cell"><span class="dot lo"></span>Minimalna</div>
+          <div class="mat-cell">Suva, umerena</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Presovana zemlja (CSEB)</div>
+          <div class="mat-cell"><span class="dot hi"></span>Velika</div>
+          <div class="mat-cell"><span class="dot lo"></span>Veoma mala</div>
+          <div class="mat-cell">Topla i suva, umerena</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Slama (u skeletu)</div>
+          <div class="mat-cell"><span class="dot lo"></span>Mala</div>
+          <div class="mat-cell"><span class="dot lo"></span>Veoma mala</div>
+          <div class="mat-cell">Umerena, hladna</div>
+        </div>
+        <div class="mat-row">
+          <div class="mat-cell name">Hibridna (teško jezgro + lak omotač)</div>
+          <div class="mat-cell"><span class="dot md"></span>Srednja</div>
+          <div class="mat-cell"><span class="dot md"></span>Srednja</div>
+          <div class="mat-cell">Umerena, promenljiva</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="materials">
+  <div class="section-label"><span class="section-label-num">05</span><span class="section-label-line"></span><span class="section-label-tag">Održivi materijali</span></div>
+  <h2 class="reveal">Šta izabrati<br><em>i zašto to nije očigledno</em></h2>
+  <p class="reveal d1" style="font-size:.95rem;line-height:1.85;color:var(--ink-light);max-width:680px;margin-bottom:2rem;">Ne postoji „pravi“ građevinski materijal. Postoji materijal koji odgovara konkretnoj klimi, dostupan je na licu mesta i ima jasan životni ciklus. Evo nekoliko rešenja koja su izdržala probu vremena.</p>
+  <div class="tech-grid reveal d2">
+    <div class="tech-card">
+      <div class="tech-icon">🪨</div>
+      <div class="tech-name">Prirodni <em>kamen</em></div>
+      <div class="tech-tag">Teška konstrukcija</div>
+      <div class="tech-desc">Jedan od najstarijih građevinskih materijala. Ima smisla lokalno, jer transport poništava prednost. Veoma velika toplotna masa i praktično večan vek trajanja.</div>
+      <div class="tech-props"><span class="tech-prop">Velika toplotna masa</span><span class="tech-prop">Lokalni resurs</span><span class="tech-prop">Bez obrade</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">🏺</div>
+      <div class="tech-name">Glina, <em>ćerpič</em></div>
+      <div class="tech-tag">Teška konstrukcija</div>
+      <div class="tech-desc">Stara, pouzdana tehnologija, proverena hiljadama godina. Prijatna mikroklima: glina reguliše vlagu. Lako se gradi i lako nabavlja. Osetljiva je na vlagu i traži dobru zaštitu.</div>
+      <div class="tech-props"><span class="tech-prop">Gotovo bez ugrađene energije</span><span class="tech-prop">Reguliše vlagu</span><span class="tech-prop">Diše</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">🌲</div>
+      <div class="tech-name">Drvo <em>(etičko)</em></div>
+      <div class="tech-tag">Laka konstrukcija</div>
+      <div class="tech-desc">Jedini široko rasprostranjen građevinski materijal s potencijalno negativnim ugljeničnim tragom: drvo je vezalo CO₂ dok je raslo. Ključno je „etički dobijeno“: sertifikat FSC ili regionalna seča.</div>
+      <div class="tech-props"><span class="tech-prop">Vezuje CO₂</span><span class="tech-prop">Obnovljivo</span><span class="tech-prop">Toplotna izolacija</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">🧱</div>
+      <div class="tech-name">Presovana <em>zemlja (CSEB)</em></div>
+      <div class="tech-tag">Teška konstrukcija</div>
+      <div class="tech-desc">Lokalna ilovača + mala količina kreča ili cementa, presuje se u blokove bez pečenja. Veoma mala ugrađena energija, velika toplotna masa, neobičan izgled. Mnogo se koristi u Africi, Australiji i Indiji.</div>
+      <div class="tech-props"><span class="tech-prop">Veoma mala ugrađena energija</span><span class="tech-prop">Velika masa</span><span class="tech-prop">Lokalno</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">🌾</div>
+      <div class="tech-name">Slama <em>u balama</em></div>
+      <div class="tech-tag">Laka konstrukcija</div>
+      <div class="tech-desc">Poljoprivredni otpad kao građevinski materijal: zid je topao zato što je debeo (oko R-30), a ugrađena energija je veoma mala. Uz dobru zaštitu od vlage dugo traje. Popularna je u Evropi, SAD i Australiji.</div>
+      <div class="tech-props"><span class="tech-prop">Poljoprivredni otpad</span><span class="tech-prop">Topao debeo zid</span><span class="tech-prop">Malo ugrađene energije</span></div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-icon">♻️</div>
+      <div class="tech-name">Polovni <em>materijali</em></div>
+      <div class="tech-tag">Svaka konstrukcija</div>
+      <div class="tech-desc">Energija je već uložena u njihovu prvobitnu proizvodnju, a ponovna upotreba gotovo da ne traži novu. Cigla, grede, metalne konstrukcije, pločice: sve je to resurs.</div>
+      <div class="tech-props"><span class="tech-prop">Gotovo bez nove energije</span><span class="tech-prop">Jedinstven izgled</span></div>
+    </div>
+  </div>
+
+  <div class="featured-strip reveal d1"><a class="block-bg" href="essay-passive-design.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/passive-design-hero-1200.webp" srcset="../assets/img/passive-design-hero-1200.webp 1200w, ../assets/img/passive-design-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label">Esej iz rubrike „Princip“ · 16 min</div>
+      <h3>Šest principa pasivnog dizajna</h3>
+      <p>Kako fizika toplote radi na nivou zgrade: orijentacija, omotač, rekuperacija, toplotna masa. S prilagođavanjem klimi i tabelom materijala.</p>
+    </div>
+    <a href="essay-passive-design.html" class="featured-btn">Čitajte →</a>
+  </div>
+  <div class="featured-strip reveal d1" style="margin-top:1.5rem;background:rgba(74,124,89,.92);"><a class="block-bg" href="essay-alternative-building.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/alternative-building-hero-1200.webp" srcset="../assets/img/alternative-building-hero-1200.webp 1200w, ../assets/img/alternative-building-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label" style="color:rgba(243,237,227,.7);">Esej iz rubrike „Konstrukcija“ · 15 min</div>
+      <h3>Šest načina da se kuća izgradi drugačije</h3>
+      <p>Zemunica, earthbag, earthship, A-frame, kuća-staklenik, modularna kuća. Opširan pregled šest alternativnih tehnologija: s istorijom, vezom s klimom i iskrenim ograničenjima svake.</p>
+    </div>
+    <a href="essay-alternative-building.html" class="featured-btn" style="border-color:rgba(243,237,227,.4);color:var(--cream);">Čitajte →</a>
+  </div>
+  <div class="featured-strip reveal d2" style="margin-top:1.5rem;"><a class="block-bg" href="essay-building-technologies.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/building-technologies-hero-1200.webp" srcset="../assets/img/building-technologies-hero-1200.webp 1200w, ../assets/img/building-technologies-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+    <div>
+      <div class="featured-label">Vodič-katalog · 20 stavki</div>
+      <h3>Od čega i kako graditi: tehnologije, materijali i tipovi kuće</h3>
+      <p>Širok pregled: tehnologije gradnje, materijali s biografijom i mali oblici stanovanja, od vreća sa zemljom i slame do CLT-a, konoplje i jurte. Svaka kartica postaće zasebna stranica.</p>
+    </div>
+    <a href="essay-building-technologies.html" class="featured-btn">Čitajte →</a>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="alternative">
+  <div class="section-label"><span class="section-label-num">06</span><span class="section-label-line"></span><span class="section-label-tag">Alternativne tehnologije</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>S one strane<br>cigle i betona:<br><em>šest pristupa</em></h2>
+      <p>Pored masovne gradnje postoje alternativne tehnologije od kojih svaka rešava zadatak na svoj način. Spaja ih jedno: traže najmanji ugljenični trag uz najveću udobnost, koristeći dostupne lokalne materijale ili neobična konstruktivna rešenja.</p>
+      <p>Nijedna od tih tehnologija nije univerzalna. Svaka je najbolja u svom kontekstu: klimi, reljefu, dostupnim resursima, veštinama graditelja i načinu života budućih stanara.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="practices-grid">
+        <div class="practice-card">
+          <div class="practice-num">Pristup 01</div>
+          <div class="practice-name">Kuća <em>zemunica</em></div>
+          <div class="practice-desc">Ukopavanje u tlo ili nasipanje zemlje uz zidove jedan je od najstarijih načina da se iskoristi toplotna masa same zemlje. Na dubini je tlo zimi toplije, a leti svežije od vazduha, i kuća to koristi kao prirodni klima-uređaj. Popularno u skandinavskoj tradiciji.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Pristup 02</div>
+          <div class="practice-name">A-frame, <em>kuća-koliba</em></div>
+          <div class="practice-desc">Krov služi kao zidovi, pa je konstrukcija krajnje jednostavna, brza i troši malo materijala. Strmi krov zbacuje sneg bez dodatnog opterećenja. Dobra je za planinske i šumske parcele s mnogo snega.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Pristup 03</div>
+          <div class="practice-name">Earthbag, <em>vreće sa zemljom</em></div>
+          <div class="practice-desc">Polipropilenske vreće napunjene lokalnom zemljom ili peskom slažu se u redove kao cigle. Velika otpornost na zemljotres, veoma mala ugrađena energija, mogućnost kupola i neobičnih oblika. Malo alata i veštine.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Pristup 04</div>
+          <div class="practice-name">Earthship, <em>zemljani brod</em></div>
+          <div class="practice-desc">Celovit koncept: noseći zidovi od starih automobilskih guma nabijenih zemljom, uz široku upotrebu flaša i limenki, kišnice i sunčeve energije. Razvio ga je Majkl Rejnolds u Novom Meksiku. Velika toplotna masa; zamišljen je kao samostalan, ali mu u hladnoj klimi treba rezervno grejanje.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Pristup 05</div>
+          <div class="practice-name">Kuća-<em>staklenik</em></div>
+          <div class="practice-desc">Staklena bašta tik uz južni zid kuće. Stvara topliju prelaznu zonu i zimi aktivno hvata sunčevu energiju. Dodatni efekat: zimska bašta cele godine. Naročito je delotvorna u hladnoj i umerenoj klimi.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Pristup 06</div>
+          <div class="practice-name">Modularna <em>kuća</em></div>
+          <div class="practice-desc">Pravi se u fabrici, prevozi i sklapa na licu mesta za nekoliko dana. Precizna izrada znači manje otpada i toplotnih mostova nego u tradicionalnoj gradnji. Lako se širi dodatnim modulima. Može da se preseli na novo mesto.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section dark" id="lifestyle-alt">
+  <div style="max-width:1020px;margin:0 auto;">
+    <div class="section-label"><span class="section-label-num" style="color:rgba(168,197,160,.5)">06b</span><span class="section-label-line" style="background:rgba(255,255,255,.08)"></span><span class="section-label-tag" style="color:var(--fern)">Alternativni način života</span></div>
+    <div class="article-layout wide reveal">
+      <div class="article-body">
+        <h2 class="light">Mala kuća,<br><em>veliki izbor</em></h2>
+        <p class="light">Manja površina je najneposredniji način da se smanje i ugrađena i operativna energija kuće. Mala kuća traži manje materijala, brže se gradi, jeftinija je za održavanje i podstiče svesniji odnos prema stvarima.</p>
+        <p class="light">To nije odricanje od udobnosti. Uz pažljivo smišljen raspored 40–60 m² može biti dovoljno maloj porodici i mnogo udobnije od loše projektovanih 200 m².</p>
+        <div class="pull-quote light"><p>„Mala kuća podstiče minimalističkiji i svesniji način života i raduje pristupačnošću“</p></div>
+      </div>
+      <div class="reveal d1">
+        <div style="display:grid;grid-template-columns:1fr;gap:1px;background:rgba(255,255,255,.06);">
+          <div style="background:rgba(255,255,255,.04);padding:1.5rem 1.6rem;">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fern);margin-bottom:.5rem;">Tiny house</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--cream);margin-bottom:.5rem;">Minijaturna kuća na točkovima</div>
+            <div style="font-size:.82rem;line-height:1.7;color:rgba(211,230,208,.65);">U Rusiji granice određuju propisi za puteve: 7.5×4×2.5 m. Potpuna pokretljivost. Život bez hipoteke. Poseban način života, s pogledom kroz prozor koji se stalno menja.</div>
+          </div>
+          <div style="background:rgba(255,255,255,.04);padding:1.5rem 1.6rem;">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fern);margin-bottom:.5rem;">Van-life</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--cream);margin-bottom:.5rem;">Kuća-kombi</div>
+            <div style="font-size:.82rem;line-height:1.7;color:rgba(211,230,208,.65);">Na 14 m² može se napraviti potpun dom. Solarni paneli, zaliha vode. Potpuna sloboda kretanja i potreba da se misli o svakom kvadratnom centimetru.</div>
+          </div>
+          <div style="background:rgba(255,255,255,.04);padding:1.5rem 1.6rem;">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fern);margin-bottom:.5rem;">Jurta</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--cream);margin-bottom:.5rem;">Nomadski dom</div>
+            <div style="font-size:.82rem;line-height:1.7;color:rgba(211,230,208,.65);">Konstrukcija proverena hiljadama godina. Kupolasti oblik odlično podnosi vetar i stvara prirodnu ventilaciju. Rastavlja se za sat vremena. Veoma mala ugrađena energija.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section alt" id="honest">
+  <div class="section-label"><span class="section-label-num">07</span><span class="section-label-line"></span><span class="section-label-tag">Pošten pogled</span></div>
+  <div class="article-layout wide reveal">
+    <div class="article-body">
+      <h2>Šta ne radi u<br><em>„zelenoj gradnji“</em></h2>
+      <p>Sertifikati LEED i BREEAM dugo su merili operativnu efikasnost i gotovo nisu uzimali u obzir ugrađenu energiju materijala; nove verzije tek počinju to da ispravljaju. Rezultat su „zelene“ zgrade od stakla i čelika s rekordnim ugljeničnim dugom iz gradnje.</p>
+      <p>„Srušiti staro i sagraditi energetski efikasno novo“ nije ekološko rešenje. Zgrada koja već stoji sadrži decenije ugrađene energije. Čak i štedljivoj novoj zgradi treba 10 do 80 godina da nadoknadi emisije sopstvene gradnje.</p>
+      <div class="pull-quote"><p>„’Zelena‘ gradnja često znači manje štetna, a ne ekološka. To nije isto“</p></div>
+    </div>
+    <div class="reveal d1">
+      <div class="practices-grid">
+        <div class="practice-card">
+          <div class="practice-num">Zamka 01</div>
+          <div class="practice-name">Ugrađena energija <em>se zanemaruje</em></div>
+          <div class="practice-desc">Sertifikati se bave upotrebom zgrade. Ali pasivna kuća od čelika i stakla može imati ogroman građevinski dug. Materijali nisu manje važni od sistema.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Zamka 02</div>
+          <div class="practice-name">Rušenje radi <em>„ekologije“</em></div>
+          <div class="practice-desc">Uništiti ispravnu zgradu da bi se sagradila „zelena“ računski se gotovo nikad ne isplati. Temeljna obnova gotovo je uvek ekološkija od nove gradnje.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Zamka 03</div>
+          <div class="practice-name">„Alternativno“ kao <em>sinonim za jeftino</em></div>
+          <div class="practice-desc">Kuće od zemlje i slame traže mnogo više stručnosti nego što se čini. Loše izvedene su kratkotrajne i neudobne. Tehnologija ne prašta greške u hidroizolaciji i zamisli.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-num">Zamka 04</div>
+          <div class="practice-name">Veličina <em>se ne računa</em></div>
+          <div class="practice-desc">Energetski efikasna vila od 600 m² ipak troši više od obične kuće od 80 m². Najefikasnija zgrada je dovoljno mala zgrada. To često ispadne iz razgovora o „zelenoj“ gradnji.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="content-section" id="rubrics">
+  <div class="section-label"><span class="section-label-num">08</span><span class="section-label-line"></span><span class="section-label-tag">Rubrike odeljka</span></div>
+  <h2 class="reveal">Formati <em>tekstova</em></h2>
+  <div class="rubrics-grid reveal d1">
+    <div class="rubric-card">
+      <div class="rubric-icon">⌂</div>
+      <div class="rubric-name">Konstrukcija</div>
+      <div class="rubric-desc">Analiza jednog konkretnog građevinskog sistema ili tehnologije: fizika, primena, ograničenja, primeri. Bez marketinga, samo principi.</div>
+      <div class="rubric-example">„Earthbag: kako rade vreće sa zemljom i gde imaju smisla“</div>
+    </div>
+    <div class="rubric-card dark-card">
+      <div class="rubric-icon">◰</div>
+      <div class="rubric-name">Materijal</div>
+      <div class="rubric-desc">Jedan građevinski materijal detaljno: odakle dolazi, koliko energije sadrži, kako se ponaša u zgradi, kakav mu je životni ciklus. S brojkama i izvorima.</div>
+      <div class="rubric-example">„Klinker cigla: pečenje na 1200 °C i 100 godina službe“</div>
+    </div>
+    <div class="rubric-card">
+      <div class="rubric-icon">◎</div>
+      <div class="rubric-name">Projekat</div>
+      <div class="rubric-desc">Jedna konkretna zgrada, izgrađena ili zamišljena. Šta je u njoj pametno, a šta sporno. Razgovor s onima koji su je gradili ili u njoj žive.</div>
+      <div class="rubric-example">„Kuća od presovane zemlje u Tulskoj oblasti: tri zime kasnije“</div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section" id="new">
+  <div class="section-label"><span class="section-label-num">09</span><span class="section-label-line"></span><span class="section-label-tag">Novo u odeljku</span></div>
+  <h2>Šta čitati <em>dalje</em></h2>
+    <div class="featured-strip"><a class="block-bg" href="essay-design-climate.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/design-climate-hero-1200.webp" srcset="../assets/img/design-climate-hero-1200.webp 1200w, ../assets/img/design-climate-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 1 · 5 infografika</div>
+        <h3>Projektovanje prema klimi: od Sočija do Jakutska</h3>
+        <p>Stepen-dani, pet klima Rusije, šest poluga pasivnog dizajna, sunce, vetar, sneg i permafrost, mikroklima parcele i spisak za proveru pre projekta.</p>
+      </div>
+      <a href="essay-design-climate.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-passive-heating.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/passive-heating-hero-1200.webp" srcset="../assets/img/passive-heating-hero-1200.webp 1200w, ../assets/img/passive-heating-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 2 · 6 infografika</div>
+        <h3>Pasivno grejanje: sunce, masa i topao omotač</h3>
+        <p>Kako se kuća greje suncem: pet zadataka, koliko zimskog sunca ima u raznim gradovima, toplotna masa i ruska peć, prozori, nadstrešnice, raspored i izolacija.</p>
+      </div>
+      <a href="essay-passive-heating.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-passive-cooling.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/passive-cooling-hero-1200.webp" srcset="../assets/img/passive-cooling-hero-1200.webp 1200w, ../assets/img/passive-cooling-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 3 · 5 infografika</div>
+        <h3>Pasivno hlađenje: svežina bez klima-uređaja</h3>
+        <p>Senka na prozorima, noćno provetravanje, promaja i uzgon, ventilatori, razumna upotreba klima-uređaja i svežina u običnom stanu.</p>
+      </div>
+      <a href="essay-passive-cooling.html" class="featured-btn">Čitajte →</a>
+    </div>
+    <div class="featured-strip"><a class="block-bg" href="essay-construction-waste.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/construction-waste-hero-1200.webp" srcset="../assets/img/construction-waste-hero-1200.webp 1200w, ../assets/img/construction-waste-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+      <div>
+        <div class="featured-label" style="color:rgba(243,237,227,.7);">Novo · ciklus „Kuća po meri klime“, deo 10 · 4 infografike</div>
+        <h3>Gradnja bez brda otpada: kako smanjiti građevinski otpad</h3>
+        <p>Od čega se sastoji građevinski otpad, pravilo „smanji, ponovo upotrebi, recikliraj“, odluke u fazi projekta, u ugovoru i na gradilištu, opasan otpad.</p>
+      </div>
+      <a href="essay-construction-waste.html" class="featured-btn">Čitajte →</a>
+    </div>
+</section>
+
+<div class="g-next-section"><a class="block-bg" href="section-economy.html" tabindex="-1" aria-hidden="true"><img src="../assets/img/economy-hero-1200.webp" srcset="../assets/img/economy-hero-1200.webp 1200w, ../assets/img/economy-hero-2000.webp 2000w" sizes="(max-width: 900px) 100vw, 1320px" alt="" loading="lazy" decoding="async"></a>
+  <div>
+    <div class="g-next-label">Sledeći odeljak</div>
+    <a href="section-economy.html" class="g-next-link"> <span class="g-next-name">Ekonomija</span> <span class="g-next-arrow">→</span> </a>
+  </div>
+  <span class="g-next-num">07</span>
+</div>
+
+<!-- ECO:MANAGED:seclist -->
+<section class="sec-mat">
+  <div class="sec-mat-label">Tekstovi ovog odeljka</div>
+  <h2>Čitajte <em>na temu</em></h2>
+  <div class="sec-mat-grid">
+    <a class="sec-mat-card" href="essay-a-frame.html"><img class="card-thumb" src="../assets/img/a-frame-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">A-frame kuća: krov umesto zidova</div>
+      <div class="sec-mat-desc">A-frame je kuća-trougao u kojoj kosi krov služi i kao zidovi: jednaki noseći ramovi, sneg klizi sam, vetar obilazi, unutrašnjost dvostruke visine…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-alternative-building.html"><img class="card-thumb" src="../assets/img/alternative-building-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Šest načina da se kuća izgradi drugačije</div>
+      <div class="sec-mat-desc">Ukopana kuća, earthbag, earthship, A-frame, kuća-staklenik, modularna kuća: šest alternativnih pristupa građenju, svaki sa svojom filozofijom i…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-building-technologies.html"><img class="card-thumb" src="../assets/img/building-technologies-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Od čega i kako graditi: tehnologije, materijali i tipovi kuće</div>
+      <div class="sec-mat-desc">Dvadeset načina da se sagradi kuća koja nastavlja mesto umesto da se s njim bori: zemlja, slama, kamen, drvo, konoplja, prefabrikacija, ukopane kuće…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-clay-earth.html"><img class="card-thumb" src="../assets/img/clay-earth-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Glina i zemlja kao građevinski materijal</div>
+      <div class="sec-mat-desc">Glina i zemlja među najstarijim su i najraširenijim građevinskim materijalima na planeti: u kućama od njih živi 650–700 miliona ljudi. Porodica…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-cob.html"><img class="card-thumb" src="../assets/img/cob-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Kob i laka glina: kuća oblikovana rukama</div>
+      <div class="sec-mat-desc">Kob (cob) je glina, pesak i slama oblikovani rukama, bez oplate i cigala: sloboda oblika, najniži prag ulaska, zdrava mikroklima. Po čemu se teški…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-construction-waste.html"><img class="card-thumb" src="../assets/img/construction-waste-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Gradnja bez brda otpada</div>
+      <div class="sec-mat-desc">Kako smanjiti otpad pri gradnji i popravci kuće: sastav građevinskog otpada, pravilo „smanjiti, ponovo upotrebiti, reciklirati“, rešenja u fazi…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-design-climate.html"><img class="card-thumb" src="../assets/img/design-climate-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Projektovanje prema klimi</div>
+      <div class="sec-mat-desc">Kako projektovati kuću za svoju klimu: stepen-dani, pet klima Rusije, šest poluga pasivnog dizajna, sunce, vetar, sneg i večiti led, mikroklima…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-earth-shelter.html"><img class="card-thumb" src="../assets/img/earth-shelter-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Ukopana kuća: planeta kao izolacija</div>
+      <div class="sec-mat-desc">Ukopana kuća (earth-sheltered) uvučena je u padinu ili zasuta zemljom, s južnom fasadom okrenutom suncu. Zašto je temperatura tla na dubini gotovo…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-earthbag.html"><img class="card-thumb" src="../assets/img/earthbag-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Earthbag: kuća od džakova sa zemljom</div>
+      <div class="sec-mat-desc">Earthbag (zemlja u džakovima) jeste zid od zemlje iskopane za temelj: džakovi s mesnom ilovačom, bodljikava žica, kupola bez oplate. Superadobe…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-earthship.html"><img class="card-thumb" src="../assets/img/earthship-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Earthship: kuća kojoj ne trebaju mreže</div>
+      <div class="sec-mat-desc">Earthship je autonomna kuća Majkla Rejnoldsa od guma nabijenih zemljom, s pregradama od flaša, staklenom južnom fasadom, zatvorenim kruženjem kišnice…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-greenhouse-home.html"><img class="card-thumb" src="../assets/img/greenhouse-home-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Kuća-staklenik (dograđena staklena veranda): sunce umesto kotla</div>
+      <div class="sec-mat-desc">Kuća-staklenik je ostakljena veranda uz južni zid ili stakleni omotač preko cele kuće: danju hvata sunce i greje sobe, noću služi kao tampon, a…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-hempcrete.html"><img class="card-thumb" src="../assets/img/hempcrete-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Konopljin beton (konoplja i kreč): zid koji upija ugljenik</div>
+      <div class="sec-mat-desc">Konopljin beton (hempcrete) je konopljin pozder s krečom i vodom oko drvenog skeleta: redak spoj izolacije i toplotne mase u jednom sloju, zid koji…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-modular-prefab.html"><img class="card-thumb" src="../assets/img/modular-prefab-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Modularna i montažna kuća: preciznost radionice umesto gradilišta</div>
+      <div class="sec-mat-desc">Modularna i montažna kuća znači sklapanje u radionici umesto gradnje na licu mesta: paneli ili prostorni moduli, preciznost i suvoća, hermetičnost…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-passive-cooling.html"><img class="card-thumb" src="../assets/img/passive-cooling-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Pasivno hlađenje</div>
+      <div class="sec-mat-desc">Kako po vrućini sačuvati hladovinu u kući gotovo bez struje: senka na prozorima, krov, noćno provetravanje, promaja i uzgonska ventilacija…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-passive-design.html"><img class="card-thumb" src="../assets/img/passive-design-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Šest principa pasivnog dizajna</div>
+      <div class="sec-mat-desc">Orijentacija, omotač, hermetičnost, rekuperacija, toplotna masa: arhitektura bez aktivnih sistema.</div>
+    </a>
+    <a class="sec-mat-card" href="essay-passive-heating.html"><img class="card-thumb" src="../assets/img/passive-heating-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Pasivno grejanje</div>
+      <div class="sec-mat-desc">Kako kuća može da se greje suncem: pet zadataka pasivnog grejanja, koliko sunca zimi ima u raznim gradovima Rusije, toplotna masa i ruska peć…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-rammed-earth.html"><img class="card-thumb" src="../assets/img/rammed-earth-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Nabijena zemlja (rammed earth): prugasti zid</div>
+      <div class="sec-mat-desc">Nabijena zemlja (rammed earth, pisé) je tlo nabijeno u oplati, sloj po sloj, koje daje prugast zid bez završne obrade. Fizika toplotne mase i…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-reclaimed.html"><img class="card-thumb" src="../assets/img/reclaimed-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Ponovo upotrebljeni materijali: energija je već potrošena</div>
+      <div class="sec-mat-desc">Ponovo upotrebljeni materijali: grede, cigla, prozori i vrata iz rastavljenih zgrada, ponovo uzeti s gotovo negativnom ugrađenom energijom. Po čemu…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-small-house.html"><img class="card-thumb" src="../assets/img/small-house-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Mala kuća: četrdeset kvadrata projektovanih kao sto</div>
+      <div class="sec-mat-desc">Mala kuća je najjača ekološka poluga u gradnji: površina istovremeno deluje na ugrađenu i operativnu energiju. Zašto je nesagrađen kvadrat ekološkiji…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-stone.html"><img class="card-thumb" src="../assets/img/stone-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Prirodni kamen: zid koji će nadživeti graditelje</div>
+      <div class="sec-mat-desc">Prirodni kamen je najtrajniji materijal: ne proizvodi se, nego se vadi, a kameni zid daje vrlo veliku toplotnu masu i stoji vekovima. Zidanje u suvo…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-straw-bale.html"><img class="card-thumb" src="../assets/img/straw-bale-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Bale slame: otpad koji greje</div>
+      <div class="sec-mat-desc">Gradnja balama slame (straw-bale): presovane bale kao ogromne cigle, omalterisane s obe strane; izvrsna izolacija, primetno niži računi za grejanje…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-tiny-house-wheels.html"><img class="card-thumb" src="../assets/img/tiny-house-wheels-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Minijaturna kuća na točkovima (tiny house): dom bez temelja</div>
+      <div class="sec-mat-desc">Minijaturna kuća na točkovima pravi je dom na prikolici, u dimenzijama dozvoljenim na putu: bez placa i hipoteke, s najmanjim tragom i domišljatim…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-van-boat.html"><img class="card-thumb" src="../assets/img/van-boat-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Kombi i brod (van-life): stanovanje u pokretu</div>
+      <div class="sec-mat-desc">Kombi kao kuća i život na brodu, to je stanovanje dovedeno do krajnosti: voda u litrima, energija u vat-satima, solarni panel kao jedini izvor. Zašto…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-wood-clt.html"><img class="card-thumb" src="../assets/img/wood-clt-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Drvo i masivni paneli (CLT): materijal koji raste</div>
+      <div class="sec-mat-desc">Drvo je jedini nosivi materijal koji sam raste i pri rastu upija ugljenik. Oblici od brvnare i skeleta do unakrsno lepljenih CLT panela, koji su…</div>
+    </a>
+    <a class="sec-mat-card" href="essay-yurt.html"><img class="card-thumb" src="../assets/img/yurt-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Esej</div>
+      <div class="sec-mat-name">Jurta: tri hiljade godina aerodinamike</div>
+      <div class="sec-mat-desc">Prenosivi dom nomada Centralne Azije: rešetkasti zidovi, motke kupole, filc i konopci, podizanje za pola dana bez temelja. Zašto okrugli oblik…</div>
+    </a>
+    <a class="sec-mat-card" href="number-embodied.html"><img class="card-thumb" src="../assets/img/embodied-thumb.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+      <div class="sec-mat-kind">Jedan broj</div>
+      <div class="sec-mat-name">Ugrađena energija kuće: broj koji sve premešta</div>
+      <div class="sec-mat-desc">Što je zgrada efikasnija, to je njena izgradnja važnija. Ugljenični skok pri rušenju, procesne emisije cementa i redosled pitanja koji vredi…</div>
+    </a>
+  </div>
+</section>
+<!-- /ECO:MANAGED:seclist -->
+
+</main>
+<footer class="gf">
+  <div class="gf-top">
+    <div class="gf-brand">
+      <a href="index.html" class="gf-logo"><svg viewBox="0 0 100 100" fill="none" class="logo-svg" style="width:24px;height:24px;flex-shrink:0;"><circle cx="50" cy="50" r="40" stroke="#f3ede3" stroke-width="3" stroke-dasharray="220 30" transform="rotate(-110 50 50)"/><circle cx="50" cy="50" r="7" fill="#6ea87e"/></svg><span class="gf-logo-text">Eko<em>Svest</em></span></a>
+      <p class="gf-tagline">Ekološki pogled kao sočivo za svaku oblast života</p>
+    </div>
+    <div class="gf-cols">
+      <div>
+        <div class="gf-col-title">Odeljci</div>
+        <div class="gf-sections">
+          <a href="section-philosophy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 72 35 C 60 35, 54 49, 46 59 C 40 66, 29 67, 27 57 C 25 47, 35 38, 46 40 C 56 42, 62 56, 72 66" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Filozofija</span></a>
+          <a href="section-psychology.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="27" x2="50" y2="74" stroke-linecap="round"/><path d="M 31 33 C 31 55, 39 62, 50 62 C 61 62, 69 55, 69 33" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Psihologija</span></a>
+          <a href="section-lifestyle.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="14"/><line x1="50" y1="22" x2="50" y2="32" stroke-linecap="round"/><line x1="50" y1="68" x2="50" y2="78" stroke-linecap="round"/><line x1="22" y1="50" x2="32" y2="50" stroke-linecap="round"/><line x1="68" y1="50" x2="78" y2="50" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Način života</span></a>
+          <a href="section-technologies.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 73.9 42.6 L 82.3 43.4 L 82.3 56.6 L 73.9 57.4 L 72.1 61.7 L 77.5 68.2 L 68.2 77.5 L 61.7 72.1 L 57.4 73.9 L 56.6 82.3 L 43.4 82.3 L 42.6 73.9 L 38.3 72.1 L 31.8 77.5 L 22.5 68.2 L 27.9 61.7 L 26.1 57.4 L 17.7 56.6 L 17.7 43.4 L 26.1 42.6 L 27.9 38.3 L 22.5 31.8 L 31.8 22.5 L 38.3 27.9 L 42.6 26.1 L 43.4 17.7 L 56.6 17.7 L 57.4 26.1 L 61.7 27.9 L 68.2 22.5 L 77.5 31.8 L 72.1 38.3 Z" stroke-linejoin="round"/><circle cx="50" cy="50" r="9"/></svg></span><span class="gf-sec-name">Tehnologije</span></a>
+          <a href="section-food.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 50 25 Q 35 35,38 50 Q 42 65,50 70" stroke-linecap="round"/><path d="M 50 25 Q 65 35,62 50 Q 58 65,50 70" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Ishrana</span></a>
+          <a href="section-architecture.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 28 46 L 50 26 L 72 46" stroke-linecap="round" stroke-linejoin="round"/><line x1="30" y1="51" x2="70" y2="51" stroke-linecap="round"/><line x1="35" y1="56" x2="35" y2="69" stroke-linecap="round"/><line x1="45" y1="56" x2="45" y2="69" stroke-linecap="round"/><line x1="55" y1="56" x2="55" y2="69" stroke-linecap="round"/><line x1="65" y1="56" x2="65" y2="69" stroke-linecap="round"/><line x1="30" y1="74" x2="70" y2="74" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Arhitektura</span></a>
+          <a href="section-economy.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><line x1="50" y1="25" x2="50" y2="75" stroke-linecap="round"/><path d="M 61 38 C 61 31, 39 30, 39 40 C 39 50, 61 50, 61 60 C 61 70, 39 69, 39 62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Ekonomija</span></a>
+          <a href="section-education.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><g transform="translate(0 100) scale(1 -1)"><line x1="50" y1="32" x2="50" y2="72" stroke-linecap="round"/><path d="M 30 38 L 50 32 L 70 38 L 70 68 L 50 62 L 30 68 Z" stroke-linejoin="round"/></g></svg></span><span class="gf-sec-name">Obrazovanje</span></a>
+          <a href="section-community.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="32" r="7" fill="currentColor" stroke="none"/><circle cx="32" cy="62" r="7" fill="currentColor" stroke="none"/><circle cx="68" cy="62" r="7" fill="currentColor" stroke="none"/><line x1="50" y1="32" x2="32" y2="62" stroke-linecap="round"/><line x1="50" y1="32" x2="68" y2="62" stroke-linecap="round"/><line x1="32" y1="62" x2="68" y2="62" stroke-linecap="round"/></svg></span><span class="gf-sec-name">Zajednica</span></a>
+          <a href="section-travel.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><circle cx="50" cy="50" r="6" fill="currentColor" stroke="none"/><line x1="50" y1="20" x2="50" y2="44" stroke-linecap="round"/><path d="M 45 28 L 50 22 L 55 28" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="50" x2="56" y2="50" stroke-dasharray="2 4"/><line x1="20" y1="50" x2="44" y2="50" stroke-dasharray="2 4"/></svg></span><span class="gf-sec-name">Putovanja</span></a>
+          <a href="section-health.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 42 27 H 58 V 42 H 73 V 58 H 58 V 73 H 42 V 58 H 27 V 42 H 42 Z" stroke-linejoin="round"/></svg></span><span class="gf-sec-name">Zdravlje</span></a>
+          <a href="section-science.html" class="gf-sec-link"><span class="gf-sec-icon"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3"><circle cx="50" cy="50" r="45"/><path d="M 30 50 Q 40 30, 50 50 T 70 50" stroke-linecap="round"/><circle cx="30" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="70" cy="50" r="3" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3" fill="currentColor" stroke="none"/></svg></span><span class="gf-sec-name">Nauka</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="gf-col-title">Navigacija</div>
+        <nav class="gf-nav-links">
+          <a href="index.html" class="gf-nav-link">Početna</a>
+          <a href="index.html#texts" class="gf-nav-link">Tekstovi</a>
+          <a href="paths.html" class="gf-nav-link">Čitalačke staze</a>
+          <a href="calc.html" class="gf-nav-link">Kalkulatori</a>
+          <a href="bibliography.html" class="gf-nav-link">Bibliografija</a>
+          <a href="thinkers.html" class="gf-nav-link">Registar imena</a>
+          <a href="search.html" class="gf-nav-link">Pretraga</a>
+          <a href="method.html" class="gf-nav-link">Kako nastaju ovi tekstovi</a>
+          <a href="about.html" class="gf-nav-link">O projektu</a>
+          <a href="glossary.html" class="gf-nav-link">Pojmovnik</a>
+          <a href="../index.html" class="gf-nav-link" hreflang="ru">Ceo sajt na ruskom</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="gf-bottom">
+    <span class="gf-copy">© 2026 EkoSvest</span>
+    <div class="gf-bottom-links">
+      <a href="about.html">O projektu</a>
+      <a href="glossary.html">Pojmovnik</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/global.js?v=0a687633" defer></script>
+</body>
+</html>

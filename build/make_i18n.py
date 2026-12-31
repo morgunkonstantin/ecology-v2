@@ -43,8 +43,8 @@ def dump(obj):
 
 
 def own_pages(lang):
-    """Страницы вне групп текстов: разделы, «О проекте», поиск."""
-    return ["section-%s.html" % n for n in UI[lang]["sections"]] + ["about.html", "search.html"]
+    """Страницы вне групп текстов: разделы, подразделы, «О проекте», поиск."""
+    return ["section-%s.html" % n for n in [*UI[lang]["sections"], *UI[lang]["subsections"]]] + ["about.html", "search.html"]
 
 
 def pages_of(lang):
@@ -259,14 +259,14 @@ def short(lang, page):
 
 def card(lang, page, with_desc=False):
     tr, info = load(lang, page), META[page]
-    kind = next(k for k in UI[lang]["kinds"] if page.startswith(k))
+    kind = core.kind_of(UI[lang], page)
     img = info.get("og_image", "").replace("-og.jpg", "-thumb.webp")
     pic = ('<img class="card-thumb" src="../%s" width="640" height="360" alt="" loading="lazy" decoding="async">' % img
            if img and os.path.exists(img) else "")
     desc = '<p class="tr-card-desc">%s</p>' % e(tr[info["description"]]) if with_desc else ""
     return ('<a href="%s" class="related-card">%s<div class="related-card-kind">%s</div>'
             '<div class="related-card-title">%s</div>%s</a>'
-            % (page, pic, UI[lang]["kinds"][kind], e(tr[info["title"]]), desc))
+            % (page, pic, kind, e(tr[info["title"]]), desc))
 
 
 def related(lang, page):
@@ -276,6 +276,13 @@ def related(lang, page):
         return ('<section class="related"><div class="related-inner"><div class="related-label">%s</div>'
                 '<div class="related-grid">%s</div></div></section>'
                 % (UI[lang]["cases"], "".join(card(lang, p) for p in cases)))
+    if page.startswith("section-"):  # у подраздела — те же соседи, что на русской странице
+        block = re.search(r'(?s)<!-- ECO:MANAGED:related -->(.*?)<!-- /ECO:MANAGED:related -->',
+                          open(page, encoding="utf-8").read())
+        pick = [p for p in re.findall(r'href="([\w-]+\.html)"', block.group(1)) if lang in core.langs_for(p)] if block else []
+        return ('<section class="related"><div class="related-inner"><div class="related-label">%s</div>'
+                '<div class="related-grid">%s</div></div></section>'
+                % (UI[lang]["read_on"], "".join(card(lang, p) for p in pick))) if pick else ""
     groups = [[p for p in g["pages"]] for g in UI[lang]["groups"]]
     own = next((g for g in groups if page in g), [])
     i = own.index(page) if page in own else 0
@@ -391,9 +398,12 @@ def build_page(lang, page):
             re.sub(r'(?<![\d,.])(\d{1,3}),(?!\d{3}(?!\d))(\d+)', r'\1.\2', p)
             for p in re.split(r'(<script.*?</script>|<style.*?</style>|<[^>]+>)', body, flags=re.S))
     top, foot = chrome(lang, page, src)
-    crumb = ('<nav class="breadcrumb" aria-label="%s"><a href="index.html">%s</a> <span class="bc-sep">→</span> '
-             '<span class="bc-current">%s</span></nav>' % (ui["crumbs"], ui["home"], e(title)))
-    tail = related(lang, page) if info["kind"] == "article" or page == "revisions.html" else ""
+    parent = ui["subsections"].get(page[8:-5]) if page.startswith("section-") else None
+    up = ('<a href="section-%s.html">%s</a> <span class="bc-sep">→</span> ' % (parent, e(ui["sections"][parent]))
+          if parent else "")
+    crumb = ('<nav class="breadcrumb" aria-label="%s"><a href="index.html">%s</a> <span class="bc-sep">→</span> %s'
+             '<span class="bc-current">%s</span></nav>' % (ui["crumbs"], ui["home"], up, e(title)))
+    tail = related(lang, page) if info["kind"] == "article" or page == "revisions.html" or parent else ""
     out = (head(lang, page, title, tr[info["description"]],
                 tr.get(info.get("og_image_alt"), ui["site_title"]), styles)
            + top + '<main id="content" tabindex="-1">\n' + crumb + body + tail + "\n</main>" + foot)

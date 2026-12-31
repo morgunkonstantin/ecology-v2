@@ -413,10 +413,20 @@
    "health": "Health",
    "science": "Science"
   },
+  "subsection_kind": "Subsection",
+  "subsections": {
+   "compost": "lifestyle",
+   "construction": "architecture",
+   "ecopsychology": "psychology",
+   "psychology-schools": "psychology",
+   "humanities": "science",
+   "natural-sciences": "science",
+   "icons-library": ""
+  },
   "index": {
    "Экологический кризис как кризис восприятия. Хайдеггер, Мортон, алетейя.": "The ecological crisis as a crisis of perception. Heidegger, Morton, aletheia.",
    "Соластальгия, биофилия, разрыв с природой как травма, расширенный разум.": "Solastalgia, biophilia, the break with nature as a trauma, the extended mind.",
-   "Медленная жизнь как этическая позиция. Slow food, моттаинаи, сезонность. Внутри — подраздел «Компост».": "Slow living as an ethical position. Slow food, mottainai, seasonality.",
+   "Медленная жизнь как этическая позиция. Slow food, моттаинаи, сезонность. Внутри — подраздел «Компост».": "Slow living as an ethical position. Slow food, mottainai, seasonality. Inside is the subsection “Compost”.",
    "Биомимикрия, регенеративные технологии, цикличность как принцип проектирования.": "Biomimicry, regenerative technologies, cycles as a principle of design.",
    "Еда как отношение. Углеродный след тарелки, ультраобработка, местная еда.": "Food as a relationship. The carbon footprint of a plate, ultra-processing, local food.",
    "Здание как договор с климатом. Пассивный дом, вернакулярная мудрость, 15-минутный город.": "A building as a treaty with the climate. The passive house, vernacular wisdom, the 15-minute city.",
@@ -425,7 +435,7 @@
    "Экологический образ жизни невозможен в одиночку. Commons, общины, совместное.": "An ecological way of life is impossible alone. The commons, communities, sharing.",
    "Перемещение и присутствие. Slow travel, паломничество, биорегиональные маршруты.": "Movement and presence. Slow travel, pilgrimage, bioregional routes.",
    "Тело и планета — одна система. One Health, циркадные ритмы, экспозом, природа как медицина.": "Body and planet are one system. One Health, circadian rhythms, the exposome, nature as medicine.",
-   "Два подраздела — гуманитарные и естественные науки. Хронологическая карта того, как экологический взгляд перестраивает само знание.": "The humanities and the natural sciences: a chronological map of how the ecological view rebuilds knowledge itself.",
+   "Два подраздела — гуманитарные и естественные науки. Хронологическая карта того, как экологический взгляд перестраивает само знание.": "Two subsections, the humanities and the natural sciences: a chronological map of how the ecological view rebuilds knowledge itself.",
    "Все <em>разделы</em>": "All <em>sections</em>",
    "От философии и психологии до строительства, экономики и науки.": "From philosophy and psychology to construction, the economy and science.",
    "Свежее из <em>лаборатории</em>": "Fresh from the <em>laboratory</em>",
@@ -900,10 +910,20 @@
    "health": "Zdravlje",
    "science": "Nauka"
   },
+  "subsection_kind": "Pododeljak",
+  "subsections": {
+   "compost": "lifestyle",
+   "construction": "architecture",
+   "ecopsychology": "psychology",
+   "psychology-schools": "psychology",
+   "humanities": "science",
+   "natural-sciences": "science",
+   "icons-library": ""
+  },
   "index": {
    "Экологический кризис как кризис восприятия. Хайдеггер, Мортон, алетейя.": "Ekološka kriza kao kriza opažanja. Hajdeger, Morton, aletheia.",
    "Соластальгия, биофилия, разрыв с природой как травма, расширенный разум.": "Solastalgija, biofilija, raskid s prirodom kao trauma, prošireni um.",
-   "Медленная жизнь как этическая позиция. Slow food, моттаинаи, сезонность. Внутри — подраздел «Компост».": "Spor život kao etički stav. Slow food, motainai, sezonalnost.",
+   "Медленная жизнь как этическая позиция. Slow food, моттаинаи, сезонность. Внутри — подраздел «Компост».": "Spor život kao etički stav. Slow food, motainai, sezonalnost. Unutra je pododeljak „Kompost“.",
    "Биомимикрия, регенеративные технологии, цикличность как принцип проектирования.": "Biomimikrija, regenerativne tehnologije, kružnost kao načelo projektovanja.",
    "Еда как отношение. Углеродный след тарелки, ультраобработка, местная еда.": "Hrana kao odnos. Ugljenični trag tanjira, ultraprerada, lokalna hrana.",
    "Здание как договор с климатом. Пассивный дом, вернакулярная мудрость, 15-минутный город.": "Zgrada kao ugovor s klimom. Pasivna kuća, vernakularna mudrost, petnaestominutni grad.",
@@ -912,7 +932,7 @@
    "Экологический образ жизни невозможен в одиночку. Commons, общины, совместное.": "Ekološki način života nije moguć sam. Zajednička dobra, zajednice, zajedništvo.",
    "Перемещение и присутствие. Slow travel, паломничество, биорегиональные маршруты.": "Kretanje i prisustvo. Sporo putovanje, hodočašće, bioregionalne rute.",
    "Тело и планета — одна система. One Health, циркадные ритмы, экспозом, природа как медицина.": "Telo i planeta su jedan sistem. One Health, cirkadijalni ritmovi, eksposom, priroda kao medicina.",
-   "Два подраздела — гуманитарные и естественные науки. Хронологическая карта того, как экологический взгляд перестраивает само знание.": "Humanističke i prirodne nauke: hronološka mapa toga kako ekološki pogled preuređuje samo znanje.",
+   "Два подраздела — гуманитарные и естественные науки. Хронологическая карта того, как экологический взгляд перестраивает само знание.": "Dva pododeljka, humanističke i prirodne nauke: hronološka mapa toga kako ekološki pogled preuređuje samo znanje.",
    "Все <em>разделы</em>": "Svi <em>odeljci</em>",
    "От философии и психологии до строительства, экономики и науки.": "Od filozofije i psihologije do gradnje, ekonomije i nauke.",
    "Свежее из <em>лаборатории</em>": "Novo iz <em>laboratorije</em>",
