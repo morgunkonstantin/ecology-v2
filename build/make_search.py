@@ -84,7 +84,7 @@ def translated(lang, ui, stop):
     docs = []
     for f in sorted(glob.glob(lang + "/*.html")):
         page = os.path.basename(f)
-        if page in ("index.html", "search.html"):
+        if page in ("index.html", "search.html", "map.html") + core.LISTS:
             continue
         tr = json.load(open("build/i18n/%s/%s.json" % (lang, page[:-5]), encoding="utf-8"))
         text = text_of(f)

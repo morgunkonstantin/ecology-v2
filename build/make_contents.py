@@ -53,8 +53,8 @@ STYLE = """
 """
 
 T = "Все материалы"
-D = ("Полный указатель «ЭкоСознания»: семнадцать разделов, эссе, лаборатории "
-     "и разборы рубрики «Что не подтвердилось» — все материалы сайта на одной странице.")
+D = ("Полный указатель «ЭкоСознания»: двенадцать разделов с подразделами, эссе, лаборатории "
+     "и разборы — все материалы сайта на одной странице.")
 
 
 def plural(n):
@@ -154,7 +154,8 @@ def build():
         return sorted(fn for fn in META if META[fn].get("rubric") == name)
     revisions = ["revisions.html"] + sorted(by_section.get("Ревизия", []))
     pages = [fn for fn in ["about.html", "method.html", "glossary.html", "thinkers.html",
-                           "map.html", "tree.html", "paths.html", "search.html",
+                           "map.html", "tree.html", "paths.html", "places.html", "calc.html",
+                           "bibliography.html", "section-icons-library.html", "news.html", "search.html",
                            "corrections.html"] if fn in META]
 
     hier_html = "".join(sec_group(t, hub, by_section.get(t, []), subs) for t, hub, subs in HIER)

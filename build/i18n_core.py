@@ -33,6 +33,9 @@ def kind_of(ui, page):
     return next((v for k, v in ui["kinds"].items() if page.startswith(k)), ui["about"])
 
 
+LISTS = ("contents.html", "tree.html")  # переводы этих страниц собираются сами из готовых
+
+
 def url(lang, page):
     return "%s/%s%s" % (SITE, "" if lang == "ru" else lang + "/", "" if page == "index.html" else page)
 

@@ -129,7 +129,7 @@ STYLE = """
 .tr-leaf:hover{fill:var(--moss);text-decoration:underline;}
 .tr-kind{font-family:'Jost',sans-serif;font-size:9px;letter-spacing:1.1px;fill:var(--clay-text);}
 .tr-root{font-family:'Cormorant Garamond',serif;font-size:24px;fill:var(--ink);}
-@media(max-width:820px){.tr-hero{padding:7rem 1.5rem 1.5rem;}.tr-bar,.tr-wrap{padding-left:1.5rem;padding-right:1.5rem;}}
+@media(max-width:820px){.tr-hero{padding:7rem 1.5rem 1.5rem;}.tr-bar,.tr-wrap{padding-left:1.5rem;padding-right:1.5rem;}.tr-wrap svg{width:920px;max-width:none;height:auto;}}
 </style>
 """
 
@@ -185,8 +185,7 @@ SCRIPT = """
       if(r.type==='g'){
         var mark=r.open?'−':'+';
         var gcls=r.sub?'tr-grp tr-subgrp':'tr-grp';
-        s.push('<g data-i="'+i+'"><text x="'+r.x+'" y="'+r.y+'" class="'+gcls+'">'+mark+' '+esc(r.g.n)+'</text>');
-        s.push('<text x="300" y="'+r.y+'" text-anchor="end" class="tr-cnt">'+r.g.c.length+'</text></g>');
+        s.push('<g data-i="'+i+'"><text x="'+r.x+'" y="'+r.y+'" class="'+gcls+'">'+mark+' '+esc(r.g.n)+'<tspan dx="10" class="tr-cnt">'+r.g.c.length+'</tspan></text></g>');
       } else {
         var t=r.it.t.length>58 ? r.it.t.slice(0,56)+'…' : r.it.t;
         s.push('<g data-i="'+i+'"><title>'+esc(r.it.t)+(r.it.d?' — '+esc(r.it.d):'')+'</title>');

@@ -494,6 +494,34 @@
    "Компост": "Compost",
    "Строительство": "Construction",
    "Ревизия": "Revision"
+  },
+  "lists": {
+   "map": "Map of connections",
+   "contents": "All the texts",
+   "tree": "Tree of texts",
+   "section": "section",
+   "count": [
+    "%d text",
+    "%d texts",
+    "%d texts"
+   ],
+   "outside": "Outside the sections",
+   "text": {
+    "Полный указатель «ЭкоСознания»: двенадцать разделов с подразделами, эссе, лаборатории и разборы — все материалы сайта на одной странице.": "The full index of EcoConsciousness: twelve sections with their subsections, essays, laboratories and case reviews, all on one page.",
+    "Указатель": "Index",
+    "Все <em>материалы</em>": "All the <em>texts</em>",
+    "Полный состав сайта": "Everything on the site by section, in the same order as the breadcrumbs: subsections sit inside their sections. For a map that folds and unfolds, see <1>the tree of texts</1>; for links between themes, <2>the map of connections</2>.",
+    "Что не подтвердилось <em>": "What did not hold up <em>a review of our own mistakes</em>",
+    "Служебные страницы": "About the site",
+    "Все материалы «ЭкоСознания» одним деревом": "Everything on EcoConsciousness as one tree: by section or by series, with branches that open. A companion to the map of connections: that one shows how sections relate, this one shows what they contain.",
+    "Карта состава": "Map of contents",
+    "Дерево <em>материалов</em>": "Tree of <em>texts</em>",
+    "Всё, что есть на сайте": "Everything on the site as one tree. It switches between two groupings: by section, what a text is about, and by series, what form it takes. Click a branch to open it.<br><br>If you are looking for links between themes and not for contents, see <1>the map of connections</1>; if you need a flat list, <2>the index</2>.",
+    "По разделам": "By section",
+    "По рубрикам": "By series",
+    "Раскрыть всё": "Open all",
+    "Дерево материалов сайта": "Tree of the site’s texts"
+   }
   }
  },
  "sr": {
@@ -991,6 +1019,34 @@
    "Компост": "Kompost",
    "Строительство": "Gradnja",
    "Ревизия": "Revizija"
+  },
+  "lists": {
+   "map": "Mapa veza",
+   "contents": "Svi tekstovi",
+   "tree": "Drvo tekstova",
+   "section": "odeljak",
+   "count": [
+    "%d tekst",
+    "%d teksta",
+    "%d tekstova"
+   ],
+   "outside": "Izvan odeljaka",
+   "text": {
+    "Полный указатель «ЭкоСознания»: двенадцать разделов с подразделами, эссе, лаборатории и разборы — все материалы сайта на одной странице.": "Potpun indeks „EkoSvesti“: dvanaest odeljaka s pododeljcima, eseji, laboratorije i analize, sve na jednoj stranici.",
+    "Указатель": "Indeks",
+    "Все <em>материалы</em>": "Svi <em>tekstovi</em>",
+    "Полный состав сайта": "Sve što je na sajtu, po odeljcima, istim redom kao u putanji na vrhu stranice: pododeljci su unutar svojih odeljaka. Za mapu koja se sklapa i rasklapa pogledajte <1>drvo tekstova</1>, a za veze među temama <2>mapu veza</2>.",
+    "Что не подтвердилось <em>": "Šta se nije potvrdilo <em>pregled sopstvenih grešaka</em>",
+    "Служебные страницы": "O sajtu",
+    "Все материалы «ЭкоСознания» одним деревом": "Svi tekstovi „EkoSvesti“ kao jedno drvo: po odeljcima ili po rubrikama, s granama koje se otvaraju. Dopuna mapi veza: ona pokazuje odnose, a ovo drvo sastav.",
+    "Карта состава": "Mapa sadržaja",
+    "Дерево <em>материалов</em>": "Drvo <em>tekstova</em>",
+    "Всё, что есть на сайте": "Sve što je na sajtu, kao jedno drvo. Može se grupisati na dva načina: po odeljcima, o čemu je tekst, i po rubrikama, u kojem je obliku. Grane se otvaraju klikom.<br><br>Ako tražite veze među temama, a ne sadržaj, pogledajte <1>mapu veza</1>; ako vam treba običan spisak, <2>indeks</2>.",
+    "По разделам": "Po odeljcima",
+    "По рубрикам": "Po rubrikama",
+    "Раскрыть всё": "Otvori sve",
+    "Дерево материалов сайта": "Drvo tekstova na sajtu"
+   }
   }
  }
 }
